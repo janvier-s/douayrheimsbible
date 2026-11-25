@@ -2,50 +2,52 @@
 
 {{dropinitial|T}}HE Actes of the re{{ls}}t of the tvvelue Apo{{ls}}tles be not much vvritten of in this booke: but as * other Eccle{{ls}}ia{{ls}}tical writers do te{{ls}}tifie, they preached {{ls}}pecially in the{{ls}}e nations, as folovveth.{{outside L|''Genebr. out of diuers authors.''}} ''Andrevv in Achaia, Iohn in A{{ls}}ia, Philip in Phrygia, Iames in Ievvrie, Bartholomevv in Scythia, Thomas in India, Matthevv in Aethiopia, Simon in Per{{ls}}ia, Thaddæus in Me{{ls}}opotamia, the other Iames in Spaine, Matthias in Pale{{ls}}tine.'' So di{{ls}}tributing them {{ls}}elues through out the vvorld, to gather one Catholike Church of al Nations, according as Chri{{ls}}t gaue them commi{{ls}}sion ''Mat. 28, 19:'' and as it vvas prophecied of them before P{{ls}}al. 18. ''Their {{ls}}ound is gone forth into euery countrie, and their wordes into the endes of the whole world.'' But before they departed one from an other (the time vvhereof is not certainely knovven) * al Tvvelue a{{ls}}{{ls}}embling together,{{outside L|''Ruffi. in expo{{ls}}. Symb. Apo{{ls}}t. Ambr. {{ls}}er. 38. Hiero. ep. 61. c. 9. aduers erro. Io. Hiero{{ls}}.''}} & ful of the Holy Gho{{ls}}t, eche laying dovvne his {{ls}}entence, agreed vpon tvvelue principal articles of the Chri{{ls}}tian faith, and appointed them for a rule to al beleeuers: Vvhich is therfore called and is {{sc|the Apo{{ls}}tles Crede:}} ''Not vvritten in paper,'' as the Scripture, ''but from the Apo{{ls}}tles deliuered by tradition.'' Ruff. & Hiero. locis citatis. Vvhich, as of old ''(Hiero. cont. Lucifer)'' {{ls}}o at this day al {{ls}}olemnely profe{{ls}}se in their Bapti{{ls}}me, either by them {{ls}}elues or by others: and al that be of age and capacitie, are bound to know and beleeue euery article of the {{ls}}ame. Vvhich are the{{ls}}e that folovv.
 
-{{c|{{larger|{{sc|The Apo{{ls}}tles Crede, or Symbolvm Apo{{ls}}tolorvm.}}}}}}
-{| style='border-collapse: collapse; border: none; width: 100%;'
+{{c|{{larger|THE APOSTLES CREDE,}}}}
+{{c|or}}
+{{c|{{larger|{{sc|Symbolvm Apostolorvm.}}}}}}
+{| style='border-collapse: collapse; width: 100%;'
 |-
 | style='width: 50%; vertical-align: top; padding-right: 15px;' |
-{| style='border-collapse: collapse; border: 1px solid #888; width: 100%;'
+{| style='border-collapse: collapse; width: 100%;'
 |-
-| style='border: 1px solid #888; width: 25px; text-align: right; vertical-align: top; padding: 3px 6px;' | 1
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | I Beleeue ''in God the Father,'' almightie, creator of heauen and earth.
+| style='width: 25px; text-align: right; vertical-align: top; padding: 3px 6px;' | 1
+| style='vertical-align: top; padding: 3px 6px;' | I Beleeue ''in God the Father,'' almightie, creator of heauen and earth.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 2
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | And in ''{{sc|Iesvs Christ}},'' his only Sonne, our Lord.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 2
+| style='vertical-align: top; padding: 3px 6px;' | And in ''{{sc|Iesvs Christ}},'' his only Sonne, our Lord.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 3
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | Vvho vvas conceiued by the Holy Gho{{ls}}t, borne of the Virgin ''{{sc|Marie}}.''
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 3
+| style='vertical-align: top; padding: 3px 6px;' | Vvho vvas conceiued by the Holy Gho{{ls}}t, borne of the Virgin ''{{sc|Marie}}.''
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 4
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | Suffered vnder Pontius Pilate, was crucified, dead, and buried: De{{ls}}cended into Hel.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 4
+| style='vertical-align: top; padding: 3px 6px;' | Suffered vnder Pontius Pilate, was crucified, dead, and buried: De{{ls}}cended into Hel.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 5
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | The third day he ro{{ls}}e againe from death:
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 5
+| style='vertical-align: top; padding: 3px 6px;' | The third day he ro{{ls}}e againe from death:
 |}
 | style='width: 50%; vertical-align: top;' |
-{| style='border-collapse: collapse; border: 1px solid #888; width: 100%;'
+{| style='border-collapse: collapse; width: 100%;'
 |-
-| style='border: 1px solid #888; width: 25px; text-align: right; vertical-align: top; padding: 3px 6px;' | 6
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | A{{ls}}cended into heauen: Sitteth at the right hand of God the Father almightie.
+| style='width: 25px; text-align: right; vertical-align: top; padding: 3px 6px;' | 6
+| style='vertical-align: top; padding: 3px 6px;' | A{{ls}}cended into heauen: Sitteth at the right hand of God the Father almightie.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 7
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | From thence he {{ls}}hal come to iudge the quicke and the dead.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 7
+| style='vertical-align: top; padding: 3px 6px;' | From thence he {{ls}}hal come to iudge the quicke and the dead.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 8
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | ''I beleeue'' in the Holy Gho{{ls}}t.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 8
+| style='vertical-align: top; padding: 3px 6px;' | ''I beleeue'' in the Holy Gho{{ls}}t.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 9
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | The holy ''Catholike Church:'' the communion of {{ls}}aincts.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 9
+| style='vertical-align: top; padding: 3px 6px;' | The holy ''Catholike Church:'' the communion of {{ls}}aincts.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 10
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | Forgiuene{{ls}}{{ls}}e of {{ls}}innes.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 10
+| style='vertical-align: top; padding: 3px 6px;' | Forgiuene{{ls}}{{ls}}e of {{ls}}innes.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 11
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | Re{{ls}}urrection of the fle{{ls}}h.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 11
+| style='vertical-align: top; padding: 3px 6px;' | Re{{ls}}urrection of the fle{{ls}}h.
 |-
-| style='border: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 12
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 6px;' | Life euerla{{ls}}ting. Amen.
+| style='text-align: right; vertical-align: top; padding: 3px 6px;' | 12
+| style='vertical-align: top; padding: 3px 6px;' | Life euerla{{ls}}ting. Amen.
 |}
 |}<noinclude>{{continues|THE}}
 {{sidenotes end}}</noinclude>

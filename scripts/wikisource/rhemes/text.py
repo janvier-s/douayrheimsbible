@@ -12,7 +12,7 @@ SENT = re.compile(r'⟦[^⟧]*⟧')
 DROPI = re.compile(r'\{\{dropinitial\|([^{}|]*)(?:\|(?:image|imgsize)=[^{}|]*)*(?:\|fl=\{\{[^{}]*\}\})?\}\}')
 
 _FILE = re.compile(r'\[\[(?:File|Image):[^\]]*\]\]', re.I)
-_ATTR = re.compile(r'\b[\w-]+="[^"]*"')
+_ATTR = re.compile(r"""\b[\w-]+=(?:"[^"]*"|'[^']*')""")
 _TAG = re.compile(r'<[^>]*>')
 _KEY = re.compile(r'\|\s*[A-Za-z][\w-]*\s*=')
 _BARE_TEMPLATE = re.compile(r'\{\{[^|{}]*\}\}')

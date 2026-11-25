@@ -1,69 +1,52 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}</noinclude>{{c|{{larger|❧ A TABLE OF THE EPISTLES AND GOSPELS, AFTER THE ROMANE VSE, VPON SVNDAIES, HOLIDAIES, and other principal daies of the yere, for {{ls}}uch as are de{{ls}}irous to knovv and reade them according to this tran{{ls}}lation. And therfore the Epi{{ls}}tles taken out of the old Te{{ls}}tament are omitted, till the edition thereof.}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}</noinclude>{{c|{{xx-larger|❧ A TABLE OF THE}}}}
+{{c|{{x-larger|EPISTLES AND GOSPELS, AFTER}}}}
+{{c|{{larger|THE ROMANE VSE, VPON SVNDAIES, HOLIDAIES,}}}}
+{{larger|and other principal daies of the yere, for {{ls}}uch as are de{{ls}}irous to knovv and reade them according to this tran{{ls}}lation. And therfore the Epi{{ls}}tles taken out of the old Te{{ls}}tament are omitted, till the edition thereof.}}
 
 {{c|''Vpon Sundaies, Imber Daies, and other Feries.''}}
 
+{| style='border-collapse: collapse; border: none; width: 100%;'
+|-
+| style='width: 50%; vertical-align: top; padding-right: 14px;' |
 {{dropinitial|T}}{{sc|he}} 1. {{sc|svnday}} in Aduent, Epi{{ls}}tle pag. 415. Go{{ls}}pel pag. 199.
 
-The 2. Sunday in Aduent, Ep. 419. Go{{ls}}p. 18.
-
-The 3 Sunday in Aduēt, Ep. 533. Go{{ls}}. 217.
-
-Vvene{{ls}}day Imber in Aduent, *{{outside L|* ''The Epi{{ls}}tles omitted are taken out of the Old Te{{ls}}tamēt.''}} Go{{ls}}p. 135.
-
-Friday Imber in Aduent, Go{{ls}}p. 136.
-
-Saturday Imber in Aduent, Ep. 554. Go{{ls}}. 143.
-
-The 4 Sunday in Aduent, Ep. 432. Go{{ls}}p. 143.
-
-Chri{{ls}}tmas eue, Ep. 382. Go{{ls}}p. 4.
-
-{| style='border-collapse: collapse; border: 1px solid #888; width: 100%;'
+{{hi|{{float right|Go{{ls}}p. 18.}}The 2. Sunday in Aduent, Ep. 419.}}
+{{hi|{{float right|Go{{ls}}. 217.}}The 3 Sunday in Aduēt, Ep. 533.}}
+{{hi|Vvene{{ls}}day Imber in Aduent, *{{outside L|* ''The Epi{{ls}}tles omitted are taken out of the Old Te{{ls}}tamēt.''}} Go{{ls}}p. 135.}}
+{{hi|{{float right|Go{{ls}}p. 136.}}Friday Imber in Aduent,}}
+{{hi|{{float right|Go{{ls}}. 143.}}Saturday Imber in Aduent, Ep. 554.}}
+{{hi|{{float right|Go{{ls}}p. 143.}}The 4 Sunday in Aduent, Ep. 432.}}
+{{hi|{{float right|Go{{ls}}p. 4.}}Chri{{ls}}tmas eue, Ep. 382.}}
+{| style='border-collapse: collapse; border: none; width: 100%;'
 |-
-| style='width: 180px; border: 1px solid #888; vertical-align: middle; padding: 3px 8px;' rowspan='3' | ''{{sc|Christmas}}'' day at the
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 8px;' | fir{{ls}}t ma{{ls}}{{ls}}e, Ep. 597. Go{{ls}}p. 139.
+| style='vertical-align: middle; padding: 2px 4px 2px 0; white-space: nowrap;' rowspan='3' | {{sc|Christmas}}{{br}}''day at the''
+| style='vertical-align: middle; padding: 0 4px;' rowspan='3' | {{brace2|3|l}}
+| style='vertical-align: top; padding: 1px 0;' | fir{{ls}}t ma{{ls}}{{ls}}e, Ep. 597. Go{{ls}}p. 139.
 |-
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 8px;' | {{ls}}econd Ma{{ls}}{{ls}}e, Epi{{ls}}t. 598. Go{{ls}}p. 140.
+| style='vertical-align: top; padding: 1px 0;' | {{ls}}econd Ma{{ls}}{{ls}}e, Epi{{ls}}t. 598. Go{{ls}}p. 140.
 |-
-| style='border: 1px solid #888; vertical-align: top; padding: 3px 8px;' | third Ma{{ls}}{{ls}}e, Ep. 603. Go{{ls}}. 216.
+| style='vertical-align: top; padding: 1px 0;' | third Ma{{ls}}{{ls}}e, Ep. 603. Go{{ls}}. 216.
 |}
-
-S. Steuen, Ep 305. Go{{ls}}p. 66.
-
-S. Iohn the Euang. Go{{ls}}p, 279.
-
-Childermas day, Ep. 724, Go{{ls}}p. 5.
-
-S. Thomas of Canterburie, Ep. 608. Go{{ls}}. 248.
-
-The Sūday within the Octaue of Chri{{ls}}tmas, Ep. 504. as on Twelfth eue. Go{{ls}}p. 14. ver{{ls}}e 33 vnto 41.
-
-The {{sc|Circvmcision}} of our Lord, Ep. 597. Go{{ls}}p. 140.
-
-Tvvelfth Eue, Ep. 504. Go{{ls}}p. 6.
-
-The {{sc|Epiphanie}} of our Lord called Tvvelfth day, Go{{ls}}p. 5.
-
-The 1 Sunday after the Epiphanie. Ep. 412. Go{{ls}}p. 141.
-
-The 2 Sunday after the Epiphanie, Ep. 413. Go{{ls}}p. 220.
-
-The 3 Sunday after the Epiphanie, Epi{{ls}}. 413. Go{{ls}}p. 19.
-
-The 4 Sunday after the Epiph. Ep. 414. Go{{ls}}p. 20.
-
-The 5 Sunday after the Epiph. Ep. 542. Go{{ls}}p. 35.
-
-The 6 Sunday after the Epiph. Ep. 546. Go{{ls}}p. 36.
-
-The Sunday of Septuage{{ls}}me, Ep. 443. Go{{ls}}p. 56.
-
-The Sunday of Sexage{{ls}}me. Ep. 489. Go{{ls}}p. 159.
-
-The Sunday of Quinquage{{ls}}me, Epi{{ls}}t. 456. Go{{ls}}p. 191.
-
-Vpon A{{ls}}h wene{{ls}}day, Go{{ls}}p. 15.
-
-Thur{{ls}}day after A{{ls}}hwene{{ls}}day, Go{{ls}}p. 20.
+{{hi|{{float right|Go{{ls}}p. 66.}}S. Steuen, Ep 305.}}
+{{hi|S. Iohn the Euang. Go{{ls}}p, 279.}}
+{{hi|{{float right|Go{{ls}}p. 5.}}Childermas day, Ep. 724,}}
+{{hi|{{float right|Go{{ls}}. 248.}}S. Thomas of Canterburie, Ep. 608.}}
+{{hi|The Sūday within the Octaue of Chri{{ls}}tmas, Ep. 504. as on Twelfth eue. Go{{ls}}p. 14. ver{{ls}}e 33 vnto 41.}}
+| style='width: 50%; vertical-align: top;' |
+{{hi|{{float right|Go{{ls}}p. 140.}}The {{sc|Circvmcision}} of our Lord, Ep. 597.}}
+{{hi|{{float right|Go{{ls}}p. 6.}}Tvvelfth Eue, Ep. 504.}}
+{{hi|The {{sc|Epiphanie}} of our Lord called Tvvelfth day, Go{{ls}}p. 5.}}
+{{hi|{{float right|Go{{ls}}p. 141.}}The 1 Sunday after the Epiphanie. Ep. 412.}}
+{{hi|{{float right|Go{{ls}}p. 220.}}The 2 Sunday after the Epiphanie, Ep. 413.}}
+{{hi|{{float right|Go{{ls}}p. 19.}}The 3 Sunday after the Epiphanie, Epi{{ls}}. 413.}}
+{{hi|{{float right|Go{{ls}}p. 20.}}The 4 Sunday after the Epiph. Ep. 414.}}
+{{hi|{{float right|Go{{ls}}p. 35.}}The 5 Sunday after the Epiph. Ep. 542.}}
+{{hi|{{float right|Go{{ls}}p. 36.}}The 6 Sunday after the Epiph. Ep. 546.}}
+{{hi|{{float right|Go{{ls}}p. 56.}}The Sunday of Septuage{{ls}}me, Ep. 443.}}
+{{hi|{{float right|Go{{ls}}p. 159.}}The Sunday of Sexage{{ls}}me. Ep. 489.}}
+{{hi|{{float right|Go{{ls}}p. 191.}}The Sunday of Quinquage{{ls}}me, Epi{{ls}}t. 456.}}
+{{hi|{{float right|Go{{ls}}p. 15.}}Vpon A{{ls}}h wene{{ls}}day,}}
+{{hi|{{float right|Go{{ls}}p. 20.}}Thur{{ls}}day after A{{ls}}hwene{{ls}}day,}}
+|}
 {{nop}}<noinclude>{{continues|Friday}}
 {{sidenotes end}}</noinclude>

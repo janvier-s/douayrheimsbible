@@ -1,4 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>''no{{ls}}ter'' in the Ma{{ls}}{{ls}}e. 567. keeping of Sunday, Ea{{ls}}ter, Vvhit-{{ls}}ontide, &c. 43. 467 mar. How to know Apo{{ls}}tolical traditions. 560. 559. Ignatius booke of the Apo{{ls}}tles traditions. ib. The fathers e{{ls}}timation of traditions. 559. The Prote{{ls}}tants hatred of the very name and {{ls}}uppre{{ls}}{{ls}}ing the {{ls}}ame in the text of holy Scripture. 559. 560 marg. They are called, ''Depo{{ls}}itum.'' 414. 581 mar. de{{ls}}cending from the Apo{{ls}}tles by Bi{{ls}}hop and Bi{{ls}}hop vnto the end. 584. The Prote{{ls}}tāts can {{ls}}hew no {{ls}}uch ''Depo{{ls}}itum.'' 584. Heretikes conuicted by traditiō. 5. 559. Iewi{{ls}}h and heretical traditions. 43. 106.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>{{div col|cols=2|width=8em|gap=1.8em}}
+''no{{ls}}ter'' in the Ma{{ls}}{{ls}}e. 567. keeping of Sunday, Ea{{ls}}ter, Vvhit-{{ls}}ontide, &c. 43. 467 mar. How to know Apo{{ls}}tolical traditions. 560. 559. Ignatius booke of the Apo{{ls}}tles traditions. ib. The fathers e{{ls}}timation of traditions. 559. The Prote{{ls}}tants hatred of the very name and {{ls}}uppre{{ls}}{{ls}}ing the {{ls}}ame in the text of holy Scripture. 559. 560 marg. They are called, ''Depo{{ls}}itum.'' 414. 581 mar. de{{ls}}cending from the Apo{{ls}}tles by Bi{{ls}}hop and Bi{{ls}}hop vnto the end. 584. The Prote{{ls}}tāts can {{ls}}hew no {{ls}}uch ''Depo{{ls}}itum.'' 584. Heretikes conuicted by traditiō. 5. 559. Iewi{{ls}}h and heretical traditions. 43. 106.
 
 ''Tran{{ls}}lation'' of the Bible into Greeke, called ''Septuaginta. 633.'' cited of the Euangeli{{ls}}tes, and authentical in the Greeke Church, ibid. The authentical Latin tran{{ls}}lation. 633. Beza preferreth it before al the re{{ls}}t. See ''the preface.'' Tran{{ls}}latours of holy Scripture mu{{ls}}t be exacte and {{ls}}incere. 221. See ''the preface.''
 
@@ -20,5 +21,6 @@ Extreme vnction. ''See'' Extreme.
 
 ''The vvord of God,'' is not only that vvhich is written in the Scriptures. 548. See ''Go{{ls}}pel. Tradition.''
 
-''Vvorkes'' meritorious of life euerla{{ls}}ting. 17. 177. 387. 430. 593. 594. 613. 703 mar. No workes of them {{ls}}elues, vvithout faith and the grace of God, are meritorious. 378. 594. Such are the workes that S. Paul excludeth from {{hws|iu{{ls}}tifica|iu{{ls}}tification|title=iustification}}<noinclude>{{continues|tion}}
+''Vvorkes'' meritorious of life euerla{{ls}}ting. 17. 177. 387. 430. 593. 594. 613. 703 mar. No workes of them {{ls}}elues, vvithout faith and the grace of God, are meritorious. 378. 594. Such are the workes that S. Paul excludeth from {{hws|iu{{ls}}tifica|iu{{ls}}tification|title=iustification}}
+{{div col end}}<noinclude>{{continues|tion}}
 {{sidenotes end}}</noinclude>

@@ -77,9 +77,9 @@ def _positional(tpl_open, body, i):
 
 def sidenotes_body(body, side_inner, side_outer):
     """The page body in the sidenotes format (see above); the MINNER/MOUTER sentinels resolved."""
-    # the anchor (* or ∷) goes before its note, as the 1610 pages set it
+    # the anchor (* or ∷) goes before its note, as the 1610 pages set it; ∷ is raised like ‖
     body = re.sub(rf'((?:{_NOTE_SENT} ?)+)([*∷]) ?',
-                  lambda m: m.group(2) + ' ' + m.group(1).rstrip() + ' ', body)
+                  lambda m: ('{{sup|∷}}' if m.group(2) == '∷' else m.group(2)) + ' ' + m.group(1).rstrip() + ' ', body)
     # the print's verse-start †; a chapter's first verse sits in its drop initial's fl= and has none
     body = re.sub(r'\{\{verse\|(chapter=\d+\|verse=\d+)\}\}(?!\}) ?', r'{{verse|\1|align=float}}† ', body)
     tpl = {'left': '{{outside L|', 'right': '{{' + RIGHT_NOTE + '|'}
@@ -138,6 +138,10 @@ def sidenotes_page(wiki):
 # alignment and page splitting see plain words; sc_wiki() turns them into {{sc|...}}
 # per page, merging neighbours. The word after a verse-1 drop cap is full capitals.
 SC0, SC1 = '', ''
+# Superscript margin letters (a, b, c, d): private-use sentinels dropped by norm(), so alignment
+# and lemma indices see plain letters; emitted as {{sup|…}} per page.
+SUP0, SUP1 = '\ue002', '\ue003'
+_ML_NOTE = re.compile(r'^(?:<i>)?([a-d])(?:</i>)?\s+')
 SC_NAMES = {'iesvs', 'iesv', 'iesu', 'marie', 'christ'}
 
 
@@ -213,7 +217,7 @@ def drop_initial(s, ch=None):
     number goes inside the float (fl=), or the floated cap lands before it: "T1AKE". With
     the chapter's woodcut on Commons, the cap is that image and the letter its alt text."""
     orn = ORNAMENTS.get('initial', {}).get(f'{BOOK}/{ch}')
-    parts = re.split(r'(\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|⟦[^⟧]*⟧|<[^>]*>)', s)
+    parts = re.split(r'(\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|⟦[^⟧]*⟧|<[^>]*>|' + SUP0 + r'[a-d]' + SUP1 + r')', s)
     for k in range(0, len(parts), 2):
         m = re.search(r'[A-Za-zæœ]', parts[k])
         if m:
@@ -358,6 +362,8 @@ def build_stream(book, ann):
                 title_wiki = '{{c|{{xx-larger|THE SECOND EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
             elif BOOK in ('galatians', 'ephesians', 'philippians', 'colossians'):
                 title_wiki = '{{c|{{xx-larger|THE EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
+            elif BOOK == 'matthew':
+                title_wiki = '{{c|{{xxx-larger|THE HOLY GOSPEL}}}}\n{{c|{{larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|' + CFG.title_end + '}}'
             else:
                 title_wiki = '{{c|{{xx-larger|THE HOLY GOSPEL}}}}\n{{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
             if title_wiki:
@@ -606,25 +612,64 @@ def render_verse(v, ch):
     notes = {n['label']: n for n in v.get('notes', [])}
     variants = set(re.findall(r'<na>\[(\d+)\]</na>\s*<alt>', raw))
 
+    # Notes keyed by a margin letter (a, b, c, d) never take ∷ (the letter replaces ∷).
+    lettered = {lbl for lbl, n in notes.items() if _ML_NOTE.match(n.get('text', ''))}
+    a_letter_runs = set()
+    for rm in re.finditer(r'(?:^|[\s(>])([a-d])\s*((?:<na>\[\d+\]</na>\s*)+)', raw):
+        ltr = rm.group(1)
+        lbls = re.findall(r'<na>\[(\d+)\]</na>', rm.group(2))
+        if ltr == 'a':
+            if any((_ML_NOTE.match(notes.get(l, {}).get('text', '')) or [None])[0] and _ML_NOTE.match(notes[l]['text']).group(1) == 'a' for l in lbls if l in notes):
+                a_letter_runs.add(rm.start(1))
+            continue
+        if len(lbls) == 1:
+            lettered.add(lbls[0])
+            continue
+        has_word_ml = any(notes.get(l, {}).get('kind') == 'word' and _ML_NOTE.match(notes.get(l, {}).get('text', '')) for l in lbls)
+        has_ml = any(_ML_NOTE.match(notes.get(l, {}).get('text', '')) for l in lbls)
+        for idx, l in enumerate(lbls):
+            n = notes.get(l, {})
+            nt = n.get('text', '')
+            if n.get('kind') == 'word':
+                lettered.add(l)
+            elif has_word_ml and idx == 0:
+                lettered.add(l)
+            elif has_ml and not re.search(r'[A-Za-zſ]', re.sub(r'<[^>]+>', '', nt)):
+                lettered.add(l)
+
+    # Wrap margin letters in verse text with SUP0/SUP1 (never the English article 'a').
+    if a_letter_runs:
+        for pos in sorted(a_letter_runs, reverse=True):
+            raw = raw[:pos] + SUP0 + 'a' + SUP1 + raw[pos + 1:]
+    parts = re.split(r'(<[^>]+>)', raw)
+    for k in range(0, len(parts), 2):
+        parts[k] = re.sub(r'(?<![A-Za-zſ' + SUP0 + r'])([b-d])(?![A-Za-zſ.' + SUP1 + r'])',
+                          lambda m: SUP0 + m.group(1) + SUP1, parts[k])
+    raw = ''.join(parts)
+
     def cr(m):
         i = int(m.group(1)) - 1
         # A blank citation is a bare * in the print with no margin note (Mark 12:38, 13:34): the star alone.
         return f'⟦cr:{m.group(1)}⟧' + ('{{MINNER|' + f"''{refs[i]['text']}''" + '}}' if i < len(refs) and refs[i]['text'].strip() else '') + '* '
 
     def na(m):
-        n = notes.get(m.group(1))
+        lbl = m.group(1)
+        n = notes.get(lbl)
         if not n:
             return ''
-        tag = f'⟦na:{m.group(1)}⟧'
+        tag = f'⟦na:{lbl}⟧'
         # A variant reading (the note anchored to an <alt> span) is set in the inner
         # margin with no mark: the print's ` ' around the words are the mark
         # (checked on the scans: 14:3, 19:4, 23:25).
-        if m.group(1) in variants:
+        if lbl in variants:
             return tag + '{{MINNER|' + n['text'] + '}}'
+        side = 'MINNER' if (BOOK, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
-            return tag + '{{MOUTER|' + n['text'] + '}}'
-        side = 'MINNER' if (BOOK, ch, v['verse'], m.group(1)) in INNER_NOTES else 'MOUTER'
-        return tag + '{{' + side + '|∷ ' + n['text'] + '}}∷ '
+            return tag + '{{' + side + '|' + n['text'] + '}}'
+        if lbl in lettered:
+            return tag + '{{' + side + '|' + n['text'] + '}} '
+        nt = n['text'] if n['text'].lstrip().startswith('∷') else '∷ ' + n['text']
+        return tag + '{{' + side + '|' + nt + '}}∷ '
 
     # Citations at the very end of the verse are printed in the margin with no * in the text
     # (Matt 15:4 has two).
@@ -660,7 +705,15 @@ def render_annotation(a, ch=None, ai=None):
 
     # the margin marker sits outside the text line: no space before it ahead of punctuation ("ground</i> <mn>[3]</mn>.")
     text = re.sub(r'\s+(<mn>[^<]*</mn>)(?=\s*[,.;:?!)])', r'\1', text)
-    text = re.sub(r'<mn>[^<]*</mn>\s*', mn, text)
+    # superscript margin letters keyed to annotation notes ("a <mn>[4]</mn>" with note "a <i>Aug.…")
+    def mn_with_letter(m):
+        pre, ltr = m.group(1) or '', m.group(2) or ''
+        note = mns[0][1] if mns else None
+        ml = _ML_NOTE.match(note['text']) if note else None
+        if ltr and ml and ml.group(1) == ltr:
+            return pre + SUP0 + ltr + SUP1 + ' ' + mn(m)
+        return (pre + ltr + ' ' if ltr else pre) + mn(m)
+    text = re.sub(r'(?:(^|[\s(>])([a-d])\s+)?(<mn>[^<]*</mn>)\s*', mn_with_letter, text)
     close = ')' if (BOOK, ch, ai) in PAREN_TITLES else ']'
     return f"{before}''{a['verse']}. {a['title']}''{close} {text}"
 
@@ -1164,7 +1217,7 @@ def main(argv):
         body = body.replace('{{MINNER|', '{{MarginNote|margin=' + side_inner + '|margin-width=65|text=')
         body = body.replace('{{MOUTER|', '{{MarginNote|margin=' + side_outer + '|margin-width=65|text=')
         def _catch(k):
-            return re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[‖∷*†]', '', DROPI.sub(r'\1', SENT.sub('', S[k]['text']))).strip()
+            return re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[‖∷*†' + SUP0 + SUP1 + ']', '', DROPI.sub(r'\1', SENT.sub('', S[k]['text']))).strip()
         bc = b
         while bc + 1 < len(S) and re.fullmatch(r'[a-d]', _catch(bc)):
             bc += 1  # a margin letter before the first word is not the printer's catchword
@@ -1179,8 +1232,8 @@ def main(argv):
             header = '{{sidenotes begin}}' + header
             foot = (foot + '\n' if foot else '') + '{{sidenotes end}}'
         (OUT / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header)) +
-                                          # the print's ‖ is a small raised mark; ″ read as quotes
-                                          '</noinclude>' + to_ls(sc_wiki(body).replace('‖', '{{sup|‖}}')) + '<noinclude>' + to_ls(sc_wiki(foot)) + '</noinclude>\n'))
+                                          # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
+                                          '</noinclude>' + to_ls(sc_wiki(body).replace('‖', '{{sup|‖}}').replace(SUP0, '{{sup|').replace(SUP1, '}}')) + '<noinclude>' + to_ls(sc_wiki(foot)) + '</noinclude>\n'))
         report.append(f'{wiki} {p["src"]} ch{p["chapters"]} tokens {a}-{b} match {quality[n]:.0%}')
     report.append('\nMark differences (wiki page, ch:v, our token, OCR mark, our mark):')
     for d in MARKDIFF:

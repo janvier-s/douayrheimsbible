@@ -1,4 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|of controversies.}}|}}</noinclude>577. in{{ls}}tituted by Chri{{ls}}t at his la{{ls}}t {{ls}}upper. 204. 452. giuen by impo{{ls}}ition of handes. 330. 332. 577. 586 marg. by a Bi{{ls}}hop not by the peoples voices. 332. It giueth grace. 586 marg. none to be admitted vvithout good examination. 579 marg. Praier and fa{{ls}}ting at the time of giuing holy Orders. 154. 332. marg. See ''Imber daies.''
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|of controversies.}}|}}</noinclude>{{div col|cols=2|width=8em|gap=1.8em}}
+577. in{{ls}}tituted by Chri{{ls}}t at his la{{ls}}t {{ls}}upper. 204. 452. giuen by impo{{ls}}ition of handes. 330. 332. 577. 586 marg. by a Bi{{ls}}hop not by the peoples voices. 332. It giueth grace. 586 marg. none to be admitted vvithout good examination. 579 marg. Praier and fa{{ls}}ting at the time of giuing holy Orders. 154. 332. marg. See ''Imber daies.''
 
 ''Othes'' that are vnlavvful, mu{{ls}}t not be kept. pag. 38 marg. 361.
 
@@ -16,5 +17,7 @@ The Sacrament of ''Penance.'' handled at large. 276. The nece{{ls}}{{ls}}itie th
 
 ''Permi{{ls}}sion'' of {{ls}}ome things that are not allowed or approued. 116. Toleration of the euil. 256.
 
-''Per{{ls}}ecution.'' Catholike mens comfort in per{{ls}}ecution. 26 marg. 154. 163 m. 202 m. 663. nu. 17. pag. 702 m. 723. nu. 7. Their {{ls}}ecret a{{ls}}{{ls}}embling in per{{ls}}ecutiō. 71. Their prai{{ls}}e in vvho{{ls}}e hou{{ls}}es {{ls}}uch A{{ls}}{{ls}}emblies are kept. 325 marg. 342 marg. 421 marg. There {{ls}}hal be great per{{ls}}ecution of Catholike men tovvard the end of the vvorld. 122. and 199. marg. 727 marg. Con{{ls}}tancie in per{{ls}}ecution nece{{ls}}{{ls}}arie. ibidem. marg. 706. highly commended. 702. marg. 723. To looke backe vpon their lo{{ls}}{{ls}}es, is dangerous, 166.<noinclude>{{continues|To}}
+''Per{{ls}}ecution.'' Catholike mens comfort in per{{ls}}ecution. 26 marg. 154. 163 m. 202 m. 663. nu. 17. pag. 702 m. 723. nu. 7. Their {{ls}}ecret a{{ls}}{{ls}}embling in per{{ls}}ecutiō. 71. Their prai{{ls}}e in vvho{{ls}}e hou{{ls}}es {{ls}}uch A{{ls}}{{ls}}emblies are kept. 325 marg. 342 marg. 421 marg. There {{ls}}hal be great per{{ls}}ecution of Catholike men tovvard the end of the vvorld. 122. and 199. marg. 727 marg. Con{{ls}}tancie in per{{ls}}ecution nece{{ls}}{{ls}}arie. ibidem. marg. 706. highly commended. 702. marg. 723. To looke backe vpon their lo{{ls}}{{ls}}es, is dangerous, 166.
+
+{{div col end}}<noinclude>{{continues|To}}
 {{sidenotes end}}</noinclude>

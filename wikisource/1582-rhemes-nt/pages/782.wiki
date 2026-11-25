@@ -1,4 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>''Communitie'' of life and goodes in the fir{{ls}}t Chri{{ls}}tians, v{{ls}}ed now of the religious only. p. 296. not a commaundement, but a coun{{ls}}el only. ibidem.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>{{div col|cols=2|width=8em|gap=1.8em}}
+''Communitie'' of life and goodes in the fir{{ls}}t Chri{{ls}}tians, v{{ls}}ed now of the religious only. p. 296. not a commaundement, but a coun{{ls}}el only. ibidem.
 
 ''Concupi{{ls}}cence'' after Bapti{{ls}}me is of it {{ls}}elf no {{ls}}inne without con{{ls}}ent. p. 397. 399. 643. 682. It moueth to {{ls}}inne. 642. mar. How the Apo{{ls}}tle calleth it {{ls}}inne. pag. 397. It maketh not al the actions of a iu{{ls}}t man, {{ls}}innes. p. 399. nu. 25.
 
@@ -27,5 +28,7 @@
 ''Deacons.'' The election of the 7 Deacons. 304. 305. their office. ibid. See ''Orders.''
 
 ''Deuotion.'' vttered by external {{ls}}ignes. 23. marg. 93 m. 198. 195. 219. nu. 14. pag. 530. 652. 116. marg. See ''Pilgrimage.'' God is {{ls}}erued and adored in {{ls}}pirit, notvvith{{ls}}tanding external deuotion. 384, 228.
+
+{{div col end}}
 {{nop}}<noinclude>{{continues|Deuotion}}
 {{sidenotes end}}</noinclude>

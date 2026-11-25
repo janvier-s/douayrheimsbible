@@ -1,64 +1,54 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}</noinclude>{{c|{{larger|THE BOOKES OF THE NEVV Te{{ls}}tament, according to the counte of the Catholike Churche.}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}</noinclude>{{c|{{x-larger|❧ THE BOOKES OF THE NEVV}}}}
+{{c|{{larger|Te{{ls}}tament, according to the counte of}}}}
+{{c|{{larger|the Catholike Churche.}}}}
 
-4 GOSPELS.
-
-The Go{{ls}}pel of S. Matthevv.
-
-The Go{{ls}}pel of S. Marke.
-
-The Go{{ls}}pel of S. Luke.
-
-The Go{{ls}}pel of S. Iohn.
-
-The ACTES of the Apo{{ls}}tles.
-
-S. PAVLES EPIST. 14.
-
-The Epi{{ls}}tle to the Romanes.
-
-The 1 Epi{{ls}}tle to the Corinthians.
-
-The 2 Epi{{ls}}tle to the Corinthians.
-
-The Epi{{ls}}tle to the Galatians.
-
-The Epi{{ls}}tle to the Ephe{{ls}}ians.
-
-The Epi{{ls}}tle to the Philippians.
-
-The Epi{{ls}}tle to the Colo{{ls}}{{ls}}ians.
-
-The 1 Epi{{ls}}t. to the The{{ls}}{{ls}}alonians.
-
-The 2 Epi{{ls}}tle to the The{{ls}}{{ls}}aloniās.
-
-The 1 Epi{{ls}}tle to Timothee.
-
-The 2 Epi{{ls}}tle to Timothee.
-
-The Epi{{ls}}tle to Titus.
-
-The Epi{{ls}}tle to Philemon.
-
-The Epi{{ls}}tle to the Hebrevves.
-
-THE 7 CATHOL. EPISTLES.
-
-The Epi{{ls}}tle of S. Iames.
-
-The 1 Epi{{ls}}tle of S. Peter.
-
-The 2 Epi{{ls}}tle of S. Peter.
-
-The 1 Epi{{ls}}tle of S. Iohn.
-
-The 2 Epi{{ls}}tle of S. Iohn.
-
-The 3 Epi{{ls}}tle of S. Iohn.
-
-The Epi{{ls}}tle of S. Iude.
-
-The APOCALYPSE of S. Iohn.
+{| style='border-collapse: collapse; border: none; width: 100%;'
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | {{c|4 {{sc|Gospels.}}}}
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle to the The{{ls}}{{ls}}aloniās.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Matthevv.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 1 Epi{{ls}}tle to Timothee.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Marke.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle to Timothee.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Luke.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle to Titus.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Iohn.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle to Philemon.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The {{sc|Actes}} of the Apo{{ls}}tles.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle to the Hebrevves.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | {{c|S. {{sc|Pavles Epist.}} 14.}}
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | {{c|{{sc|The}} 7 {{sc|cathol. epistles.}}}}
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Romanes.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle of S. Iames.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The 1 Epi{{ls}}tle to the Corinthians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 1 Epi{{ls}}tle of S. Peter.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The 2 Epi{{ls}}tle to the Corinthians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle of S. Peter.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Galatians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 1 Epi{{ls}}tle of S. Iohn.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Ephe{{ls}}ians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle of S. Iohn.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Philippians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 3 Epi{{ls}}tle of S. Iohn.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Colo{{ls}}{{ls}}ians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle of S. Iude.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The 1 Epi{{ls}}t. to the The{{ls}}{{ls}}alonians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The {{sc|Apocalypse}} of S. Iohn.
+|}
 
 1 The infallible authoritie and excellencie of them aboue al other Writings.
 

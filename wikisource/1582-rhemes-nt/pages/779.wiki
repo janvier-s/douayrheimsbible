@@ -1,4 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|of controversies.}}|}}</noinclude>Popes office is called his Apo{{ls}}tle{{ls}}hip. pa. 520. The Apo{{ls}}tles of diuers countries. 154. nu. 13. Their glorie in Heauen that conuert {{ls}}oules. 471. 529. m. 548 m. S. Augu{{ls}}tine our Apo{{ls}}tle. 432 marg.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|of controversies.}}|}}</noinclude>{{div col|cols=2|width=8em|gap=1.8em}}
+Popes office is called his Apo{{ls}}tle{{ls}}hip. pa. 520. The Apo{{ls}}tles of diuers countries. 154. nu. 13. Their glorie in Heauen that conuert {{ls}}oules. 471. 529. m. 548 m. S. Augu{{ls}}tine our Apo{{ls}}tle. 432 marg.
 
 {{c|B}}
 
@@ -22,4 +23,5 @@
 
 ''Canonical houres'' pa. 320 pag. 296 marg. 551 marg. They an{{ls}}vver to the time of Chri{{ls}}ts Pa{{ls}}sion and agonies pag. 76 marg. 78. 80. 81. 82. 83. pag. 190 ma. See ''Praier.''
 
-''Catholike.'' This name di{{ls}}cerneth true beleeuers from Heretikes it is the {{ls}}urname of true Chri{{ls}}tiās By this name. Heretikes them {{ls}}elues vnder{{ls}}tād them of the Romane faith. pa. 324. S. {{hws|Augu|Augu{{ls}}tines|title=Augustines}}<noinclude>{{sidenotes end}}</noinclude>
+''Catholike.'' This name di{{ls}}cerneth true beleeuers from Heretikes it is the {{ls}}urname of true Chri{{ls}}tiās By this name. Heretikes them {{ls}}elues vnder{{ls}}tād them of the Romane faith. pa. 324. S. {{hws|Augu|Augu{{ls}}tines|title=Augustines}}
+{{div col end}}<noinclude>{{sidenotes end}}</noinclude>

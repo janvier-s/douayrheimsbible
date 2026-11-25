@@ -1,4 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>glorie. 702 and 713 marg. How they crie for reuenge. 712. Their chereful and con{{ls}}tant countenance before the per{{ls}}ecutors. 305 marg. Their comfort at the very time of death & torments. 309 marg.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>{{div col|cols=2|width=8em|gap=1.8em}}
+glorie. 702 and 713 marg. How they crie for reuenge. 712. Their chereful and con{{ls}}tant countenance before the per{{ls}}ecutors. 305 marg. Their comfort at the very time of death & torments. 309 marg.
 
 MASSE. See ''Sacrifice.''
 
@@ -30,5 +31,7 @@ Neuters. 33. 706.
 
 {{dropinitial|O}}''Riginal'' {{ls}}inne. See ''Sinne.''
 
-''Orders.'' The three holy orders boūd to cha{{ls}}titie. 571. ''Bigami'' excluded from holy orders. 570. 579. 596. Al {{ls}}euen orders haue been from the Apo{{ls}}tles time. 572. The in{{ls}}titution and office of ''Deacons. 305.'' Holy orders is a Sacrament.<noinclude>{{continues|577.}}
+''Orders.'' The three holy orders boūd to cha{{ls}}titie. 571. ''Bigami'' excluded from holy orders. 570. 579. 596. Al {{ls}}euen orders haue been from the Apo{{ls}}tles time. 572. The in{{ls}}titution and office of ''Deacons. 305.'' Holy orders is a Sacrament.
+
+{{div col end}}<noinclude>{{continues|577.}}
 {{sidenotes end}}</noinclude>

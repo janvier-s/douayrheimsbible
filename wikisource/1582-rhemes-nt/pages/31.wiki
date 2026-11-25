@@ -1,6 +1,6 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||3}}</noinclude>{{c|{{xx-larger|THE HOLY GOSPEL}}}}
-{{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}
-{{c|{{larger|DING TO MATTHEW.}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||3}}</noinclude>{{c|{{xxx-larger|THE HOLY GOSPEL}}}}
+{{c|{{larger|OF IESVS CHRIST ACCOR-}}}}
+{{c|DING TO MATTHEW.}}
 
 {{outside R|{{sc|The first}} part of this Go{{ls}}pel, of the Infancie of our Sauiour Chri{{ls}}t.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
 

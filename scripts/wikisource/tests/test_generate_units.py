@@ -259,7 +259,36 @@ def test_sidenotes_body():
         "{{MOUTER|Lect.}}{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}{{sc|He}} of the {{MINNER|''Luc. 3.''}}* generation. "
         "{{verse|chapter=1|verse=2}} name {{MOUTER|∷ a=b}}∷ {{sc|Iesvs}}.\n\n{{MINNER|''Gen. 1.''}}* And", 'left', 'right')
     assert b == ("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}{{dropinitial|T}}{{sc|He}} of the * generation. "
-                 "{{verse|chapter=1|verse=2|align=float}}† name ∷ {{outside R|1=∷ a=b}} {{sc|Iesvs}}.\n\n<nowiki/>* {{outside L|''Gen. 1.''}} And")
+                 "{{verse|chapter=1|verse=2|align=float}}† name {{sup|∷}} {{outside R|1=∷ a=b}} {{sc|Iesvs}}.\n\n<nowiki/>* {{outside L|''Gen. 1.''}} And")
+
+
+def test_margin_letter_suppresses_quad_and_superscripts():
+    from rhemes import generate
+    generate.BOOK = 'romans'
+    v5 = {
+        'verse': 5,
+        'text': 'Apoſtleſhip c <na>[1]</na><na>[2]</na> for faith <na>[3]</na> in al',
+        'notes': [
+            {'label': '1', 'text': 'c Faith muſt not', 'kind': 'gloss'},
+            {'label': '2', 'text': '<i>c εἰς ὑπακοὴν</i>.', 'kind': 'word'},
+            {'label': '3', 'text': 'S. Auguſtine', 'kind': 'gloss'},
+        ],
+    }
+    out = generate.render_verse(v5, 1)
+    assert f'Apoſtleſhip {generate.SUP0}c{generate.SUP1} ' in out
+    assert '∷ c Faith' not in out and '∷ <i>c' not in out
+    assert '{{MOUTER|c Faith muſt not}}' in out
+    assert '{{MINNER|<i>c εἰς ὑπακοὴν</i>.}}' in out
+    assert '{{MOUTER|∷ S. Auguſtine}}∷ ' in out
+    # English indefinite article 'a' before a gloss <na> is NOT superscripted and keeps ∷
+    v_art = {
+        'verse': 41,
+        'text': 'receiueth a <na>[1]</na> iuſt man',
+        'notes': [{'label': '1', 'text': 'The reward', 'kind': 'gloss'}],
+    }
+    out_art = generate.render_verse(v_art, 10)
+    assert f'{generate.SUP0}a{generate.SUP1}' not in out_art
+    assert '{{MOUTER|∷ The reward}}∷ ' in out_art
 
 
 def test_sidenotes_drop_opening():
