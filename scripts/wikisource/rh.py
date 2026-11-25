@@ -19,6 +19,7 @@ COMMANDS = {
     'status': ('reconcile', ['status']), # [--write]
     'fetch': ('wikifetch', []),          # FIRST-LAST OUT_DIR [--index …]
     'live-check': ('livecheck', []),     # [PAGES…] [--all-overwritten] [--pending]
+    'live-sync': ('livesync', []),       # scan|propose|apply|mark|status …
     'post': ('wikipost', []),            # FIRST-LAST [--post] [--summary …] …
     'ocr-split': ('transkribus', []),    # STRIP_DIR XML_DIR [OUT] [--no-vision]
     'ocr-vision': ('visionocr', []),     # [--force] PATH…  (Apple Vision, macOS)
