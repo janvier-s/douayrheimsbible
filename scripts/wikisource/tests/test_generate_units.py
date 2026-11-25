@@ -280,6 +280,19 @@ def test_margin_letter_suppresses_quad_and_superscripts():
     assert '{{MOUTER|c Faith muſt not}}' in out
     assert '{{MINNER|<i>c εἰς ὑπακοὴν</i>.}}' in out
     assert '{{MOUTER|∷ S. Auguſtine}}∷ ' in out
+    # kind == 'word' notes default to MINNER across any book (not just INNER_NOTES overrides)
+    generate.BOOK = 'ephesians'
+    v_word = {
+        'verse': 9,
+        'text': 'hidden c <na>[1]</na><na>[2]</na> from vvorldes',
+        'notes': [
+            {'label': '1', 'text': 'c That is, for euer', 'kind': 'gloss'},
+            {'label': '2', 'text': '<i>c ἀπὸ τῶν αἰώνων</i>', 'kind': 'word'},
+        ],
+    }
+    out_word = generate.render_verse(v_word, 3)
+    assert '{{MOUTER|c That is, for euer}}' in out_word
+    assert '{{MINNER|<i>c ἀπὸ τῶν αἰώνων</i>}}' in out_word
     # English indefinite article 'a' before a gloss <na> is NOT superscripted and keeps ∷
     v_art = {
         'verse': 41,

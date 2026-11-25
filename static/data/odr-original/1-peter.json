@@ -302,7 +302,7 @@
         },
         {
           "verse": 13,
-          "text": "<cr>[1]</cr> Be ſubiect therfore to euery <na>[2]</na> humane <na>[3]</na> creature for God: vvhether it be to king, as excelling:",
+          "text": "<cr>[1]</cr> Be ſubiect therfore to euery <na>[2]</na> humane c <na>[3]</na> creature for God: vvhether it be to king, as excelling:",
           "has_annotation": true,
           "lemmas": [
             [
@@ -312,11 +312,11 @@
             ],
             [
               33,
-              50,
+              52,
               2
             ],
             [
-              108,
+              110,
               21,
               4
             ]
@@ -334,7 +334,7 @@
             },
             {
               "label": "3",
-              "text": "<i>κτίσει.</i>",
+              "text": "<i>c κτίσει.</i>",
               "kind": "word"
             }
           ]

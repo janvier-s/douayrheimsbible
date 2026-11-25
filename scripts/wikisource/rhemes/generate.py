@@ -663,7 +663,7 @@ def render_verse(v, ch):
         # (checked on the scans: 14:3, 19:4, 23:25).
         if lbl in variants:
             return tag + '{{MINNER|' + n['text'] + '}}'
-        side = 'MINNER' if (BOOK, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
+        side = 'MINNER' if n.get('kind') == 'word' or (BOOK, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
             return tag + '{{' + side + '|' + n['text'] + '}}'
         if lbl in lettered:
