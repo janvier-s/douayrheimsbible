@@ -54,6 +54,26 @@ def test_nfc():
     assert text.nfc('ō') == 'ō'
 
 
+@pytest.mark.parametrize('src, want', [
+    ("''Luc. 3, 31.''", "''Luc.'' 3, 31."),
+    ("''Mat. 14, 17. 15, 34.''", "''Mat.'' 14, 17. 15, 34."),
+    ("''3. Thamar.'']", "3. ''Thamar.'']"),
+    ("''1 Cor. 7, 10.''", "1 ''Cor.'' 7, 10."),
+    ("''Aug. li. 2. c. 4.''", "''Aug. li.'' 2. ''c.'' 4."),
+    ("''34. Come ye, 41 get ye away.'']", "34. ''Come ye,'' 41 ''get ye away.'']"),
+    ("''2. Cor. 5, 19. & 6, 1.''", "2. ''Cor.'' 5, 19. & 6, 1."),
+    ("''(1. Cor. 7.)''", "(1. ''Cor.'' 7.)"),
+    ("''1. Bi{{ls}}hop.''", "1. ''Bi{{ls}}hop.''"),
+    ("''11, 40''", "11, 40"),
+    ("''12,{{br}}15.''", "12,{{br}}15."),
+    ("'''Pag.''' 8 ''1 Cor. 7.''", "'''Pag.''' 8 1 ''Cor.'' 7."),
+    ("{{c|''The pedegree. 5 Wherevpon 13 and Peter.''}}", "{{c|''The pedegree.'' 5 ''Wherevpon'' 13 ''and Peter.''}}"),
+])
+def test_unitalic_digits(src, want):
+    assert text.unitalic_digits(src) == want
+    assert text.unitalic_digits(want) == want  # idempotent
+
+
 def test_old_names_alias():
     from rhemes import fidelity, generate, ladder, livecheck, triage, wikifetch, wikipost
     assert ladder.fold is text.fold_word and ladder.core is text.core

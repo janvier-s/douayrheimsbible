@@ -83,3 +83,97 @@ def pagequality_bare(t):
 def pagequality_blank_user(t):
     """Live text with MediaWiki's per-save user="…" and trailing newline normalised away."""
     return re.sub(r'(<pagequality level="\d" )user="[^"]*"', r'\1user=""', t).rstrip('\n')
+
+
+_ITAL_OPAQUE = re.compile(r'(\{\{(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}|\[\[[^\]]*\]\]|<[^>]+>)')
+_ITAL_DIGITS = re.compile(r'\d+(?:[.,:;\-–/]+\d+|\s+\d+)*[.,:;]*')
+_HAS_LETTER = re.compile(r'[^\W\d_]')
+
+
+def _has_visible_letter(s: str) -> bool:
+    return bool(_HAS_LETTER.search(wiki_to_plain(s)))
+
+
+def _split_italic_digits(inner: str) -> str:
+    if not re.search(r'\d', inner):
+        return "''" + inner + "''"
+    pieces = []
+    for idx, part in enumerate(_ITAL_OPAQUE.split(inner)):
+        if not part:
+            continue
+        if idx % 2 == 1:
+            # Keep templates/links/tags opaque; treat non-letter templates like {{br}} as upright
+            pieces.append((not _has_visible_letter(part), part))
+        else:
+            pos = 0
+            for m in _ITAL_DIGITS.finditer(part):
+                if m.start() > pos:
+                    pieces.append((False, part[pos:m.start()]))
+                pieces.append((True, m.group(0)))
+                pos = m.end()
+            if pos < len(part):
+                pieces.append((False, part[pos:]))
+    if not any(is_d for is_d, _ in pieces):
+        return "''" + inner + "''"
+    merged = []
+    for is_d, txt in pieces:
+        if merged and merged[-1][0] == is_d:
+            merged[-1] = (is_d, merged[-1][1] + txt)
+        else:
+            merged.append((is_d, txt))
+    out = []
+    for is_d, txt in merged:
+        if is_d or not _has_visible_letter(txt):
+            out.append(txt)
+        else:
+            lead = txt[:len(txt) - len(txt.lstrip())]
+            trail = txt[len(txt.rstrip()):]
+            core = txt.strip()
+            a_lead = "'" if core.startswith("'") else ''
+            if a_lead:
+                core = core[1:]
+            a_trail = "'" if core.endswith("'") else ''
+            if a_trail:
+                core = core[:-1]
+            if _has_visible_letter(core):
+                out.append(lead + a_lead + "''" + core + "''" + a_trail + trail)
+            else:
+                out.append(txt)
+    return ''.join(out)
+
+
+def unitalic_digits(wikitext: str) -> str:
+    """Keep Arabic numerals (0–9) upright by closing ''…'' italic runs around them (owner 2026-11-26)."""
+    def fix_line(line: str) -> str:
+        if "''" not in line or not re.search(r'\d', line):
+            return line
+        out = []
+        i, n = 0, len(line)
+        while i < n:
+            if line.startswith("'''", i):
+                j = i
+                while j < n and line[j] == "'":
+                    j += 1
+                out.append(line[i:j])
+                i = j
+                continue
+            if line.startswith("''", i):
+                j = i + 2
+                found = -1
+                while j < n:
+                    if line.startswith("'''", j):
+                        while j < n and line[j] == "'":
+                            j += 1
+                        continue
+                    if line.startswith("''", j):
+                        found = j
+                        break
+                    j += 1
+                if found >= 0:
+                    out.append(_split_italic_digits(line[i + 2:found]))
+                    i = found + 2
+                    continue
+            out.append(line[i])
+            i += 1
+        return ''.join(out)
+    return '\n'.join(fix_line(line) for line in wikitext.split('\n'))

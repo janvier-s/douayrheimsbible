@@ -101,8 +101,16 @@ def test_margin_note_with_only_greek_is_not_empty(tmp_path):
 
 
 def test_w_nop_italic_continuation_is_not_an_annotation_head(tmp_path):
-    assert 'W-nop' not in codes(tmp_path, "and ''in epiſto. 85 ad Euagrium''.", "''2'', Where he checketh")
+    assert 'W-nop' not in codes(tmp_path, "and ''in epiſto.'' 85 ''ad Euagrium''.", "2, Where he checketh")
+    assert 'W-nop' in codes(tmp_path, 'the end.', "12. ''Then.''] text")
     assert 'W-nop' in codes(tmp_path, 'the end.', "''12. Then.''] text")
+
+
+def test_e_ital_forbids_numerals(tmp_path):
+    assert 'E-ital' in codes(tmp_path, "''Luc. 3, 31.''")
+    assert 'E-ital' in codes(tmp_path, "text", foot="{{continues|''6. It''}}")
+    assert 'E-ital' not in codes(tmp_path, "''Luc.'' 3, 31. and 12. ''Then.'']", foot="{{continues|6. ''It''}}")
+    assert 'E-ital' not in codes(tmp_path, "'''Pag.''' 8")
 
 
 def test_w_nop_not_before_a_small_caps_section_title(tmp_path):

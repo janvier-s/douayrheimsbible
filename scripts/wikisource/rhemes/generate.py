@@ -942,7 +942,7 @@ def footer(catch):
         return ''
     if len(re.findall(r"(?<!')''(?!')", catch)) % 2:
         catch += "''"  # the catchword is cut from the next page's start, which may open an italic
-    return '{{continues|' + catch + '}}'
+    return '{{continues|' + text.unitalic_digits(catch) + '}}'
 
 
 def opens_para(S, i, paras):
@@ -1076,15 +1076,15 @@ def write_argument_pages(body, wiki):
             left_page += "''"
             right_page = "''" + right_page
         pages[-1:] = [left_page, right_page]
-    for k, text in enumerate(pages):
+    for k, arg_text in enumerate(pages):
         pg = wiki + k
         outer = 'left' if pg % 2 == 0 else 'right'
         inner = 'right' if outer == 'left' else 'left'
         side = sidenotes_page(pg)
         if side:  # \x01 outer, \x02 inner: the sentinels sidenotes_body() resolves
-            text = sidenotes_body(text.replace(margin('\x01', '')[:-2], '{{MOUTER|').replace(margin('\x02', '')[:-2], '{{MINNER|'), inner, outer)
-            text = re.sub(r' (\{\{outside (?:R?L|R)\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[,.;:?!\)])', r'\1', text)
-        text = text.replace('\x01', outer).replace('\x02', inner)
+            arg_text = sidenotes_body(arg_text.replace(margin('\x01', '')[:-2], '{{MOUTER|').replace(margin('\x02', '')[:-2], '{{MINNER|'), inner, outer)
+            arg_text = re.sub(r' (\{\{outside (?:R?L|R)\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[,.;:?!\)])', r'\1', arg_text)
+        arg_text = arg_text.replace('\x01', outer).replace('\x02', inner)
         nxt = pages[k + 1].split()[0] if BOOK in ARGUMENT_BREAKS and k + 1 < len(pages) else ''
         foot = footer(CATCHWORDS.get((BOOK, pg), nxt))
         if side:
@@ -1092,13 +1092,14 @@ def write_argument_pages(body, wiki):
         else:
             head_open = ''
         if k == len(pages) - 1 and BOOK in ARGUMENT_BREAKS:
-            text += '\n{{nop}}'  # the next page opens a book
+            arg_text += '\n{{nop}}'  # the next page opens a book
         left = pg % 2 == 0 or (k == 0 and BOOK in ('mark', 'luke'))  # Mark's and Luke's published first page
         head = f'{{{{rh|{pg - 28}||}}}}' if left else f'{{{{rh|||{pg - 28}}}}}'
-        text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', text)  # John: the print's centred heading
+        arg_text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', arg_text)  # John: the print's centred heading
+        arg_body = text.unitalic_digits(to_ls(sc_wiki(arg_text)))
         (OUT / f'{pg}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + head_open + to_ls(rh_small_caps(head)) +
-                                        '</noinclude>' + to_ls(sc_wiki(text)) +
-                                        '<noinclude>' + to_ls(foot) + '</noinclude>\n'))
+                                        '</noinclude>' + arg_body +
+                                        '<noinclude>' + text.unitalic_digits(to_ls(foot)) + '</noinclude>\n'))
 
 
 def main(argv):
@@ -1230,9 +1231,11 @@ def main(argv):
         if sidenotes:
             header = '{{sidenotes begin}}' + header
             foot = (foot + '\n' if foot else '') + '{{sidenotes end}}'
+        page_body = text.unitalic_digits(to_ls(sc_wiki(body).replace('‖', '{{sup|‖}}').replace(SUP0, '{{sup|').replace(SUP1, '}}')))
+        page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
         (OUT / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header)) +
                                           # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
-                                          '</noinclude>' + to_ls(sc_wiki(body).replace('‖', '{{sup|‖}}').replace(SUP0, '{{sup|').replace(SUP1, '}}')) + '<noinclude>' + to_ls(sc_wiki(foot)) + '</noinclude>\n'))
+                                          '</noinclude>' + page_body + '<noinclude>' + page_foot + '</noinclude>\n'))
         report.append(f'{wiki} {p["src"]} ch{p["chapters"]} tokens {a}-{b} match {quality[n]:.0%}')
     report.append('\nMark differences (wiki page, ch:v, our token, OCR mark, our mark):')
     for d in MARKDIFF:

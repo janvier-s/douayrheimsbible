@@ -18,7 +18,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from . import paths, sources
+from . import paths, sources, text as textmod
 from .jsonfmt import write_like
 from .lock import data_lock, lock_path
 
@@ -485,7 +485,7 @@ def _assemble_page(page: int, blocks: list[str]) -> str:
     else:
         footer = "<noinclude>{{sidenotes end}}</noinclude>"
 
-    return unicodedata.normalize("NFC", header + body + footer + "\n")
+    return unicodedata.normalize("NFC", header + textmod.unitalic_digits(body) + textmod.unitalic_digits(footer) + "\n")
 
 
 def generate(xml_path: Path | None = None) -> dict[int, str]:

@@ -71,8 +71,8 @@ def body_of(t):
 
 def test_footer_markup_catchwords():
     from rhemes import generate
-    assert generate.footer("''6. It is''") == "{{continues|''6. It is''}}"
-    assert generate.footer("''62. If") == "{{continues|''62. If''}}"
+    assert generate.footer("''6. It is''") == "{{continues|6. ''It is''}}"
+    assert generate.footer("''62. If") == "{{continues|62. ''If''}}"
     assert generate.footer('{{sc|the}}') == '{{continues|{{sc|the}}}}'
     assert generate.footer('') == ''
 

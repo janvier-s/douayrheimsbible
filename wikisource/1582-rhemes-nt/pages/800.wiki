@@ -71,9 +71,9 @@
 |-
 | style='width: 45px; vertical-align: top; padding: 2px 4px;' | Pag.
 | style='width: 35px; text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 8
-| style='vertical-align: top; padding: 2px 8px;' | ''1 Cor. 7.''
+| style='vertical-align: top; padding: 2px 8px;' | 1 ''Cor.'' 7.
 | style='vertical-align: middle; text-align: center; padding: 2px 12px;' rowspan='16' | Reade
-| style='vertical-align: top; padding: 2px 8px;' | ''2 Cor. 7.''
+| style='vertical-align: top; padding: 2px 8px;' | 2 ''Cor.'' 7.
 |-
 | style='vertical-align: top; padding: 2px 4px;' |
 | style='text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 38
@@ -92,8 +92,8 @@
 |-
 | style='vertical-align: top; padding: 2px 4px;' |
 | style='text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 148
-| style='vertical-align: top; padding: 2px 8px;' | ''Matth. 9,''
-| style='vertical-align: top; padding: 2px 8px;' | ''Matth. 19.''
+| style='vertical-align: top; padding: 2px 8px;' | ''Matth.'' 9,
+| style='vertical-align: top; padding: 2px 8px;' | ''Matth.'' 19.
 |-
 | style='vertical-align: top; padding: 2px 4px;' |
 | style='text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 188
@@ -102,13 +102,13 @@
 |-
 | style='vertical-align: top; padding: 2px 4px;' |
 | style='text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 204
-| style='vertical-align: top; padding: 2px 8px;' | ''Ignat. ep. 5.''
+| style='vertical-align: top; padding: 2px 8px;' | ''Ignat. ep.'' 5.
 | style='vertical-align: top; padding: 2px 8px;' | ''ep.'' 7. Ibid. in 3 copies the Greeke {{ls}}et amis.
 |-
 | style='vertical-align: top; padding: 2px 4px;' |
 | style='text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 213
-| style='vertical-align: top; padding: 2px 8px;' | ''li. 39 de con{{ls}}en{{ls}}.''
-| style='vertical-align: top; padding: 2px 8px;' | ''li. 3.''
+| style='vertical-align: top; padding: 2px 8px;' | ''li.'' 39 ''de con{{ls}}en{{ls}}.''
+| style='vertical-align: top; padding: 2px 8px;' | ''li.'' 3.
 |-
 | style='vertical-align: top; padding: 2px 4px;' |
 | style='text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 215
@@ -147,7 +147,7 @@
 |-
 | style='vertical-align: top; padding: 2px 4px;' |
 | style='text-align: right; vertical-align: top; padding: 2px 10px 2px 0;' | 576
-| style='vertical-align: top; padding: 2px 8px;' | ''Eu{{ls}}ebius li. 5. c. 2,''
+| style='vertical-align: top; padding: 2px 8px;' | ''Eu{{ls}}ebius li.'' 5. ''c.'' 2,
 | style='vertical-align: top; padding: 2px 8px;' | ''Theodorete.''
 |}
 

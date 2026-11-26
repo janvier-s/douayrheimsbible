@@ -104,7 +104,7 @@ Enforced by: generator
 
 ### 4.1 Roman and italic
 
-Set roman and italic as printed. Each Page: is parsed alone, so an italic run that crosses a page break is closed at the end of one page and reopened at the start of the next. Never write four or more apostrophes in a row. The running head and the footer are balanced on their own.
+Set roman and italic as printed. Arabic numerals (`0–9`) are never set in italic; close italics around them (`''Luc.'' 3, 31.`, `12. ''Word.'']`; owner 2026-11-26). Each Page: is parsed alone, so an italic run that crosses a page break is closed at the end of one page and reopened at the start of the next. Never write four or more apostrophes in a row. The running head and the footer are balanced on their own.
 
 Enforced by: `italic`, `E-ital`, `E-foot-ital`
 

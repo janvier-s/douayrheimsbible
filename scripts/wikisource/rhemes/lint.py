@@ -6,7 +6,8 @@ SCOPE is *, a page n or a range a-b; features are listed in fidelity.py.
 Exit status 1 if any error is found (warnings do not fail).
 
 Checks (E = error, W = warning):
-  E-ital      italics ('' ... '') unbalanced on a page (counted outside <noinclude>), or 4+ apostrophes in a row.
+  E-ital      italics ('' ... '') unbalanced on a page (counted outside <noinclude>), 4+ apostrophes in a row,
+              or Arabic digits (0–9) inside an italic run (the 1582 print sets numerals upright, owner 2026-11-26).
               Each page is parsed alone, so an italic running over a page break must be
               closed at the end of one page and reopened on the next.
   E-bold      odd number of '''
@@ -57,7 +58,7 @@ INNER = re.compile(r'\{\{[^{}]*\}\}')
 
 SIGNATURE = re.compile(r'^([A-Z])(?:(?i:\1){1,2})?(?: ij| iij)?$')  # A, Aa, Aaa (+ ij, iij): the gathering letter
 BLOCKLINE = re.compile(r'^(?:\{\{c\||\{\||\||\{\{nop\}\}|==|:)')  # centred, table, nop, heading, indented verse
-OPENS_PARA = re.compile(r"^(?:\{\{c\||\{\{dropinitial|\{\{verse\|chapter=\d+\|verse=1\|align=float\}\}|\{\{verseline\|\d+\|1\}\}\{\{di\||\{\||CHAP\.|''\d+\. )")  # ''12. Word.''] heads an annotation
+OPENS_PARA = re.compile(r"^(?:\{\{c\||\{\{dropinitial|\{\{verse\|chapter=\d+\|verse=1\|align=float\}\}|\{\{verseline\|\d+\|1\}\}\{\{di\||\{\||CHAP\.|''\d+\. |\d+\. '')")  # 12. ''Word.''] heads an annotation
 LEAD_NOTES = re.compile(r'^(?:\s|\{\{(?:MarginNote|outside (?:R?L|R))\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\})*')
 
 
@@ -231,6 +232,33 @@ def lint(d, ov=None):
             out.append(('E-bold', n, f"odd number of ''' ({nb})"))
         for m in re.finditer(r"'{4,}", body):
             out.append(('E-ital', n, f'{len(m.group(0))} apostrophes in a row near …{near(body, m.start(), m.end())}'))
+        # Arabic numerals are never set in italic in the 1582 print (owner 2026-11-26)
+        _opaque_re = re.compile(r'\{\{(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}|\[\[[^\]]*\]\]|<[^>]+>')
+        for region in (body, foot):
+            for line in region.split('\n'):
+                if "''" not in line or not re.search(r'\d', line):
+                    continue
+                pos_i, ln_len = 0, len(line)
+                while pos_i < ln_len:
+                    if line.startswith("'''", pos_i):
+                        while pos_i < ln_len and line[pos_i] == "'":
+                            pos_i += 1
+                        continue
+                    if line.startswith("''", pos_i):
+                        end_i = pos_i + 2
+                        while end_i < ln_len and not (line.startswith("''", end_i) and not line.startswith("'''", end_i)):
+                            if line.startswith("'''", end_i):
+                                while end_i < ln_len and line[end_i] == "'":
+                                    end_i += 1
+                            else:
+                                end_i += 1
+                        if end_i < ln_len:
+                            plain_inner = _opaque_re.sub('', line[pos_i + 2:end_i])
+                            if re.search(r'\d', plain_inner):
+                                out.append(('E-ital', n, f'numeral inside italics near …{near(line, pos_i, min(end_i + 2, pos_i + 40))}'))
+                            pos_i = end_i + 2
+                            continue
+                    pos_i += 1
 
         # templates
         p = braces(t)
