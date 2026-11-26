@@ -1695,9 +1695,9 @@
   "revid": 16492277
  },
  "333": {
-  "sha1": "697115cf59c24a08babe652652047b9fa98b273d",
-  "status": "changed",
-  "revid": 16492278
+  "sha1": "e01f81350ed04e7899abbceca1632019fb1aba3a",
+  "status": "posted",
+  "revid": 16492920
  },
  "334": {
   "sha1": "bb2c0303be0b8afc32aee943cc2fc621567b64f3",
@@ -2388,9 +2388,9 @@
   "revid": 16492442
  },
  "471": {
-  "sha1": "05c29ffbbc264f74ef4903e546fbc30f46e8d748",
-  "status": "changed",
-  "revid": 16492443
+  "sha1": "c1140dfc422612445f5e90ed3153386782edeba4",
+  "status": "posted",
+  "revid": 16492922
  },
  "472": {
   "sha1": "019116d228cb9a67bb39f4ea95fa7da641177078",
@@ -2528,9 +2528,9 @@
   "revid": 16492469
  },
  "499": {
-  "sha1": "10545873d9349d83ab57ddb6103574f0f819b880",
-  "status": "changed",
-  "revid": 16484459
+  "sha1": "5ecee81d707dd8d5b396b78aaa35e6821fcc7407",
+  "status": "posted",
+  "revid": 16492923
  },
  "500": {
   "sha1": "a3c2c27772496afbb4ff6c87bafc865c250722e7",
@@ -3668,9 +3668,9 @@
   "revid": 16492844
  },
  "727": {
-  "sha1": "4096d9307ab25315dd9a018fc116b095f42daeae",
-  "status": "changed",
-  "revid": 16492845
+  "sha1": "a55e2a303098652db0f86b6b7953b1a75224e0c5",
+  "status": "posted",
+  "revid": 16492924
  },
  "728": {
   "sha1": "331c54c0ecd1d070e407ad2ff01b8653db841282",

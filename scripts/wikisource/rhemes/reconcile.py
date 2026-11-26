@@ -24,7 +24,7 @@ from .jsonfmt import write_like
 from .wikipost import norm
 
 REPO, WS, PAGES, MANIFEST = paths.REPO, paths.WS, paths.PAGES, paths.MANIFEST
-LIVE_BASE = 'f368be40'  # 799/800 pages equal live after posting 743 upright-numeral pages 2026-11-26 (revs 16491800-16492907; p. 499 skipped for ShakespeareFan00 rev 16484540)
+LIVE_BASE = '7746721c'  # 800/800 pages equal live after posting pp. 333, 471, 499, 727 2026-11-26 (revs 16492920-16492924)
 
 
 def generate_book(book, out, ornaments=None):
