@@ -24,7 +24,7 @@ from .jsonfmt import write_like
 from .wikipost import norm
 
 REPO, WS, PAGES, MANIFEST = paths.REPO, paths.WS, paths.PAGES, paths.MANIFEST
-LIVE_BASE = 'c1ac5aff'  # the commit whose pages equal the live pages: all 800 pages including Acts & Romans final audit (54 pages) posted 2026-11-25
+LIVE_BASE = '93b3565d'  # the commit whose pages equal the live pages: all 800 pages, plus 12 cross-page hyphen/page-break pages posted 2026-11-26
 
 
 def generate_book(book, out, ornaments=None):
