@@ -17,5 +17,5 @@
 {{c|{{larger|{{sc|Chap. VIII.}}}}}}
 
 {{c|''That now after Bapti{{ls}}me we are no more in {{ls}}tate of damnation, becau{{ls}}e by the grace which we haue receiued, vve are able to fulfil the Law: vnles we do vvilfully giue the dominion againe to concupi{{ls}}cence. 18 Then (becau{{ls}}e of the per{{ls}}ecutions that then were) he comforteth and exhorteth them vvith many rea{{ls}}ons.''}}
-{{nop}}<noinclude>{{continues|T}}
+{{nop}}<noinclude>{{continues|THERE}}
 {{sidenotes end}}</noinclude>

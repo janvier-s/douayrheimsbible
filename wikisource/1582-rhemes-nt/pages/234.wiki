@@ -8,5 +8,5 @@
 
 {{c|''The Iewes accu{{ls}}e him to Pilate the Gentil: 4 Who {{ls}}eeking earne{{ls}}tly to deliuer him, {{ls}}pecially after that Herod {{ls}}ent him backe, 17 they not onely preferre the murderer Barabbas, but al{{ls}}o crie, {{sc|Crvcifige}}. 26 In the vvay to Caluarie he foretelleth the vvomen that lamented vpon him, the horrible de{{ls}}truction of their Hieru{{ls}}alem. 32 vpon the cro{{ls}}{{ls}}e he is betwene two theeues, 35 {{ls}}corned of the Ievves, 36 of the {{ls}}ouldiars, 39 and of one of the theeues, 40 but euen there confe{{ls}}{{ls}}ed of the other theefe, 44 and after his death (becau{{ls}}e of the great miracles concurring) al{{ls}}o of the Centurion, 48 yea and of the vvhole multitude. 50 and finally he is buried honorably.''}}
 
-{{verse|chapter=23|verse=1|align=float}}{{dropinitial|A}}{{sc|Nd}}<noinclude>{{continues|all}}
+{{verse|chapter=23|verse=1|align=float}}{{dropinitial|A}}ND<noinclude>{{continues|all}}
 {{sidenotes end}}</noinclude>

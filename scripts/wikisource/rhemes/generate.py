@@ -136,7 +136,8 @@ def sidenotes_page(wiki):
 # capitals ("Iesvs", "Marie"; "This is Iesvs the king of the iewes"; "For this is my
 # blovd"). Each word is wrapped in two private-use sentinels, which norm() drops, so
 # alignment and page splitting see plain words; sc_wiki() turns them into {{sc|...}}
-# per page, merging neighbours. The word after a verse-1 drop cap is full capitals.
+# per page, merging neighbours. The word after a verse-1 drop cap stays in full capitals (owner 2026-11-26):
+# no {{sc|…}}, including for sacred names at the opening. Later small caps are unchanged.
 SC0, SC1 = '', ''
 # Superscript margin letters (a, b, c, d): private-use sentinels dropped by norm(), so alignment
 # and lemma indices see plain letters; emitted as {{sup|…}} per page.
@@ -213,7 +214,7 @@ def sc_wiki(s):
 
 
 def drop_initial(s, ch=None):
-    """The first letter of a chapter's verse 1 is a drop cap: {{dropinitial|T}}HEN. The verse
+    """The first letter of a chapter's verse 1 is a drop cap: {{dropinitial|T}}HE. The verse
     number goes inside the float (fl=), or the floated cap lands before it: "T1AKE". With
     the chapter's woodcut on Commons, the cap is that image and the letter its alt text."""
     orn = ORNAMENTS.get('initial', {}).get(f'{BOOK}/{ch}')
@@ -279,10 +280,9 @@ def finish(s, dropcap=False, ch=None, caps=True):
     s = s.replace('⊢', '⊣')
     s = sc_marks(caps_to_sc(s) if caps else s, dropcap)
     if dropcap:
+        # The word after a drop initial stays in plain capitals (owner 2026-11-26):
+        # {{dropinitial|T}}HE, {{dropinitial|A}}ND — no {{sc|…}}, no exceptions.
         s = drop_initial(s, ch)
-        # the rest of the drop-cap word, set in capitals: small caps ({{dropinitial|A}}ND -> {{sc|Nd}})
-        s = re.sub(r'(\{\{dropinitial\|(?:[^{}]|\{\{[^{}]*\}\})*\}\})([A-Z]+)(?![a-zſ])',
-                   lambda m: m.group(1) + '{{sc|' + m.group(2)[0] + m.group(2)[1:].lower() + '}}', s)  # its own span
     s = greek_lang(s)
     s = re.sub(r'</?i>', "''", s)
     s = re.sub(r'</?alt>', '', s)  # variant readings: the print's ` ' marks stay in the text
@@ -520,7 +520,7 @@ def build_stream(book, ann):
             out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0)))
             out = re.sub(r'\s+([),.;:])', r'\1', re.sub(r'\(\s+', '(', out))
             paras.append(re.sub(r'  +', ' ', out).strip())
-        p0 = head + '\n\n' + re.sub(r'(\{\{dropinitial\|[^{}]*\}\})\{\{sc\|([^{}]*)\}\}', lambda m: m.group(1) + m.group(2).upper(), paras[0])
+        p0 = head + '\n\n' + paras[0]
         tt0 = tokens_of(p0, ch=ch_num, kind='ann')
         tt0[0]['block'] = True
         S += tt0
@@ -643,7 +643,8 @@ def render_verse(v, ch):
             raw = raw[:pos] + SUP0 + 'a' + SUP1 + raw[pos + 1:]
     parts = re.split(r'(<[^>]+>)', raw)
     for k in range(0, len(parts), 2):
-        parts[k] = re.sub(r'(?<![A-Za-zſ' + SUP0 + r'])([b-d])(?![A-Za-zſ.' + SUP1 + r'])',
+        # Use Unicode letter/combining boundaries so macron words (cōmaunded, hād, foūd) are never split.
+        parts[k] = re.sub(r'(?<![^\W\d_\u0300-\u036f' + SUP0 + r'])([b-d])(?![^\W\d_\u0300-\u036f.' + SUP1 + r'])',
                           lambda m: SUP0 + m.group(1) + SUP1, parts[k])
     raw = ''.join(parts)
 
@@ -1053,9 +1054,7 @@ def argument_body(intro, ii, roman):
         t1, t2 = re.match(r'(.* OF) (.*)', intro['title']).groups()
         lines = [('x-larger', t1), ('larger', t2)]
     head = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in lines)
-    body = re.sub(r'<sup>([^<]*)</sup>', r'{{sup|\1}}', head + '\n\n' + '\n\n'.join(paras))
-    # the word after a drop initial is set in capitals in the print (FTER, HE), not small capitals
-    return re.sub(r'(\{\{dropinitial\|[^{}]*\}\})\{\{sc\|([^{}]*)\}\}', lambda m: m.group(1) + m.group(2).upper(), body)
+    return re.sub(r'<sup>([^<]*)</sup>', r'{{sup|\1}}', head + '\n\n' + '\n\n'.join(paras))
 
 
 def write_argument_pages(body, wiki):
@@ -1195,7 +1194,7 @@ def main(argv):
         sp = SPLIT_WORDS.get((BOOK, wiki))
         if sp:
             clean_title = sp[2].replace('ſ', 's')
-            body += ' {{hws|' + to_ls(sp[0]) + '|' + to_ls(sp[2]) + '|title=' + clean_title + '}}'
+            body += ' {{hws|' + to_ls(sp[0].rstrip('-')) + '|' + to_ls(sp[2]) + '|title=' + clean_title + '}}'
         sp = SPLIT_WORDS.get((BOOK, wiki - 1))
         if sp:
             m = re.match(r'^((?:\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[*∷†‖] ?)*)' + re.escape(sp[2]), body)

@@ -5,5 +5,5 @@
 {{c|{{larger|{{sc|Chap. II.}}}}}}
 
 {{c|''He telleth furth the {{ls}}torie begonne in the la{{ls}}t chapter, and hovv he reprehended Peter, 15 and then {{ls}}pecially vrgeth the en{{ls}}ample of the Chri{{ls}}tian Ievves, who {{ls}}ought vnto Chri{{ls}}t for iu{{ls}}tification, and that by warrant al{{ls}}o of their Lavv it {{ls}}elf, as al{{ls}}o becau{{ls}}e othervvi{{ls}}e Chri{{ls}}ts death had been needles.''}}
-{{nop}}<noinclude>{{continues|T}}
+{{nop}}<noinclude>{{continues|THEN}}
 {{sidenotes end}}</noinclude>

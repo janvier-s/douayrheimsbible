@@ -10,5 +10,5 @@
 
 {{c|''He requireth to be e{{ls}}teemed for his office, but regardeth not to be prai{{ls}}ed of man for his vertue: con{{ls}}idering that neither his ovvne con{{ls}}cience is a {{ls}}ufficient iudge thereof, but onely God who {{ls}}eeth al. 8 He toucheth them for contemning in their pride, the Apo{{ls}}tles them {{ls}}elues as mi{{ls}}erable: 18 threatening to come to tho{{ls}}e proude Fal{{ls}}eapo{{ls}}tles who were the authors of al the{{ls}}e {{ls}}chi{{ls}}mes.''}}
 
-{{verse|chapter=4|verse=1|align=float}}{{dropinitial|S}}{{sc|O}}<noinclude>{{continues|let}}
+{{verse|chapter=4|verse=1|align=float}}{{dropinitial|S}}O<noinclude>{{continues|let}}
 {{sidenotes end}}</noinclude>

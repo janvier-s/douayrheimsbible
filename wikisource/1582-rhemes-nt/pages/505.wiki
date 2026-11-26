@@ -14,5 +14,5 @@
 
 {{c|''That according as {{ls}}o glorious a mini{{ls}}terie requireth, he liueth and preacheth {{ls}}incerely. 7 the vvhich glorie his Aduer{{ls}}aries can not count vaine, con{{ls}}idering his per{{ls}}ecutions, because per{{ls}}ecution is to Gods glorie, and to our humilitie and hope, and meritorious of increa{{ls}}e of grace in this life, and of mo{{ls}}t glorious bodies and {{ls}}oules afterward.''}}
 
-{{verse|chapter=4|verse=1|align=float}}{{dropinitial|T}}{{sc|Herfore}} hauing this mini{{ls}}tration: according as vve haue obteined mercie, we faile not, {{verse|chapter=4|verse=2|align=float}}† but vve renounce the {{ls}}ecrete things of di{{ls}}hone{{ls}}tie, not walking in craftines, nor {{sup|‖}} adulterating the vvord of God, but in manife{{ls}}tation of the truth commending our {{ls}}elues to euery con{{ls}}cience of men<noinclude>{{continues|before}}
+{{verse|chapter=4|verse=1|align=float}}{{dropinitial|T}}HERFORE hauing this mini{{ls}}tration: according as vve haue obteined mercie, we faile not, {{verse|chapter=4|verse=2|align=float}}† but vve renounce the {{ls}}ecrete things of di{{ls}}hone{{ls}}tie, not walking in craftines, nor {{sup|‖}} adulterating the vvord of God, but in manife{{ls}}tation of the truth commending our {{ls}}elues to euery con{{ls}}cience of men<noinclude>{{continues|before}}
 {{sidenotes end}}</noinclude>

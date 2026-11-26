@@ -14,5 +14,5 @@
 
 {{c|''1 A doore being open in heauen, he {{ls}}aw one {{ls}}itting in a throne, 4 and round about him foure and twentie {{ls}}eniors {{ls}}itting, 6 and the foure bea{{ls}}tes here de{{ls}}cribed, 9 vvhich vvith the 24 {{ls}}eniors continually glorified him that {{ls}}ate in the throne.''}}
 
-{{verse|chapter=4|verse=1|align=float}}{{outside L|{{sc|The}} 2 vi{{ls}}ion. In vvhich is repre{{ls}}ented vnto vs the glorie and maie{{ls}}tie of God in heauen, and the ince{{ls}}{{ls}}ant honour & prai{{ls}}es of al Angels and Saincts a{{ls}}{{ls}}i{{ls}}ting him. Vvhich is re{{ls}}embled in the daily honour done to him by al orders and {{ls}}ortes of holy men in the Church militant al{{ls}}o.}}{{dropinitial|A}}{{sc|Fter}} the{{ls}}e<noinclude>{{continues|thinges}}
+{{verse|chapter=4|verse=1|align=float}}{{outside L|{{sc|The}} 2 vi{{ls}}ion. In vvhich is repre{{ls}}ented vnto vs the glorie and maie{{ls}}tie of God in heauen, and the ince{{ls}}{{ls}}ant honour & prai{{ls}}es of al Angels and Saincts a{{ls}}{{ls}}i{{ls}}ting him. Vvhich is re{{ls}}embled in the daily honour done to him by al orders and {{ls}}ortes of holy men in the Church militant al{{ls}}o.}}{{dropinitial|A}}FTER the{{ls}}e<noinclude>{{continues|thinges}}
 {{sidenotes end}}</noinclude>

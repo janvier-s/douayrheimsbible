@@ -14,8 +14,9 @@ Checks (E = error, W = warning):
   E-tag       <noinclude>/<pagequality> structure broken; stray <i> <b> <br> <na> <cr> <alt> tags
   E-sentinel  leftover generator sentinels (⟦ ⟧) or unreplaced {{MINNER| {{MOUTER|
   E-margin    {{MarginNote}} lacking margin=left|right, margin-width, or text, or empty;
-              {{outside L}}/{{outside R}}/{{outside RL}} empty, or a sidenotes page without {{sidenotes begin}}/{{sidenotes end}}
-  E-hw-title  every {{hws}}/{{hwe}} needs a plain-text |title= (no {{…}}, '' or ſ) (Template:Hyphenated word start)
+              {{outside L}}/{{outside R}}/{{outside RL}} empty, a sidenotes page without {{sidenotes begin}}/{{sidenotes end}},
+              or a margin-letter {{sup|a–d}} glued inside a word
+  E-hw-title  every {{hws}}/{{hwe}} needs a plain-text |title= (no {{…}}, '' or ſ), and {{hws}} prefix must not end with '-' (Template:Hyphenated word start)
   E-tpl-italic italics open across a {{MarginNote}} or any template with '' inside (breaks the layout)
   E-foot-ital italics unbalanced in the running head or the footer
   E-status    <pagequality> level 3 or more without a named proofreader
@@ -259,12 +260,18 @@ def lint(d, ov=None):
                 else:
                     j += 1
             tpl = body[m.start():j]
+            if tpl.startswith('{{hws|'):
+                prefix = re.match(r'\{\{hws\|((?:[^{}|]|\{\{[^{}]*\}\})*)', tpl)
+                if prefix and prefix.group(1).endswith('-'):
+                    out.append(('E-hw-title', n, f'hws prefix ends with hyphen (template adds one automatically): {tpl[:60]}'))
             title = re.search(r'\|title=((?:[^{}|]|\{\{[^{}]*\}\})*)', tpl)
             if not title:
                 out.append(('E-hw-title', n, f'hyphen template without |title=: {tpl[:50]}'))
             elif re.search(r"\{\{|''|ſ", title.group(1)):
                 out.append(('E-hw-title', n, f'hyphen template title must be plain text: {tpl[:60]}'))
 
+        for m in re.finditer(r'(?:[^\W\d_]|[\u0300-\u036f])\{\{sup\|[a-d]\}\}|\{\{sup\|[a-d]\}\}(?:[^\W\d_]|[\u0300-\u036f])', body):
+            out.append(('E-margin', n, f'margin letter {{{{sup|…}}}} splits a word near …{near(body, m.start(), m.end())}'))
         for m in re.finditer(r"(?:^|[\s(])[^\W\d_]{1,2}\{\{sup\|‖\}\} [a-zſ]", body):  # 'l{{sup|‖}} et': the mark inside 'let'
             out.append(('E-lemma-split', n, f'‖ splits a word: {body[max(0, m.start() - 15):m.end() + 10]}'))
         depth = 0  # template depth at the start of each line: breaks inside {{center|…}} blocks are layout

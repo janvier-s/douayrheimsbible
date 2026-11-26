@@ -10,5 +10,5 @@
 
 {{c|''By concupi{{ls}}cence and loue of this world, we are made enemies to God: but we {{ls}}hould rather humble vs to him, puni{{ls}}hing our {{ls}}elues for our {{ls}}innes. 11 Again{{ls}}t detraction, and ra{{ls}}h iudging. 13 To remember alwaies the vncertentie of our life.''}}
 
-{{verse|chapter=4|verse=1|align=float}}{{dropinitial|F}}{{sc|Rom}}<noinclude>{{continues|vvhence}}
+{{verse|chapter=4|verse=1|align=float}}{{dropinitial|F}}ROM<noinclude>{{continues|vvhence}}
 {{sidenotes end}}</noinclude>

@@ -253,22 +253,23 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
-SPLIT_WORDS = {('2-john', 717): ('excommuni-', 'cated', 'excommunicated'),
-               ('2-peter', 696): ('num-', 'bers', 'numbers'),
-               ('2-peter', 699): ('ac-', 'cording', 'according'),
-               ('2-timothy', 615): ('Chri-', 'ſtian', 'Chriſtian'),
-               ('1-timothy', 610): ('do-', 'ctrine', 'doctrine'),
-               ('1-thessalonians', 577): ('gi-', 'uen', 'giuen'),
+# Do NOT include a trailing '-' in first part: {{hws}} appends the hyphen automatically in Page: space.
+SPLIT_WORDS = {('2-john', 717): ('excommuni', 'cated', 'excommunicated'),
+               ('2-peter', 696): ('num', 'bers', 'numbers'),
+               ('2-peter', 699): ('ac', 'cording', 'according'),
+               ('2-timothy', 615): ('Chri', 'ſtian', 'Chriſtian'),
+               ('1-timothy', 610): ('do', 'ctrine', 'doctrine'),
+               ('1-thessalonians', 577): ('gi', 'uen', 'giuen'),
                ('mark', 115): ('de', 'ſert.', 'deſert.'), ('mark', 127): ('forth', 'vvith', 'forthvvith'),
                ('mark', 129): ('He', 'rodias', 'Herodias'), ('mark', 152): ('hea', 'ring', 'hearing'),
                ('john', 251): ('fil', 'led.', 'filled.'), ('john', 253): ('huſ', 'band.', 'huſband.'),
                ('john', 264): ('vnlear', 'nedly', 'vnlearnedly'), ('john', 266): ('Schiſma', 'tikes,', 'Schiſmatikes,'),
                ('john', 267): ('mar', 'ueiled,', 'marueiled,'), ('john', 284): ('ſup', 'per,', 'ſupper,'),
                # 336 ends "perſe-", 337 opens "cute?" (Tesseract/Vision read "perfe-"/"cute")
-               ('acts', 336): ('perſe-', 'cute?', 'perſecute?'),
+               ('acts', 336): ('perſe', 'cute?', 'perſecute?'),
                # 185 ends "forgi-", 186 opens "uen"; 598 ends "Epipha-", 599 opens "nius"
-               ('luke', 185): ('forgi-', 'uen', 'forgiuen'),
-               ('1-timothy', 598): ('Epipha-', 'nius', 'Epiphanius')}
+               ('luke', 185): ('forgi', 'uen', 'forgiuen'),
+               ('1-timothy', 598): ('Epipha', 'nius', 'Epiphanius')}
 
 # Paragraph starts the OCR misses, each checked on the scan (wiki page in brackets):
 # beside a drop cap (31, 39, 56), on a page the OCR splits into two blocks (45), 10:40 (55),

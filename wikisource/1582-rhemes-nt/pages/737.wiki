@@ -12,6 +12,6 @@
 
 {{c|''1 Foure {{ls}}eales of the {{ls}}euen being opened, there folovv diuer{{ls}}e effectes again{{ls}}t the earth. 9 vvhen the fifth {{ls}}eale vvas opened, the {{ls}}oules of martyrs de{{ls}}ire that the iudgement may be ha{{ls}}tened: 12 and at the opening of the {{ls}}ixt, there are {{ls}}ignes {{ls}}hevved of the iudgement to come.''}}
 
-{{verse|chapter=6|verse=1|align=float}}{{dropinitial|A}}{{sc|Nd}} I {{ls}}avv that the Lambe had opened one of the {{ls}}euen {{ls}}eales, and I heard one of the foure bea{{ls}}tes, {{ls}}aying, as it vvere the voice of thunder, Come, and {{ls}}ee. {{verse|chapter=6|verse=2|align=float}}† And I {{ls}}avv: And behold a vvhite hor{{ls}}e, and he that {{ls}}ate vpon him had a bovv, and there vvas a crovvne giuen him, and he vvent forth conquering that he might conquer.
+{{verse|chapter=6|verse=1|align=float}}{{dropinitial|A}}ND I {{ls}}avv that the Lambe had opened one of the {{ls}}euen {{ls}}eales, and I heard one of the foure bea{{ls}}tes, {{ls}}aying, as it vvere the voice of thunder, Come, and {{ls}}ee. {{verse|chapter=6|verse=2|align=float}}† And I {{ls}}avv: And behold a vvhite hor{{ls}}e, and he that {{ls}}ate vpon him had a bovv, and there vvas a crovvne giuen him, and he vvent forth conquering that he might conquer.
 {{nop}}<noinclude>{{continues|And}}
 {{sidenotes end}}</noinclude>

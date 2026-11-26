@@ -17,5 +17,5 @@
 {{c|{{larger|{{sc|Chap. X.}}}}}}
 
 {{c|''See the argument of the 9 Chapter, vvhich comprehendeth the contents of this al{{ls}}o.''}}
-{{nop}}<noinclude>{{continues|F}}
+{{nop}}<noinclude>{{continues|FOR}}
 {{sidenotes end}}</noinclude>

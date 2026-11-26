@@ -726,3 +726,189 @@ def test_unplaced_typography_and_cli_mark_status_and_forbidden_out(tmp_path, cap
     out = capsys.readouterr().out
     assert 'wikisource-only' in out
 
+
+# ---- 5. Hardening regression tests (Batch 2) ----
+
+def test_classify_catches_sup_size_hws_title_and_fidelity_loss():
+    # Dropping {{sup|...}} is substantive typography, not wikisource-only
+    a = _page('Grace {{sup|‖}} to you {{sup|c}} here.')
+    b = _page('Grace ‖ to you c here.')
+    cls = livesync.classify_edit(a, b)
+    assert cls.kind == 'substantive' and 'typography' in cls.categories
+
+    # Stripping {{larger|...}} (fidelity feature `size`) is substantive, not wikisource-only
+    a2 = _page('{{c|{{larger|CHAP. I.}}}}')
+    b2 = _page('{{c|CHAP. I.}}')
+    cls2 = livesync.classify_edit(a2, b2)
+    assert cls2.kind == 'substantive'
+    assert any(f['feature'] == 'size' for f in cls2.fidelity_findings)
+
+    # Corrupting {{hws|...|title=...}} is substantive, not wikisource-only
+    a3 = _page('end {{hws|de|de{{ls}}ert.|title=desert.}}')
+    b3 = _page('end {{hws|de|de{{ls}}ert.|title=de{{ls}}ert.}}')
+    assert livesync.classify_edit(a3, b3).kind == 'substantive'
+
+
+def test_scan_isolates_interleaved_ignored_revision_into_separate_runs(tmp_path):
+    """Sokonok (200) -> Alice (201) -> Sokonok (202 big reformat) -> Bob (203):
+    Sokonok's 202 changes must NEVER be attributed to Alice or Bob."""
+    ws, xml_path, _, p115 = _setup_repo(tmp_path)
+    p200 = p115
+    p201 = p200.replace('euident', 'euidēt')  # Alice
+    p202 = p201.replace('nothing', 'nought')  # Sokonok edit in between!
+    p203 = p202.replace('Propheres:', 'Prophetes:')  # Bob
+
+    manifest = {'115': {'revid': 200, 'status': 'posted'}}
+    heads = {115: {'revid': 203, 'parentid': 202, 'user': 'Bob', 'timestamp': '2026-11-25T14:00:00Z', 'comment': 'bob'}}
+    histories = {
+        115: [
+            {'revid': 203, 'parentid': 202, 'user': 'Bob', 'timestamp': '2026-11-25T14:00:00Z', 'comment': 'bob', 'content': p203},
+            {'revid': 202, 'parentid': 201, 'user': 'Sokonok', 'timestamp': '2026-11-25T13:00:00Z', 'comment': 'bot', 'content': p202},
+            {'revid': 201, 'parentid': 200, 'user': 'Alice', 'timestamp': '2026-11-25T12:00:00Z', 'comment': 'alice', 'content': p201},
+            {'revid': 200, 'parentid': 0, 'user': 'Sokonok', 'timestamp': '2026-11-24T00:00:00Z', 'comment': 'init', 'content': p200},
+        ]
+    }
+    scan, texts = livesync.scan_pages([115], manifest=manifest, delay=0, repo=tmp_path, fetcher=FakeFetcher(heads, histories))
+    item = scan['pages'][0]
+    assert item['has_interleaved_ignored'] is True
+    assert len(item['runs']) == 2
+    assert item['runs'][0]['base_revid'] == 200 and item['runs'][0]['head_revid'] == 201
+    assert item['runs'][1]['base_revid'] == 202 and item['runs'][1]['head_revid'] == 203
+
+    bundle = tmp_path / 'b_interleaved'
+    livesync.write_scan_bundle(bundle, scan, texts)
+    queue, by_book = livesync.build_proposals(bundle, repo=tmp_path, xml_path=xml_path)
+    all_entries = [e for es in by_book.values() for e in es]
+    # Alice's euidēt and Bob's Prophetes: are proposed, but Sokonok's nothing->nought is NOT!
+    assert any('euidēt' in str(e.new) for e in all_entries)
+    assert any('Prophetes:' in str(e.new) for e in all_entries)
+    assert not any('nought' in str(e.new) for e in all_entries)
+
+
+def test_smallcaps_xml_note_isolation_and_adjacent_edits_conflict_free(tmp_path):
+    xml_txt = """<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body>
+<div n="Mark" type="gospel"><div n="1" type="chapter">
+<p><label type="milestone"><seg type="milestoneunit">verse </seg>1</label>
+The Gospel of IESVS CHRIST,<note n="c" place="margin"><foreign xml:lang="grc">χριστοῦ</foreign></note> the olde man came home.</p>
+</div></div></body></text></TEI>"""
+    xml_path = tmp_path / 'A16049.xml'
+    xml_path.write_text(xml_txt)
+
+    orig_root = tmp_path / 'static/data/odr-original'
+    (orig_root / 'mark/annotations').mkdir(parents=True)
+    (orig_root / 'mark.json').write_text(json.dumps({
+        'book': 'mark', 'intros': [],
+        'chapters': [{'chapter': 1, 'summary': 'S.', 'verses': [
+            {'verse': 1, 'text': 'The Gospel of <sc>IESVS CHRIST</sc>, the olde man came home.'},
+        ]}],
+    }))
+    odr_root = tmp_path / 'static/data/odr'
+    (odr_root / 'mark/annotations').mkdir(parents=True)
+    (odr_root / 'mark.json').write_text(json.dumps({
+        'book': 'mark', 'intros': [],
+        'chapters': [{'chapter': 1, 'summary': 'S.', 'verses': [
+            {'verse': 1, 'text': 'The Gospel of Jesus Christ, the old man came home.'},
+        ]}],
+    }))
+
+    before = _page('{{verse|chapter=1|verse=1}}The Gospel of {{sc|Iesvs Christ}}, {{outside L|\'\'c {{lang|grc|χριστοῦ}}\'\'}} the olde man came home.')
+    # Edit 1: small caps Iesvs -> Iesus; Edit 2 & 3: two nearby edits (olde->older, came->cometh)
+    after = before.replace('{{sc|Iesvs Christ}}', '{{sc|Iesus Christ}}').replace('olde man came', 'older man cometh')
+    rev = {'revid': 9001, 'user': 'Scholar', 'timestamp': '2026-11-26T10:00:00Z'}
+    res = fixlive.propose_live_multi(
+        115, after, before, rev,
+        orig_store=loc.load_store(orig_root, 'mark'),
+        odr_store=loc.load_store(odr_root, 'mark'),
+        xml_text=xml_txt, book='mark', xml_books=['mark'], taken=set(),
+    )
+    assert res.unplaced == []
+    # Small caps preserves ALL-CAPS in both odr-original and XML
+    assert any('odr-original' in e.target and 'IESUS' in e.new for e in res.entries)
+    assert any('xml' in e.target and 'IESUS' in e.new for e in res.entries)
+    # Every XML snippet has balanced tags and ALL entries apply sequentially with 0 conflicts!
+    for e in res.entries:
+        if 'xml' in e.target:
+            assert not fixlive._xml_tag_sig(e.old), e.old
+            assert not fixlive._xml_tag_sig(e.new), e.new
+    ctx = fixes.Ctx(tmp_path, xml_path)
+    rep = fixes.apply(res.entries, ctx, write=False)
+    assert rep.counts()['conflict'] == 0 and rep.counts()['pending'] == len(res.entries)
+
+
+def test_partial_apply_does_not_mark_page_accepted_and_multibook_is_atomic(tmp_path):
+    ws, xml_path, p15, p115 = _setup_repo(tmp_path)
+    # Two edits on p115 + one edit on p15
+    p115_live = p115.replace('Propheres:', 'Prophetes:').replace('Luc. 3, 31.', 'Luc. 3, 21.')
+    p15_live = p15.replace('cōmendable.', 'cōmēdable.')
+    manifest = json.loads((ws / 'manifest.json').read_text())
+    heads = {
+        15: {'revid': 1001, 'parentid': 1000, 'user': 'V', 'timestamp': '2026-11-25T11:00:00Z', 'comment': ''},
+        115: {'revid': 2001, 'parentid': 2000, 'user': 'E', 'timestamp': '2026-11-25T11:05:00Z', 'comment': ''},
+    }
+    histories = {
+        15: [{'revid': 1001, 'parentid': 1000, 'user': 'V', 'timestamp': '2026-11-25T11:00:00Z', 'comment': '', 'content': p15_live},
+             {'revid': 1000, 'parentid': 0, 'user': 'Sokonok', 'timestamp': '2026-11-24T00:00:00Z', 'comment': '', 'content': p15}],
+        115: [{'revid': 2001, 'parentid': 2000, 'user': 'E', 'timestamp': '2026-11-25T11:05:00Z', 'comment': '', 'content': p115_live},
+              {'revid': 2000, 'parentid': 0, 'user': 'Sokonok', 'timestamp': '2026-11-24T00:00:00Z', 'comment': '', 'content': p115}],
+    }
+    state_p = tmp_path / 'state.json'
+    bundle = tmp_path / 'b_part'
+    queue_dir = tmp_path / 'q_part'
+    scan, texts = livesync.scan_pages([15, 115], manifest=manifest, delay=0, repo=tmp_path, fetcher=FakeFetcher(heads, histories))
+    livesync.write_scan_bundle(bundle, scan, texts)
+    queue, by_book = livesync.build_proposals(bundle, repo=tmp_path, xml_path=xml_path)
+    livesync.write_proposal_queue(queue_dir, queue, by_book)
+
+    # Apply ONLY one entry of p115 via --only -> p115 must NOT be marked accepted in state!
+    first_mark_id = by_book['mark'][0].id
+    res = livesync.ingest_queue(queue_dir, only_ids=[first_mark_id], write=True, repo=tmp_path, xml_path=xml_path, state_path=state_p)
+    assert res['written'] is True
+    assert 115 in res['partial_pages']
+    assert '115' not in livesync.load_state(state_p)['pages']
+
+    # Multi-book atomicity: tamper with mark proposal so mark conflicts while front is valid -> NOTHING written!
+    ws2, xml_path2, p15_2, p115_2 = _setup_repo(tmp_path / 'atomic')
+    queue_dir2 = tmp_path / 'atomic/q'
+    bundle2 = tmp_path / 'atomic/b'
+    scan2, texts2 = livesync.scan_pages([15, 115], manifest=json.loads((ws2 / 'manifest.json').read_text()), delay=0, repo=tmp_path / 'atomic', fetcher=FakeFetcher(heads, histories))
+    livesync.write_scan_bundle(bundle2, scan2, texts2)
+    q2, by_book2 = livesync.build_proposals(bundle2, repo=tmp_path / 'atomic', xml_path=xml_path2)
+    livesync.write_proposal_queue(queue_dir2, q2, by_book2)
+    # Break mark's proposal old string so mark conflicts while front would succeed
+    m_jsonl = queue_dir2 / 'fixes/mark.jsonl'
+    m_jsonl.write_text(m_jsonl.read_text().replace('Propheres:', 'NONEXISTENT:'))
+    res2 = livesync.ingest_queue(queue_dir2, write=True, repo=tmp_path / 'atomic', xml_path=xml_path2)
+    assert res2['written'] is False and res2['errors']
+    assert not (ws2 / 'fixes/front.jsonl').exists()
+    assert 'co<g ref="char:cmbAbbrStroke">\u0304</g>mendable.' in xml_path2.read_text()
+
+
+def test_wikifetch_continue_and_maxlag_error_and_cli_validation(tmp_path, monkeypatch):
+    # 1) fetch_heads follows MediaWiki `continue`
+    responses = iter([
+        {
+            'continue': {'rvcontinue': 'tok1'},
+            'query': {'pages': [{'title': 'Page:1582_Rhemes_New_Testament.pdf/1', 'revisions': [{'revid': 11, 'parentid': 10, 'user': 'A', 'timestamp': '2026-11-25T00:00:00Z'}]}]},
+        },
+        {
+            'query': {'pages': [{'title': 'Page:1582_Rhemes_New_Testament.pdf/2', 'revisions': [{'revid': 22, 'parentid': 21, 'texthidden': True, 'userhidden': True}]}]},
+        },
+    ])
+    monkeypatch.setattr(wikifetch, 'get', lambda params, retries=5: next(responses))
+    heads = wikifetch.fetch_heads([1, 2], delay=0)
+    assert heads[1]['revid'] == 11 and heads[2]['revid'] == 22 and heads[2]['user'] == '<hidden>'
+
+    # 2) Unknown CLI flags and missing option values return exit code 2
+    assert livesync.main(['apply', str(tmp_path), '--regn']) == 2
+    assert livesync.main(['scan', '--out']) == 2
+    assert livesync.main(['scan', '1', '--index', '1610_Douai_Old_Testament.pdf', '--update-state']) == 2
+    assert fixlive.main([str(tmp_path), '--unknown-flag']) == 2
+    assert fixlive.main([str(tmp_path), '--out']) == 2
+
+    # 3) State file rejects mismatched --index
+    st_p = tmp_path / 'nt-state.json'
+    livesync.save_state(st_p, {'version': 1, 'index': wikifetch.INDEX, 'last_scan': None, 'pages': {}})
+    with pytest.raises(ValueError, match='tracks index'):
+        livesync.load_state(st_p, index='1610_Douai_Old_Testament.pdf', strict_index=True)
+

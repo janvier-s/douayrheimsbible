@@ -1,12 +1,11 @@
-"""Generate Wikisource Page: files for the 1582 Rhemes New Testament back matter (pp. 774–800).
+"""TEI-XML bootstrap/reference generator for 1582 Rhemes NT back matter (pp. 774–800).
 
-Parses the TEI XML (the three back-matter divs: list_of_lectionary_readings, index, glossary +
-errata table), resolves the 41 EEBO-TCP <gap> elements and scan-verified EEBO typos against
-the 1582 facsimile scans (~/facsimiles/transkribus/pages/tables/pdf774.jpg..pdf800.jpg), and
-writes NFC-normalised Wikisource pages 774.wiki..800.wiki.
+Pages 774–800 were hand-formatted to match the 1582 two-column/TOC scans in commit baa7f31c
+and are `source: frozen` in manifest.json (RULES §6.1). This command writes only to an explicit
+`--out DIR` and refuses to overwrite frozen pages in `pages/` unless `--force-frozen` is passed.
 
 Usage:
-    python3 -I scripts/wikisource/rh.py backmatter [--out DIR] [--update-manifest]
+    python3 -I scripts/wikisource/rh.py backmatter --out DIR [--xml PATH] [--update-manifest]
 """
 from __future__ import annotations
 
@@ -14,11 +13,14 @@ import argparse
 import hashlib
 import json
 import re
+import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from . import paths, sources
+from .jsonfmt import write_like
+from .lock import data_lock, lock_path
 
 TEI_NS = "http://www.tei-c.org/ns/1.0"
 NS = {"t": TEI_NS}
@@ -512,22 +514,28 @@ def generate(xml_path: Path | None = None) -> dict[int, str]:
 
 
 def update_manifest(out_dir: Path, manifest_path: Path) -> None:
-    manifest = json.loads(manifest_path.read_text())
-    for p in range(774, 801):
-        txt = (out_dir / f"{p}.wiki").read_text()
-        sha1 = hashlib.sha1(txt.encode("utf-8")).hexdigest()
-        ent = manifest.get(str(p), {})
-        ent["sha1"] = sha1
-        ent["source"] = "frozen"
-        ent.setdefault("status", "pending")
-        manifest[str(p)] = ent
-    manifest_path.write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
+    with data_lock(lock_path()):
+        manifest = json.loads(manifest_path.read_text())
+        for p in range(774, 801):
+            txt = (out_dir / f"{p}.wiki").read_text()
+            sha1 = hashlib.sha1(txt.encode("utf-8")).hexdigest()
+            ent = manifest.get(str(p), {})
+            ent["sha1"] = sha1
+            ent["source"] = "frozen"
+            ent.setdefault("status", "pending")
+            manifest[str(p)] = ent
+        write_like(manifest_path, manifest)
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--xml", type=Path, default=None, help="Path to TEI XML (defaults to sources.xml_path())")
-    ap.add_argument("--out", type=Path, default=WS_DIR / "pages", help="Output pages directory")
+    ap.add_argument("--out", type=Path, required=True, help="Output directory (must not overwrite frozen pages unless --force-frozen)")
+    ap.add_argument(
+        "--force-frozen",
+        action="store_true",
+        help="Allow overwriting pages marked source: frozen in manifest.json (dangerous: pp. 774–800 are hand-formatted)",
+    )
     ap.add_argument(
         "--update-manifest",
         action="store_true",
@@ -535,10 +543,29 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = ap.parse_args(argv)
 
+    out_resolved = args.out.resolve()
+    pages_resolved = (WS_DIR / "pages").resolve()
+    if out_resolved == pages_resolved and not args.force_frozen:
+        manifest = sources.manifest()
+        frozen = [p for p in range(774, 801) if manifest.get(str(p), {}).get("source") == "frozen"]
+        if frozen:
+            print(
+                f"REFUSED: {len(frozen)} back-matter pages ({frozen[0]}–{frozen[-1]}) are source: frozen "
+                f"(hand-formatted to 1582 scans); write to a scratch --out DIR or pass --force-frozen.",
+                file=sys.stderr,
+            )
+            return 2
+
     pages = generate(args.xml)
-    args.out.mkdir(parents=True, exist_ok=True)
-    for p, content in sorted(pages.items()):
-        (args.out / f"{p}.wiki").write_text(content, encoding="utf-8")
+    if out_resolved == pages_resolved:
+        with data_lock(lock_path()):
+            args.out.mkdir(parents=True, exist_ok=True)
+            for p, content in sorted(pages.items()):
+                (args.out / f"{p}.wiki").write_text(content, encoding="utf-8")
+    else:
+        args.out.mkdir(parents=True, exist_ok=True)
+        for p, content in sorted(pages.items()):
+            (args.out / f"{p}.wiki").write_text(content, encoding="utf-8")
     print(f"Wrote {len(pages)} back-matter pages ({min(pages)}–{max(pages)}) to {args.out}")
 
     if args.update_manifest:

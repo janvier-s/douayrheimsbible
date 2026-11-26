@@ -34,15 +34,17 @@ DEFAULT_IGNORE_USERS = ('Sokonok',)
 _PQ_RE = re.compile(r'<pagequality\s+level="(\d+)"\s+user="([^"]*)"\s*/?>')
 _PARTS_RE = re.compile(r'^(<noinclude>.*?</noinclude>)(.*)(<noinclude>.*?</noinclude>\n?)$', re.S)
 _LAYOUT_WRAP_TPLS = frozenset({
-    'c', 'center', 'larger', 'x-larger', 'xx-larger', 'smaller', 'x-smaller',
-    'large', 'small', 'block center', 'smallrefs', 'float center', 'right', 'left',
+    'c', 'center', 'block center', 'smallrefs', 'float center', 'right', 'left',
+})
+_SIZE_TPLS = frozenset({
+    'larger', 'x-larger', 'xx-larger', 'xxx-larger', 'smaller', 'x-smaller', 'large', 'small',
 })
 _LAYOUT_DROP_TPLS = frozenset({
     'nop', 'sidenotes begin', 'sidenotes end', 'br', 'dhr', 'rule', 'gap', 'clear',
 })
 _MARGIN_TPLS = frozenset({'outside l', 'outside r', 'outside rl', 'marginnote'})
 _PRINT_MARKS_RE = re.compile(r'[*∷‖†⊣]')
-_TYPO_RE = re.compile(r"(?<!')''(?!')|⟨SC:[^⟩]*⟩|⟨GRC:[^⟩]*⟩")
+_TYPO_RE = re.compile(r"(?<!')''(?!')|⟨SC:[^⟩]*⟩|⟨GRC:[^⟩]*⟩|⟨SUP:[^⟩]*⟩|⟨SIZE:[^⟩]*⟩")
 _VERSE_TAG_RE = re.compile(r'⟨V:\d+:\d+⟩')
 _MN_TAG_RE = re.compile(r'⟨MN:[^⟩]*⟩')
 
@@ -108,8 +110,17 @@ def _expand_semantic_templates(s):
             out.append(' ')
         elif name in ('hws', 'hwe'):
             parts = fixlive._split_top_pipes(args_str)
-            frag = parts[0] if parts else ''
-            out.append(_expand_semantic_templates(frag))
+            pos_args = [p for p in parts if not re.match(r'^\s*[a-zA-Z][\w-]*\s*=', p)]
+            frag = _expand_semantic_templates(pos_args[0]) if pos_args else ''
+            full = _expand_semantic_templates(pos_args[1]) if len(pos_args) > 1 else ''
+            title_val = ''
+            for p in parts:
+                mt = re.match(r'^\s*title\s*=(.*)$', p, re.S)
+                if mt:
+                    title_val = mt.group(1).strip()
+                    break
+            # Ignore pure layout params like hyph=- while preserving frag, full word, and title=
+            out.append(f'⟨HW:{frag}|{full}|{title_val}⟩')
         elif name in ('dropinitial', 'di'):
             parts = fixlive._split_top_pipes(args_str)
             # Also capture {{verse|...}} if nested inside fl=
@@ -122,6 +133,12 @@ def _expand_semantic_templates(s):
             mv = fixlive._VERSE_PARAM.search(args_str)
             if mc and mv:
                 out.append(f' ⟨V:{int(mc.group(1))}:{int(mv.group(1))}⟩ ')
+            else:
+                out.append(f' ⟨V:{args_str}⟩ ')
+        elif name == 'verseline':
+            parts = fixlive._split_top_pipes(args_str)
+            if len(parts) >= 2 and parts[0].strip().isdigit() and parts[1].strip().isdigit():
+                out.append(f' ⟨V:{int(parts[0].strip())}:{int(parts[1].strip())}⟩ ')
             else:
                 out.append(f' ⟨V:{args_str}⟩ ')
         elif name in _MARGIN_TPLS:
@@ -139,7 +156,13 @@ def _expand_semantic_templates(s):
             out.append(f'⟨GRC:{inner}⟩' if lang == 'grc' else f'⟨LANG:{lang}:{inner}⟩')
         elif name == 'sup':
             parts = fixlive._split_top_pipes(args_str)
-            out.append(_expand_semantic_templates(parts[0] if parts else ''))
+            inner = _expand_semantic_templates(parts[0] if parts else '')
+            out.append(f'⟨SUP:{inner}⟩')
+        elif name in _SIZE_TPLS:
+            parts = fixlive._split_top_pipes(args_str)
+            pos_args = [p for p in parts if not re.match(r'^\s*[a-zA-Z][\w-]*\s*=', p)]
+            inner = _expand_semantic_templates(pos_args[0] if pos_args else '')
+            out.append(f'⟨SIZE:{name}:{inner}⟩')
         elif name in _LAYOUT_WRAP_TPLS:
             parts = fixlive._split_top_pipes(args_str)
             # First positional arg
@@ -188,10 +211,13 @@ def classify_edit(before_wiki, after_wiki):
         cats.append('footer')
 
     sa, sb = _semantic_body(ba), _semantic_body(bb)
-    if sa == sb:
+    if sa == sb and not findings:
         if ba != bb:
             cats.append('layout')
         return EditClassification('wikisource-only', cats, pq_a, pq_b, pq_up, pq_down, findings)
+    if sa == sb and findings:
+        cats.append('fidelity')
+        return EditClassification('substantive', cats, pq_a, pq_b, pq_up, pq_down, findings)
 
     # Substantive change: determine fine-grained categories
     if _MN_TAG_RE.findall(sa) != _MN_TAG_RE.findall(sb):
@@ -230,11 +256,17 @@ def classify_edit(before_wiki, after_wiki):
 
 # ---- Incremental State Management ----
 
-def load_state(path, index=wikifetch.INDEX):
+def load_state(path, index=wikifetch.INDEX, strict_index=False):
     p = Path(path)
     if not p.exists():
         return {'version': 1, 'index': index, 'last_scan': None, 'pages': {}}
     data = json.loads(p.read_text())
+    existing_index = data.get('index')
+    if strict_index and existing_index and index and existing_index != index:
+        raise ValueError(
+            f'state file {p} tracks index {existing_index!r}, not {index!r}; '
+            f'pass a separate --state FILE for {index!r}'
+        )
     if 'pages' not in data:
         data['pages'] = {}
     return data
@@ -393,51 +425,89 @@ def scan_pages(
         else:
             cutoff = 0
 
-        # hist is newest -> oldest; collect unreviewed revisions by non-ignored users (oldest -> newest)
+        # hist is newest -> oldest; partition unreviewed non-ignored revisions into contiguous runs
+        # so an interleaved ignored-user (Sokonok) revision is NEVER mixed into a human edit diff.
         by_revid = {r['revid']: r for r in hist}
-        other_revs = [
-            r for r in reversed(hist)
-            if r['revid'] > cutoff
-            and r['user'] not in ignore_set
-            and (not since or r['timestamp'] >= since)
-        ]
+        runs = []
+        cur_run = []
+        for r in reversed(hist):
+            if r['revid'] <= cutoff:
+                continue
+            if since and r['timestamp'] < since:
+                continue
+            if r['user'] in ignore_set:
+                if cur_run:
+                    runs.append(cur_run)
+                    cur_run = []
+            else:
+                cur_run.append(r)
+        if cur_run:
+            runs.append(cur_run)
 
+        other_revs = [r for run in runs for r in run]
         if not other_revs:
             # All new revisions since watermark were by ignored users (e.g., Sokonok)
             ignored_only_advances[n] = hist[0]['revid']
             continue
 
-        # Ensure we have the `before` baseline content (parent of earliest unreviewed non-ignored rev)
-        base_revid = other_revs[0].get('parentid', 0)
-        if base_revid and base_revid not in by_revid:
-            fetched_base = api.fetch_revids([base_revid], delay=delay)
-            by_revid.update(fetched_base)
+        # Ensure we have the `before` baseline content for every contiguous non-ignored run
+        missing_parents = [
+            run[0].get('parentid', 0)
+            for run in runs
+            if run[0].get('parentid', 0) and run[0].get('parentid', 0) not in by_revid
+        ]
+        if missing_parents:
+            by_revid.update(api.fetch_revids(missing_parents, delay=delay))
 
-        base_text = by_revid[base_revid]['content'] if base_revid in by_revid else ''
-        head_rev = other_revs[-1]
-        head_text = head_rev['content']
         latest_live = hist[0]
         latest_live_text = latest_live['content']
 
-        # Per-revision metadata (including individual pagequality transitions)
+        # Build per-run records and classify each run independently (never mixing interleaved Sokonok edits)
+        run_records = []
+        run_texts = []
         rev_records = []
-        for r in other_revs:
-            pid = r.get('parentid', 0)
-            pcontent = by_revid[pid]['content'] if pid in by_revid else ''
-            pq_b = extract_pagequality(pcontent)
-            pq_a = extract_pagequality(r['content'])
-            rev_records.append({
-                'revid': r['revid'],
-                'parentid': pid,
-                'user': r['user'],
-                'timestamp': r['timestamp'],
-                'comment': r.get('comment', ''),
-                'before_pq': {'level': pq_b[0], 'user': pq_b[1]},
-                'after_pq': {'level': pq_a[0], 'user': pq_a[1]},
-                'diff_url': f'https://en.wikisource.org/w/index.php?diff={r["revid"]}',
+        best_cls = None
+        kind_rank = {'identical': 0, 'pagequality-only': 1, 'wikisource-only': 2, 'substantive': 3}
+        for run_idx, run in enumerate(runs):
+            r_base_id = run[0].get('parentid', 0)
+            r_base_txt = by_revid[r_base_id]['content'] if r_base_id in by_revid else ''
+            r_head_rev = run[-1]
+            r_head_txt = r_head_rev['content']
+            r_cls = classify_edit(r_base_txt, r_head_txt)
+            if best_cls is None or kind_rank[r_cls.kind] >= kind_rank[best_cls.kind]:
+                best_cls = r_cls
+            run_records.append({
+                'run_index': run_idx,
+                'base_revid': r_base_id,
+                'head_revid': r_head_rev['revid'],
+                'users': sorted({r['user'] for r in run}),
+                'classification': r_cls.to_dict(),
             })
+            run_texts.append({'before': r_base_txt, 'after': r_head_txt})
+            for r in run:
+                pid = r.get('parentid', 0)
+                pcontent = by_revid[pid]['content'] if pid in by_revid else ''
+                pq_b = extract_pagequality(pcontent)
+                pq_a = extract_pagequality(r['content'])
+                rev_records.append({
+                    'revid': r['revid'],
+                    'parentid': pid,
+                    'run_index': run_idx,
+                    'user': r['user'],
+                    'timestamp': r['timestamp'],
+                    'comment': r.get('comment', ''),
+                    'before_pq': {'level': pq_b[0], 'user': pq_b[1]},
+                    'after_pq': {'level': pq_a[0], 'user': pq_a[1]},
+                    'diff_url': f'https://en.wikisource.org/w/index.php?diff={r["revid"]}',
+                })
 
-        cls = classify_edit(base_text, head_text)
+        # Primary before/after correspond to the latest non-ignored run (identical to the only run when len(runs)==1)
+        last_run_rec = run_records[-1]
+        base_revid = last_run_rec['base_revid']
+        head_rev = runs[-1][-1]
+        base_text = run_texts[-1]['before']
+        head_text = run_texts[-1]['after']
+        cls = best_cls
         frozen = bool(manifest.get(str(n), {}).get('source') == 'frozen') if index == wikifetch.INDEX else False
         book = fixlive.book_of(n, repo) if index == wikifetch.INDEX else None
         xml_books = fixlive.xml_books_for_page(n, repo) if index == wikifetch.INDEX else []
@@ -453,11 +523,13 @@ def scan_pages(
             'latest_live_revid': latest_live['revid'],
             'latest_live_user': latest_live['user'],
             'superseded_by_ignored': latest_live['revid'] != head_rev['revid'],
+            'has_interleaved_ignored': len(runs) > 1,
+            'runs': run_records,
             'users': sorted({r['user'] for r in other_revs}),
             'revisions': rev_records,
             'classification': cls.to_dict(),
         })
-        texts[n] = {'before': base_text, 'after': head_text, 'live': latest_live_text}
+        texts[n] = {'before': base_text, 'after': head_text, 'live': latest_live_text, 'runs': run_texts}
 
     return {
         'meta': {
@@ -513,6 +585,10 @@ def write_scan_bundle(out_dir, scan_data, texts):
         (out / 'pages' / f'{n}.before.wiki').write_text(t['before'])
         (out / 'pages' / f'{n}.after.wiki').write_text(t['after'])
         (out / 'pages' / f'{n}.live.wiki').write_text(t['live'])
+        for r_idx, rt in enumerate(t.get('runs') or []):
+            if len(t.get('runs') or []) > 1:
+                (out / 'pages' / f'{n}.run{r_idx}.before.wiki').write_text(rt['before'])
+                (out / 'pages' / f'{n}.run{r_idx}.after.wiki').write_text(rt['after'])
         # Legacy fixlive compatibility: <n>.wiki and revs.json
         (out / f'{n}.wiki').write_text(t['after'])
         last_r = item['revisions'][-1]
@@ -543,9 +619,17 @@ def write_scan_bundle(out_dir, scan_data, texts):
             md_lines.append('')
             for f in cls['fidelity_findings']:
                 md_lines.append(f'- **FIDELITY ALERT**: `{f["feature"]}:{f["kind"]}` ({f["before"]} → {f["after"]})')
-        diff_txt = _unified_diff(t['before'], t['after'], f'rev-{item["base_revid"]}', f'rev-{item["head_revid"]}')
-        if diff_txt:
-            md_lines.extend(['', '```diff', diff_txt, '```'])
+        if item.get('has_interleaved_ignored') and t.get('runs'):
+            md_lines.append('')
+            md_lines.append(f'- **NOTE**: {len(t["runs"])} separate non-ignored edit runs (interleaved ignored-user edit excluded from diffs)')
+            for r_rec, rt in zip(item.get('runs', []), t['runs']):
+                diff_txt = _unified_diff(rt['before'], rt['after'], f'rev-{r_rec["base_revid"]}', f'rev-{r_rec["head_revid"]}')
+                if diff_txt:
+                    md_lines.extend(['', f'### Run {r_rec["run_index"] + 1} (`{r_rec["base_revid"]}→{r_rec["head_revid"]}`)', '', '```diff', diff_txt, '```'])
+        else:
+            diff_txt = _unified_diff(t['before'], t['after'], f'rev-{item["base_revid"]}', f'rev-{item["head_revid"]}')
+            if diff_txt:
+                md_lines.extend(['', '```diff', diff_txt, '```'])
         md_lines.append('')
 
     (out / 'revs.json').write_text(json.dumps(revs_compat, indent=1, ensure_ascii=False) + '\n')
@@ -721,37 +805,61 @@ def build_proposals(
         for xb in xbooks:
             tset |= get_taken(xb)
 
-        res = fixlive.propose_live_multi(
-            n, after_txt, before_txt, last_rev,
-            orig_store=orig_st, odr_store=odr_st, xml_text=xml_text,
-            book=book if not frozen else None, xml_books=xbooks, taken=tset,
-        )
-        notes.extend(res.notes)
+        # Build per-run (before, after, rev_meta) pairs so interleaved ignored-user revisions are never mixed
+        run_specs = []
+        if item.get('has_interleaved_ignored') and item.get('runs'):
+            for r_rec in item['runs']:
+                r_idx = r_rec['run_index']
+                r_kind = r_rec.get('classification', {}).get('kind', 'substantive')
+                if r_kind in ('identical', 'pagequality-only', 'wikisource-only') and not include_all:
+                    continue
+                rb = bundle / 'pages' / f'{n}.run{r_idx}.before.wiki'
+                ra = bundle / 'pages' / f'{n}.run{r_idx}.after.wiki'
+                if rb.exists() and ra.exists():
+                    r_revs = [r for r in item['revisions'] if r.get('run_index') == r_idx]
+                    run_specs.append((
+                        rb.read_text(),
+                        ra.read_text(),
+                        r_revs[-1] if r_revs else last_rev,
+                        r_rec['base_revid'],
+                        r_rec['head_revid'],
+                    ))
+        if not run_specs:
+            run_specs = [(before_txt, after_txt, last_rev, item['base_revid'], item['head_revid'])]
 
-        for e in res.entries:
-            ebk = e.book
-            get_taken(ebk).add(e.id)
-            entries_by_book.setdefault(ebk, []).append(e)
-            fid_warns = [p for t in e.target for p in fixes._fidelity(e, t)]
-            val_errs = fixes.validate(e, set(), ebk)
-            hint = _ocr_hint(book, n, str(e.old), str(e.new), ocr_cache) if verify_ocr else None
-            entry_meta[e.id] = {
-                'page': n,
-                'book': ebk,
-                'target': list(e.target),
-                'head_revid': item['head_revid'],
-                'user': last_rev['user'],
-                'comment': last_rev.get('comment', ''),
-                'diff_url': last_rev['diff_url'],
-                'fidelity_warnings': fid_warns,
-                'validation_errors': val_errs,
-                'ocr_hint': hint,
-            }
+        for r_before, r_after, r_meta, r_base_id, r_head_id in run_specs:
+            res = fixlive.propose_live_multi(
+                n, r_after, r_before, r_meta,
+                orig_store=orig_st, odr_store=odr_st, xml_text=xml_text,
+                book=book if not frozen else None, xml_books=xbooks, taken=tset,
+            )
+            notes.extend(res.notes)
 
-        for u in res.unplaced:
-            ud = u.to_dict()
-            ud['diff'] = _unified_diff(before_txt, after_txt, f'rev-{item["base_revid"]}', f'rev-{item["head_revid"]}', max_lines=30)
-            unplaced.append(ud)
+            for e in res.entries:
+                ebk = e.book
+                get_taken(ebk).add(e.id)
+                entries_by_book.setdefault(ebk, []).append(e)
+                fid_warns = [p for t in e.target for p in fixes._fidelity(e, t)]
+                val_errs = fixes.validate(e, set(), ebk)
+                hint = _ocr_hint(book, n, str(e.old), str(e.new), ocr_cache) if verify_ocr else None
+                entry_meta[e.id] = {
+                    'page': n,
+                    'book': ebk,
+                    'target': list(e.target),
+                    'head_revid': item['head_revid'],
+                    'run_head_revid': r_head_id,
+                    'user': r_meta['user'],
+                    'comment': r_meta.get('comment', ''),
+                    'diff_url': r_meta['diff_url'],
+                    'fidelity_warnings': fid_warns,
+                    'validation_errors': val_errs,
+                    'ocr_hint': hint,
+                }
+
+            for u in res.unplaced:
+                ud = u.to_dict()
+                ud['diff'] = _unified_diff(r_before, r_after, f'rev-{r_base_id}', f'rev-{r_head_id}', max_lines=30)
+                unplaced.append(ud)
 
         if frozen:
             frozen_updates.append({
@@ -978,14 +1086,25 @@ def ingest_queue(
         'books': {},
         'frozen': [],
         'regenerated': {},
+        'partial_pages': {},
         'xml_modified': False,
         'errors': [],
     }
 
-    # Preflight 1: validate & dry-run every book's combined ledger (existing + new)
+    # Track every queued entry ID and unplaced item per page so partial ingestion never hides unreviewed work
+    all_queued_ids_by_page = {}
+    for eid, m in entry_meta.items():
+        pg = m.get('page')
+        if pg is not None:
+            all_queued_ids_by_page.setdefault(pg, set()).add(eid)
+    unplaced_pages = {u['page'] for u in queue.get('unplaced', []) if 'page' in u}
+    frozen_queued_pages = {fu['page'] for fu in queue.get('frozen_updates', []) if 'page' in fu}
+
+    # Preflight 1: validate & cumulatively dry-run ALL books against one shared Ctx (so cross-book XML edits interact!)
     existing_by_book = {}
     combined_by_book = {}
     new_only_by_book = {}
+    preflight_ctx = fixes.Ctx(repo_p, xml_p)
     for bk, new_es in sorted(selected_by_book.items()):
         existing = fixes.load_ledger(bk, froot) if (froot / f'{bk}.jsonl').exists() else []
         existing_ids = {e.id for e in existing}
@@ -1002,8 +1121,8 @@ def ingest_queue(
             result['errors'].extend(val_errs)
             continue
 
-        ctx = fixes.Ctx(repo_p, xml_p)
-        rep = fixes.apply(combined, ctx, write=False)
+        rows = fixes._run(combined, preflight_ctx)
+        rep = fixes.Report(rows)
         existing_by_book[bk] = existing
         combined_by_book[bk] = combined
         new_only_by_book[bk] = to_add
@@ -1042,60 +1161,106 @@ def ingest_queue(
     if result['errors'] or not write:
         return result
 
-    # Write Phase: apply data + XML via fixes.apply(write=True), then append ledger & write frozen pages under lock
+    # Atomic Write Phase: hold ONE data_lock around in-memory replay of all books, conflict check,
+    # and all-or-nothing writes of JSON stores, XML, ledgers, frozen pages, and state.
     lp = (repo_p / '.odr-data.lock') if repo_p != paths.REPO else lock_path()
     applied_pages = {}  # {page: [entry_ids]}
+    applied_frozen_pages = set()
+    books_to_regen = []
 
-    for bk, combined in sorted(combined_by_book.items()):
-        to_add = new_only_by_book[bk]
-        if not to_add:
-            continue
-        ctx = fixes.Ctx(repo_p, xml_p, lock=lp)
-        rep = fixes.apply(combined, ctx, write=True)
-        if rep.counts()['conflict'] > 0:
-            result['errors'].extend(
-                f'{bk} {r.entry.id}: {"; ".join(r.problems)}' for r in rep.rows if r.state == 'conflict'
-            )
+    with data_lock(lp):
+        shared_ctx = fixes.Ctx(repo_p, xml_p, lock=lp)
+        all_rows = []
+        ledgers_to_write = []
+        for bk, combined in sorted(combined_by_book.items()):
+            to_add = new_only_by_book[bk]
+            if not to_add:
+                continue
+            rows = fixes._run(combined, shared_ctx)
+            rep = fixes.Report(rows)
+            if rep.counts()['conflict'] > 0:
+                result['errors'].extend(
+                    f'{bk} {r.entry.id}: {"; ".join(r.problems)}' for r in rep.rows if r.state == 'conflict'
+                )
+            all_rows.extend(rows)
+            ledgers_to_write.append((bk, combined, to_add))
+
+        if result['errors']:
             return result
-        if any('xml' in r.changed for r in rep.rows):
+
+        # All books verified conflict-free under lock -> commit JSON stores, XML, ledgers, and frozen pages
+        if any(r.changed for r in all_rows):
+            fixes._save(shared_ctx)
+        if shared_ctx.xml_dirty:
             result['xml_modified'] = True
-        with data_lock(lp):
+
+        for bk, combined, to_add in ledgers_to_write:
             froot.mkdir(parents=True, exist_ok=True)
             fixes.write_ledger(froot / f'{bk}.jsonl', combined)
-        for e in to_add:
-            pg = entry_meta.get(e.id, {}).get('page')
-            if pg is not None:
-                applied_pages.setdefault(pg, []).append(e.id)
+            books_to_regen.append(bk)
+            for e in to_add:
+                pg = entry_meta.get(e.id, {}).get('page')
+                if pg is not None:
+                    applied_pages.setdefault(pg, []).append(e.id)
 
-    if frozen_prepared:
-        with data_lock(lp):
-            for pg, dst, target_text, fu in frozen_prepared:
-                dst.parent.mkdir(parents=True, exist_ok=True)
-                dst.write_text(target_text)
-                applied_pages.setdefault(pg, [])
+        for pg, dst, target_text, fu in frozen_prepared:
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text(target_text)
+            applied_pages.setdefault(pg, [])
+            applied_frozen_pages.add(pg)
 
-    # Optional page regeneration for modified generated books
-    if regen and repo_p == paths.REPO:
-        all_books = config.books()
-        for bk in sorted(combined_by_book):
-            if bk not in all_books or not new_only_by_book[bk]:
-                continue
-            with tempfile.TemporaryDirectory() as tmp:
-                gen = reconcile.generate_book(bk, Path(tmp) / bk)
-                with data_lock(lp):
-                    written = reconcile.write_pages(bk, gen, pages_dir, manifest)
-                result['regenerated'][bk] = written
+        # Optional page regeneration for modified generated books (with fidelity guard + manifest status update)
+        if regen and repo_p == paths.REPO and books_to_regen:
+            all_books = config.books()
+            regen_written = False
+            for bk in sorted(books_to_regen):
+                if bk not in all_books:
+                    continue
+                with tempfile.TemporaryDirectory() as tmp:
+                    gen = reconcile.generate_book(bk, Path(tmp) / bk)
+                    cfg = all_books[bk]
+                    for n in range(cfg.first, cfg.last + 1):
+                        src_p, dst_p = gen / f'{n}.wiki', pages_dir / f'{n}.wiki'
+                        if not src_p.exists() or manifest.get(str(n), {}).get('source') == 'frozen':
+                            continue
+                        if dst_p.exists():
+                            refused = fidelity.refusals(n, dst_p.read_text(), src_p.read_text(), ov, with_where=True)
+                            if refused:
+                                result['errors'].append(f'regen {bk} p.{n}: REFUSED fidelity: {"; ".join(refused)}')
+                    if not result['errors']:
+                        written = reconcile.write_pages(bk, gen, pages_dir, manifest)
+                        result['regenerated'][bk] = written
+                        if written:
+                            regen_written = True
+            if regen_written and manifest_p.exists():
+                cur_manifest = json.loads(manifest_p.read_text())
+                reconcile.mark_status(pages_dir, cur_manifest)
+                write_like(manifest_p, cur_manifest)
 
-    # Update incremental state for accepted pages
-    if state_path and applied_pages:
-        st = load_state(state_path, index=queue.get('index', wikifetch.INDEX))
-        scanned = queue.get('scanned_pages', {})
-        for pg, eids in sorted(applied_pages.items()):
-            sp = scanned.get(str(pg), {})
-            revid = sp.get('head_revid', 0)
-            users = ', '.join(sp.get('users', []))
-            record_decision(st, pg, revid, 'accepted', user=users, entries=eids)
-        save_state(state_path, st)
+        # Update incremental state ONLY for pages where all queued work was applied (never hide remaining/unplaced items)
+        if state_path and applied_pages:
+            st = load_state(state_path, index=queue.get('index', wikifetch.INDEX), strict_index=True)
+            scanned = queue.get('scanned_pages', {})
+            state_changed = False
+            for pg, eids in sorted(applied_pages.items()):
+                reasons = []
+                remaining_ids = all_queued_ids_by_page.get(pg, set()) - set(eids)
+                if remaining_ids:
+                    reasons.append(f'{len(remaining_ids)} queued entry(ies) not selected')
+                if pg in unplaced_pages:
+                    reasons.append('page still has unplaced change(s)')
+                if pg in frozen_queued_pages and pg not in applied_frozen_pages:
+                    reasons.append('frozen page update not applied (missing --update-frozen)')
+                if reasons:
+                    result['partial_pages'][pg] = '; '.join(reasons)
+                    continue
+                sp = scanned.get(str(pg), {})
+                revid = sp.get('head_revid', 0)
+                users = ', '.join(sp.get('users', []))
+                record_decision(st, pg, revid, 'accepted', user=users, entries=eids)
+                state_changed = True
+            if state_changed:
+                save_state(state_path, st)
 
     result['written'] = True
     return result
@@ -1107,6 +1272,8 @@ def _opt(argv, name, default=None):
     if name not in argv:
         return argv, default
     i = argv.index(name)
+    if i + 1 >= len(argv):
+        raise ValueError(f'{name} requires a value')
     return argv[:i] + argv[i + 2:], argv[i + 1]
 
 
@@ -1114,7 +1281,9 @@ def _opt_multi(argv, name):
     out, vals = [], []
     i = 0
     while i < len(argv):
-        if argv[i] == name and i + 1 < len(argv):
+        if argv[i] == name:
+            if i + 1 >= len(argv):
+                raise ValueError(f'{name} requires a value')
             vals.extend(x.strip() for x in argv[i + 1].split(',') if x.strip())
             i += 2
         else:
@@ -1129,24 +1298,42 @@ def _flag(argv, name):
     return [a for a in argv if a != name], True
 
 
+def _reject_unknown_flags(argv):
+    bad = [a for a in argv if a.startswith('--')]
+    if bad:
+        raise ValueError(f'unknown option(s): {", ".join(bad)}')
+
+
 def cmd_scan(argv):
-    argv, index = _opt(argv, '--index', wikifetch.INDEX)
-    argv, out_dir = _opt(argv, '--out')
-    argv, state_opt = _opt(argv, '--state')
-    argv, since = _opt(argv, '--since')
-    argv, delay = _opt(argv, '--delay', '0.2')
-    argv, repo = _opt(argv, '--repo')
-    argv, ignore_list = _opt_multi(argv, '--ignore-user')
-    argv, full_history = _flag(argv, '--full-history')
-    argv, update_state = _flag(argv, '--update-state')
+    try:
+        argv, index = _opt(argv, '--index', wikifetch.INDEX)
+        argv, out_dir = _opt(argv, '--out')
+        argv, state_opt = _opt(argv, '--state')
+        argv, since = _opt(argv, '--since')
+        argv, delay = _opt(argv, '--delay', '0.2')
+        argv, repo = _opt(argv, '--repo')
+        argv, ignore_list = _opt_multi(argv, '--ignore-user')
+        argv, full_history = _flag(argv, '--full-history')
+        argv, update_state = _flag(argv, '--update-state')
+        _reject_unknown_flags(argv)
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
 
     repo_p = Path(repo) if repo else paths.REPO
     if out_dir and fixes.forbidden_out(out_dir, repo_p):
         print(f'--out {out_dir}: bundles never go under fixes/ or static/data')
         return 2
+    if index != wikifetch.INDEX and update_state and not state_opt:
+        print(f'error: --update-state with alternate --index {index!r} requires --state FILE', file=sys.stderr)
+        return 2
 
     state_p = Path(state_opt) if state_opt else paths.LIVE_STATE
-    state = load_state(state_p, index=index)
+    try:
+        state = load_state(state_p, index=index, strict_index=bool(state_opt or update_state))
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
     manifest = sources.manifest() if (index == wikifetch.INDEX and repo_p == paths.REPO) else {}
     ignore_users = ignore_list if ignore_list else list(DEFAULT_IGNORE_USERS)
 
@@ -1216,15 +1403,20 @@ def cmd_scan(argv):
 
 
 def cmd_propose(argv):
-    argv, out_dir = _opt(argv, '--out')
-    argv, repo = _opt(argv, '--repo')
-    argv, xml_opt = _opt(argv, '--xml')
-    argv, no_odr = _flag(argv, '--no-odr')
-    argv, no_xml = _flag(argv, '--no-xml')
-    argv, verify_ocr = _flag(argv, '--verify-ocr')
-    argv, include_all = _flag(argv, '--include-all')
+    try:
+        argv, out_dir = _opt(argv, '--out')
+        argv, repo = _opt(argv, '--repo')
+        argv, xml_opt = _opt(argv, '--xml')
+        argv, no_odr = _flag(argv, '--no-odr')
+        argv, no_xml = _flag(argv, '--no-xml')
+        argv, verify_ocr = _flag(argv, '--verify-ocr')
+        argv, include_all = _flag(argv, '--include-all')
+        _reject_unknown_flags(argv)
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
 
-    if not argv or argv[0].startswith('--'):
+    if not argv:
         print('usage: rh.py live-sync propose BUNDLE_DIR [PAGES…] [--out DIR] [--repo R] [--xml X] [--no-odr] [--no-xml] [--verify-ocr]')
         return 2
 
@@ -1258,20 +1450,25 @@ def cmd_propose(argv):
 
 
 def cmd_apply(argv):
-    ov = fidelity.parse_overrides(argv)
-    argv = fidelity.strip_override_args(argv)
-    argv, only_opt = _opt(argv, '--only')
-    argv, accept_opt = _opt(argv, '--accept-pages')
-    argv, skip_opt = _opt(argv, '--skip-pages')
-    argv, repo = _opt(argv, '--repo')
-    argv, xml_opt = _opt(argv, '--xml')
-    argv, fixes_opt = _opt(argv, '--fixes')
-    argv, state_opt = _opt(argv, '--state')
-    argv, write = _flag(argv, '--write')
-    argv, regen = _flag(argv, '--regen')
-    argv, update_frozen = _flag(argv, '--update-frozen')
+    try:
+        ov = fidelity.parse_overrides(argv)
+        argv = fidelity.strip_override_args(argv)
+        argv, only_opt = _opt(argv, '--only')
+        argv, accept_opt = _opt(argv, '--accept-pages')
+        argv, skip_opt = _opt(argv, '--skip-pages')
+        argv, repo = _opt(argv, '--repo')
+        argv, xml_opt = _opt(argv, '--xml')
+        argv, fixes_opt = _opt(argv, '--fixes')
+        argv, state_opt = _opt(argv, '--state')
+        argv, write = _flag(argv, '--write')
+        argv, regen = _flag(argv, '--regen')
+        argv, update_frozen = _flag(argv, '--update-frozen')
+        _reject_unknown_flags(argv)
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
 
-    if not argv or argv[0].startswith('--'):
+    if not argv:
         print('usage: rh.py live-sync apply QUEUE_DIR [BOOKS…] [--write] [--only ID,…] [--accept-pages N,…] [--skip-pages N,…] [--regen] [--update-frozen]')
         return 2
 
@@ -1306,6 +1503,8 @@ def cmd_apply(argv):
     if res['regenerated']:
         for bk, pgs in sorted(res['regenerated'].items()):
             print(f'regenerated {bk}: {len(pgs)} page(s) updated {pgs}')
+    for pg, why in sorted(res.get('partial_pages', {}).items()):
+        print(f'NOTE: p.{pg} kept pending in state ({why})')
     for err in res['errors']:
         print(f'ERROR: {err}')
     if res['errors']:
@@ -1320,20 +1519,36 @@ def cmd_apply(argv):
 
 
 def cmd_mark(argv):
-    argv, status = _opt(argv, '--status')
-    argv, revid = _opt(argv, '--revid')
-    argv, reason = _opt(argv, '--reason', '')
-    argv, state_opt = _opt(argv, '--state')
-    argv, index = _opt(argv, '--index', wikifetch.INDEX)
-    argv, from_bundle = _opt(argv, '--from-bundle')
-    argv, only_ws_only = _flag(argv, '--only-ws-only')
+    try:
+        argv, status = _opt(argv, '--status')
+        argv, revid = _opt(argv, '--revid')
+        argv, reason = _opt(argv, '--reason', '')
+        argv, state_opt = _opt(argv, '--state')
+        argv, index = _opt(argv, '--index', wikifetch.INDEX)
+        argv, from_bundle = _opt(argv, '--from-bundle')
+        argv, only_ws_only = _flag(argv, '--only-ws-only')
+        _reject_unknown_flags(argv)
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
 
+    if index != wikifetch.INDEX and not state_opt:
+        print(f'error: mark with alternate --index {index!r} requires --state FILE', file=sys.stderr)
+        return 2
     state_p = Path(state_opt) if state_opt else paths.LIVE_STATE
-    state = load_state(state_p, index=index)
+    try:
+        state = load_state(state_p, index=index, strict_index=True)
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
 
     if from_bundle:
         scan = json.loads((Path(from_bundle) / 'scan.json').read_text())
-        state['index'] = scan['meta'].get('index', index)
+        bundle_idx = scan['meta'].get('index', index)
+        if state_p.exists() and state.get('index') and state['index'] != bundle_idx:
+            print(f'error: state file {state_p} tracks {state["index"]!r}, not bundle index {bundle_idx!r}', file=sys.stderr)
+            return 2
+        state['index'] = bundle_idx
         count = 0
         for item in scan['pages']:
             kind = item['classification']['kind']
@@ -1366,8 +1581,13 @@ def cmd_mark(argv):
 
 
 def cmd_status(argv):
-    argv, state_opt = _opt(argv, '--state')
-    argv, bundle_opt = _opt(argv, '--bundle')
+    try:
+        argv, state_opt = _opt(argv, '--state')
+        argv, bundle_opt = _opt(argv, '--bundle')
+        _reject_unknown_flags(argv)
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
     state_p = Path(state_opt) if state_opt else paths.LIVE_STATE
     state = load_state(state_p)
     counts = {}

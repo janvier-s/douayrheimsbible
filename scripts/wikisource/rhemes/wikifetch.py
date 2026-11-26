@@ -25,27 +25,51 @@ def get(params, retries=5):
     """Read-only MediaWiki API GET with polite retry/backoff, HTTP 429 Retry-After handling, and maxlag."""
     q = {**params, 'format': 'json', 'formatversion': 2, 'maxlag': 5}
     url = API + '?' + urllib.parse.urlencode(q)
-    for attempt in range(retries):
+    for attempt in range(max(1, retries)):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA})
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = json.load(r)
-            if isinstance(data, dict) and data.get('error', {}).get('code') == 'maxlag':
-                if attempt == retries - 1:
-                    return data
-                time.sleep(3 * (attempt + 1))
-                continue
+            if isinstance(data, dict) and 'error' in data:
+                err = data['error']
+                if err.get('code') == 'maxlag' and attempt < retries - 1:
+                    time.sleep(3 * (attempt + 1))
+                    continue
+                raise RuntimeError(f"MediaWiki API error {err.get('code', 'unknown')}: {err.get('info', '')}")
             return data
         except urllib.error.HTTPError as e:
             if attempt == retries - 1 or (e.code != 429 and e.code < 500):
                 raise
             ra = e.headers.get('Retry-After') if e.headers else None
-            wait = float(ra) if (ra and ra.isdigit()) else 5 * (attempt + 1)
-            time.sleep(min(wait, 60))
+            wait = 5 * (attempt + 1)
+            if ra:
+                try:
+                    wait = float(ra)
+                except ValueError:
+                    pass
+            time.sleep(min(max(wait, 0.0), 60.0))
         except (ConnectionResetError, urllib.error.URLError, TimeoutError):
             if attempt == retries - 1:
                 raise
             time.sleep(2 * (attempt + 1))
+
+
+def _query_all(params, delay=0.0):
+    """Yield every paginated MediaWiki API response for `params`, following `continue` tokens."""
+    cont = {}
+    while True:
+        d = get({**params, **cont})
+        yield d
+        nxt = d.get('continue')
+        if not nxt:
+            break
+        cont = dict(nxt)
+        if delay:
+            time.sleep(delay)
+
+
+def _rev_content(rev):
+    return rev.get('slots', {}).get('main', {}).get('content', '')
 
 
 def fetch(nums, index=INDEX, delay=0.5, batch_size=25):
@@ -54,27 +78,30 @@ def fetch(nums, index=INDEX, delay=0.5, batch_size=25):
     for i in range(0, len(nums), batch_size):
         chunk = nums[i:i + batch_size]
         titles = '|'.join(f'Page:{index}/{n}' for n in chunk)
-        d = get({
+        for d in _query_all({
             'action': 'query',
             'prop': 'revisions',
             'rvprop': 'ids|content|timestamp|user|comment',
             'rvslots': 'main',
             'titles': titles,
-        })
-        for p in d.get('query', {}).get('pages', []):
-            n = int(p['title'].rsplit('/', 1)[1])
-            if 'missing' in p or not p.get('revisions'):
-                out[n] = None
-                continue
-            r = p['revisions'][0]
-            out[n] = {
-                'text': r['slots']['main']['content'],
-                'revid': r['revid'],
-                'parentid': r.get('parentid', 0),
-                'user': r['user'],
-                'timestamp': r['timestamp'],
-                'comment': r.get('comment', ''),
-            }
+        }, delay=delay):
+            for p in d.get('query', {}).get('pages', []):
+                n = int(p['title'].rsplit('/', 1)[1])
+                if 'missing' in p:
+                    out.setdefault(n, None)
+                    continue
+                if not p.get('revisions'):
+                    out.setdefault(n, None)
+                    continue
+                r = p['revisions'][0]
+                out[n] = {
+                    'text': _rev_content(r),
+                    'revid': r['revid'],
+                    'parentid': r.get('parentid', 0),
+                    'user': r.get('user', '<hidden>'),
+                    'timestamp': r.get('timestamp', ''),
+                    'comment': r.get('comment', ''),
+                }
         if delay and i + batch_size < len(nums):
             time.sleep(delay)
     return out
@@ -89,26 +116,26 @@ def fetch_heads(nums, index=INDEX, delay=0.2, batch_size=BATCH_SIZE):
     for i in range(0, len(nums), batch_size):
         chunk = nums[i:i + batch_size]
         titles = '|'.join(f'Page:{index}/{n}' for n in chunk)
-        d = get({
+        for d in _query_all({
             'action': 'query',
             'prop': 'revisions',
             'rvprop': 'ids|timestamp|user|comment|size',
             'titles': titles,
-        })
-        for p in d.get('query', {}).get('pages', []):
-            n = int(p['title'].rsplit('/', 1)[1])
-            if 'missing' in p or not p.get('revisions'):
-                out[n] = None
-                continue
-            r = p['revisions'][0]
-            out[n] = {
-                'revid': r['revid'],
-                'parentid': r.get('parentid', 0),
-                'user': r['user'],
-                'timestamp': r['timestamp'],
-                'comment': r.get('comment', ''),
-                'size': r.get('size', 0),
-            }
+        }, delay=delay):
+            for p in d.get('query', {}).get('pages', []):
+                n = int(p['title'].rsplit('/', 1)[1])
+                if 'missing' in p or not p.get('revisions'):
+                    out.setdefault(n, None)
+                    continue
+                r = p['revisions'][0]
+                out[n] = {
+                    'revid': r['revid'],
+                    'parentid': r.get('parentid', 0),
+                    'user': r.get('user', '<hidden>'),
+                    'timestamp': r.get('timestamp', ''),
+                    'comment': r.get('comment', ''),
+                    'size': r.get('size', 0),
+                }
         if delay and i + batch_size < len(nums):
             time.sleep(delay)
     return out
@@ -142,20 +169,19 @@ def fetch_history(page, index=INDEX, stop_revid=0, since=None, limit=50, max_rev
             break
         reached_stop = False
         for r in batch:
-            content = r.get('slots', {}).get('main', {}).get('content', '')
             item = {
                 'revid': r['revid'],
                 'parentid': r.get('parentid', 0),
-                'user': r['user'],
-                'timestamp': r['timestamp'],
+                'user': r.get('user', '<hidden>'),
+                'timestamp': r.get('timestamp', ''),
                 'comment': r.get('comment', ''),
-                'content': content,
+                'content': _rev_content(r),
             }
             revs.append(item)
             if stop_revid and r['revid'] <= stop_revid:
                 reached_stop = True
                 break
-            if since and r['timestamp'] < since:
+            if since and item['timestamp'] and item['timestamp'] < since:
                 reached_stop = True
                 break
         if reached_stop or 'continue' not in d or 'rvcontinue' not in d['continue']:
@@ -172,23 +198,23 @@ def fetch_revids(revids, delay=0.2, batch_size=25):
     out = {}
     for i in range(0, len(ids), batch_size):
         chunk = ids[i:i + batch_size]
-        d = get({
+        for d in _query_all({
             'action': 'query',
             'prop': 'revisions',
             'rvprop': 'ids|user|timestamp|comment|content',
             'rvslots': 'main',
             'revids': '|'.join(str(x) for x in chunk),
-        })
-        for p in d.get('query', {}).get('pages', []):
-            for r in p.get('revisions', []):
-                out[r['revid']] = {
-                    'revid': r['revid'],
-                    'parentid': r.get('parentid', 0),
-                    'user': r['user'],
-                    'timestamp': r['timestamp'],
-                    'comment': r.get('comment', ''),
-                    'content': r.get('slots', {}).get('main', {}).get('content', ''),
-                }
+        }, delay=delay):
+            for p in d.get('query', {}).get('pages', []):
+                for r in p.get('revisions', []):
+                    out[r['revid']] = {
+                        'revid': r['revid'],
+                        'parentid': r.get('parentid', 0),
+                        'user': r.get('user', '<hidden>'),
+                        'timestamp': r.get('timestamp', ''),
+                        'comment': r.get('comment', ''),
+                        'content': _rev_content(r),
+                    }
         if delay and i + batch_size < len(ids):
             time.sleep(delay)
     return out
@@ -214,13 +240,20 @@ def main(argv=None):
     delay = 0.5
     pos = []
     it = iter(argv)
-    for a in it:
-        if a == '--index':
-            index = next(it)
-        elif a == '--delay':
-            delay = float(next(it))
-        else:
-            pos.append(a)
+    try:
+        for a in it:
+            if a == '--index':
+                index = next(it)
+            elif a == '--delay':
+                delay = float(next(it))
+            elif a.startswith('--'):
+                print(f'unknown option: {a}', file=sys.stderr)
+                return 2
+            else:
+                pos.append(a)
+    except (StopIteration, ValueError) as ex:
+        print(f'invalid option value: {ex}', file=sys.stderr)
+        return 2
     if len(pos) < 2:
         print(__doc__)
         return 2

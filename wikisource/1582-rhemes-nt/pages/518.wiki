@@ -12,5 +12,5 @@ They are the {{ls}}eede of Abraham: and I. {{verse|chapter=11|verse=23|align=flo
 
 {{c|''He telleth of his incomparable vi{{ls}}ions, 5 but for humilitie liketh better to talke of his infirmities: 11 putting the fault in the Corinthians for that he is faine thus to rehear{{ls}}e his ovvne commendations. 13 Where againe he rea{{ls}}oneth the matter with them like a father, why they {{ls}}hould preferre tho{{ls}}e fal{{ls}}e Apo{{ls}}tles before him. 20 And feareth le{{ls}}t at his comming he {{ls}}hal be compelled to excommunicate many of them.''}}
 
-{{verse|chapter=12|verse=1|align=float}}{{dropinitial|I}}{{sc|F}} I<noinclude>{{continues|mu{{ls}}t}}
+{{verse|chapter=12|verse=1|align=float}}{{dropinitial|I}}F I<noinclude>{{continues|mu{{ls}}t}}
 {{sidenotes end}}</noinclude>

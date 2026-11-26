@@ -125,13 +125,13 @@ def test_caps_to_sc():
     assert 'ſ' not in fin('MESSIAS')  # owner 2026-11-21: no long-s inside small caps (capitals have none)
 
 
-def test_dropcap_rest_small_caps():
+def test_dropcap_rest_all_caps():
     from rhemes import generate
     generate.BOOK = 'mark'
     assert fin('{{verse|chapter=1|verse=1}}THE beginning', dropcap=True, ch=1) == \
-        '{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}{{sc|He}} beginning'
+        '{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE beginning'
     assert fin('{{verse|chapter=12|verse=1}}AT that time', dropcap=True, ch=12).startswith(
-        '{{dropinitial|A|fl={{verse|chapter=12|verse=1}}}}{{sc|T}} that')
+        '{{dropinitial|A|fl={{verse|chapter=12|verse=1}}}}T that')
     assert fin('{{verse|chapter=2|verse=1}}And it', dropcap=True, ch=2) == \
         '{{dropinitial|A|fl={{verse|chapter=2|verse=1}}}}nd it'
 
@@ -164,17 +164,26 @@ def test_no_nested_sc(mark_pages):
 def test_dropcap_rest_not_merged():
     from rhemes import generate
     generate.BOOK = 'matthew'
-    assert fin('{{verse|chapter=2|verse=1}}WHEN IESVS', dropcap=True, ch=2).endswith('}}{{sc|Hen}} {{sc|Iesvs}}')
+    assert fin('{{verse|chapter=2|verse=1}}WHEN IESVS', dropcap=True, ch=2).endswith('}}HEN {{sc|Iesvs}}')
+    assert fin('{{verse|chapter=12|verse=1}}IESVS came', dropcap=True, ch=12).startswith('{{dropinitial|I|fl=')
+    assert '}}ESVS came' in fin('{{verse|chapter=12|verse=1}}IESVS came', dropcap=True, ch=12)
+
+
+def test_argument_dropcap_plain_caps():
+    """All drop caps (verse 1 and Arguments alike) keep the rest of the opening word in plain caps."""
+    from rhemes import generate
+    generate.BOOK = 'james'
+    assert fin('THE Epistle', dropcap=True) == '{{dropinitial|T}}HE Epistle'
 
 
 def test_norm_keeps_small_caps_letters():
     from rhemes import generate
-    assert generate.norm('{{dropinitial|A|fl={{verse|chapter=2|verse=1}}}}{{sc|Nd}}') == 'and'
+    assert generate.norm('{{dropinitial|A|fl={{verse|chapter=2|verse=1}}}}ND') == 'and'
     assert generate.norm('{{sc|Iesvs}},') == 'iesvs'
 
 
 def test_chapter_opening_word_starts_its_page(mark_pages):
-    tail = re.compile(r'\{\{dropinitial\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}\{\{sc\|[^{}]*\}\}(?:\n\{\{nop\}\})?$')
+    tail = re.compile(r'\{\{dropinitial\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[A-Z]+(?:\n\{\{nop\}\})?$')
     assert not [n for n, t in mark_pages.items() if tail.search(body_of(t)[0])]
 
 
@@ -256,9 +265,9 @@ def test_book_without_running_writes_its_argument_then_names_the_key(tmp_path):
 def test_sidenotes_body():
     from rhemes import generate
     b = generate.sidenotes_body(
-        "{{MOUTER|Lect.}}{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}{{sc|He}} of the {{MINNER|''Luc. 3.''}}* generation. "
+        "{{MOUTER|Lect.}}{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE of the {{MINNER|''Luc. 3.''}}* generation. "
         "{{verse|chapter=1|verse=2}} name {{MOUTER|∷ a=b}}∷ {{sc|Iesvs}}.\n\n{{MINNER|''Gen. 1.''}}* And", 'left', 'right')
-    assert b == ("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}{{dropinitial|T}}{{sc|He}} of the * generation. "
+    assert b == ("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}{{dropinitial|T}}HE of the * generation. "
                  "{{verse|chapter=1|verse=2|align=float}}† name {{sup|∷}} {{outside R|1=∷ a=b}} {{sc|Iesvs}}.\n\n<nowiki/>* {{outside L|''Gen. 1.''}} And")
 
 
@@ -302,13 +311,33 @@ def test_margin_letter_suppresses_quad_and_superscripts():
     out_art = generate.render_verse(v_art, 10)
     assert f'{generate.SUP0}a{generate.SUP1}' not in out_art
     assert '{{MOUTER|∷ The reward}}∷ ' in out_art
+    # Macron words with b/c/d adjacent to ō/ā/ē/ū must NEVER be split into superscript margin letters
+    v_macron = {
+        'verse': 24,
+        'text': 'cōmaunded bōdmen at thy right hād to apprehēd the ſecōd and foūd them cōmunication',
+        'notes': [],
+    }
+    out_macron = generate.render_verse(v_macron, 1)
+    assert generate.SUP0 not in out_macron and generate.SUP1 not in out_macron
+
+
+def test_split_words_have_no_trailing_hyphen():
+    from rhemes import overrides
+    bad = [k for k, v in overrides.SPLIT_WORDS.items() if v[0].endswith('-')]
+    assert not bad, f'SPLIT_WORDS part 1 must not end with "-": {bad}'
+
+
+def test_backmatter_refuses_to_overwrite_frozen_pages(capsys):
+    from rhemes import backmatter, paths
+    assert backmatter.main(['--out', str(paths.PAGES)]) == 2
+    assert 'REFUSED' in capsys.readouterr().err
 
 
 def test_sidenotes_drop_opening():
     from rhemes import generate
     # verse 1 leaves the drop initial for the margin; a left note beside the initial goes before it
-    b = generate.sidenotes_body("{{MOUTER|Lect.}}{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}{{sc|He}} of the "
+    b = generate.sidenotes_body("{{MOUTER|Lect.}}{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE of the "
                                 "{{MINNER|''Luc. 3.''}}* generation. " + 'x ' * 100 + "{{MINNER|''Late.''}}* y\n\nz", 'left', 'right')
     assert b.startswith("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}"
-                        "{{dropinitial|T}}{{sc|He}} of the * generation. x ")
+                        "{{dropinitial|T}}HE of the * generation. x ")
     assert "x * {{outside L|''Late.''}} y\n\nz" in b  # far from the initial: stays by its anchor

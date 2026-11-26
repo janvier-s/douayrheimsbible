@@ -30,7 +30,15 @@ def test_e_hw_title(tmp_path):
     assert 'E-hw-title' in codes(tmp_path, 'a {{hws|de|deſert.}}')
     assert 'E-hw-title' in codes(tmp_path, 'a {{hws|de|de{{ls}}ert.|title=de{{ls}}ert.}}')
     assert 'E-hw-title' in codes(tmp_path, "a {{hws|de|desert.|title=''desert.''}}")
+    assert 'E-hw-title' in codes(tmp_path, 'a {{hws|forgi-|forgiuen|title=forgiuen}}')
     assert 'E-hw-title' not in codes(tmp_path, 'a {{hws|de|de{{ls}}ert.|title=desert.}}')
+
+
+def test_e_margin_sup_word_split(tmp_path):
+    assert 'E-margin' in codes(tmp_path, 'our Lord {{sup|c}}ōmaunded him')
+    assert 'E-margin' in codes(tmp_path, 'right hā{{sup|d}}, and one')
+    assert 'E-margin' not in codes(tmp_path, 'Apo{{ls}}tle{{ls}}hip {{sup|c}} for faith')
+    assert 'E-margin' not in codes(tmp_path, 'the 2{{sup|d}} chapter')
 
 
 def test_w_nop(tmp_path):
@@ -128,17 +136,17 @@ def side_codes(tmp_path, body, foot='{{sidenotes end}}'):
 
 
 def test_sidenotes_format(tmp_path):
-    ok = '{{verseline|1|1}}{{di|T}}{{sc|He}} booke of the * {{outside L|x}} generation. {{verseline|1|2}}† And ∷ {{outside RL|∷ y}} so.'
+    ok = '{{verseline|1|1}}{{di|T}}HE booke of the * {{outside L|x}} generation. {{verseline|1|2}}† And ∷ {{outside RL|∷ y}} so.'
     assert not {'E-margin', 'W-mark', 'E-verse'} & side_codes(tmp_path, ok)
     assert 'E-margin' in side_codes(tmp_path, ok, foot='{{continues|And}}')  # no {{sidenotes end}}
     assert 'E-margin' not in side_codes(tmp_path, ok, foot='{{continues|And}}\n{{sidenotes end}}')
     assert 'E-margin' in side_codes(tmp_path, 'a {{outside L|{{nop}}}} b')
-    assert 'W-mark' in side_codes(tmp_path, '{{verseline|1|1}}{{di|T}}{{sc|He}} x {{verseline|1|2}} And')  # † left out
+    assert 'W-mark' in side_codes(tmp_path, '{{verseline|1|1}}{{di|T}}HE x {{verseline|1|2}} And')  # † left out
     assert 'E-verse' in side_codes(tmp_path, '{{verseline|1|1}}{{di|T}}HE {{verseline|1|3}}† x')
-    v = '{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}{{sc|He}} x {{verse|chapter=1|verse=2}}'
+    v = '{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE x {{verse|chapter=1|verse=2}}'
     assert 'W-mark' not in side_codes(tmp_path, v + '† And')
     assert 'W-mark' in side_codes(tmp_path, v + ' And')
-    f = '{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}{{sc|He}} * {{outside L|x}} y {{verse|chapter=1|verse=2|align=float}}'
+    f = '{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE * {{outside L|x}} y {{verse|chapter=1|verse=2|align=float}}'
     assert not {'E-margin', 'W-mark', 'E-verse'} & side_codes(tmp_path, f + '† And ∷ {{outside R|∷ y}} so.')
     assert 'W-mark' in side_codes(tmp_path, f + ' And')
     assert 'E-margin' in side_codes(tmp_path, 'a {{outside R|{{nop}}}} b')

@@ -141,19 +141,23 @@ def _tokens(text):
     return [(m.start(), m.end(), m.group()) for m in TOKEN.finditer(text) if not m.group().startswith('<')]
 
 
-def _find(seq, toks):
+def _find(seq, toks, casefold=False):
     """Start indexes of seq in the token words."""
     words = [t[2] for t in toks]
-    return [i for i in range(len(words) - len(seq) + 1) if words[i:i + len(seq)] == seq]
+    if not casefold:
+        return [i for i in range(len(words) - len(seq) + 1) if words[i:i + len(seq)] == seq]
+    seq_l = [w.lower() for w in seq]
+    words_l = [w.lower() for w in words]
+    return [i for i in range(len(words_l) - len(seq_l) + 1) if words_l[i:i + len(seq_l)] == seq_l]
 
 
-def _place(a, i1, i2, data, ctx, verse_hint=None, note_only=False):
+def _place(a, i1, i2, data, ctx, verse_hint=None, note_only=False, casefold=False):
     """(rest, k, m1, m2, n) if a[i1-l:i2+r] stands once in one data text (narrowed by verse/note if needed)."""
     lo, hi = max(0, i1 - ctx[0]), min(len(a), i2 + ctx[1])
     if lo == hi:
         return None  # an insertion needs a word beside it
     seq = a[lo:hi]
-    hits = [(rest, k) for rest, (_, toks) in data.items() for k in _find(seq, toks)]
+    hits = [(rest, k) for rest, (_, toks) in data.items() for k in _find(seq, toks, casefold=casefold)]
     if len(hits) > 1 and note_only:
         nhits = [h for h in hits if any(m in h[0] for m in ('/note', '/cr', '/mn', '/n'))]
         if nhits:
@@ -173,7 +177,17 @@ def _place(a, i1, i2, data, ctx, verse_hint=None, note_only=False):
     return rest, k, i1 - lo, i2 - lo, hi - lo
 
 
-def _edit(data, got, live_words):
+def _match_data_case(old_tok, new_word, preserve_caps):
+    """When matching a {{sc|Iesvs}} wiki word against ALL-CAPS data (IESVS), keep ALL-CAPS in the data edit."""
+    if not preserve_caps:
+        return new_word
+    letters = [c for c in old_tok if c.isalpha()]
+    if len(letters) >= 2 and all(c.isupper() for c in letters):
+        return new_word.upper()
+    return new_word
+
+
+def _edit(data, got, live_words, preserve_caps=False):
     """(rest, old, new) in the data's own text: the matched span, with the changed words replaced
     token by token (so tags between them stay), or as one run when nothing but spaces lies between.
     Widens context automatically if old is a substring of new or not unique."""
@@ -189,14 +203,15 @@ def _edit(data, got, live_words):
         mid = span[off + m1:off + m2]
         if len(mid) == len(live_words):
             out, pos = [], s
-            for (ts, te, _), w in zip(mid, live_words):
-                out += [text[pos:ts], w]
+            for (ts, te, old_tok), w in zip(mid, live_words):
+                out += [text[pos:ts], _match_data_case(old_tok, w, preserve_caps)]
                 pos = te
             new = ''.join(out) + text[pos:e]
         elif mid and '<' in text[mid[0][0]:mid[-1][1]]:
             return None  # a run of a different length across markup: left to a person
         elif mid:
-            new = text[s:mid[0][0]] + ' '.join(live_words) + text[mid[-1][1]:e]
+            repl = [_match_data_case(mid[0][2], w, preserve_caps) for w in live_words]
+            new = text[s:mid[0][0]] + ' '.join(repl) + text[mid[-1][1]:e]
             if not live_words:  # a deletion: also drop one space
                 new = re.sub(r'  +', ' ', new).strip() if new.strip() else new
         elif off + m1 > 0:  # an insertion after span[off+m1-1]
@@ -335,7 +350,8 @@ def _strip_noinclude(wiki):
 
 def _normalize_hws_hwe_and_layout(s):
     """Replace {{hws|prefix|...}} -> prefix, {{hwe|suffix|...}} -> suffix, {{dropinitial|X|...}} -> X,
-    {{br}} -> space, {{nop}} / {{sidenotes ...}} -> space, while preserving {{ls}} as ſ."""
+    {{sc|...}} / {{sup|...}} -> inner text (keeping adjacent punctuation attached), {{br}}/{{nop}} -> space,
+    while preserving {{ls}} as ſ."""
     s = wiki_to_ls(nfc(s))
     out, pos = [], 0
     for start, end, name, args_str in _find_templates(s):
@@ -347,6 +363,9 @@ def _normalize_hws_hwe_and_layout(s):
         elif name in ('dropinitial', 'di'):
             parts = _split_top_pipes(args_str)
             out.append(parts[0] if parts else '')
+        elif name in ('sc', 'sup'):
+            parts = _split_top_pipes(args_str)
+            out.append(_normalize_hws_hwe_and_layout(parts[0] if parts else ''))
         elif name in ('nop', 'sidenotes begin', 'sidenotes end', 'br', 'dhr', 'rule'):
             out.append(' ')
         elif name == 'lang':
@@ -447,18 +466,21 @@ def modernize_word(w):
     return nfc(''.join(out))
 
 
-def map_odr_target(rest, orig_text, orig_toks, k, m1, m2, new_words, odr_store):
+def map_odr_target(rest, orig_text, orig_toks, k, m1, m2, new_words, odr_store, odr_texts=None):
     """Map an odr-original change at `rest` to modernized `odr` (odr_old, odr_new)."""
     old_words = [t[2] for t in orig_toks[k + m1:k + m2]]
     if is_spelling_only(old_words, new_words):
         return OdrMatch('spelling-only', reason='1582 spelling/orthography only')
     if odr_store is None:
         return OdrMatch('unplaced', reason='no odr store loaded')
-    try:
-        cont, key = locmod.resolve(odr_store, rest)
-    except ValueError as ex:
-        return OdrMatch('unplaced', reason=f'odr loc missing ({ex})')
-    odr_text = cont.get(key)
+    if odr_texts is not None and rest in odr_texts:
+        odr_text = odr_texts[rest]
+    else:
+        try:
+            cont, key = locmod.resolve(odr_store, rest)
+        except ValueError as ex:
+            return OdrMatch('unplaced', reason=f'odr loc missing ({ex})')
+        odr_text = cont.get(key)
     if not isinstance(odr_text, str):
         return OdrMatch('unplaced', reason='odr loc has no text')
 
@@ -555,16 +577,18 @@ def to_xml_word(w):
 
 
 def _xml_tokens(scope):
-    """Tokenize an XML book span into [(start, end, word, in_note, chapter, verse)].
+    """Tokenize an XML book span into [(start, end, word, in_note, chapter, verse, note_id)].
 
     Handles <g ref="char:cmbAbbrStroke">̄</g> (merged into word as NFC macron),
     <g ref="char:EOLhyphen"/> (joins split word across line breaks), &amp; -> &,
     skips <label type="milestone">...</label> verse markers while tracking chapter/verse,
-    and tracks <note ...>...</note> nesting.
+    and tracks <note ...>...</note> nesting with a unique note_id per note element.
     """
     toks = []
     i, n = 0, len(scope)
     in_note = 0
+    note_seq = 0
+    cur_note_id = 0
     chapter = None
     verse = None
     cur_start = None
@@ -577,7 +601,7 @@ def _xml_tokens(scope):
             raw_word = html.unescape(''.join(cur_chars))
             word = nfc(raw_word)
             if word:
-                toks.append((cur_start, cur_end, word, in_note > 0, chapter, verse))
+                toks.append((cur_start, cur_end, word, in_note > 0, chapter, verse, cur_note_id if in_note > 0 else 0))
         cur_start = None
         cur_end = None
         cur_chars = []
@@ -623,9 +647,14 @@ def _xml_tokens(scope):
                 continue
             tag = m_tag.group(0)
             if tag.startswith('<note') and not tag.endswith('/>'):
+                if in_note == 0:
+                    note_seq += 1
+                    cur_note_id = note_seq
                 in_note += 1
             elif tag.startswith('</note'):
                 in_note = max(0, in_note - 1)
+                if in_note == 0:
+                    cur_note_id = 0
             elif tag.startswith('<div'):
                 mc = _XML_CHAP_RE.match(tag)
                 if mc:
@@ -655,46 +684,49 @@ def _xml_has_unsafe_tags(fragment):
     return '<' in cleaned or '>' in cleaned
 
 
+def _xml_tag_sig(s):
+    tags = []
+    for m in _XML_TAG_RE.finditer(s):
+        t = m.group(0)
+        if t.endswith('/>') or t.startswith('<!--') or t.startswith('<?'):
+            continue
+        name = re.match(r'</?([^\s>/]+)', t).group(1)
+        if t.startswith('</'):
+            if tags and tags[-1] == ('+', name):
+                tags.pop()
+            else:
+                tags.append(('-', name))
+        else:
+            tags.append(('+', name))
+    return tags
+
+
 def _xml_snippet_well_formed(scope, old, new):
-    """Verify replacing old -> new does not break XML tag balance in the local neighborhood."""
+    """Verify replacing old -> new is self-contained (no unclosed tags) and well-formed XML."""
     if '<' not in old and '<' not in new and '&' not in new:
         return True
     idx = scope.find(old)
     if idx < 0:
         return False
-    # Check local tag balance: net tag opens/closes in old must match net tag opens/closes in new
-    def tag_sig(s):
-        tags = []
-        for m in _XML_TAG_RE.finditer(s):
-            t = m.group(0)
-            if t.endswith('/>') or t.startswith('<!--') or t.startswith('<?'):
-                continue
-            name = re.match(r'</?([^\s>/]+)', t).group(1)
-            if t.startswith('</'):
-                if tags and tags[-1] == ('+', name):
-                    tags.pop()
-                else:
-                    tags.append(('-', name))
-            else:
-                tags.append(('+', name))
-        return tags
-    if tag_sig(old) != tag_sig(new):
+    sig_old = _xml_tag_sig(old)
+    sig_new = _xml_tag_sig(new)
+    if sig_old or sig_new:
         return False
-    # If old/new are self-contained (no unmatched tags), verify ET.fromstring parses new
-    if not tag_sig(new):
-        try:
-            ET.fromstring(f'<r>{new}</r>'.encode('utf-8'))
-        except ET.ParseError:
-            return False
+    try:
+        ET.fromstring(f'<r>{new}</r>'.encode('utf-8'))
+    except ET.ParseError:
+        return False
     return True
 
 
-def _words_match(a, b, folded=False):
+def _words_match(a, b, folded=False, casefold=False):
     if len(a) != len(b):
         return False
-    if not folded:
-        return a == b
-    return [_content_key(x) for x in a] == [_content_key(x) for x in b]
+    if folded:
+        return [_content_key(x) for x in a] == [_content_key(x) for x in b]
+    if casefold:
+        return [x.lower() for x in a] == [x.lower() for x in b]
+    return a == b
 
 
 def map_xml_target(xml_text, xml_books, a_words, i1, i2, new_words, verse_hint=None, is_note=False, loc_hint=''):
@@ -702,6 +734,7 @@ def map_xml_target(xml_text, xml_books, a_words, i1, i2, new_words, verse_hint=N
     if not xml_text or not xml_books:
         return XmlMatch('unplaced', reason='no XML loaded')
     old_mid = a_words[i1:i2]
+    is_case_only_edit = ([w.lower() for w in old_mid] == [w.lower() for w in new_words])
 
     for book in xml_books:
         try:
@@ -709,16 +742,19 @@ def map_xml_target(xml_text, xml_books, a_words, i1, i2, new_words, verse_hint=N
         except ValueError:
             continue
         scope = xml_text[s:e]
-        toks = _xml_tokens(scope)
+        all_toks = _xml_tokens(scope)
+        # Isolate body tokens from <note> tokens so inline margin notes never interrupt body context
+        toks = [t for t in all_toks if t[3] == is_note]
         if not toks:
             continue
         twords = [t[2] for t in toks]
 
-        # Try exact match first, then folded context with exact middle, then check already-matches / divergent
-        hit = _find_xml_hit(toks, twords, a_words, i1, i2, new_words, verse_hint, is_note)
+        # Try exact match first, then case-insensitive (for {{sc|Iesvs}} -> IESVS), then folded context
+        hit = _find_xml_hit(toks, twords, a_words, i1, i2, new_words, verse_hint, is_note,
+                            allow_casefold=not is_case_only_edit)
         if hit is None:
             continue
-        kind, k, m1, m2, n_ctx = hit
+        kind, k, m1, m2, n_ctx, used_casefold = hit
         if kind == 'already-matches':
             return XmlMatch('already-matches', book=book, reason='XML already has this reading')
         if kind == 'divergent':
@@ -727,8 +763,9 @@ def map_xml_target(xml_text, xml_books, a_words, i1, i2, new_words, verse_hint=N
             return XmlMatch('divergent', book=book, snippet=snip[:120],
                             reason=f'XML has a third reading: {snip[:80]!r}')
 
-        # Build (xml_old, xml_new) widening context until unique across the book span
+        # Build (xml_old, xml_new) widening context until unique and tag-balanced across the book span
         k_lo, k_hi = k, k + n_ctx
+        note_id = toks[k][6] if is_note else 0
         for _ in range(10):
             span = toks[k_lo:k_hi]
             if not span:
@@ -736,11 +773,22 @@ def map_xml_target(xml_text, xml_books, a_words, i1, i2, new_words, verse_hint=N
             off = k - k_lo
             mid = span[off + m1:off + m2]
             rs, re_ = span[0][0], span[-1][1]
-            xml_new_words = [to_xml_word(w) for w in new_words]
+            # Expand rs/re_ to include immediately wrapping inline tags (e.g. <hi>word</hi>, <foreign>word</foreign>)
+            # if the span currently has an unclosed/unopened tag at its edge
+            cur_old = scope[rs:re_]
+            if _xml_tag_sig(cur_old):
+                # Try snapping rs back past an immediate opening tag and re_ forward past an immediate closing tag
+                m_open = re.search(r'<[^/!?][^>]*>\s*$', scope[:rs])
+                m_close = re.match(r'\s*</[^>]+>', scope[re_:])
+                if m_open and m_close:
+                    cand = scope[m_open.start():re_ + m_close.end()]
+                    if not _xml_tag_sig(cand):
+                        rs, re_ = m_open.start(), re_ + m_close.end()
 
-            if len(mid) == len(xml_new_words):
+            if len(mid) == len(new_words):
                 out, pos = [], rs
-                for (ts, te, *_), xw in zip(mid, xml_new_words):
+                for (ts, te, old_tok, *_), w in zip(mid, new_words):
+                    xw = to_xml_word(_match_data_case(old_tok, w, used_casefold))
                     out += [scope[pos:ts], xw]
                     pos = te
                 x_new = ''.join(out) + scope[pos:re_]
@@ -749,13 +797,16 @@ def map_xml_target(xml_text, xml_books, a_words, i1, i2, new_words, verse_hint=N
                                 snippet=scope[mid[0][0]:mid[-1][1]][:120],
                                 reason='XML span crosses markup with different word count')
             elif mid:
+                xml_new_words = [to_xml_word(_match_data_case(mid[0][2], w, used_casefold)) for w in new_words]
                 x_new = scope[rs:mid[0][0]] + ' '.join(xml_new_words) + scope[mid[-1][1]:re_]
                 if not xml_new_words:
                     x_new = re.sub(r'  +', ' ', x_new).strip() if x_new.strip() else x_new
             elif off + m1 > 0:
+                xml_new_words = [to_xml_word(w) for w in new_words]
                 cut = span[off + m1 - 1][1]
                 x_new = scope[rs:cut] + ' ' + ' '.join(xml_new_words) + scope[cut:re_]
             else:
+                xml_new_words = [to_xml_word(w) for w in new_words]
                 x_new = ' '.join(xml_new_words) + ' ' + scope[rs:re_]
 
             x_old = scope[rs:re_]
@@ -765,14 +816,29 @@ def map_xml_target(xml_text, xml_books, a_words, i1, i2, new_words, verse_hint=N
                 xml_loc = loc_hint or fixderive._loc(book, scope, rs)
                 return XmlMatch('proposed', old=x_old, new=x_new, book=book, loc=xml_loc)
 
-            can_l = k_lo > 0
-            can_r = k_hi < len(toks)
+            can_l = k_lo > 0 and (not is_note or toks[k_lo - 1][6] == note_id)
+            can_r = k_hi < len(toks) and (not is_note or toks[k_hi][6] == note_id)
             if not (can_l or can_r):
                 break
-            if can_r:
+            # Choose widening side: if old is a prefix of new, widening left can never break old-in-new (must widen right);
+            # if old is a suffix of new, must widen left; otherwise prefer a side without an inline <note>.
+            l_has_note = can_l and not is_note and '<note' in scope[toks[k_lo - 1][0]:rs]
+            r_has_note = can_r and not is_note and '<note' in scope[re_:toks[k_hi][1]]
+            must_right = x_old in x_new and x_new.startswith(x_old) and can_r
+            must_left = x_old in x_new and x_new.endswith(x_old) and can_l
+            if must_right:
                 k_hi += 1
-            if can_l and (x_old in x_new or scope.count(x_old) != 1):
+            elif must_left:
                 k_lo -= 1
+            elif can_l and not l_has_note and (r_has_note or not can_r):
+                k_lo -= 1
+            elif can_r and not r_has_note and (l_has_note or not can_l):
+                k_hi += 1
+            else:
+                if can_r:
+                    k_hi += 1
+                if can_l and (x_old in x_new or scope.count(x_old) != 1 or _xml_tag_sig(x_old)):
+                    k_lo -= 1
 
     return XmlMatch('unplaced', reason='could not locate uniquely in XML span')
 
@@ -795,12 +861,20 @@ def _narrow_xml_hits(hits, toks, verse_hint, is_note):
     return hits
 
 
-def _find_xml_hit(toks, twords, a_words, i1, i2, new_words, verse_hint, is_note):
-    """Find (kind, k, m1, m2, n_ctx) in XML tokens, trying exact then folded context."""
+def _span_same_note(toks, k, length, is_note):
+    if not is_note or length <= 1:
+        return True
+    nid = toks[k][6]
+    return all(toks[k + i][6] == nid for i in range(1, length))
+
+
+def _find_xml_hit(toks, twords, a_words, i1, i2, new_words, verse_hint, is_note, allow_casefold=True):
+    """Find (kind, k, m1, m2, n_ctx, used_casefold) in XML tokens, trying exact, casefold, then folded context."""
     old_mid = a_words[i1:i2]
     n_toks = len(twords)
+    modes = ((False, False), (False, True), (True, False), (True, True)) if allow_casefold else ((False, False), (True, False))
 
-    for folded_ctx in (False, True):
+    for folded_ctx, cf_mid in modes:
         for ctx in TRIES:
             lo, hi = max(0, i1 - ctx[0]), min(len(a_words), i2 + ctx[1])
             if lo == hi:
@@ -809,35 +883,39 @@ def _find_xml_hit(toks, twords, a_words, i1, i2, new_words, verse_hint, is_note)
             right_ctx = a_words[i2:hi]
             m1, m2, n_ctx = i1 - lo, i2 - lo, hi - lo
 
-            # 1) Match old_mid exactly with context
+            # 1) Match old_mid (exact or case-insensitive) with context
             hits = []
             for k in range(n_toks - n_ctx + 1):
-                if twords[k + m1:k + m2] != old_mid:
+                if not _span_same_note(toks, k, n_ctx, is_note):
                     continue
-                if not _words_match(twords[k:k + m1], left_ctx, folded_ctx):
+                if not _words_match(twords[k + m1:k + m2], old_mid, casefold=cf_mid):
                     continue
-                if not _words_match(twords[k + m2:k + n_ctx], right_ctx, folded_ctx):
+                if not _words_match(twords[k:k + m1], left_ctx, folded=folded_ctx, casefold=cf_mid):
+                    continue
+                if not _words_match(twords[k + m2:k + n_ctx], right_ctx, folded=folded_ctx, casefold=cf_mid):
                     continue
                 hits.append(k)
             hits = _narrow_xml_hits(hits, toks, verse_hint, is_note)
             if len(hits) == 1:
-                return ('match', hits[0], m1, m2, n_ctx)
+                return ('match', hits[0], m1, m2, n_ctx, cf_mid)
 
             # 2) Check if XML ALREADY has new_words at this exact context
             if left_ctx or right_ctx:
                 new_len = len(left_ctx) + len(new_words) + len(right_ctx)
                 ahits = []
                 for k in range(n_toks - new_len + 1):
-                    if twords[k + len(left_ctx):k + len(left_ctx) + len(new_words)] != new_words:
+                    if not _span_same_note(toks, k, new_len, is_note):
                         continue
-                    if not _words_match(twords[k:k + len(left_ctx)], left_ctx, folded_ctx):
+                    if not _words_match(twords[k + len(left_ctx):k + len(left_ctx) + len(new_words)], new_words, casefold=cf_mid):
                         continue
-                    if not _words_match(twords[k + len(left_ctx) + len(new_words):k + new_len], right_ctx, folded_ctx):
+                    if not _words_match(twords[k:k + len(left_ctx)], left_ctx, folded=folded_ctx, casefold=cf_mid):
+                        continue
+                    if not _words_match(twords[k + len(left_ctx) + len(new_words):k + new_len], right_ctx, folded=folded_ctx, casefold=cf_mid):
                         continue
                     ahits.append(k)
                 ahits = _narrow_xml_hits(ahits, toks, verse_hint, is_note)
                 if len(ahits) == 1:
-                    return ('already-matches', ahits[0], len(left_ctx), len(left_ctx) + len(new_words), new_len)
+                    return ('already-matches', ahits[0], len(left_ctx), len(left_ctx) + len(new_words), new_len, cf_mid)
 
     # 3) Check if context uniquely locates a divergent third reading in XML
     for ctx in ((1, 1), (2, 2), (2, 1), (1, 2)):
@@ -848,13 +926,15 @@ def _find_xml_hit(toks, twords, a_words, i1, i2, new_words, verse_hint, is_note)
         m1, m2, n_ctx = i1 - lo, i2 - lo, hi - lo
         dhits = []
         for k in range(n_toks - n_ctx + 1):
-            if (_words_match(twords[k:k + m1], left_ctx, True)
-                    and _words_match(twords[k + m2:k + n_ctx], right_ctx, True)
+            if not _span_same_note(toks, k, n_ctx, is_note):
+                continue
+            if (_words_match(twords[k:k + m1], left_ctx, folded=True)
+                    and _words_match(twords[k + m2:k + n_ctx], right_ctx, folded=True)
                     and twords[k + m1:k + m2] != old_mid):
                 dhits.append(k)
         dhits = _narrow_xml_hits(dhits, toks, verse_hint, is_note)
         if len(dhits) == 1:
-            return ('divergent', dhits[0], m1, m2, n_ctx)
+            return ('divergent', dhits[0], m1, m2, n_ctx, False)
 
     return None
 
@@ -876,50 +956,82 @@ def _diff_url(rev):
     return f'https://en.wikisource.org/w/index.php?diff={revid}' if revid else ''
 
 
+def _xml_replace_in_book(xml_text, book, old, new):
+    """Apply one old->new replacement inside book's XML span (in-memory working copy for sequential proposals)."""
+    if not xml_text:
+        return xml_text
+    try:
+        s, e = xmlspan.span(xml_text, book)
+    except ValueError:
+        return xml_text
+    scope = xml_text[s:e]
+    idx = scope.find(old)
+    if idx < 0:
+        return xml_text
+    return xml_text[:s + idx] + new + xml_text[s + idx + len(old):]
+
+
 def _propose_stream_changes(
     page, book, xml_books, stream_kind, a_words, a_verses, b_words, rev,
-    orig_store, orig_data, odr_store, xml_text, taken, res,
+    orig_store, orig_data, odr_store, odr_texts, xml_box, taken, res,
 ):
-    """Map word-level changes in one stream (body or one margin note) across odr-original, odr, and xml."""
+    """Map word-level changes in one stream (body or one margin note) across odr-original, odr, and xml.
+
+    Updates in-memory working copies (orig_data, odr_texts, xml_box) after each emitted entry so
+    adjacent edits in the same verse or XML span never generate mutually conflicting context spans.
+    """
     is_note = stream_kind == 'margin-note'
     ev = _make_evidence(rev)
     dt = _make_date(rev)
     url = _diff_url(rev)
 
+    work_a_orig = list(a_words)
+    work_a_xml = list(a_words)
+    d_orig = 0
+    d_xml = 0
+
     for tag, i1, i2, j1, j2 in SequenceMatcher(None, a_words, b_words, autojunk=False).get_opcodes():
         if tag == 'equal':
             continue
-        before_str = ' '.join(a_words[i1:i2])
-        after_str = ' '.join(b_words[j1:j2])
+        old_slice = a_words[i1:i2]
+        new_slice = b_words[j1:j2]
+        before_str = ' '.join(old_slice)
+        after_str = ' '.join(new_slice)
+        is_case_only_edit = ([w.lower() for w in old_slice] == [w.lower() for w in new_slice])
         vh = None
         if a_verses:
             idx = i1 if i1 < len(a_verses) else max(0, i1 - 1)
             vh = a_verses[idx]
 
-        # 1) odr-original placement (only when book has a JSON store)
+        # 1) odr-original placement (exact first, then case-insensitive for {{sc|Iesvs}} -> IESVS)
         orig_placed = None
+        oi1, oi2 = i1 + d_orig, i2 + d_orig
         if orig_store is not None and orig_data is not None:
-            got = next((p for ctx in TRIES if (p := _place(a_words, i1, i2, orig_data, ctx,
-                                                           verse_hint=vh, note_only=is_note))), None)
-            edit = _edit(orig_data, got, b_words[j1:j2]) if got else None
-            if edit:
-                orig_placed = (got, edit)
+            for cf in ((False,) if is_case_only_edit else (False, True)):
+                got = next((p for ctx in TRIES if (p := _place(work_a_orig, oi1, oi2, orig_data, ctx,
+                                                               verse_hint=vh, note_only=is_note, casefold=cf))), None)
+                edit = _edit(orig_data, got, new_slice, preserve_caps=cf) if got else None
+                if edit:
+                    orig_placed = (got, edit)
+                    break
 
         # 2) odr mapping (only when odr-original placed and change is content, not pure 1582 spelling)
         odr_match = OdrMatch('unplaced')
         if orig_placed and odr_store is not None:
             (rest_g, k, m1, m2, _), (rest, _, _) = orig_placed
             orig_text, orig_toks = orig_data[rest]
-            odr_match = map_odr_target(rest, orig_text, orig_toks, k, m1, m2, b_words[j1:j2], odr_store)
+            odr_match = map_odr_target(rest, orig_text, orig_toks, k, m1, m2, new_slice, odr_store, odr_texts=odr_texts)
 
         # 3) xml mapping (works for both generated books AND frozen front/back matter!)
         loc_hint = f'{book} {orig_placed[1][0]}' if orig_placed and book else ''
+        xi1, xi2 = i1 + d_xml, i2 + d_xml
+        xml_text = xml_box[0]
         xml_match = map_xml_target(
-            xml_text, xml_books, a_words, i1, i2, b_words[j1:j2],
+            xml_text, xml_books, work_a_xml, xi1, xi2, new_slice,
             verse_hint=vh, is_note=is_note, loc_hint=loc_hint,
         ) if xml_text else XmlMatch('unplaced', reason='no XML loaded')
 
-        # Assemble ledger entries
+        # Assemble ledger entries & advance in-memory working copies for sequential consistency
         if orig_placed:
             _, (rest, old, new) = orig_placed
             targets = ['odr-original']
@@ -938,6 +1050,12 @@ def _propose_stream_changes(
                 entry_dict['odr_old'] = odr_match.old
                 entry_dict['odr_new'] = odr_match.new
                 notes.append('verify odr_new spelling')
+                if odr_texts is not None:
+                    base_odr = odr_texts.get(rest)
+                    if base_odr is None:
+                        c_odr, k_odr = locmod.resolve(odr_store, rest)
+                        base_odr = c_odr[k_odr]
+                    odr_texts[rest] = base_odr.replace(odr_match.old, odr_match.new, 1)
             elif odr_match.status == 'already-matches':
                 res.notes.append(f'page {page} ({book} {rest}): odr already matches "{after_str}"')
             elif odr_match.status == 'unplaced' and odr_store is not None:
@@ -945,8 +1063,6 @@ def _propose_stream_changes(
 
             companion_xml = None
             if xml_match.status == 'proposed':
-                # Can we combine xml into the same entry? Only if xml_old == old and xml_new == new
-                # and xml book == book and scope.count(old) == 1.
                 if xml_match.book == book and xml_match.old == old and xml_match.new == new:
                     targets.append('xml')
                 else:
@@ -960,6 +1076,17 @@ def _propose_stream_changes(
 
             entry_dict['note'] = '; '.join(notes)
             res.entries.append(fixes.Entry.from_dict(entry_dict))
+
+            # Advance in-memory odr-original working copy
+            cur_orig = orig_data[rest][0].replace(old, new, 1)
+            orig_data[rest] = (cur_orig, _tokens(cur_orig))
+            work_a_orig[oi1:oi2] = new_slice
+            d_orig += len(new_slice) - len(old_slice)
+
+            if xml_match.status == 'proposed':
+                xml_box[0] = _xml_replace_in_book(xml_box[0], xml_match.book, xml_match.old, xml_match.new)
+                work_a_xml[xi1:xi2] = new_slice
+                d_xml += len(new_slice) - len(old_slice)
 
             if companion_xml is not None:
                 xbook = companion_xml.book
@@ -990,6 +1117,9 @@ def _propose_stream_changes(
                 'date': dt,
                 'note': 'check against the scan (XML target)',
             }))
+            xml_box[0] = _xml_replace_in_book(xml_box[0], xbook, xml_match.old, xml_match.new)
+            work_a_xml[xi1:xi2] = new_slice
+            d_xml += len(new_slice) - len(old_slice)
             if orig_store is not None:
                 res.notes.append(f'page {page}: mapped in XML ({xloc}) but not in odr-original JSON')
         else:
@@ -1032,6 +1162,8 @@ def propose_live_multi(
         {rest: (c[k], _tokens(c[k])) for rest, c, k in locmod.iter_locs(orig_store) if isinstance(c.get(k), str)}
         if orig_store is not None else None
     )
+    odr_texts = {} if odr_store is not None else None
+    xml_box = [xml_text]
 
     a_body, a_notes = _extract_body_and_notes(committed)
     b_body, b_notes = _extract_body_and_notes(live)
@@ -1043,7 +1175,7 @@ def propose_live_multi(
     if a_words != b_words:
         _propose_stream_changes(
             page, book, xml_books, 'body', a_words, a_verses, b_words, rev,
-            orig_store, orig_data, odr_store, xml_text, taken, res,
+            orig_store, orig_data, odr_store, odr_texts, xml_box, taken, res,
         )
 
     # Align and diff margin notes
@@ -1060,7 +1192,7 @@ def propose_live_multi(
                     _propose_stream_changes(
                         page, book, xml_books, 'margin-note',
                         nw_a, [vh] * len(nw_a), nw_b, rev,
-                        orig_store, orig_data, odr_store, xml_text, taken, res,
+                        orig_store, orig_data, odr_store, odr_texts, xml_box, taken, res,
                     )
             else:
                 res.unplaced.append(UnplacedChange(
@@ -1129,6 +1261,8 @@ def _opt(argv, name):
     if name not in argv:
         return argv, None
     i = argv.index(name)
+    if i + 1 >= len(argv):
+        raise ValueError(f'{name} requires a value')
     return argv[:i] + argv[i + 2:], argv[i + 1]
 
 
@@ -1139,13 +1273,21 @@ def _flag(argv, name):
 
 
 def main(argv):
-    argv, out = _opt(argv, '--out')
-    argv, repo = _opt(argv, '--repo')
-    argv, xml_opt = _opt(argv, '--xml')
-    argv, no_odr = _flag(argv, '--no-odr')
-    argv, no_xml = _flag(argv, '--no-xml')
+    try:
+        argv, out = _opt(argv, '--out')
+        argv, repo = _opt(argv, '--repo')
+        argv, xml_opt = _opt(argv, '--xml')
+        argv, no_odr = _flag(argv, '--no-odr')
+        argv, no_xml = _flag(argv, '--no-xml')
+    except ValueError as ex:
+        print(f'error: {ex}', file=sys.stderr)
+        return 2
+    bad_flags = [a for a in argv if a.startswith('--')]
+    if bad_flags:
+        print(f'error: unknown option(s): {", ".join(bad_flags)}', file=sys.stderr)
+        return 2
     repo_p = Path(repo) if repo else paths.REPO
-    if not argv or argv[0].startswith('--'):
+    if not argv:
         print(__doc__)
         return 2
     if out and fixes.forbidden_out(out, repo_p):

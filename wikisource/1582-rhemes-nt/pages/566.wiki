@@ -6,5 +6,5 @@
 
 {{c|''He is careful for them, though he vvere neuer vvith them: that they re{{ls}}t in the vvonderful vvi{{ls}}edom vvhich is in Chri{{ls}}tian religion, and be not caried avvay either vvith Philo{{ls}}ophie, to leaue Chri{{ls}}t and to {{ls}}acrifice to Angels: or vvith Iudai{{ls}}me, to receiue any ceremonies of Moy{{ls}}es lavv.''}}
 
-{{verse|chapter=2|verse=1|align=float}}{{dropinitial|F}}{{sc|Or}} I vvil<noinclude>{{continues|FOR}}
+{{verse|chapter=2|verse=1|align=float}}{{dropinitial|F}}OR I vvil<noinclude>{{continues|FOR}}
 {{sidenotes end}}</noinclude>

@@ -6,5 +6,5 @@
 
 {{c|''He proueth the Re{{ls}}urrection of the dead by the Re{{ls}}urrection of Chri{{ls}}t, and vvith many other arguments: and 31 an{{ls}}vvereth al{{ls}}o obiections made again{{ls}}t it. 49 And then exhorteth in re{{ls}}pect of it, vnto good life.''}}
 
-{{verse|chapter=15|verse=1|align=float}}{{dropinitial|A}}{{sc|Nd}} {{outside R|The Epi{{ls}}tle vpō the 11 Sunday after Penteco{{ls}}t.}}I<noinclude>{{continues|do}}
+{{verse|chapter=15|verse=1|align=float}}{{dropinitial|A}}ND {{outside R|The Epi{{ls}}tle vpō the 11 Sunday after Penteco{{ls}}t.}}I<noinclude>{{continues|do}}
 {{sidenotes end}}</noinclude>
