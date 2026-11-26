@@ -58,6 +58,8 @@ def test_e_tpl_italic(tmp_path):
 def test_e_foot_ital(tmp_path):
     assert 'E-foot-ital' in codes(tmp_path, 'text', foot="{{continues|''6. It}}")
     assert 'E-foot-ital' not in codes(tmp_path, 'text', foot="{{continues|''6. It''}}")
+    assert 'E-foot-ital' in codes(tmp_path, 'text', foot="{{continues|dominion,''''}}")
+    assert 'E-foot-ital' not in codes(tmp_path, 'text', foot="{{continues|''dominion,''}}")
 
 
 def test_w_linebreak(tmp_path):

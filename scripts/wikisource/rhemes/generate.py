@@ -935,13 +935,16 @@ def move_bars(S):
 
 
 
-def footer(catch):
+def footer(catch, ital_carry=False):
     """The page foot: the catchword in {{continues}} (Template:Continues); printer's signature
     marks are left out (owner's editorial decision, Help:Formatting conventions)."""
     if not catch:
         return ''
     if len(re.findall(r"(?<!')''(?!')", catch)) % 2:
-        catch += "''"  # the catchword is cut from the next page's start, which may open an italic
+        if ital_carry or re.search(r"(?<!')''(?!')[^\w]*$", catch):
+            catch = "''" + catch  # closes an italic run carried from the previous page
+        else:
+            catch += "''"  # the catchword is cut from the next page's start, which may open an italic
     return '{{continues|' + text.unitalic_digits(catch) + '}}'
 
 
@@ -1227,7 +1230,7 @@ def main(argv):
             tail = [l for l in p['text'].splitlines() if l.strip()]
             catch = CATCHWORDS.get((BOOK, wiki)) or (tail[-1].split()[-1] if tail else '')
         catch = CATCHWORDS.get((BOOK, wiki), catch)
-        foot = footer(catch)
+        foot = footer(catch, ital_carry=ital_carry)
         if sidenotes:
             header = '{{sidenotes begin}}' + header
             foot = (foot + '\n' if foot else '') + '{{sidenotes end}}'

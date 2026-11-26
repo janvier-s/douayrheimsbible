@@ -73,6 +73,11 @@ def test_footer_markup_catchwords():
     from rhemes import generate
     assert generate.footer("''6. It is''") == "{{continues|6. ''It is''}}"
     assert generate.footer("''62. If") == "{{continues|62. ''If''}}"
+    assert generate.footer("dominion,''", ital_carry=True) == "{{continues|''dominion,''}}"
+    assert generate.footer("dominion,''") == "{{continues|''dominion,''}}"
+    assert generate.footer("vvorke.'']", ital_carry=True) == "{{continues|''vvorke.'']}}"
+    assert generate.footer("2'', Where", ital_carry=True) == "{{continues|2, Where}}"
+    assert generate.footer("17''. Which", ital_carry=True) == "{{continues|17. Which}}"
     assert generate.footer('{{sc|the}}') == '{{continues|{{sc|the}}}}'
     assert generate.footer('') == ''
 

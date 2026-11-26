@@ -227,6 +227,8 @@ def lint(d, ov=None):
         for blk in blocks:
             if len(ITAL.findall(blk)) % 2:
                 out.append(('E-foot-ital', n, f'unbalanced italics in running head/footer: {blk[-60:]!r}'))
+            for m in re.finditer(r"'{4,}", blk):
+                out.append(('E-foot-ital', n, f'{len(m.group(0))} apostrophes in a row in running head/footer near …{near(blk, m.start(), m.end())}'))
         nb = len(BOLD.findall(body))
         if nb % 2:
             out.append(('E-bold', n, f"odd number of ''' ({nb})"))
