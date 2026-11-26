@@ -157,7 +157,12 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('john', 308): 'is he acknowledge',
                ('colossians', 566): '@annhead', ('colossians', 570): '@chap',
                ('1-thessalonians', 577): '@chap', ('1-thessalonians', 579): '@chap',
-               ('1-timothy', 597): '@chap', ('1-timothy', 611): 'doctrine which is according',
+               ('1-timothy', 597): '@chap', ('1-timothy', 599): 'epiphanivs hæres',
+               ('1-timothy', 611): 'doctrine which is according',
+               # 185 ends "forgi-", 186 opens "uen thee" (norm folds f→s, u→v)
+               ('luke', 186): 'sorgiven thee',
+               # 337 ends with the annotations at "Pariſ."; 338 opens with CHAP. VIII
+               ('acts', 338): '@chap',
                ('philemon', 630): 'his epistles to the'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
@@ -174,9 +179,11 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('mark', 114): 'THE', ('mark', 115): 'ſert.', ('mark', 119): 'ANNOT.', ('mark', 122): 'Chap. IIII.', ('mark', 127): 'vvith', ('mark', 129): 'rodias',
               ('mark', 130): 'he', ('mark', 140): 'Chap. X.', ('mark', 143): 'ANNOT', ('mark', 149): 'And', ('mark', 152): 'ring', ('mark', 155): 'ANNOT.', ('mark', 160): 'THE',
               ('luke', 161): 'THE', ('luke', 166): "''36. Eliſabeth''", ('luke', 172): "''20. He''",
-              ('luke', 178): "''24. The''", ('luke', 196): "''21. To''", ('luke', 200): "''27. Bleſſed''",
+              ('luke', 178): "''24. The''", ('luke', 185): 'uen', ('luke', 189): 'incon-',
+              ('luke', 196): "''21. To''", ('luke', 200): "''27. Bleſſed''",
               ('luke', 204): "''11. Be''", ('luke', 241): 'THE',
-              ('acts', 316): 'THE', ('acts', 401): 'THE', ('romans', 407): 'Gal. 4.', ('romans', 409): 'THE', ('romans', 410): '† For', ('romans', 418): 'VVHAT', ('romans', 451): 'THE',
+              ('matthew', 63): 'ga-',
+              ('acts', 316): 'THE', ('acts', 334): 'fa-', ('acts', 336): 'cute', ('acts', 337): 'CHAP.', ('acts', 401): 'THE', ('romans', 407): 'Gal. 4.', ('romans', 409): 'THE', ('romans', 410): '† For', ('romans', 418): 'VVHAT', ('romans', 451): 'THE',
               ('1-corinthians', 452): 'THE', ('1-corinthians', 496): 'THE',
               ('2-corinthians', 521): 'THE',
               ('galatians', 522): 'THE', ('galatians', 539): 'THE',
@@ -195,6 +202,7 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('2-thessalonians', 587): 'that', ('2-thessalonians', 588): 'vnquiet',
               ('2-thessalonians', 589): 'Religious', ('2-thessalonians', 590): 'THE',
               ('1-timothy', 591): 'THE', ('1-timothy', 595): "''4. Vvho''", ('1-timothy', 596): 'CHAP.',
+              ('1-timothy', 598): 'Epipha-',
               ('1-timothy', 600): 'apprehen{{ls}}ion', ('1-timothy', 601): 'exerci{{ls}}e',
               ('1-timothy', 603): "''5. Sanctified.''", ('1-timothy', 605): 'A Seniour',
               ('1-timothy', 607): 'Apo{{ls}}tle', ('1-timothy', 608): "''{{ls}}entence''",
@@ -239,7 +247,7 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('jude', 722): 'ANNOT.',
               ('jude', 723): 'THE',
               ('apocalypse', 724): 'comming',
-              ('apocalypse', 725): 'THE',
+              ('apocalypse', 725): 'THE', ('apocalypse', 764): 'repre-', ('apocalypse', 770): 'chryſo-',
               # printed catchwords longer than the first word of the next page, read on the scan
               ('matthew', 38): "''6. It is''", ('matthew', 44): "''13. Leade vs not:''", ('matthew', 91): "''11. A man''", ('matthew', 94): "''3. What''"}
 
@@ -255,7 +263,12 @@ SPLIT_WORDS = {('2-john', 717): ('excommuni-', 'cated', 'excommunicated'),
                ('mark', 129): ('He', 'rodias', 'Herodias'), ('mark', 152): ('hea', 'ring', 'hearing'),
                ('john', 251): ('fil', 'led.', 'filled.'), ('john', 253): ('huſ', 'band.', 'huſband.'),
                ('john', 264): ('vnlear', 'nedly', 'vnlearnedly'), ('john', 266): ('Schiſma', 'tikes,', 'Schiſmatikes,'),
-               ('john', 267): ('mar', 'ueiled,', 'marueiled,'), ('john', 284): ('ſup', 'per,', 'ſupper,')}
+               ('john', 267): ('mar', 'ueiled,', 'marueiled,'), ('john', 284): ('ſup', 'per,', 'ſupper,'),
+               # 336 ends "perſe-", 337 opens "cute?" (Tesseract/Vision read "perfe-"/"cute")
+               ('acts', 336): ('perſe-', 'cute?', 'perſecute?'),
+               # 185 ends "forgi-", 186 opens "uen"; 598 ends "Epipha-", 599 opens "nius"
+               ('luke', 185): ('forgi-', 'uen', 'forgiuen'),
+               ('1-timothy', 598): ('Epipha-', 'nius', 'Epiphanius')}
 
 # Paragraph starts the OCR misses, each checked on the scan (wiki page in brackets):
 # beside a drop cap (31, 39, 56), on a page the OCR splits into two blocks (45), 10:40 (55),
