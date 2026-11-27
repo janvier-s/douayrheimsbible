@@ -502,6 +502,18 @@ def build_stream(book, ann, run=None):
             else:
                 title_wiki = '{{c|{{xx-larger|THE HOLY GOSPEL}}}}\n{{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
             if title_wiki:
+                if book_name == '4-kings' and book.get('intros'):
+                    intro4 = book['intros'][0]
+                    head4 = "{{c|{{x-larger|THE ARGVMENT OF THE}}}}\n{{c|{{larger|FOVRTH BOOKE OF KINGES.}}}}"
+                    notes4 = iter(n['text'] for n in intro4.get('notes', []))
+                    paras4 = render_argument_paras(intro4, 0, lambda m: '{{MOUTER|' + finish(next(notes4), run=run) + '}}', run=run)
+                    tt_arg4 = tokens_of(head4 + '\n\n' + paras4[0], ch=ch, kind='intro')
+                    tt_arg4[0]['block'] = True
+                    S += tt_arg4
+                    for p4 in paras4[1:]:
+                        tt_p4 = tokens_of(p4, ch=ch, kind='intro')
+                        tt_p4[0]['block'] = True
+                        S += tt_p4
                 tt = tokens_of(title_wiki, block=True, ch=ch, kind='title')
                 if hp:  # the woodcut band above the book title, riding on the title's first word
                     tt[0]['text'] = f"{{{{c|[[File:{hp['file']}|{hp['width']}]]}}}}\n" + tt[0]['text']
@@ -666,9 +678,9 @@ def build_stream(book, ann, run=None):
         S[-1]['text'] += trailer
     elif book_name == 'deuteronomy':
         S[-1]['text'] += "\n\n{{c|''The end of the fiue bookes of Moyſes,''}}\n{{c|''conteining the Law.''}}"
-    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'judges', 'ruth', '1-kings', '2-kings'):
-        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth', 'ruth': '1-kings', '1-kings': '2-kings', '2-kings': '3-kings'}[book_name]
-        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1, 'judges': 21, 'ruth': 4, '1-kings': 31, '2-kings': 24}[book_name]
+    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'judges', 'ruth', '1-kings', '2-kings', '4-kings'):
+        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth', 'ruth': '1-kings', '1-kings': '2-kings', '2-kings': '3-kings', '4-kings': '1-paralipomenon'}[book_name]
+        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1, 'judges': 21, 'ruth': 4, '1-kings': 31, '2-kings': 24, '4-kings': 25}[book_name]
         b2 = json.loads((data_dir / f'{next_book}.json').read_text())
         if book_name == 'titus':
             intro = {'text': b2['chapters'][0]['summary'], 'notes': []}
@@ -690,6 +702,9 @@ def build_stream(book, ann, run=None):
         elif book_name == '2-kings':
             intro = b2['intros'][0]
             lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'THIRD BOOKE OF KINGES.')]
+        elif book_name == '4-kings':
+            intro = b2['intros'][0]
+            lines = [('x-larger', 'THE ARGVMENT OF'), ('larger', 'PARALIPOMENON.')]
         else:
             intro = b2['intros'][0]
             if book_name == '1-corinthians':
@@ -708,7 +723,7 @@ def build_stream(book, ann, run=None):
                      and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t))))
             tag = '{{MINNER|' if is_in else '{{MOUTER|'
             return tag + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
-        arg_ital = (book_name in ('1-corinthians', 'judges', 'ruth', '1-kings', '2-kings'))  # italic trailing Arguments
+        arg_ital = (book_name in ('1-corinthians', 'judges', 'ruth', '1-kings', '2-kings', '4-kings'))  # italic trailing Arguments
         paras = render_argument_paras(intro, 0 if arg_ital else 1, mark, run=run)
         p0 = head + '\n\n' + paras[0]
         tt0 = tokens_of(p0, ch=ch_num, kind='ann')

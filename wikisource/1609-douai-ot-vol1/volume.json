@@ -8,10 +8,15 @@
 	"midpage_starts": {},
 	"midpage_resets": [],
 	"running_overrides": {
-		"282": "{{rh|261||Sacrifices.}}",
-		"283": "{{rh|Sacrifices.|{{sc|Leviticvs.}}|262}}",
-		"708": "{{rh|688|{{sc|First Booke}}|Dauid.}}",
-		"724": "{{rh|604|{{sc|Third Booke}}|Salomon.}}"
+		"282": "261||Sacrifices.",
+		"283": "Sacrifices.|{{sc|Leviticvs.}}|262",
+		"708": "688|{{sc|First Booke}}|Dauid.",
+		"724": "604|{{sc|Third Booke}}|Salomon.",
+		"780": "760|{{sc|Fovrth Booke}}|",
+		"782": "762|{{sc|Third Booke}}|Of Iſr. Ioram. Elias. Eliſeus.",
+		"786": "766|{{sc|Third Booke}}|Of Iſr. Ioram. Eliſeus.",
+		"804": "784|{{sc|Third Booke}}|Of Iſr. Iehu. Ioachaz.",
+		"808": "788|{{sc|Ovrth Booke}}|Of Iſr. Iachaz. Ioas."
 	},
 	"nop_pages": [],
 	"unstarred_refs": true,

@@ -37,7 +37,7 @@ class Volume:
                .replace('{verso}', verso)
                .replace('{recto}', recto)
                .replace('{cha}', cha))
-        return '{{rh|' + out + '}}'
+        return out if out.startswith('{{rh|') else '{{rh|' + out + '}}'
 
 
 def from_dict(d: dict) -> Volume:

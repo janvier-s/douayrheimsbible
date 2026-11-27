@@ -226,10 +226,18 @@ def _order_ot_tsvs(book, bdir, tsvs):
     except (ValueError, OSError):
         return tsvs
     chunk = _read(xp)[s:e]
-    # Exclude the book's Argument div (handled by argument_page, not body alignment)
+    # Exclude a standalone Argument div (handled by argument_page), but keep a shared first page
+    # when body_of_book begins on the same <pb> as the Argument (e.g. 4 Kings p. 760).
     body_m = re.search(r'<div\b[^>]*\btype="body_of_book"[^>]*>', chunk)
     if body_m:
-        chunk = chunk[body_m.start():]
+        after_body = chunk[body_m.start():]
+        first_pb = re.search(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', after_body)
+        lead_words = re.findall(r'[a-z]{5,}', re.sub(r'<[^>]+>', ' ', after_body[:first_pb.start()] if first_pb else after_body).lower())
+        if len(lead_words) >= 10:
+            prev_pbs = list(re.finditer(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', chunk[:body_m.start()]))
+            chunk = chunk[prev_pbs[-1].start():] if prev_pbs else chunk
+        else:
+            chunk = after_body
     parts = re.split(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', chunk)
     if len(parts) < 3:
         return tsvs

@@ -363,7 +363,28 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('3-kings', 769): 'is nothing and againe he said',
                ('3-kings', 770): 'sor ovr lord the god os',
                ('3-kings', 771): '@chap',
-               ('3-kings', 779): 'in samaria and washed his'}
+               ('3-kings', 779): 'in samaria and washed his',
+               # 1609 Douai OT Vol. 1 — 4 Kings (verified against A11777.xml <pb> & scans)
+               ('4-kings', 783): 'solowed them who also stood',
+               ('4-kings', 786): 'destroyed the cities everie',
+               ('4-kings', 791): 'he said wel my maister',
+               ('4-kings', 795): '@chap',
+               ('4-kings', 797): 'and elisevs spake to the',
+               ('4-kings', 798): 'srom elisevs came to his',
+               ('4-kings', 799): '@chap',
+               ('4-kings', 802): 'and achab had seventie sonnes',
+               ('4-kings', 803): 'beside the cabbin two and',
+               ('4-kings', 805): 'os yov goe in on',
+               ('4-kings', 807): 'kinges scribe and the high',
+               ('4-kings', 808): '@summary_cont',
+               ('4-kings', 810): 'in the second yeare os',
+               ('4-kings', 812): '@summary_cont',
+               ('4-kings', 818): 'al the sinnes os ieroboam',
+               ('4-kings', 825): '@chap',
+               ('4-kings', 830): 'heard it sayth ovr lord',
+               ('4-kings', 833): 'he reigned three monethes',
+               ('4-kings', 835): '@chap',
+               ('4-kings', 837): 'it came to passe in'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -472,7 +493,16 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('3-kings', 713): "''to gouerne''", ('3-kings', 715): 'CHAP.',
               ('3-kings', 758): 'of Ieroboam', ('3-kings', 759): "''warres''",
               ('3-kings', 768): 'is nothing.', ('3-kings', 770): 'CHAP.',
-              ('3-kings', 778): 'in Samaria,', ('3-kings', 779): 'THE'}
+              ('3-kings', 778): 'in Samaria,', ('3-kings', 779): 'THE',
+              ('4-kings', 780): 'an Angel', ('4-kings', 790): 'he ſayd:',
+              ('4-kings', 794): 'CAHP.', ('4-kings', 798): 'CHAP.',
+              ('4-kings', 802): 'ſide', ('4-kings', 804): 'of you',
+              ('4-kings', 807): "''earth,''", ('4-kings', 809): 'AND',
+              ('4-kings', 811): "''killeth''", ('4-kings', 817): 'al the',
+              ('4-kings', 820): 'of Ægypt', ('4-kings', 824): 'CHAP.',
+              ('4-kings', 825): '† And', ('4-kings', 829): 'heard it,',
+              ('4-kings', 832): 'he reigned', ('4-kings', 834): 'CHAP.',
+              ('4-kings', 836): 'it came', ('4-kings', 837): ''}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -497,7 +527,9 @@ SPLIT_WORDS = {('2-john', 717): ('excommuni', 'cated', 'excommunicated'),
                ('2-corinthians', 507): ('com', 'mend', 'commend'),
                ('hebrews', 641): ('in', 'terpretation,', 'interpretation,'),
                # 1609 Douai OT Vol. 1 — 1 Kings: 608 ends "imme-", 609 opens "diatly"
-               ('1-kings', 608): ('imme', 'diatly', 'immediatly')}
+               ('1-kings', 608): ('imme', 'diatly', 'immediatly'),
+               # 1609 Douai OT Vol. 1 — 4 Kings: 802 ends "be-", 803 opens "ſide"
+               ('4-kings', 802): ('be', 'ſide', 'beſide')}
 
 # Paragraph starts the OCR misses, each checked on the scan (wiki page in brackets):
 # beside a drop cap (31, 39, 56), on a page the OCR splits into two blocks (45), 10:40 (55),
@@ -524,6 +556,8 @@ SPLIT_SUMMARIES = {
     ('ruth', 4): 'Hath by her a',
     ('3-kings', 3): 'he asketh wiſdom',
     ('3-kings', 15): '16. VVho hauing',
+    ('4-kings', 13): '18. and to ſtrike the',
+    ('4-kings', 15): '8. Sellum',
 }
 
 # Outer-margin notes split across a page break in the 1582 print (verified on scans 2026-11-27).
@@ -622,4 +656,9 @@ SPLIT_NOTES = {
     ('3-kings', 771): 'and contemning',
     ('3-kings', 776): 'King Io{{ls}}aphat,',
     ('3-kings', 778): 'to put on his',
+    # 1609 Douai OT Vol. 1 — 4 Kings (verified on scans)
+    ('4-kings', 790): 'and al tho{{ls}}e',
+    ('4-kings', 800): 'vniu{{ls}}tly {{ls}}toned',
+    ('4-kings', 819): 'but when the',
+    ('4-kings', 825): 'by like',
 }

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{rh|261||Sacrifices.}}}}</noinclude>{{c|{{xx-larger|THE BOOKE LE-}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|261||Sacrifices.}}</noinclude>{{c|{{xx-larger|THE BOOKE LE-}}}}
 {{c|{{x-larger|VITICVS, IN HEBREW}}}}
 {{c|{{larger|VAICRA.}}}}
 
