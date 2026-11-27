@@ -952,7 +952,11 @@ def argument_body(intro, ii, roman, run=None):
 
     def mark(m):
         t = next(notes)
-        s = '\x02' if t in INNER_ARGUMENT_NOTES else '\x01'  # outer / inner: the page's parity decides
+        is_in = t in INNER_ARGUMENT_NOTES or (
+            run is not None and run.vol.unstarred_refs
+            and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t)))
+        )
+        s = '\x02' if is_in else '\x01'  # outer / inner: the page's parity decides
         return margin(s, finish(t, run=run)) + ('* ' if t.startswith('*') and not re.match(r'\*\s*\d', t) else '')
 
     paras = render_argument_paras(intro, roman, mark, run=run)
@@ -1062,7 +1066,8 @@ def main(argv):
         side_inner, side_outer = ('left', 'right') if wiki % 2 else ('right', 'left')
         chs = [t['ch'] for t in S[a:b] if t['kind'] == 'verse'] or [S[a]['ch'] if a < len(S) else 0]
         if run.cfg.running_topics is not None:
-            cha = next((lbl for a_, b_, lbl in run.cfg.running_topics if a_ <= wiki <= b_), '')
+            raw_lbl = next((lbl for a_, b_, lbl in run.cfg.running_topics if a_ <= wiki <= b_), '')
+            cha = raw_lbl[wiki % 2] if isinstance(raw_lbl, (list, tuple)) else raw_lbl
         else:
             cha = f'CHA. {to_roman(max(chs))}.'
         hw = run.cfg.holy_week

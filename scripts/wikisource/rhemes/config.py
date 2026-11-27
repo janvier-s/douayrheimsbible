@@ -71,7 +71,10 @@ def from_dict(name, d):
     if 'running' in d:
         d['running'] = tuple(d['running'])
     if 'running_topics' in d:
-        d['running_topics'] = tuple((int(a), int(b), str(lbl)) for a, b, lbl in d['running_topics'])
+        d['running_topics'] = tuple(
+            (int(a), int(b), tuple(str(x) for x in lbl) if isinstance(lbl, list) else str(lbl))
+            for a, b, lbl in d['running_topics']
+        )
     if 'title_lines' in d:
         d['title_lines'] = tuple(tuple(pair) for pair in d['title_lines'])
     if 'holy_week' in d:

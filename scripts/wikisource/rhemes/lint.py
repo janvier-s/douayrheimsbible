@@ -108,7 +108,7 @@ _TPL_BARE = re.compile(r'\{\{[a-zA-Z0-9 _/-]+\}\}')
 _TAG_OR_ATTR = re.compile(r'<[^>]+>|\b[a-zA-Z0-9_-]+="[^"]*"')
 _J_WORD = re.compile(r'\b[A-Za-z]*[jJ][A-Za-z]*\b')
 _ROMAN_J = re.compile(r'[ivxlcdm]+j', re.I)
-_LATIN_IJ = re.compile(r'[A-Za-z]*ij[s]?')
+_LATIN_IJ = re.compile(r'[A-Za-z]*ij(?:s|m|ns)?')
 _CHAP_OR_ANNOT = re.compile(r'\{\{c\|\{\{larger\|(?:\{\{sc\|Chap|A N N O T)')
 
 

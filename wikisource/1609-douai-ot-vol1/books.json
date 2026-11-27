@@ -29,5 +29,45 @@
 			[165, 170, "Iacob."],
 			[171, 173, "Ioſeph."]
 		]
+	},
+	"exodus": {
+		"first": 174,
+		"last": 280,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 174,
+		"first_head_cha": true,
+		"title_lines": [
+			["xx-larger", "THE BOOKE OF"],
+			["x-larger", "EXODVS. IN HEBREW"],
+			["larger", "VEELLE SEMOTH."]
+		],
+		"running": ["EXODVS.", "EXODVS."],
+		"running_topics": [
+			[175, 175, ""],
+			[176, 177, ["Iſraelites", "afflicted."]],
+			[178, 189, "Moyſes."],
+			[190, 203, ["Plagues", "of Ægypt."]],
+			[204, 211, "Paſch."],
+			[212, 215, ["Iſrael parteth", "out of Ægypt."]],
+			[216, 226, ""],
+			[227, 229, "Manna."],
+			[230, 231, ["Vvater of", "the rock. Amalec."]],
+			[232, 233, "Iethro."],
+			[234, 235, "Mount Sinai."],
+			[236, 236, "The Law."],
+			[237, 237, "Ceremonies."],
+			[238, 239, ""],
+			[240, 245, ["Iudicial", "lawes."]],
+			[246, 246, "Iudicial lawes."],
+			[247, 262, "Ceremonies."],
+			[263, 264, "Idolatrie committed."],
+			[265, 265, "and puniſhed."],
+			[266, 267, ["Moyſes prayeth", "for the people."]],
+			[268, 269, ["The law written", "in ſecond tables."]],
+			[270, 278, "Ceremonies."],
+			[279, 280, "The Tabernacle erected."]
+		]
 	}
 }

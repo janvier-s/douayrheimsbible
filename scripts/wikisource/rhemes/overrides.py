@@ -232,7 +232,18 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('genesis', 127): '@chap',
                ('genesis', 132): '@annhead',
                ('genesis', 138): '@annhead',
-               ('genesis', 154): '@annhead'}
+               ('genesis', 154): '@annhead',
+               # 1609 Douai OT Vol. 1 — Exodus (verified against A11777.xml <pb>)
+               ('exodus', 179): '@annhead',
+               ('exodus', 189): '@chap',
+               ('exodus', 212): '@chap',
+               ('exodus', 232): '@chap',
+               ('exodus', 236): 'and ovr lord spake al',
+               ('exodus', 243): 'is any man steale an',
+               ('exodus', 248): '@annhead',
+               ('exodus', 263): 'and the people seeing',
+               ('exodus', 266): '@chap',
+               ('exodus', 270): '@chap'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -400,4 +411,10 @@ SPLIT_NOTES = {
     ('genesis', 92): 'at the ioyful',
     ('genesis', 135): 'happened to Iacob,',
     ('genesis', 145): ('by Gods ', ('par', 'ticular', 'particular')),
+    # 1609 Douai OT Vol. 1 — Exodus (verified on scans)
+    ('exodus', 198): 'bea{{ls}}ts thought',
+    ('exodus', 244): 'being founded',
+    ('exodus', 256): ('The fir{{ls}}t ', ('pre', 'paration', 'preparation')),
+    ('exodus', 263): 'Gods promi{{ls}}e,',
+    ('exodus', 267): 'Bapti{{ls}}me be lo{{ls}}t,',
 }
