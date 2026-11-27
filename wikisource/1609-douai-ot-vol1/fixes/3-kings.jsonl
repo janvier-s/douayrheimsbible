@@ -1,1 +1,4 @@
 {"id":"3-kings-arg0-ahias","target":["odr-original"],"loc":"3-kings arg:0","old":"other actes of Abias, Elias, Eliſeus,","new":"other actes of Ahias, Elias, Eliſeus,","evidence":"1609 scan 2-kings-050 (p. 686): 'Ahias, Elias, Eliſeus,' (the prophet Ahias, not king Abias)","date":"2026-11-27"}
+
+{"id":"3-kings-17-24-is","target":["odr-original"],"loc":"3-kings 17:24","old":"in the mouth iſ true.","new":"in the mouth is true.","allow":["ls:shift"],"note":"word-final 'is' is printed with short s on 1609 p. 746; long-s here is an OCR error","evidence":"1609 scan 3-kings-060 (p. 746): word-final 'is' (modern short s, not long s)","date":"2026-11-27"}
+{"id":"3-kings-22-7-notea-schismatical","target":["odr-original"],"loc":"3-kings 22:7/notea","old":"the ſchiſmatieal falſe prophetes,","new":"the ſchiſmatical falſe prophetes,","evidence":"1609 scan 3-kings-071 (p. 757): 'the ſchiſmatical falſe prophetes,'","date":"2026-11-27"}

@@ -536,7 +536,16 @@ def build_stream(book, ann, run=None):
                     tt_intro[0]['block'] = True
                     S += tt_intro
         for art in (chap.get('articles', []) if (run is not None and run.vol.render_articles) else []):
-            art_head = '{{c|{{larger|' + finish(art['title'], run=run) + '}}}}'
+            if book_name == '3-kings' and ch == 7:
+                art_head = (
+                    "{{rule|80%}}\n\n"
+                    "{{c|{{x-larger|THE CONTINVANCE OF THE CHVRCH}}}}\n"
+                    "{{c|{{larger|AND RELIGION IN THE FOVRTH AGE: FROM}}}}\n"
+                    "{{c|{{larger|the parting of Iſrael out of Ægypt, to the fundation}}}}\n"
+                    "{{c|{{larger|of the Temple. The ſpace of 480. yeares.}}}}"
+                )
+            else:
+                art_head = '{{c|{{larger|' + finish(art['title'], run=run) + '}}}}'
             # Group any unanchored '◦' margin notes with the immediately following numbered marker
             # so they are emitted at their place without shifting later numbered <mn>[N]</mn> notes.
             art_by_marker, pending_unanchored = {}, []
@@ -554,10 +563,14 @@ def build_stream(book, ann, run=None):
                 for t in items:
                     if not t:
                         continue
-                    side = 'MINNER' if ITALIC_REF.match(t) else 'MOUTER'
+                    is_in = bool(ITALIC_REF.match(t)) or (
+                        run is not None and run.vol.unstarred_refs
+                        and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t)))
+                    )
+                    side = 'MINNER' if is_in else 'MOUTER'
                     out.append(f'{{{{{side}|' + finish(t, run=run) + '}}')
                 return ''.join(out)
-            art_paras = render_argument_paras(art, 1, _art_mark, run=run)
+            art_paras = render_argument_paras(art, 0 if (book_name == '3-kings' and ch == 7) else 1, _art_mark, run=run)
             if art_paras:
                 tt0 = tokens_of(art_head + '\n\n' + art_paras[0], ch=ch, kind='ann')
                 tt0[0]['block'] = True

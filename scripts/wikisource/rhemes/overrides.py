@@ -344,7 +344,26 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('2-kings', 678): '@chap',
                ('2-kings', 683): 'in his hovse sayd why',
                ('2-kings', 700): 'movntaynes were strycken and shaken',
-               ('2-kings', 701): 'and the poore people thov'}
+               ('2-kings', 701): 'and the poore people thov',
+               # 1609 Douai OT Vol. 1 — 3 Kings (verified against A11777.xml <pb> & scans)
+               ('3-kings', 713): 'better then him sels and slew',
+               ('3-kings', 714): '@summary_cont',
+               ('3-kings', 716): '@chap',
+               ('3-kings', 721): 'ovt os the wal and coming',
+               ('3-kings', 726): 'soote stoole as holie sathers',
+               ('3-kings', 727): 'his sonne king salomon bvilded',
+               ('3-kings', 728): 'day os the seventh moneth',
+               ('3-kings', 736): 'gentiles os al',
+               ('3-kings', 743): 'sathers is the heaven shal',
+               ('3-kings', 757): 'man os god that was disobedient',
+               ('3-kings', 759): 'os ieroboam arose and departed',
+               ('3-kings', 760): '@summary_cont',
+               ('3-kings', 761): 'side the king os ivda asa',
+               ('3-kings', 762): 'that he wrovght are not these',
+               ('3-kings', 769): 'is nothing and againe he said',
+               ('3-kings', 770): 'sor ovr lord the god os',
+               ('3-kings', 771): '@chap',
+               ('3-kings', 779): 'in samaria and washed his'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -449,7 +468,11 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('1-kings', 592): '', ('1-kings', 597): 'CHAP.', ('1-kings', 607): 'CHAP.',
               ('1-kings', 608): 'diatly', ('1-kings', 620): 'CHAP.', ('1-kings', 624): '',
               ('1-kings', 642): 'CHAP.', ('1-kings', 656): '',
-              ('2-kings', 677): 'CHAP.', ('2-kings', 700): '† And', ('2-kings', 706): 'THE'}
+              ('2-kings', 677): 'CHAP.', ('2-kings', 700): '† And', ('2-kings', 706): 'THE',
+              ('3-kings', 713): "''to gouerne''", ('3-kings', 715): 'CHAP.',
+              ('3-kings', 758): 'of Ieroboam', ('3-kings', 759): "''warres''",
+              ('3-kings', 768): 'is nothing.', ('3-kings', 770): 'CHAP.',
+              ('3-kings', 778): 'in Samaria,', ('3-kings', 779): 'THE'}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -499,6 +522,8 @@ NO_PARAS = {('matthew', 13): [[45, 0]], ('matthew', 19): [[5, 0], [8, 0]], ('mat
 # Chapter summaries split across a page break in the print: (book, chapter) -> substring ending page N.
 SPLIT_SUMMARIES = {
     ('ruth', 4): 'Hath by her a',
+    ('3-kings', 3): 'he asketh wiſdom',
+    ('3-kings', 15): '16. VVho hauing',
 }
 
 # Outer-margin notes split across a page break in the 1582 print (verified on scans 2026-11-27).
@@ -586,4 +611,15 @@ SPLIT_NOTES = {
     ('2-kings', 693): 'Iuda. So Semei',
     ('2-kings', 699): ('enimies being ', ('ſubuer', 'ted,', 'ſubuerted,')),
     ('2-kings', 701): ('yet the ful ', ('con', 'uerſion', 'conuerſion')),
+    # 1609 Douai OT Vol. 1 — 3 Kings (verified on scans)
+    ('3-kings', 720): ('that al ', ('car', 'ued', 'carued')),
+    ('3-kings', 736): 'not {{ls}}ee the',
+    ('3-kings', 743): 'they proceede',
+    ('3-kings', 745): ('and ', ('deuo', 'tion.', 'deuotion.')),
+    ('3-kings', 754): 'they {{ls}}acrificed',
+    ('3-kings', 758): "''that he might prouoke:",
+    ('3-kings', 760): 'and Abias had',
+    ('3-kings', 771): 'and contemning',
+    ('3-kings', 776): 'King Io{{ls}}aphat,',
+    ('3-kings', 778): 'to put on his',
 }

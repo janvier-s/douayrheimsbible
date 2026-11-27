@@ -9,7 +9,9 @@
 	"midpage_resets": [],
 	"running_overrides": {
 		"282": "{{rh|261||Sacrifices.}}",
-		"283": "{{rh|Sacrifices.|{{sc|Leviticvs.}}|262}}"
+		"283": "{{rh|Sacrifices.|{{sc|Leviticvs.}}|262}}",
+		"708": "{{rh|688|{{sc|First Booke}}|Dauid.}}",
+		"724": "{{rh|604|{{sc|Third Booke}}|Salomon.}}"
 	},
 	"nop_pages": [],
 	"unstarred_refs": true,

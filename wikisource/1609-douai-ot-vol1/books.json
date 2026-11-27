@@ -390,5 +390,52 @@
 			[657, 657, ""],
 			[658, 706, "Dauid."]
 		]
+	},
+	"3-kings": {
+		"first": 707,
+		"last": 779,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE THIRD BOOKE OF"],
+			["x-larger", "KINGES; ACCORDING TO THE"],
+			["larger", "HEBREWES THE FIRST OF MALACHIM."]
+		],
+		"running": ["THIRD BOOKE", "OF KINGES."],
+		"running_topics": [
+			[707, 707, ""],
+			[708, 710, "Dauid."],
+			[711, 711, "Dauid. Salomon."],
+			[712, 735, "Salomon."],
+			[736, 736, "Salomon"],
+			[737, 751, "Salomon."],
+			[752, 752, "Salomon dieth."],
+			[753, 753, "Roboam."],
+			[754, 755, "Ieroboam."],
+			[756, 756, "Ieroboam. Ahias."],
+			[757, 757, "Ieroboam."],
+			[758, 758, "Ieroboam dieth."],
+			[759, 759, "Roboam dieth."],
+			[760, 760, "of Iuda Abias. Aſa."],
+			[761, 761, "Of Iſrael Nadab."],
+			[762, 762, "of Iſrael Baaſa. Ela."],
+			[763, 763, "Of Iſrael Zambri. Amri."],
+			[764, 764, "Of Iſrael Achab."],
+			[765, 765, "Elias. Achab."],
+			[766, 766, "Achab. Elias"],
+			[767, 767, "the prophet. Achab."],
+			[768, 768, "Elias. Achab."],
+			[769, 770, "Elias. Iezabel."],
+			[771, 771, "Of Iſrael Achab."],
+			[772, 773, "of Iſrael Achab."],
+			[774, 774, "Achab. Naboth. Iezabel."],
+			[775, 775, "Achab. Iezabel. Naboth."],
+			[776, 776, "Achab. Elias"],
+			[777, 777, "Achab. Micheas a prophet"],
+			[778, 778, "Achab ſlaine."],
+			[779, 779, "Of Iuda Ioſaphat. Ioram."]
+		]
 	}
 }
