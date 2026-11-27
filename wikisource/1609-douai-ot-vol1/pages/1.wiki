@@ -1,0 +1,31 @@
+<noinclude><pagequality level="1" user="" /></noinclude>{{c|{{larger|THE}}}}
+
+{{c|{{xxx-larger|HOLIE BIBLE}}}}
+
+{{c|{{xx-larger|FAITHFVLLY TRANS-}}}}
+
+{{c|{{x-larger|LATED INTO ENGLISH,}}}}
+
+{{c|{{larger|OVT OF THE AVTHENTICAL}}}}
+
+{{c|{{smaller|LATIN.}}}}
+
+{{c|{{larger|Diligently conferred with the Hebrew, Greeke,}}}}
+{{c|and other Editions in diuers languages.}}
+
+{{center block|''With'' {{sc|Argvments}} ''of the Bookes, and Chapters:''{{br}}{{sc|Annotations}}: {{sc|Tables}}: ''and other helpes,''{{br}}''for better vnder{{ls}}tanding of the text: for di{{ls}}couerie of''{{br}}{{sc|Corrvptions}} ''in {{ls}}ome late tran{{ls}}lations: and''{{br}}''for clearing'' {{sc|Controversies}} ''in Religion.''}}
+
+{{c|{{sc|By the English College of Doway.}}}}
+
+{{rule|20em}}
+
+{{c|{{smaller|''Haurietis aquas in gaudio de fontibus Saluatoris.'' I{{ls}}aiæ. 12.}}}}
+{{c|{{smaller|You shal draw waters in ioy out of the Sauiours fountaines.}}}}
+
+{{c|{{larger|Printed at Doway by {{sc|Lavrence Kellam}},}}}}
+{{c|{{larger|at the {{ls}}igne of the holie Lambe.}}}}
+
+{{rule|8em}}
+
+{{c|M. DC. IX.}}
+{{nop}}<noinclude></noinclude>
