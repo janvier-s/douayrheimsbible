@@ -1,8 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|444|{{sc|Devteronomie.}}|Preceptes and}}</noinclude>and if thou delay, it shal be reputed to thee for {{ls}}inne. {{verse|chapter=23|verse=22|align=float}}† {{sup|∷}} {{outside L|∷ Vowes binde where otherwi{{ls}}e was no obligation.}} If thou wilt not promi{{ls}}e, thou shalt be without {{ls}}inne. {{verse|chapter=23|verse=23|align=float}}† But that which is once gone out of thy lippes, thou shalt ob{{ls}}erue, and shalt doe as thou ha{{ls}}t promi{{ls}}ed to our Lord thy God, and ha{{ls}}t {{ls}}poken with thy proper wil and thyne owne mouth.
-
-{{verse|chapter=23|verse=24|align=float}}† Entring into thy neighbours vineyarde, eate grapes as much as shal plea{{ls}}e thee: but carrie none out with thee.
-
-{{verse|chapter=23|verse=25|align=float}}† If thou enter into thy freindes corne, thou shalt breake the eares, and rubbe them in thy hand: but with a {{ls}}ikcle thou shalt not reape.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|444|{{sc|Devteronomie.}}|Preceptes and}}</noinclude>and if thou delay, it shal be reputed to thee for {{ls}}inne. {{verse|chapter=23|verse=22|align=float}}† {{sup|∷}} {{outside L|∷ Vowes binde where otherwi{{ls}}e was no obligation.}} If thou wilt not promi{{ls}}e, thou shalt be without {{ls}}inne. {{verse|chapter=23|verse=23|align=float}}† But that which is once gone out of thy lippes, thou shalt ob{{ls}}erue, and shalt doe as thou ha{{ls}}t promi{{ls}}ed to our Lord thy God, and ha{{ls}}t {{ls}}poken with thy proper wil and thyne owne mouth. {{verse|chapter=23|verse=24|align=float}}† Entring into thy neighbours vineyarde, eate grapes as much as shal plea{{ls}}e thee: but carrie none out with thee. {{verse|chapter=23|verse=25|align=float}}† If thou enter into thy freindes corne, thou shalt breake the eares, and rubbe them in thy hand: but with a {{ls}}ikcle thou shalt not reape.
 
 {{c|{{larger|{{sc|Chap. XXIIII.}}}}}}
 

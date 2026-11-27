@@ -1,6 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Iudgementes.|{{sc|Devteronomie.}}|427}}</noinclude>that our Lord may be turned from the wrath of his furie, and may haue mercie on thee, and multiplie thee as he {{ls}}ware to thy fathers,
-
-{{verse|chapter=13|verse=18|align=float}}† when thou shalt heare the voice of the Lord thy God, keeping al his preceptes, which I command thee this day, that thou maye{{ls}}t doe that which is plea{{ls}}ing in the {{ls}}ight of the Lord thy God.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Iudgementes.|{{sc|Devteronomie.}}|427}}</noinclude>that our Lord may be turned from the wrath of his furie, and may haue mercie on thee, and multiplie thee as he {{ls}}ware to thy fathers, {{verse|chapter=13|verse=18|align=float}}† when thou shalt heare the voice of the Lord thy God, keeping al his preceptes, which I command thee this day, that thou maye{{ls}}t doe that which is plea{{ls}}ing in the {{ls}}ight of the Lord thy God.
 
 {{c|{{larger|{{sc|Chap. XIIII.}}}}}}
 

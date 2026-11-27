@@ -156,11 +156,14 @@ def align(pages, S, run=None):
             if not (0 <= est_w < len(idx)):
                 continue
             est = idx[est_w]
+            nxt_ch = S[idx[lo + nxt.b]].get('ch')
+            if S[est]['kind'] != 'verse' or S[est].get('ch') != nxt_ch:
+                continue  # centered chapter summary/heading line: never snap backward across a chapter boundary
             # Glued OCR words make the line look shorter than it is, so the
             # estimate runs late: look back further than forward.
             for d in (0, -1, -2, 1, -3, -4, 2, -5, -6, -7, -8):
                 j = est + d
-                if 0 <= j < len(S) and S[j]['kind'] == 'verse' and S[j].get('w') == 0:
+                if 0 <= j < len(S) and S[j]['kind'] == 'verse' and S[j].get('w') == 0 and S[j].get('ch') == nxt_ch:
                     paras.add(j)
                     seen_lines.add(li)
                     break

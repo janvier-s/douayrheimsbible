@@ -1,6 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|382|{{sc|Nvmeri.}}|Sacrifices for}}</noinclude>two, {{verse|chapter=28|verse=29|align=float}}† euerie lambe the tenth part of a tenth, which together are {{ls}}euen lambes. a goate al{{ls}}o {{verse|chapter=28|verse=30|align=float}}† which is {{ls}}laine for expiation: be{{ls}}ide the euerla{{ls}}ting holocau{{ls}}t and the libamentes therof.
-
-{{verse|chapter=28|verse=31|align=float}}† Al shal you offer without blemish with their libamentes.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|382|{{sc|Nvmeri.}}|Sacrifices for}}</noinclude>two, {{verse|chapter=28|verse=29|align=float}}† euerie lambe the tenth part of a tenth, which together are {{ls}}euen lambes. a goate al{{ls}}o {{verse|chapter=28|verse=30|align=float}}† which is {{ls}}laine for expiation: be{{ls}}ide the euerla{{ls}}ting holocau{{ls}}t and the libamentes therof. {{verse|chapter=28|verse=31|align=float}}† Al shal you offer without blemish with their libamentes.
 
 {{c|{{larger|{{sc|Chap. XXIX.}}}}}}
 
