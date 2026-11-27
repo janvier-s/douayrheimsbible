@@ -9,7 +9,7 @@ from pathlib import Path
 import difflib, functools, json, re, sys, unicodedata
 import xml.etree.ElementTree as ET
 
-from . import paths, sources
+from . import paths, sources, xmlspan
 
 REPO = paths.REPO
 BOOKN = {
@@ -95,12 +95,12 @@ def flat(e, skip_notes=True):
     return ''.join(out)
 
 
-def walk(e, st, notes_out):
-    """Emit events in document order for the verse text of a chapter (annotations excluded)."""
+def walk(e, st, notes_out, skip_head=False):
+    """Emit events in document order for the verse text of a chapter (annotations/tracts excluded)."""
     t = ln(e)
-    if t in ('annotations',) or e.get('type') == 'annotations':
+    if t in ('annotations',) or e.get('type') in ('annotations', 'tract'):
         return
-    if t == 'div' and e.get('type') == 'annotations':
+    if t == 'head' and skip_head:
         return
     if t == 'argument':
         return
@@ -122,7 +122,7 @@ def walk(e, st, notes_out):
         if e.text:
             _add_text(st, e.text)
     for c in e:
-        walk(c, st, notes_out)
+        walk(c, st, notes_out, skip_head=skip_head)
         if c.tail:
             _add_text(st, c.tail)
 
@@ -138,22 +138,23 @@ def xml_root():
 
 
 def xml_chapters(book):
-    root = xml_root()
     if book == 'philemon':
+        root = xml_root()
         gos = next((d for d in root.iter() if ln(d) == 'div' and d.get('type') == 'argument'
                     and 'PHILEMON' in ((d.find('{http://www.tei-c.org/ns/1.0}head') if d.find('{http://www.tei-c.org/ns/1.0}head') is not None else ET.Element('')).text or '')), None)
-    else:
+    elif book in BOOKN:
+        root = xml_root()
         btype, bname = BOOKN[book]
-        gos = None
-        for d in root.iter():
-            if ln(d) == 'div' and d.get('type') == btype and d.get('n') == bname:
-                gos = d
-                break
+        gos = next((d for d in root.iter() if ln(d) == 'div' and d.get('type') == btype and d.get('n') == bname), None)
+    else:
+        raw = sources.xml_path().read_text()
+        span = next(((s, e) for k, s, e in xmlspan.spans(raw) if k == book), None)
+        gos = ET.fromstring(raw[span[0]:span[1]]) if span else None
     if gos is None:
         raise ValueError(f"Book {book} not found")
     chs = {}
-    for ch in gos:
-        if ln(ch) == 'div' and ch.get('type') == 'chapter':
+    for ch in gos.iter():
+        if ln(ch) == 'div' and ch.get('type') == 'chapter' and ch.get('n', '').isdigit():
             chs[int(ch.get('n'))] = ch
     if not chs:  # one-chapter epistles (2 John, 3 John, Jude): verses sit directly in the book div
         chs[1] = gos
@@ -162,26 +163,31 @@ def xml_chapters(book):
 
 def chapter_verses(ch):
     """-> {verse: (words[], flags[], notes[(anchor2, words)])}, text by verse."""
+    has_label = any(ln(x) == 'label' and x.get('type') == 'milestone' for x in ch.iter())
     st = Stream()
-    walk(ch, st, None)
-    cur = 0
+    walk(ch, st, None, skip_head=not has_label)
+    cur = 0 if has_label else 1
     verses = {}
-    buf = ''
-    pending_stroke = False
-
-    def flush_words(v, raw):
-        return raw
-
-    cur_raw = {}
-    cur_notes = {}
-    raw_acc = []
+    cur_raw = {} if has_label else {1: []}
+    cur_notes = {} if has_label else {1: []}
     for ev in st.ev:
         if ev[0] == 'verse':
             cur = int(re.sub(r'\D', '', ev[1]) or 0) or cur
             cur_raw.setdefault(cur, [])
             cur_notes.setdefault(cur, [])
         elif ev[0] == 'raw':
-            cur_raw.setdefault(cur, []).append(ev[1])
+            if not has_label and '†' in ev[1]:
+                chunks = ev[1].split('†')
+                if chunks[0]:
+                    cur_raw.setdefault(cur, []).append(chunks[0])
+                for seg in chunks[1:]:
+                    cur += 1
+                    cur_raw.setdefault(cur, [])
+                    cur_notes.setdefault(cur, [])
+                    if seg:
+                        cur_raw[cur].append(seg)
+            else:
+                cur_raw.setdefault(cur, []).append(ev[1])
         elif ev[0] == 'stroke':
             cur_raw.setdefault(cur, []).append('\x00')
         elif ev[0] == 'note':
@@ -211,17 +217,18 @@ def json_verse(v):
     # words and markers in order
     pos = 0
     plain = []
-    for m in re.finditer(r'<(cr|na)>\[(\d+)\]</\1>', text):
+    for m in re.finditer(r'<(cr|na)>(?:\[([^\]]+)\]|\(([^)]+)\)(?:\[[^\]]+\])?)</\1>', text):
         before = words(text[pos:m.start()])
         plain.extend(before)
+        lbl = m.group(2) or m.group(3)
         if m.group(1) == 'cr':
-            i = int(m.group(2)) - 1
+            i = int(lbl) - 1
             if i < len(crs):
                 notes.append((plain[-2:], words(crs[i]['text']), '*'))
         else:
-            n = nts.get(m.group(2))
+            n = nts.get(lbl)
             if n:
-                notes.append((plain[-2:], words(n['text']), m.group(2)))
+                notes.append((plain[-2:], words(n['text']), lbl))
         pos = m.end()
     plain.extend(words(text[pos:]))
     # unmarked notes (variant readings) have no marker in the text
