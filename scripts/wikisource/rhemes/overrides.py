@@ -46,7 +46,9 @@ ARGUMENT_TITLES = {('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger',
                                   ('larger', 'BOOKES.'),
                                   ('x-larger', 'The argument of the booke of Ioſue.')],
                    ('judges', 0): [('x-larger', 'THE ARGVMENT OF THE'),
-                                   ('larger', 'BOOKE OF IVDGES.')]}
+                                   ('larger', 'BOOKE OF IVDGES.')],
+                   ('1-kings', 0): [('x-larger', 'THE ARGVMENT OF THE FIRST'),
+                                    ('larger', 'BOOKE OF KINGES.')]}
 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
@@ -318,7 +320,22 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('judges', 581): 'as once and twise they',
                # 1609 Douai OT Vol. 1 — Ruth (verified against A11777.xml <pb> & scans)
                ('ruth', 589): 'sels downe and lie there',
-               ('ruth', 590): '@summary_cont'}
+               ('ruth', 590): '@summary_cont',
+               # 1609 Douai OT Vol. 1 — 1 Kings (verified against A11777.xml <pb> & scans)
+               ('1-kings', 598): '@chap',
+               ('1-kings', 602): 'in their secrete partes',
+               ('1-kings', 605): 'the men os israel issving',
+               ('1-kings', 608): '@chap',
+               ('1-kings', 620): 'os israel and he answered',
+               ('1-kings', 621): '@chap',
+               ('1-kings', 625): '@annhead',
+               ('1-kings', 627): 'wil geve him his davghter',
+               ('1-kings', 630): 'and to me they have geven',
+               ('1-kings', 642): 'his men with wordes and permitted',
+               ('1-kings', 643): '@chap',
+               ('1-kings', 649): 'set vpon to day david answered',
+               ('1-kings', 652): 'is it had bene an illvsion',
+               ('1-kings', 656): 'vpon it which when his esqvier'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -419,7 +436,10 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('judges', 536): 'THE', ('judges', 540): 'CHAP.', ('judges', 542): '',
               ('judges', 546): 'CHAP.', ('judges', 551): 'CHAP.', ('judges', 559): 'CHAP.',
               ('judges', 578): 'CHAP.', ('judges', 584): 'THE',
-              ('ruth', 589): "''{{ls}}onne,''", ('ruth', 591): 'Prieſthood'}
+              ('ruth', 589): "''{{ls}}onne,''", ('ruth', 591): 'Prieſthood',
+              ('1-kings', 592): '', ('1-kings', 597): 'CHAP.', ('1-kings', 607): 'CHAP.',
+              ('1-kings', 608): 'diatly', ('1-kings', 620): 'CHAP.', ('1-kings', 624): '',
+              ('1-kings', 642): 'CHAP.', ('1-kings', 656): ''}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -442,7 +462,9 @@ SPLIT_WORDS = {('2-john', 717): ('excommuni', 'cated', 'excommunicated'),
                ('1-timothy', 598): ('Epipha', 'nius', 'Epiphanius'),
                # 507 ends "com-", 508 opens "mend"; 641 ends "in-", 642 opens "terpretation,"
                ('2-corinthians', 507): ('com', 'mend', 'commend'),
-               ('hebrews', 641): ('in', 'terpretation,', 'interpretation,')}
+               ('hebrews', 641): ('in', 'terpretation,', 'interpretation,'),
+               # 1609 Douai OT Vol. 1 — 1 Kings: 608 ends "imme-", 609 opens "diatly"
+               ('1-kings', 608): ('imme', 'diatly', 'immediatly')}
 
 # Paragraph starts the OCR misses, each checked on the scan (wiki page in brackets):
 # beside a drop cap (31, 39, 56), on a page the OCR splits into two blocks (45), 10:40 (55),
@@ -537,4 +559,12 @@ SPLIT_NOTES = {
     ('judges', 567): 'her betray her',
     ('judges', 568): ('nettes, or ', ('o', 'therwiſe,', 'otherwiſe,')),
     ('judges', 580): ('his {{ls}}onne ', ('Phi', 'nees', 'Phinees')),
+    # 1609 Douai OT Vol. 1 — 1 Kings (verified on scans)
+    ('1-kings', 601): ('fal{{ls}}e god ', ('Apol', 'lo.', 'Apollo.')),
+    ('1-kings', 614): ('to come ', ('be', 'fore', 'before')),
+    ('1-kings', 629): 'prai{{ls}}es of one',
+    ('1-kings', 641): 'king by Gods',
+    ('1-kings', 648): 'were al{{ls}}o of',
+    ('1-kings', 653): 'Lord for me: {{ls}}o',
+    ('1-kings', 655): 'wounded by',
 }

@@ -328,5 +328,49 @@
 			[586, 586, "Elimelech. Noemi."],
 			[587, 591, "Booz."]
 		]
+	},
+	"1-kings": {
+		"first": 592,
+		"last": 656,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 592,
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE FIRST BOOKE"],
+			["x-larger", "OF SAMVEL, WHICH WE"],
+			["larger", "CAL THE FIRST OF"],
+			["larger", "KINGES."]
+		],
+		"running": ["FIRST BOOKE", "OF KINGES."],
+		"running_topics": [
+			[593, 593, ""],
+			[594, 595, "Heli. Samuel."],
+			[596, 597, "Heli. Samuel"],
+			[598, 599, "Heli. Samuel."],
+			[600, 600, "Heli dieth."],
+			[601, 607, "Samuel."],
+			[608, 610, "Samuel. Saul."],
+			[611, 611, "Samuel Saul."],
+			[612, 617, "Samuel. Saul."],
+			[618, 618, "Samuel."],
+			[619, 623, "Samuel. Saul."],
+			[624, 624, "Samuel. Saul. Dauid."],
+			[625, 628, "Dauid. Goliath."],
+			[629, 629, "Saul. Dauid. Ionathas."],
+			[630, 631, "Saul. Dauid."],
+			[632, 632, "Samuel. Saul. Dauid."],
+			[633, 635, "Saul. Dauid. Ionathas."],
+			[636, 636, "Dauid. Ionathas."],
+			[637, 645, "Dauid."],
+			[646, 648, "Saul. Dauid."],
+			[649, 649, "Dauid. Saul."],
+			[650, 650, "Saul conſulteth a"],
+			[651, 651, "pithonical ſpirite"],
+			[652, 654, "Dauid."],
+			[655, 655, "Dauid. Saul"],
+			[656, 656, "Saul ſlaine."]
+		]
 	}
 }
