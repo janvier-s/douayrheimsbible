@@ -507,7 +507,7 @@
 		"first": 838,
 		"last": 889,
 		"ornaments": false,
-		"golden": false,
+		"golden": true,
 		"ocr": "transkribus",
 		"first_head_cha": false,
 		"title_lines": [
