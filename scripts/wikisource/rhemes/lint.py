@@ -46,13 +46,14 @@ Checks (E = error, W = warning):
   W-spaced-caps spaced ALL-CAPS word other than A N N O T A T I O N S (use {{sc|…}} instead)
   W-modern-j  modern j/J word in early-print text (excluding Roman numerals and Latin -ij/-ijs)
 """
+import json
 import re
 import subprocess
 import sys
 import unicodedata
 from pathlib import Path
 
-from . import fidelity
+from . import fidelity, text, volume
 
 NOINC = re.compile(r'<noinclude>.*?</noinclude>', re.S)
 ITAL = re.compile(r"(?<!')''(?!')")
@@ -108,33 +109,12 @@ _TAG_OR_ATTR = re.compile(r'<[^>]+>|\b[a-zA-Z0-9_-]+="[^"]*"')
 _J_WORD = re.compile(r'\b[A-Za-z]*[jJ][A-Za-z]*\b')
 _ROMAN_J = re.compile(r'[ivxlcdm]+j', re.I)
 _LATIN_IJ = re.compile(r'[A-Za-z]*ij[s]?')
-_TRAIL_NOP = re.compile(r'\n?\{\{nop\}\}\s*$')
-_ORPHAN_HEAD = re.compile(r'(?:\{\{c\|\{\{(?:larger|x-larger|xx-larger|sc)\|[^\n]+\}\}\}\}\s*)+')
-_COLOPHON = re.compile(r'\b(?:LAVS DEO|FINIS|AMEN)\b', re.I)
-_NESTED_TPL = re.compile(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}')
-_ASCII_WORD = re.compile(r'[A-Za-z]+')
 _CHAP_OR_ANNOT = re.compile(r'\{\{c\|\{\{larger\|(?:\{\{sc\|Chap|A N N O T)')
 
 
 def rh_cells(block):
     """The cells of each {{rh|…}} in a block, split at top-level pipes."""
-    out = []
-    for m in _RH_OPEN.finditer(block):
-        depth, j, cells, cur = 1, m.end(), [], ''
-        while j < len(block) and depth:
-            if block.startswith('{{', j):
-                depth, cur, j = depth + 1, cur + '{{', j + 2
-            elif block.startswith('}}', j):
-                depth, j = depth - 1, j + 2
-                if depth:
-                    cur += '}}'
-            elif block[j] == '|' and depth == 1:
-                cells.append(cur)
-                cur, j = '', j + 1
-            else:
-                cur, j = cur + block[j], j + 1
-        out.append(cells + [cur])
-    return out
+    return [text.split_template_args(block, m.end())[0] for m in _RH_OPEN.finditer(block)]
 
 
 def braces(t):
@@ -158,15 +138,8 @@ def braces(t):
 def margin_notes(t):
     """Yield the text of each {{MarginNote|...}}, {{outside L|...}}, {{outside R|...}} and {{outside RL|...}}, nesting respected."""
     for m in _MN_OPEN.finditer(t):
-        depth, j = 1, m.end()
-        while j < len(t) and depth:
-            if t.startswith('{{', j):
-                depth, j = depth + 1, j + 2
-            elif t.startswith('}}', j):
-                depth, j = depth - 1, j + 2
-            else:
-                j += 1
-        yield t[m.start() + 2:j - 2]
+        end = text.scan_template(t, m.start())
+        yield t[m.start() + 2:end - 2]
 
 
 def near(s, a, b, w=22):
@@ -207,277 +180,237 @@ def fidelity_vs_head(d, ov):
     return out
 
 
-def lint(d, ov=None):
-    """List of (code, page, message). With overrides `ov`, also the fidelity check against git HEAD."""
-    out = fidelity_vs_head(d, ov) if ov is not None else []
-    files = sorted(Path(d).glob('*.wiki'), key=lambda f: int(f.stem))
-    nums = [int(f.stem) for f in files]
-    for a, b in zip(nums, nums[1:]):
-        if b != a + 1:
-            out.append(('E-gap', a, f'pages {a + 1}-{b - 1} missing from the run'))
-    book_starts = set()
-    bp = Path(d).parent / 'books.json'
-    if bp.exists():
-        import json
-        book_starts = {cfg['first'] for cfg in json.loads(bp.read_text()).values() if isinstance(cfg, dict) and 'first' in cfg}
-    last_ch = last_v = None
-    bodies = {}
-    for f in files:
-        n = int(f.stem)
-        if n in book_starts:
-            last_ch = last_v = None
-            if n == 695:  # 2 Peter 1:1-4 is on page 694
-                last_ch, last_v = 1, 4
-            if n == 717:  # 2 John 1:1-3 is on page 716
-                last_ch, last_v = 1, 3
-            if n == 719:  # 3 John 1:1-7 is on page 718
-                last_ch, last_v = 1, 7
-        t = f.read_text()
-        body = NOINC.sub('', t)
-        if not t.isascii() and unicodedata.normalize('NFC', t) != t:
-            out.append(('E-nfc', n, 'text is not NFC-normalised'))
+def _check_structure(n, t, body, blocks, foot, out):
+    if not t.startswith('<noinclude><pagequality '):
+        out.append(('E-tag', n, 'does not start with <noinclude><pagequality …>'))
+    if t.count('<noinclude>') != 2 or t.count('</noinclude>') != 2:
+        out.append(('E-tag', n, f'expected 2 <noinclude> blocks, found {t.count("<noinclude>")} open / {t.count("</noinclude>")} close'))
+    if not t.rstrip().endswith('</noinclude>'):
+        out.append(('E-tag', n, 'does not end with </noinclude>'))
+    for m in TAGS.finditer(body):
+        out.append(('E-tag', n, f'stray tag {m.group(0)!r}'))
+    if '{{outside' in body or '{{sidenotes' in t:
+        if len(blocks) != 2 or '{{sidenotes begin}}' not in blocks[0] or not blocks[1].rstrip().endswith('{{sidenotes end}}'):
+            out.append(('E-margin', n, '{{outside …}} notes need {{sidenotes begin}} in the header and {{sidenotes end}} at the end of the footer'))
+    if not blocks or '{{rh|' not in blocks[0]:
+        out.append(('W-header', n, 'no {{rh}} running head'))
+    if blocks:
+        for m in _RH_TPL.finditer(blocks[0]):
+            bare = _SC_TPL.sub('', m.group(1))
+            if _CAPS2.search(_ROMAN_DOT.sub('', bare)):
+                out.append(('W-rh-caps', n, f'capitals in the running head: use small caps ({m.group(0)[:50]})'))
+        for m in _RH1_TPL.finditer(blocks[0]):  # centred head (front matter)
+            bare = _SC_TPL.sub('', m.group(1))
+            if _CAPS2.search(bare):
+                out.append(('W-rh-caps', n, f'capitals in the centred running head: use small caps ({m.group(0)[:50]})'))
+    m = _PAGEQUALITY.search(t)
+    if m and int(m.group(1)) >= 3 and not m.group(2).strip():
+        out.append(('E-status', n, f'pagequality level {m.group(1)} without a named proofreader: use level 1'))
+    for cells in rh_cells(foot):
+        if len(cells) > 2 and cells[2].strip():
+            out.append(('W-catchword', n, f'catchword {cells[2]!r} in a footer {{{{rh}}}}: use {{{{continues|…}}}}'))
+        sig = [c for k, c in enumerate(cells) if SIGNATURE.match(c.strip()) and (k == 1 or ' ' in c.strip())]
+        if sig:  # a bare letter only in the centre cell, where the print sets it; with ij/iij anywhere
+            out.append(('W-signature', n, f'signature mark in the footer: {foot[:60]!r}'))
 
-        # page structure
-        if not t.startswith('<noinclude><pagequality '):
-            out.append(('E-tag', n, 'does not start with <noinclude><pagequality …>'))
-        if t.count('<noinclude>') != 2 or t.count('</noinclude>') != 2:
-            out.append(('E-tag', n, f'expected 2 <noinclude> blocks, found {t.count("<noinclude>")} open / {t.count("</noinclude>")} close'))
-        if not t.rstrip().endswith('</noinclude>'):
-            out.append(('E-tag', n, 'does not end with </noinclude>'))
-        for m in TAGS.finditer(body):
-            out.append(('E-tag', n, f'stray tag {m.group(0)!r}'))
-        blocks = _NOINC_CAP.findall(t)
-        if '{{outside' in body or '{{sidenotes' in t:
-            if len(blocks) != 2 or '{{sidenotes begin}}' not in blocks[0] or not blocks[1].rstrip().endswith('{{sidenotes end}}'):
-                out.append(('E-margin', n, '{{outside …}} notes need {{sidenotes begin}} in the header and {{sidenotes end}} at the end of the footer'))
-        if not blocks or '{{rh|' not in blocks[0]:
-            out.append(('W-header', n, 'no {{rh}} running head'))
-        if blocks:
-            for m in _RH_TPL.finditer(blocks[0]):
-                bare = _SC_TPL.sub('', m.group(1))
-                if _CAPS2.search(_ROMAN_DOT.sub('', bare)):
-                    out.append(('W-rh-caps', n, f'capitals in the running head: use small caps ({m.group(0)[:50]})'))
-            for m in _RH1_TPL.finditer(blocks[0]):  # centred head (front matter)
-                bare = _SC_TPL.sub('', m.group(1))
-                if _CAPS2.search(bare):
-                    out.append(('W-rh-caps', n, f'capitals in the centred running head: use small caps ({m.group(0)[:50]})'))
-        m = _PAGEQUALITY.search(t)
-        if m and int(m.group(1)) >= 3 and not m.group(2).strip():
-            out.append(('E-status', n, f'pagequality level {m.group(1)} without a named proofreader: use level 1'))
-        foot = blocks[-1] if len(blocks) > 1 else ''
-        for cells in rh_cells(foot):
-            if len(cells) > 2 and cells[2].strip():
-                out.append(('W-catchword', n, f'catchword {cells[2]!r} in a footer {{{{rh}}}}: use {{{{continues|…}}}}'))
-            sig = [c for k, c in enumerate(cells) if SIGNATURE.match(c.strip()) and (k == 1 or ' ' in c.strip())]
-            if sig:  # a bare letter only in the centre cell, where the print sets it; with ij/iij anywhere
-                out.append(('W-signature', n, f'signature mark in the footer: {foot[:60]!r}'))
 
-        # italics and bold
-        ni = len(ITAL.findall(body))
-        if ni % 2:
-            out.append(('E-ital', n, f'unbalanced italics ({ni} markers): close at the page end, reopen on the next'))
-        for blk in blocks:
-            if len(ITAL.findall(blk)) % 2:
-                out.append(('E-foot-ital', n, f'unbalanced italics in running head/footer: {blk[-60:]!r}'))
-            for m in _FOUR_QUOTES.finditer(blk):
-                out.append(('E-foot-ital', n, f'{len(m.group(0))} apostrophes in a row in running head/footer near …{near(blk, m.start(), m.end())}'))
-        nb = len(BOLD.findall(body))
-        if nb % 2:
-            out.append(('E-bold', n, f"odd number of ''' ({nb})"))
-        for m in _FOUR_QUOTES.finditer(body):
-            out.append(('E-ital', n, f'{len(m.group(0))} apostrophes in a row near …{near(body, m.start(), m.end())}'))
-        # Arabic numerals are never set in italic in the 1582 print (owner 2026-11-26)
-        for region in (body, foot):
-            for line in region.split('\n'):
-                if "''" not in line or not _DIGIT.search(line):
-                    continue
-                pos_i, ln_len = 0, len(line)
-                while pos_i < ln_len:
-                    if line.startswith("'''", pos_i):
-                        while pos_i < ln_len and line[pos_i] == "'":
-                            pos_i += 1
-                        continue
-                    if line.startswith("''", pos_i):
-                        end_i = pos_i + 2
-                        while end_i < ln_len and not (line.startswith("''", end_i) and not line.startswith("'''", end_i)):
-                            if line.startswith("'''", end_i):
-                                while end_i < ln_len and line[end_i] == "'":
-                                    end_i += 1
-                            else:
-                                end_i += 1
-                        if end_i < ln_len:
-                            plain_inner = _OPAQUE.sub('', line[pos_i + 2:end_i])
-                            if _DIGIT.search(plain_inner):
-                                out.append(('E-ital', n, f'numeral inside italics near …{near(line, pos_i, min(end_i + 2, pos_i + 40))}'))
-                            pos_i = end_i + 2
-                            continue
-                    pos_i += 1
-
-        # templates
-        p = braces(t)
-        if p:
-            out.append(('E-brace', n, p))
-        for m in SENT.finditer(t):
-            out.append(('E-sentinel', n, f'leftover {m.group(0)!r} near …{near(t, m.start(), m.end())}'))
-        for tpl in margin_notes(body):
-            if tpl.startswith('outside'):
-                note = _OUTSIDE_PFX.sub('', tpl)
-                if not INNER.sub('', _LANG_OR_SC.sub(r'\1', note)).strip():
-                    out.append(('E-margin', n, 'empty margin note'))
+def _check_italics_bold(n, body, blocks, foot, out):
+    ni = len(ITAL.findall(body))
+    if ni % 2:
+        out.append(('E-ital', n, f'unbalanced italics ({ni} markers): close at the page end, reopen on the next'))
+    for blk in blocks:
+        if len(ITAL.findall(blk)) % 2:
+            out.append(('E-foot-ital', n, f'unbalanced italics in running head/footer: {blk[-60:]!r}'))
+        for m in _FOUR_QUOTES.finditer(blk):
+            out.append(('E-foot-ital', n, f'{len(m.group(0))} apostrophes in a row in running head/footer near …{near(blk, m.start(), m.end())}'))
+    nb = len(BOLD.findall(body))
+    if nb % 2:
+        out.append(('E-bold', n, f"odd number of ''' ({nb})"))
+    for m in _FOUR_QUOTES.finditer(body):
+        out.append(('E-ital', n, f'{len(m.group(0))} apostrophes in a row near …{near(body, m.start(), m.end())}'))
+    # Arabic numerals are never set in italic in the 1582 print (owner 2026-11-26)
+    for region in (body, foot):
+        for line in region.split('\n'):
+            if "''" not in line or not _DIGIT.search(line):
                 continue
-            if not (_MN_MARGIN.search(tpl) and _MN_WIDTH.search(tpl) and '|text=' in tpl):
-                out.append(('E-margin', n, f'malformed margin note: {tpl[:70]!r}'))
-            elif not INNER.sub('', _LANG_OR_SC.sub(r'\1', tpl.split('|text=', 1)[1])).strip():
-                out.append(('E-margin', n, 'empty margin note'))
-
-        # hws/hwe title parameter check (required when param 2 has {{ls}} to avoid malformed HTML in Page: space)
-        for m in _HW_OPEN.finditer(body):
-            depth, j = 1, m.end()
-            while j < len(body) and depth:
-                if body.startswith('{{', j):
-                    depth, j = depth + 1, j + 2
-                elif body.startswith('}}', j):
-                    depth, j = depth - 1, j + 2
-                else:
-                    j += 1
-            tpl = body[m.start():j]
-            if tpl.startswith('{{hws|'):
-                prefix = _HWS_PFX.match(tpl)
-                if prefix and prefix.group(1).endswith('-'):
-                    out.append(('E-hw-title', n, f'hws prefix ends with hyphen (template adds one automatically): {tpl[:60]}'))
-            title = _HW_TITLE.search(tpl)
-            if not title:
-                out.append(('E-hw-title', n, f'hyphen template without |title=: {tpl[:50]}'))
-            elif _HW_BAD_TITLE.search(title.group(1)):
-                out.append(('E-hw-title', n, f'hyphen template title must be plain text: {tpl[:60]}'))
-
-        for m in _SUP_SPLIT.finditer(body):
-            out.append(('E-margin', n, f'margin letter {{{{sup|…}}}} splits a word near …{near(body, m.start(), m.end())}'))
-        for m in _LEMMA_SPLIT.finditer(body):  # 'l{{sup|‖}} et': the mark inside 'let'
-            out.append(('E-lemma-split', n, f'‖ splits a word: {body[max(0, m.start() - 15):m.end() + 10]}'))
-        depth = 0  # template depth at the start of each line: breaks inside {{center|…}} blocks are layout
-        body_lines = body.split('\n')
-        for a_line, b_line in zip(body_lines, body_lines[1:]):
-            depth += a_line.count('{{') - a_line.count('}}')
-            if depth == 0 and a_line.strip() and b_line.strip() and not (
-                    BLOCKLINE.match(a_line) or BLOCKLINE.match(b_line) or a_line.rstrip().endswith('}}')):
-                out.append(('W-linebreak', n, f'single line break inside a paragraph near …{a_line[-30:]!r}'))
-        bodies[n] = body
-
-        # margin note inside unclosed italics check (MediaWiki parser issue: italics cannot extend over floated span)
-        for para in body.split('\n\n'):
-            pos = 0
-            in_ital = False
-            while pos < len(para):
-                if para.startswith('{{', pos):
-                    depth, j = 1, pos + 2
-                    while j < len(para) and depth:
-                        if para.startswith('{{', j):
-                            depth, j = depth + 1, j + 2
-                        elif para.startswith('}}', j):
-                            depth, j = depth - 1, j + 2
+            pos_i, ln_len = 0, len(line)
+            while pos_i < ln_len:
+                if line.startswith("'''", pos_i):
+                    while pos_i < ln_len and line[pos_i] == "'":
+                        pos_i += 1
+                    continue
+                if line.startswith("''", pos_i):
+                    end_i = pos_i + 2
+                    while end_i < ln_len and not (line.startswith("''", end_i) and not line.startswith("'''", end_i)):
+                        if line.startswith("'''", end_i):
+                            while end_i < ln_len and line[end_i] == "'":
+                                end_i += 1
                         else:
-                            j += 1
-                    tmpl = para[pos:j]
-                    pos = j
-                    if in_ital and (tmpl.startswith(('{{MarginNote', '{{outside')) or "''" in tmpl):
-                        out.append(('E-tpl-italic', n, f'template inside unclosed italics near …{near(para, pos - len(tmpl), pos)}'))
-                elif para.startswith("'''''", pos):
-                    in_ital = not in_ital
-                    pos += 5
-                elif para.startswith("'''", pos):
-                    pos += 3
-                elif para.startswith("''", pos):
-                    in_ital = not in_ital
-                    pos += 2
-                else:
-                    pos += 1
+                            end_i += 1
+                    if end_i < ln_len:
+                        plain_inner = _OPAQUE.sub('', line[pos_i + 2:end_i])
+                        if _DIGIT.search(plain_inner):
+                            out.append(('E-ital', n, f'numeral inside italics near …{near(line, pos_i, min(end_i + 2, pos_i + 40))}'))
+                        pos_i = end_i + 2
+                        continue
+                pos_i += 1
 
-        # dark mode / table checks
-        if '{|' in body:
-            for tbl in _TABLE.finditer(body):
-                tbl_text = tbl.group(0)
-                for m in _TBL_BG.finditer(tbl_text):
-                    out.append(('E-darkmode', n, "table style contains 'background' which triggers MediaWiki night-mode color:#202122; omit background entirely"))
-                for m in _TBL_TH.finditer(tbl_text):
-                    out.append(('E-darkmode', n, "table header '!' (th) creates default browser/skin borders and shading; use standard '|' (td) with bold text instead"))
 
-        # verse sequence and marks
-        for m in VERSE.finditer(body):
-            ch, v = int(m.group(1) or m.group(3)), int(m.group(2) or m.group(4))
-            if n == 718 and v == 1:  # 3 John begins mid-page on page 718
-                last_ch = last_v = None
-            if ch != last_ch:
-                if v != 1:
-                    out.append(('E-verse', n, f'chapter {ch} starts at verse {v}'))
-            elif v != last_v + 1:
-                out.append(('E-verse', n, f'{ch}:{v} follows {ch}:{last_v}'))
-            last_ch, last_v = ch, v
-            # the print sets † at every verse start but a chapter's first, under its drop initial (§2.1)
-            # {{dropinitial|T|fl={{verse|…}}}}, or a chapter's first verse set before its initial: no †
-            in_drop = body.startswith('}}', m.end()) or v == 1
-            if (m.group(3) or '{{sidenotes begin}}' in t) and not in_drop and not body.startswith(('†', '{{di|'), m.end()):
-                out.append(('W-mark', n, f'{ch}:{v} lacks the print\'s † after the verse number'))
+def _check_templates_margins(n, t, body, body_lines, out):
+    p = braces(t)
+    if p:
+        out.append(('E-brace', n, p))
+    for m in SENT.finditer(t):
+        out.append(('E-sentinel', n, f'leftover {m.group(0)!r} near …{near(t, m.start(), m.end())}'))
+    for tpl in margin_notes(body):
+        if tpl.startswith('outside'):
+            note = _OUTSIDE_PFX.sub('', tpl)
+            if not INNER.sub('', _LANG_OR_SC.sub(r'\1', note)).strip():
+                out.append(('E-margin', n, 'empty margin note'))
+            continue
+        if not (_MN_MARGIN.search(tpl) and _MN_WIDTH.search(tpl) and '|text=' in tpl):
+            out.append(('E-margin', n, f'malformed margin note: {tpl[:70]!r}'))
+        elif not INNER.sub('', _LANG_OR_SC.sub(r'\1', tpl.split('|text=', 1)[1])).strip():
+            out.append(('E-margin', n, 'empty margin note'))
 
-        # spacing and quotes
-        for lineno, line in enumerate(body_lines, 1):
-            if line != line.rstrip():
-                out.append(('W-space', n, f'trailing space on body line {lineno}'))
-            plain = line
-            while INNER.search(plain):
-                plain = INNER.sub('X', plain)
-            for m in _BAD_SPACE.finditer(plain):
-                out.append(('W-space', n, f'{m.group(0)!r} near …{near(plain, m.start(), m.end())}'))
-        for m in _NOTE_SPACE_PUNCT.finditer(body):
-            out.append(('W-space', n, f'space before a margin note that precedes punctuation near …{near(body, m.start(), m.start() + 1)}'))
-        flat = body
-        while INNER.search(flat):
-            flat = INNER.sub('', flat)
-        for m in _DBL_QUOTE.finditer(flat):
-            out.append(('W-quote', n, f'quote mark near …{near(flat, m.start(), m.end())}'))
+    # hws/hwe title parameter check (required when param 2 has {{ls}} to avoid malformed HTML in Page: space)
+    for m in _HW_OPEN.finditer(body):
+        tpl = body[m.start():text.scan_template(body, m.start())]
+        if tpl.startswith('{{hws|'):
+            prefix = _HWS_PFX.match(tpl)
+            if prefix and prefix.group(1).endswith('-'):
+                out.append(('E-hw-title', n, f'hws prefix ends with hyphen (template adds one automatically): {tpl[:60]}'))
+        title = _HW_TITLE.search(tpl)
+        if not title:
+            out.append(('E-hw-title', n, f'hyphen template without |title=: {tpl[:50]}'))
+        elif _HW_BAD_TITLE.search(title.group(1)):
+            out.append(('E-hw-title', n, f'hyphen template title must be plain text: {tpl[:60]}'))
 
-        # long-s hygiene (RULES §3.1): never s{{ls}} or word-final i{{ls}}/a{{ls}}
-        for m in _ILLEGAL_LONGS.finditer(body):
-            out.append(('E-longs', n, f'illegal long-s {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
+    for m in _SUP_SPLIT.finditer(body):
+        out.append(('E-margin', n, f'margin letter {{{{sup|…}}}} splits a word near …{near(body, m.start(), m.end())}'))
+    for m in _LEMMA_SPLIT.finditer(body):  # 'l{{sup|‖}} et': the mark inside 'let'
+        out.append(('E-lemma-split', n, f'‖ splits a word: {body[max(0, m.start() - 15):m.end() + 10]}'))
+    depth = 0  # template depth at the start of each line: breaks inside {{center|…}} blocks are layout
+    for a_line, b_line in zip(body_lines, body_lines[1:]):
+        depth += a_line.count('{{') - a_line.count('}}')
+        if depth == 0 and a_line.strip() and b_line.strip() and not (
+                BLOCKLINE.match(a_line) or BLOCKLINE.match(b_line) or a_line.rstrip().endswith('}}')):
+            out.append(('W-linebreak', n, f'single line break inside a paragraph near …{a_line[-30:]!r}'))
 
-        # foreign scripts must be wrapped in {{lang|…}} (RULES §3.9)
-        body_no_lang = _LANG_TPL.sub(' ', body) if '{{lang|' in body else body
-        if not body_no_lang.isascii():
-            for m in _FOREIGN_SCRIPT.finditer(body_no_lang):
-                out.append(('E-lang', n, f'unwrapped foreign script {m.group(0)!r} (use {{{{lang|…}}}}): …{near(body_no_lang, m.start(), m.end())}'))
 
-        # editorial / encoding artifacts
-        for m in _ARTIFACT.finditer(body):
-            out.append(('E-artifact', n, f'encoding/editorial artifact {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
+def _check_tpl_italic(n, body, out):
+    """Margin note or italic-bearing template inside unclosed italics (MediaWiki parser issue)."""
+    for para in body.split('\n\n'):
+        pos, in_ital = 0, False
+        while pos < len(para):
+            if para.startswith('{{', pos):
+                end = text.scan_template(para, pos)
+                tmpl = para[pos:end]
+                pos = end
+                if in_ital and (tmpl.startswith(('{{MarginNote', '{{outside')) or "''" in tmpl):
+                    out.append(('E-tpl-italic', n, f'template inside unclosed italics near …{near(para, pos - len(tmpl), pos)}'))
+            elif para.startswith("'''''", pos):
+                in_ital = not in_ital
+                pos += 5
+            elif para.startswith("'''", pos):
+                pos += 3
+            elif para.startswith("''", pos):
+                in_ital = not in_ital
+                pos += 2
+            else:
+                pos += 1
 
-        # spaced ALL-CAPS words other than A N N O T A T I O N S (RULES §4.4)
-        for m in _SPACED_CAPS.finditer(body):
-            if m.group(0).replace(' ', '') != 'ANNOTATIONS':
-                out.append(('W-spaced-caps', n, f'spaced capitals {m.group(0)!r} (use {{{{sc|…}}}} if small caps)'))
 
-        # modern j/J in early-print text (RULES §3.3; excludes Roman numerals & Latin -ij/-ijs)
-        if 'j' in body_no_lang or 'J' in body_no_lang:
-            j_txt = _TPL_OPEN.sub(' ', body_no_lang)
-            j_txt = _TPL_BARE.sub(' ', j_txt)
-            j_txt = _TAG_OR_ATTR.sub(' ', j_txt)
-            for m in _J_WORD.finditer(j_txt):
-                w = m.group(0)
-                if not (_ROMAN_J.fullmatch(w) or _LATIN_IJ.fullmatch(w)
-                        or w.lower() in ('justify', 'adjust', 'object')):
-                    out.append(('W-modern-j', n, f'modern j/J word {w!r} near …{near(j_txt, m.start(), m.end())}'))
+def _check_tables(n, body, out):
+    if '{|' not in body:
+        return
+    for tbl in _TABLE.finditer(body):
+        tbl_text = tbl.group(0)
+        for _ in _TBL_BG.finditer(tbl_text):
+            out.append(('E-darkmode', n, "table style contains 'background' which triggers MediaWiki night-mode color:#202122; omit background entirely"))
+        for _ in _TBL_TH.finditer(tbl_text):
+            out.append(('E-darkmode', n, "table header '!' (th) creates default browser/skin borders and shading; use standard '|' (td) with bold text instead"))
 
-        # orphaned trailing heading or short drop-initial tail (shifted page-break candidate)
-        end_clean = _TRAIL_NOP.sub('', body.rstrip())
-        paras_list = [pp.strip() for pp in end_clean.split('\n\n') if pp.strip()]
-        if len(paras_list) >= 2:
-            last_para = paras_list[-1]
-            if _ORPHAN_HEAD.fullmatch(last_para) and not _COLOPHON.search(last_para):
-                out.append(('W-orphan', n, f'trailing heading at page foot: {last_para[:60]!r}'))
-            elif '{{dropinitial|' in last_para:
-                after_di = last_para.split('{{dropinitial|', 1)[1]
-                plain_di = _NESTED_TPL.sub(' ', after_di)
-                if len(_ASCII_WORD.findall(plain_di)) < 10:
-                    out.append(('W-orphan', n, f'short drop-initial tail at page foot: {last_para[:60]!r}'))
+
+def _check_verses(n, t, body, last_ch, last_v, midpage_resets, out):
+    for m in VERSE.finditer(body):
+        ch, v = int(m.group(1) or m.group(3)), int(m.group(2) or m.group(4))
+        if n in midpage_resets and v == 1:  # new book begins mid-page (configured in volume.json)
+            last_ch = last_v = None
+        if ch != last_ch:
+            if v != 1:
+                out.append(('E-verse', n, f'chapter {ch} starts at verse {v}'))
+        elif v != last_v + 1:
+            out.append(('E-verse', n, f'{ch}:{v} follows {ch}:{last_v}'))
+        last_ch, last_v = ch, v
+        # the print sets † at every verse start but a chapter's first, under its drop initial (§2.1)
+        # {{dropinitial|T|fl={{verse|…}}}}, or a chapter's first verse set before its initial: no †
+        in_drop = body.startswith('}}', m.end()) or v == 1
+        if (m.group(3) or '{{sidenotes begin}}' in t) and not in_drop and not body.startswith(('†', '{{di|'), m.end()):
+            out.append(('W-mark', n, f'{ch}:{v} lacks the print\'s † after the verse number'))
+    return last_ch, last_v
+
+
+def _check_spacing_quotes(n, body, body_lines, out):
+    for lineno, line in enumerate(body_lines, 1):
+        if line != line.rstrip():
+            out.append(('W-space', n, f'trailing space on body line {lineno}'))
+        plain = line
+        while INNER.search(plain):
+            plain = INNER.sub('X', plain)
+        for m in _BAD_SPACE.finditer(plain):
+            out.append(('W-space', n, f'{m.group(0)!r} near …{near(plain, m.start(), m.end())}'))
+    for m in _NOTE_SPACE_PUNCT.finditer(body):
+        out.append(('W-space', n, f'space before a margin note that precedes punctuation near …{near(body, m.start(), m.start() + 1)}'))
+    flat = body
+    while INNER.search(flat):
+        flat = INNER.sub('', flat)
+    for m in _DBL_QUOTE.finditer(flat):
+        out.append(('W-quote', n, f'quote mark near …{near(flat, m.start(), m.end())}'))
+
+
+def _check_orthography_artifacts(n, body, out):
+    # long-s hygiene (RULES §3.1): never s{{ls}} or word-final i{{ls}}/a{{ls}}
+    for m in _ILLEGAL_LONGS.finditer(body):
+        out.append(('E-longs', n, f'illegal long-s {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
+
+    # foreign scripts must be wrapped in {{lang|…}} (RULES §3.9)
+    body_no_lang = _LANG_TPL.sub(' ', body) if '{{lang|' in body else body
+    if not body_no_lang.isascii():
+        for m in _FOREIGN_SCRIPT.finditer(body_no_lang):
+            out.append(('E-lang', n, f'unwrapped foreign script {m.group(0)!r} (use {{{{lang|…}}}}): …{near(body_no_lang, m.start(), m.end())}'))
+
+    # editorial / encoding artifacts
+    for m in _ARTIFACT.finditer(body):
+        out.append(('E-artifact', n, f'encoding/editorial artifact {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
+
+    # spaced ALL-CAPS words other than A N N O T A T I O N S (RULES §4.4)
+    for m in _SPACED_CAPS.finditer(body):
+        if m.group(0).replace(' ', '') != 'ANNOTATIONS':
+            out.append(('W-spaced-caps', n, f'spaced capitals {m.group(0)!r} (use {{{{sc|…}}}} if small caps)'))
+
+    # modern j/J in early-print text (RULES §3.3; excludes Roman numerals & Latin -ij/-ijs)
+    if 'j' in body_no_lang or 'J' in body_no_lang:
+        j_txt = _TPL_OPEN.sub(' ', body_no_lang)
+        j_txt = _TPL_BARE.sub(' ', j_txt)
+        j_txt = _TAG_OR_ATTR.sub(' ', j_txt)
+        for m in _J_WORD.finditer(j_txt):
+            w = m.group(0)
+            if not (_ROMAN_J.fullmatch(w) or _LATIN_IJ.fullmatch(w)
+                    or w.lower() in ('justify', 'adjust', 'object')):
+                out.append(('W-modern-j', n, f'modern j/J word {w!r} near …{near(j_txt, m.start(), m.end())}'))
+
+    # orphaned trailing heading or short drop-initial tail (shifted page-break candidate)
+    orphan = text.orphan_foot_kind(body)
+    if orphan:
+        kind, last_para = orphan
+        if kind == 'heading':
+            out.append(('W-orphan', n, f'trailing heading at page foot: {last_para[:60]!r}'))
+        else:
+            out.append(('W-orphan', n, f'short drop-initial tail at page foot: {last_para[:60]!r}'))
+
+
+def _check_cross_page_nop(bodies, out):
     for n, body in bodies.items():
         nxt = bodies.get(n + 1)
         ends = body.rstrip()
@@ -487,6 +420,45 @@ def lint(d, ov=None):
             lead.startswith('{{c|{{larger|') and not _CHAP_OR_ANNOT.match(lead))
         if nxt is not None and OPENS_PARA.match(lead) and not new_work and not ends.endswith(('\n{{nop}}', '|}')):
             out.append(('W-nop', n, f'page {n + 1} opens a paragraph: end this page with {{{{nop}}}} on its own line'))
+
+
+def lint(d, ov=None):
+    """List of (code, page, message). With overrides `ov`, also the fidelity check against git HEAD."""
+    out = fidelity_vs_head(d, ov) if ov is not None else []
+    files = sorted(Path(d).glob('*.wiki'), key=lambda f: int(f.stem))
+    nums = [int(f.stem) for f in files]
+    for a, b in zip(nums, nums[1:]):
+        if b != a + 1:
+            out.append(('E-gap', a, f'pages {a + 1}-{b - 1} missing from the run'))
+    vol_dir = Path(d).parent
+    vol = volume.load(vol_dir)
+    book_starts = set()
+    bp = vol_dir / 'books.json'
+    if bp.exists():
+        book_starts = {cfg['first'] for cfg in json.loads(bp.read_text()).values() if isinstance(cfg, dict) and 'first' in cfg}
+    last_ch = last_v = None
+    bodies = {}
+    for f in files:
+        n = int(f.stem)
+        if n in book_starts:
+            last_ch, last_v = vol.midpage_starts.get(n, (None, None))
+        t = f.read_text()
+        body = NOINC.sub('', t)
+        if not t.isascii() and unicodedata.normalize('NFC', t) != t:
+            out.append(('E-nfc', n, 'text is not NFC-normalised'))
+        blocks = _NOINC_CAP.findall(t)
+        foot = blocks[-1] if len(blocks) > 1 else ''
+        body_lines = body.split('\n')
+        _check_structure(n, t, body, blocks, foot, out)
+        _check_italics_bold(n, body, blocks, foot, out)
+        _check_templates_margins(n, t, body, body_lines, out)
+        bodies[n] = body
+        _check_tpl_italic(n, body, out)
+        _check_tables(n, body, out)
+        last_ch, last_v = _check_verses(n, t, body, last_ch, last_v, vol.midpage_resets, out)
+        _check_spacing_quotes(n, body, body_lines, out)
+        _check_orthography_artifacts(n, body, out)
+    _check_cross_page_nop(bodies, out)
     return out
 
 

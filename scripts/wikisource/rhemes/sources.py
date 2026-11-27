@@ -10,7 +10,7 @@ For each page we keep the body lines: lines wide enough to be the text column
 from pathlib import Path
 import functools, hashlib, json, os, re
 
-from . import paths
+from . import paths, volume
 
 SCAN = Path.home() / 'facsimiles/ocr-2026-11-12/sancta-scan'
 IMG = Path.home() / 'facsimiles/sancta'
@@ -19,9 +19,12 @@ TK = Path.home() / 'facsimiles/transkribus/pages'
 
 
 def xml_path():
-    """A16049.xml (EEBO-TCP, literal ſ): RHEMES_XML if set, else the original-douay-rheims-nt repo's copy."""
+    """TEI XML (literal ſ): RHEMES_XML if set, else volume.json xml_path, else the 1582 NT repo copy."""
     env = os.environ.get('RHEMES_XML')
-    return Path(env) if env else Path.home() / 'Documents/Bible-n-stuff/original-douay-rheims-nt/A16049.xml'
+    if env:
+        return Path(env)
+    vp = volume.load().xml_path
+    return vp if vp else Path.home() / 'Documents/Bible-n-stuff/original-douay-rheims-nt/A16049.xml'
 
 
 @functools.lru_cache(maxsize=2)

@@ -28,7 +28,7 @@ from .transkribus import PAGE_W
 CACHE = Path.home() / 'facsimiles/agy-cache'
 BATCH = 30
 BAND = (0.25, 0.95)  # the part of a Transkribus box that holds its line (checked on John pdf244)
-RECONCILE = paths.REPO / 'wikisource/1582-rhemes-nt/reconcile'
+RECONCILE = paths.RECONCILE
 KEY_PATH = RECONCILE / 'agy-key.jsonl'
 CAL_PATH = RECONCILE / 'agy-calibration.json'
 MODELS = ('gemini-4-argon-low', 'gemini-4-argon-high', 'gemini-3.8-flash-low', 'gemini-3.8-flash-high')

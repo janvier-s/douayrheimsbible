@@ -43,6 +43,7 @@ class Book(NamedTuple):
     golden: bool = False
     ocr: str = 'tesseract'
     title_end: str | None = None
+    title_lines: tuple | None = None  # optional ((size, text), ...) overriding hardcoded NT title patterns
     argument_page: int | None = None
     argument_intros: tuple = (0,)
     argument_roman: bool = False
@@ -68,6 +69,8 @@ def from_dict(name, d):
         d['sidenotes'] = tuple(d['sidenotes'])
     if 'running' in d:
         d['running'] = tuple(d['running'])
+    if 'title_lines' in d:
+        d['title_lines'] = tuple(tuple(pair) for pair in d['title_lines'])
     if 'holy_week' in d:
         hw = d['holy_week']
         d['holy_week'] = (hw['first'], hw['last'], frozenset(hw.get('skip', [])))

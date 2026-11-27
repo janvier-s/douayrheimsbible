@@ -1,0 +1,28 @@
+{
+	"name": "1582-rhemes-nt",
+	"index_pdf": "1582_Rhemes_New_Testament.pdf",
+	"page_offset": 28,
+	"xml_name": "A16049.xml",
+	"xml_path": "~/Documents/Bible-n-stuff/original-douay-rheims-nt/A16049.xml",
+	"midpage_starts": {
+		"695": [1, 4],
+		"717": [1, 3],
+		"719": [1, 7]
+	},
+	"midpage_resets": [718],
+	"running_overrides": {
+		"628": "{printed}|{verso}|",
+		"629": "|{recto}|{printed}",
+		"630": "{printed}||",
+		"694": "{printed}|{{sc|the second epistle.}}|{cha}",
+		"716": "{printed}|{{sc|the second epistle}}|",
+		"717": "|{recto}|{printed}",
+		"718": "{printed}|THE THIRD EPISTLE|",
+		"719": "|{recto}|{printed}",
+		"721": "||{printed}",
+		"722": "{printed}|{verso}|",
+		"723": "|{recto}|{printed}",
+		"726": "{printed}||"
+	},
+	"nop_pages": [627]
+}

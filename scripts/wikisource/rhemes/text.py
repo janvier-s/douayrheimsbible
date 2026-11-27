@@ -217,3 +217,80 @@ def unitalic_html_digits(html: str) -> str:
     if '<i>' not in html or not re.search(r'\d', html):
         return html
     return _HTML_ITAL.sub(lambda m: _split_html_italic_digits(m.group(1)), html)
+
+
+_BRACE_PAIR = re.compile(r'\{\{|\}\}')
+_BRACE_OR_PIPE = re.compile(r'\{\{|\}\}|\|')
+_BRACE_OR_EQ = re.compile(r'\{\{|\}\}|=')
+_TRAIL_NOP = re.compile(r'\n?\{\{nop\}\}\s*$')
+_ORPHAN_HEAD = re.compile(r'(?:\{\{c\|\{\{(?:larger|x-larger|xx-larger|sc)\|[^\n]+\}\}\}\}\s*)+')
+_COLOPHON = re.compile(r'\b(?:LAVS DEO|FINIS|AMEN)\b', re.I)
+_NESTED_TPL = re.compile(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}')
+_ASCII_WORD = re.compile(r'[A-Za-z]+')
+
+
+def scan_template(s: str, start: int) -> int:
+    """Given s[start:start+2] == '{{', return index immediately after the matching '}}' (or len(s))."""
+    depth = 1
+    for m in _BRACE_PAIR.finditer(s, start + 2):
+        if m.group(0) == '{{':
+            depth += 1
+        else:
+            depth -= 1
+            if depth == 0:
+                return m.end()
+    return len(s)
+
+
+def split_template_args(s: str, arg_start: int) -> tuple[list[str], int]:
+    """Split a template's arguments (starting after the first '|', depth 1) at top-level '|'.
+    Returns (cells, end_index_after_closing_braces)."""
+    depth, seg, parts = 1, arg_start, []
+    for m in _BRACE_OR_PIPE.finditer(s, arg_start):
+        tok = m.group(0)
+        if tok == '{{':
+            depth += 1
+        elif tok == '}}':
+            depth -= 1
+            if depth == 0:
+                parts.append(s[seg:m.start()])
+                return parts, m.end()
+        elif depth == 1:
+            parts.append(s[seg:m.start()])
+            seg = m.end()
+    parts.append(s[seg:])
+    return parts, len(s)
+
+
+def template_has_top_eq(s: str, arg_start: int) -> bool:
+    """True when a top-level '=' occurs inside the template whose first argument starts at arg_start."""
+    depth = 1
+    for m in _BRACE_OR_EQ.finditer(s, arg_start):
+        tok = m.group(0)
+        if tok == '{{':
+            depth += 1
+        elif tok == '}}':
+            depth -= 1
+            if depth == 0:
+                return False
+        elif depth == 1:
+            return True
+    return False
+
+
+def orphan_foot_kind(page_body: str) -> tuple[str, str] | None:
+    """Detect a trailing heading-only block or short (<10 word) {{dropinitial}} tail at a page foot.
+    Returns ('heading', last_para), ('dropinitial', last_para), or None."""
+    end_clean = _TRAIL_NOP.sub('', page_body.rstrip())
+    paras = [pp.strip() for pp in end_clean.split('\n\n') if pp.strip()]
+    if len(paras) < 2:
+        return None
+    last_para = paras[-1]
+    if _ORPHAN_HEAD.fullmatch(last_para) and not _COLOPHON.search(last_para):
+        return 'heading', last_para
+    if '{{dropinitial|' in last_para:
+        after_di = last_para.split('{{dropinitial|', 1)[1]
+        plain_di = _NESTED_TPL.sub(' ', after_di)
+        if len(_ASCII_WORD.findall(plain_di)) < 10:
+            return 'dropinitial', last_para
+    return None

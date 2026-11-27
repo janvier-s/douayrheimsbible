@@ -12,12 +12,12 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from . import paths, text
+from . import paths, text, volume
 
 API = 'https://en.wikisource.org/w/api.php'
 UA = 'douay-rheims-wikisource-tools/0.1 (page proofreading helper)'
 ROOT = paths.WS
-INDEX = '1582_Rhemes_New_Testament.pdf'
+INDEX = volume.load().index_pdf or '1582_Rhemes_New_Testament.pdf'
 BATCH_SIZE = 50
 
 

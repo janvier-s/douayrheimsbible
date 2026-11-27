@@ -23,12 +23,12 @@ Credentials: the bot password in the macOS keychain, service "wikisource-bot" (a
 import difflib, http.cookiejar, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-from . import fidelity, paths, text
+from . import fidelity, paths, text, volume
 
 ROOT = paths.WS
 API = 'https://en.wikisource.org/w/api.php'
 UA = 'douay-rheims-wikisource-tools/0.1 (page proofreading helper)'
-INDEX = '1582_Rhemes_New_Testament.pdf'
+INDEX = volume.load().index_pdf or '1582_Rhemes_New_Testament.pdf'
 
 
 def keychain():

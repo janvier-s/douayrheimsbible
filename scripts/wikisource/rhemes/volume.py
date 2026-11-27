@@ -1,0 +1,60 @@
+"""Per-volume configuration loaded from <volume>/volume.json (multi-volume support for 1582 NT & 1609-1610 OT).
+
+Select a non-default volume via RHEMES_VOLUME (e.g. RHEMES_VOLUME=1609-douai-ot-vol1 or a path).
+"""
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from . import paths
+
+
+@dataclass(frozen=True)
+class Volume:
+    name: str = ''
+    index_pdf: str = ''
+    page_offset: int = 28
+    xml_name: str = ''
+    xml_path: Path | None = None
+    midpage_starts: dict[int, tuple[int, int]] = field(default_factory=dict)
+    midpage_resets: frozenset[int] = field(default_factory=frozenset)
+    running_overrides: dict[int, str] = field(default_factory=dict)
+    nop_pages: frozenset[int] = field(default_factory=frozenset)
+
+    def render_running(self, wiki: int, *, printed: int, verso: str, recto: str, cha: str) -> str | None:
+        """Return an overridden {{rh|…}} for `wiki` if configured in running_overrides, else None."""
+        spec = self.running_overrides.get(wiki)
+        if spec is None:
+            return None
+        out = (spec
+               .replace('{printed}', str(printed))
+               .replace('{verso}', verso)
+               .replace('{recto}', recto)
+               .replace('{cha}', cha))
+        return '{{rh|' + out + '}}'
+
+
+def from_dict(d: dict) -> Volume:
+    xp = d.get('xml_path')
+    return Volume(
+        name=d.get('name', ''),
+        index_pdf=d.get('index_pdf', ''),
+        page_offset=int(d.get('page_offset', 28)),
+        xml_name=d.get('xml_name', ''),
+        xml_path=Path(xp).expanduser() if xp else None,
+        midpage_starts={int(k): (int(v[0]), int(v[1])) for k, v in d.get('midpage_starts', {}).items()},
+        midpage_resets=frozenset(int(x) for x in d.get('midpage_resets', [])),
+        running_overrides={int(k): str(v) for k, v in d.get('running_overrides', {}).items()},
+        nop_pages=frozenset(int(x) for x in d.get('nop_pages', [])),
+    )
+
+
+def load(ws_dir: Path | str | None = None) -> Volume:
+    """Load volume.json from `ws_dir` (default: paths.WS). Returns an empty default Volume if absent."""
+    base = Path(ws_dir) if ws_dir is not None else paths.WS
+    vf = base / 'volume.json'
+    if not vf.exists():
+        return Volume()
+    return from_dict(json.loads(vf.read_text(encoding='utf-8')))

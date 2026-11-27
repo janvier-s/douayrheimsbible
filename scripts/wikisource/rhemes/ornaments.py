@@ -765,7 +765,7 @@ Cleaned from the scan: paper tone flattened to white and thresholded to black an
                 cmap[g['kind']][f['book']] = dict(file=fname, width=size)
         used[fname] = n
     (dst / 'map.json').write_text(json.dumps(cmap, indent=1))
-    (REPO / 'wikisource/1582-rhemes-nt/ornaments.json').write_text(
+    paths.ORNAMENTS.write_text(
         json.dumps(cmap, indent=1, sort_keys=True) + '\n')
     print(len(used), 'files in', dst, file=sys.stderr)
     if rv:

@@ -749,7 +749,7 @@ def build_proposals(
 
     def get_taken(bk):
         if bk not in taken:
-            ledger = (repo_p / 'wikisource/1582-rhemes-nt/fixes' / f'{bk}.jsonl') if repo_p != paths.REPO else (paths.FIXES / f'{bk}.jsonl')
+            ledger = (repo_p / paths.WS_REL / 'fixes' / f'{bk}.jsonl') if repo_p != paths.REPO else (paths.FIXES / f'{bk}.jsonl')
             taken[bk] = {e.id for e in fixes.load_ledger(bk, ledger.parent)} if ledger.exists() else set()
         return taken[bk]
 
@@ -1030,10 +1030,10 @@ def ingest_queue(
     queue = json.loads((qdir / 'queue.json').read_text())
     repo_p = Path(repo) if repo else paths.REPO
     froot = Path(fixes_dir) if fixes_dir else (
-        repo_p / 'wikisource/1582-rhemes-nt/fixes' if repo_p != paths.REPO else paths.FIXES
+        repo_p / paths.WS_REL / 'fixes' if repo_p != paths.REPO else paths.FIXES
     )
-    pages_dir = repo_p / 'wikisource/1582-rhemes-nt/pages' if repo_p != paths.REPO else paths.PAGES
-    manifest_p = repo_p / 'wikisource/1582-rhemes-nt/manifest.json' if repo_p != paths.REPO else paths.MANIFEST
+    pages_dir = repo_p / paths.WS_REL / 'pages' if repo_p != paths.REPO else paths.PAGES
+    manifest_p = repo_p / paths.WS_REL / 'manifest.json' if repo_p != paths.REPO else paths.MANIFEST
     manifest = json.loads(manifest_p.read_text()) if manifest_p.exists() else {}
     xml_p = Path(xml_path) if xml_path else sources.xml_path()
     ov = overrides or fidelity.Overrides([], [], '')

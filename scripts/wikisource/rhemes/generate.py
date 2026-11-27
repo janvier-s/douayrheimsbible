@@ -9,14 +9,14 @@ Also writes report.txt: alignment quality per page and macron candidates.
 """
 import unicodedata
 from dataclasses import dataclass, field
-import json, os, re, sys, difflib
+import json, os, re, sys
 from pathlib import Path
 
 from .sources import book_pages
-from . import config, paths, sources, text
+from . import align as alignmod, config, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
-                        SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, CREND_AT, BARS, PAGE_STARTS, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, MANUAL_PARAS, NO_PARAS)
+                        SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
+                        SPLIT_NOTES)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -35,6 +35,7 @@ class BookRun:
     out: Path | None = None
     maxp: int = 10 ** 6
     cfg: object = field(default_factory=lambda: config.from_dict('', {'first': 0, 'last': 0}))
+    vol: volume.Volume = field(default_factory=volume.load)
     data: Path = paths.REPO / 'static/data/odr-original'
     ornaments: dict = field(default_factory=dict)
     markdiff: list = field(default_factory=list)
@@ -52,7 +53,7 @@ DROPI = text.DROPI
 # Woodcut initials, headpieces and tailpieces on Commons, from ornaments.py commons:
 # initial 'book/ch' -> file, letter, imgsize; headpiece/tailpiece book -> file, width.
 # Off unless books.json sets "ornaments": true for the book or --ornaments is given (owner: off for now).
-ORN_JSON = 'wikisource/1582-rhemes-nt/ornaments.json'
+ORN_JSON = str(paths.WS_REL / 'ornaments.json')
 ORNAMENTS = {}
 
 
@@ -79,17 +80,7 @@ RIGHT_NOTE = 'outside R'  # right on the Page: and in the main namespace (Templa
 def _positional(tpl_open, body, i):
     """Add 1= to the {{outside …|…}} opening at i when its text has a top-level '=' (it would
     otherwise be read as a named parameter)."""
-    depth, j = 1, i + len(tpl_open)
-    while j < len(body) and depth:
-        if body.startswith('{{', j):
-            depth, j = depth + 1, j + 2
-        elif body.startswith('}}', j):
-            depth, j = depth - 1, j + 2
-        else:
-            if depth == 1 and body[j] == '=':
-                return True
-            j += 1
-    return False
+    return text.template_has_top_eq(body, i + len(tpl_open))
 
 
 def sidenotes_body(body, side_inner, side_outer):
@@ -323,17 +314,18 @@ def finish(s, dropcap=False, ch=None, caps=True, run=None):
     return s.replace('<br>', '<br/>')
 
 
-def tokens_of(text, **meta):
+def tokens_of(txt, **meta):
     """Splits rendered wikitext into word tokens; templates stick to the next word."""
-    toks, depth, cur = [], 0, ''
-    i = 0
-    while i < len(text):
-        if text.startswith('{{', i):
-            depth += 1; cur += '{{'; i += 2; continue
-        if text.startswith('}}', i) and depth:
-            depth -= 1; cur += '}}'; i += 2; continue
-        c = text[i]
-        if c == ' ' and depth == 0:
+    toks, cur = [], ''
+    i, n = 0, len(txt)
+    while i < n:
+        if txt.startswith('{{', i):
+            j = text.scan_template(txt, i)
+            cur += txt[i:j]
+            i = j
+            continue
+        c = txt[i]
+        if c == ' ':
             if cur and norm(cur):
                 toks.append(cur); cur = ''
             elif cur:
@@ -350,6 +342,29 @@ def tokens_of(text, **meta):
     return [dict(text=t, norm=norm(t), **meta) for t in toks]
 
 
+def render_argument_paras(intro, roman, mark_fn, run=None):
+    """Render an Argument intro's paragraphs, interleaving margin notes outside italic runs."""
+    paras = []
+    for k, ptext in enumerate(re.split(r'\n\n|<br/?>', intro['text'])):
+        ptext = re.sub(r'\s*<mn>([^<]*)</mn>\s*', lambda m: ' ⟦mn' + m.group(1) + '⟧', ptext.strip())
+        out = ''
+        for j, seg in enumerate(re.split(r'</?i>', ptext)):
+            lead, core, trail = re.match(r'^((?:\s|⟦[^⟧]*⟧)*)(.*?)((?:\s|⟦[^⟧]*⟧)*)$', seg, re.S).groups()
+            if core:
+                core = core if (j % 2) != roman else f"''{core}''"
+            out += lead + core + trail
+        parts = re.split(r'(⟦mn[^⟧]*⟧ ?)', out)
+        for q in range(1, len(parts), 2):
+            m = re.match(r'⟦mn([^⟧]*)⟧', parts[q])
+            ital = len(re.findall(r"(?<!')''(?!')", ''.join(parts[:q]))) % 2
+            parts[q] = ("''" if ital else '') + mark_fn(m) + ("''" if ital else '')
+        out = re.sub(r"(?<!')''''(?!')", '', ''.join(parts))
+        out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0), run=run))
+        out = re.sub(r'\s+([),.;:])', r'\1', re.sub(r'\(\s+', '(', out))
+        paras.append(re.sub(r'  +', ' ', out).strip())
+    return paras
+
+
 def build_stream(book, ann, run=None):
     book_name = run.book if run is not None else BOOK
     ornaments = run.ornaments if run is not None else ORNAMENTS
@@ -360,7 +375,9 @@ def build_stream(book, ann, run=None):
         ch = chap['chapter']
         if ch == 1:
             hp = ornaments.get('headpiece', {}).get(book_name)
-            if book_name == 'acts':
+            if cfg.title_lines is not None:
+                title_wiki = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in cfg.title_lines)
+            elif book_name == 'acts':
                 ch_note = (chap.get('summary_notes') or [{}])[0].get('text', '')
                 title_wiki = '{{MOUTER|' + finish(ch_note, run=run) + '}}\n{{c|{{xx-larger|THE ACTES OF THE}}}}\n{{c|{{x-larger|APOSTLES.}}}}'
             elif book_name == 'romans':
@@ -545,24 +562,7 @@ def build_stream(book, ann, run=None):
             t = next(notes)
             return '{{MOUTER|' + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
         arg_ital = (book_name == '1-corinthians')  # 2 Corinthians Argument is set in italic on p. 496 (pdf496.jpg)
-        paras = []
-        for k, ptext in enumerate(re.split(r'\n\n|<br/?>', intro['text'])):
-            ptext = re.sub(r'\s*<mn>([^<]*)</mn>\s*', lambda m: ' ⟦mn' + m.group(1) + '⟧', ptext.strip())
-            out = ''
-            for j, seg in enumerate(re.split(r'</?i>', ptext)):
-                lead, core, trail = re.match(r'^((?:\s|⟦[^⟧]*⟧)*)(.*?)((?:\s|⟦[^⟧]*⟧)*)$', seg, re.S).groups()
-                if core:
-                    core = core if (j % 2) != (0 if arg_ital else 1) else f"''{core}''"
-                out += lead + core + trail
-            parts = re.split(r'(⟦mn[^⟧]*⟧ ?)', out)
-            for q in range(1, len(parts), 2):
-                m = re.match(r'⟦mn([^⟧]*)⟧', parts[q])
-                ital = len(re.findall(r"(?<!')''(?!')", ''.join(parts[:q]))) % 2
-                parts[q] = ("''" if ital else '') + mark(m) + ("''" if ital else '')
-            out = re.sub(r"(?<!')''''(?!')", '', ''.join(parts))
-            out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0), run=run))
-            out = re.sub(r'\s+([),.;:])', r'\1', re.sub(r'\(\s+', '(', out))
-            paras.append(re.sub(r'  +', ' ', out).strip())
+        paras = render_argument_paras(intro, 0 if arg_ital else 1, mark, run=run)
         p0 = head + '\n\n' + paras[0]
         tt0 = tokens_of(p0, ch=ch_num, kind='ann')
         tt0[0]['block'] = True
@@ -766,227 +766,14 @@ def render_annotation(a, ch=None, ai=None, run=None):
     return f"{before}''{a['verse']}. {a['title']}''{close} {text}"
 
 
-MARKDIFF = []
-MACRON = []
-
-
-def align(pages, S, run=None):
-    """Returns the stream index where each page starts, plus paragraph starts."""
-    if run is not None:
-        markdiff, macron = run.markdiff, run.macron
-    else:
-        MARKDIFF.clear()
-        MACRON.clear()
-        markdiff, macron = MARKDIFF, MACRON
-    idx = [i for i, t in enumerate(S) if t['norm']]
-    words = [S[i]['norm'] for i in idx]
-    starts, paras, quality = [], set(), []
-    cur = 0
-    prev_tail = None
-    prev_catch = ''
-    for p in pages:
-        W, Windent, Wmark, Wraw, Wline, Wbox = [], [], [], [], [], []
-        for li, line in enumerate(p['body']):
-            first, pending = True, ''
-            for w, box in zip(line['words'], line['boxes']):
-                n = norm(w)
-                lead = re.match(r'^[^A-Za-zſ]*', w).group(0)
-                if len(n) < 2:
-                    pending += w
-                    continue
-                # A mark glued to the end of the previous word ("And*") belongs to this one.
-                if W and re.search(r'[*"“”]$', Wraw[-1]) and not pending:
-                    pending = re.search(r'[*"“”]+$', Wraw[-1]).group(0)
-                marks = pending + lead
-                flag = ('*' if '*' in marks else '') + ('‖' if re.search(r'["“”\'‘’]', marks) else '')
-                W.append(n); Windent.append(line.get('indent') and first); Wmark.append(flag); Wraw.append(w)
-                Wbox.append((p['src'], box))
-                Wline.append(li)
-                first, pending = False, ''
-        hi = min(len(words), cur + len(W) * 2 + 150)
-        lo = max(0, cur - 40)
-        sm = difflib.SequenceMatcher(None, W, words[lo:hi], autojunk=False)
-        blocks = [b for b in sm.get_matching_blocks() if b.size >= 3]
-        # A short match far ahead of the last one is a stray phrase (often from a
-        # page's chapter summary, which is not in the stream); it would drag the
-        # cursor and every later page with it.
-        kept = []
-        for b in blocks:
-            if kept and b.size < 5:
-                k = kept[-1]
-                if b.b - (k.b + k.size) > 3 * (b.a - (k.a + k.size)) + 60:
-                    continue
-            kept.append(b)
-        blocks = kept
-        if not blocks:
-            starts.append(cur); quality.append(0.0); continue
-        b0 = blocks[0]
-        # Walk back from the first solid match over OCR words that still
-        # resemble the stream (garbled but real), to find the page's first word.
-        a, bb = b0.a, lo + b0.b
-        while a > 0 and bb > (starts[-1] if starts else 0) and \
-                difflib.SequenceMatcher(None, W[a - 1], words[bb - 1]).ratio() >= 0.6:
-            a -= 1; bb -= 1
-        # The previous page ends where its last solid match ends plus the OCR
-        # words left after it; together with the walk-back that brackets the
-        # start. Pick the position whose text best matches this page's first
-        # OCR line (often badly read, but rarely unrecognisable as a whole).
-        if starts and prev_tail is not None:
-            # Compare letters only: the OCR glues words ("tAndvvhen") and drops
-            # short ones, so word-by-word comparison misjudges the first line.
-            first_raw = next((l['words'] for l in p['body'] if l['words']), [])
-            fl = norm(''.join(first_raw))[:60]
-            fl = re.sub(r'^[t]+(?=[a-z])', '', fl) if fl[:1] == 't' and not fl.startswith('th') else fl
-            lo_c, hi_c = min(prev_tail, bb) - 6, max(prev_tail, bb) + 3
-            best, best_r = bb, -1
-            for pos in range(max(starts[-1] + 1, lo_c), min(len(words), hi_c + 1)):
-                cand = ''.join(words[pos:pos + 25])[:len(fl)]
-                r = difflib.SequenceMatcher(None, fl, cand, autojunk=False).ratio()
-                # The previous page's catchword is this page's first word.
-                if prev_catch and len(prev_catch) >= 2:
-                    wd = words[pos]
-                    if difflib.SequenceMatcher(None, prev_catch, wd).ratio() >= 0.75 or \
-                            (len(prev_catch) >= 3 and (wd.endswith(prev_catch) or wd.startswith(prev_catch))):
-                        r += 0.15
-                if r > best_r + 0.02 or (abs(r - best_r) <= 0.02 and abs(pos - bb) < abs(best - bb)):
-                    best, best_r = pos, r
-            if best_r >= 0.5:
-                bb = best
-        starts.append(bb)
-        for op, i1, i2, j1, j2 in sm.get_opcodes():
-            if op == 'replace' and i2 - i1 == j2 - j1:
-                for k in range(i2 - i1):
-                    o, u = Wraw[i1 + k], words[lo + j1 + k]
-                    on = norm(o.replace('6', 'o'))
-                    for q in range(1, len(u)):
-                        if u[q] in 'nm' and u[q - 1] in 'aeiov' and u[:q] + u[q + 1:] == on:
-                            macron.append((len(starts) - 1, o, S[idx[lo + j1 + k]]['text'][-30:]))
-        matched = sum(b.size for b in blocks)
-        quality.append(matched / max(1, len(W)))
-        seen_lines = set()
-        if os.environ.get('WS_DEBUG') == p['src']:
-            for b in blocks:
-                print('block', b.a, b.size, 'lines', sorted({Wline[b.a + k] for k in range(b.size)}), W[b.a:b.a + b.size][:6])
-        for b in blocks:
-            for k in range(b.size):
-                ti = idx[lo + b.b + k]
-                # The first word matched on an indented line opens the paragraph,
-                # even when the OCR garbled the line's first word (often the †).
-                ai = b.a + k
-                li = Wline[ai]
-                if li not in seen_lines:
-                    seen_lines.add(li)
-                    if p['body'][li].get('indent'):
-                        # estimate the line's first word: back off over the OCR
-                        # words before this match on the same line
-                        lead = sum(1 for x in range(ai) if Wline[x] == li)
-                        est = idx[max(0, lo + b.b + k - lead)]
-                        sp = snap_para(S, est, ti)
-                        if os.environ.get('WS_DEBUG'):
-                            print('indent', p['src'], ' '.join(p['body'][li]['words'])[:40], '| est', S[est].get('ch'), S[est].get('verse'), S[est].get('w'), '| ti', S[ti].get('verse'), S[ti].get('w'), '->', sp if sp < 0 else (S[sp].get('verse'), S[sp].get('w')))
-                        if sp >= 0:
-                            paras.add(sp)
-                t = S[ti]
-                pre = re.sub(r'\{\{[^{}]*(\{\{[^{}]*\}\}[^{}]*)*\}\}', '', SENT.sub('', t['text']))
-                pre = re.match(r'^[^A-Za-zſ]*', pre).group(0)
-                ours = ('*' if ('*' in pre or '∷' in pre) else '') + ('‖' if '‖' in pre else '')
-                t['ocr'] = Wmark[b.a + k]
-                t['box'] = Wbox[b.a + k]
-                if ours != Wmark[b.a + k]:
-                    markdiff.append(dict(page=len(starts) - 1, box=Wbox[b.a + k], ch=t.get('ch'), verse=t.get('verse'), w=t.get('w'),
-                                         ann=t.get('ann'), tags=re.findall(r'⟦([^⟧]*)⟧', t['text']),
-                                         token=SENT.sub('', t['text'])[-40:], ocr=Wmark[b.a + k], ours=ours))
-        # An indented line with no solid match (glued or garbled OCR words):
-        # place it from the next matched block and accept only a nearby verse start.
-        for li, line in enumerate(p['body']):
-            if not line.get('indent') or li in seen_lines:
-                continue
-            first = next((x for x in range(len(W)) if Wline[x] == li), None)
-            nxt = next((b for b in blocks if b.a > first), None) if first is not None else None
-            if nxt is None:
-                continue
-            est_w = lo + nxt.b - (nxt.a - first)
-            if not (0 <= est_w < len(idx)):
-                continue
-            est = idx[est_w]
-            # Glued OCR words make the line look shorter than it is, so the
-            # estimate runs late: look back further than forward.
-            for d in (0, -1, -2, 1, -3, -4, 2, -5, -6, -7, -8):
-                j = est + d
-                if 0 <= j < len(S) and S[j]['kind'] == 'verse' and S[j].get('w') == 0:
-                    paras.add(j)
-                    seen_lines.add(li)
-                    break
-        if os.environ.get('WS_DEBUG'):
-            for li, line in enumerate(p['body']):
-                if line.get('indent') and li not in seen_lines:
-                    ws_ = [W[x] for x in range(len(W)) if Wline[x] == li]
-                    print('UNMATCHED indent', p['src'], li, ws_[:10])
-        last = blocks[-1]
-        cur = lo + last.b + last.size
-        prev_tail = cur + (len(W) - (last.a + last.size))
-        prev_catch = norm(p.get('catch') or '')
-    # map word positions back to stream token indices
-    starts = [idx[s] if s < len(idx) else len(S) for s in starts]
-    if starts:
-        starts[0] = 0  # the first page opens the book
-    return starts, paras, quality
-
-
-def snap_para(S, est, ti):
-    """A print paragraph opens at a † (verse start) or, rarely, at a sentence
-    start inside a verse. Look around the estimated line start for the nearest
-    verse start (within three words), else a sentence start (within one word of
-    the first matched word); otherwise drop it."""
-    def plain(t):
-        return SENT.sub('', re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', t['text'])).strip()
-    for d in (0, 1, -1, 2, -2, 3, -3):
-        j = est + d
-        if 0 <= j < len(S) and S[j]['kind'] == 'verse' and S[j].get('w') == 0 and abs(j - ti) <= 10:
-            return j
-    for j in (est, ti):
-        if S[j]['kind'] != 'verse':
-            return j
-        if j and re.search(r'[.:?!⊣]["’]*$', plain(S[j - 1])):
-            return j
-    return -1
+MARKDIFF = alignmod.MARKDIFF
+MACRON = alignmod.MACRON
+align = alignmod.align
+snap_para = alignmod.snap_para
 
 
 def move_bars(S, run=None):
-    """The print's ‖ is not always at the catchword: follow the OCR when it sees
-    the ‖ within two words of ours, in the same verse."""
-    book_name = run.book if run is not None else BOOK
-    for i, t in enumerate(S):
-        if t['kind'] != 'verse' or '‖' not in t['text'] or 'ocr' not in t or '‖' in t['ocr']:
-            continue
-        for d in (1, -1, 2, -2):
-            j = i + d
-            if 0 <= j < len(S) and S[j].get('verse') == t.get('verse') and S[j]['kind'] == 'verse' \
-                    and '‖' in S[j].get('ocr', '') and '‖' not in S[j]['text']:
-                t['text'] = t['text'].replace('‖ ', '', 1)
-                m = re.match(r'^((?:⟦[^⟧]*⟧|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[*∷†] ?)*)', S[j]['text'])
-                S[j]['text'] = S[j]['text'][:m.end()] + '‖ ' + S[j]['text'][m.end():]
-                S[j]['ocr_bar_moved'] = True
-                break
-    # ‖ positions checked on the scan that neither the lemmas nor the OCR give
-    for i, t in enumerate(S):
-        if t['kind'] != 'verse':
-            continue
-        for frm, to in BARS.get((book_name, t['ch'], t['verse']), []):
-            if t['w'] == frm:
-                assert '‖ ' in t['text'], (t['ch'], t['verse'], t['text'])
-                t['text'] = t['text'].replace('‖ ', '', 1)
-            if t['w'] == to:
-                m = re.match(r'^((?:⟦[^⟧]*⟧|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[*∷†] ?)*)', t['text'])
-                t['text'] = t['text'][:m.end()] + '‖ ' + t['text'][m.end():]
-
-
-
-
-
-
-
-
+    return alignmod.move_bars(S, book_name=run.book if run is not None else BOOK)
 
 
 def footer(catch, ital_carry=False):
@@ -1085,54 +872,13 @@ def split_margin_note(page_body, spec):
 
 
 def apply_page_starts(S, starts, run=None):
-    book_name = run.book if run is not None else BOOK
-    first = run.first if run is not None else FIRST
-    for n in range(1, len(starts)):
-        want = PAGE_STARTS.get((book_name, first + n))
-        if not want:
-            continue
-        lo, hi = max(0, starts[n] - 150), min(len(S), starts[n] + 150)
-        if want.startswith('@'):  # the page opens with a heading block: '@annhead' or '@chap'
-            heads = [i for i in range(lo, hi) if S[i]['kind'] == want[1:] and S[i - 1]['kind'] != want[1:]]
-            if heads:
-                starts[n] = min(heads, key=lambda i: abs(i - starts[n]))
-                continue
-            print(f'warning: page start override for {first + n} not found near the estimate')
-            continue
-        want = want.split()
-        cands = [i for i in range(lo, hi) if S[i]['norm'] == want[0]]
-        for i in sorted(cands, key=lambda i: abs(i - starts[n])):
-            got, j = [], i
-            while len(got) < len(want) and j < len(S):
-                if S[j]['norm']:
-                    got.append(S[j]['norm'])
-                j += 1
-            if got == want:
-                starts[n] = i
-                break
-        else:
-            print(f'warning: page start override for {first + n} not found near the estimate')
-
-
-
+    return alignmod.apply_page_starts(S, starts, book_name=run.book if run is not None else BOOK,
+                                      first=run.first if run is not None else FIRST)
 
 
 def export_paragraphs(S, paras, run=None):
-    """The print's paragraphs: chapter -> [[verse, word], ...], word 0 = verse start."""
-    book_name = run.book if run is not None else BOOK
-    out_dir = run.out if run is not None else OUT
-    out = {}
-    for i, t in enumerate(S):
-        if t['kind'] != 'verse':
-            continue
-        manual = [t.get('verse'), t.get('w')] in MANUAL_PARAS.get((book_name, t['ch']), [])
-        if manual:
-            paras.add(i)
-        if [t.get('verse'), t.get('w')] in NO_PARAS.get((book_name, t['ch']), []):
-            paras.discard(i)
-        if (t.get('verse') == 1 and t.get('w') == 0) or manual or (i in paras and not t.get('nopara')):
-            out.setdefault(str(t['ch']), []).append([t['verse'], t['w']])
-    (out_dir / 'paragraphs.json').write_text(json.dumps(out))
+    return alignmod.export_paragraphs(S, paras, out_dir=run.out if run is not None else OUT,
+                                      book_name=run.book if run is not None else BOOK)
 
 
 def write_argument(book, wiki, run=None):
@@ -1156,27 +902,7 @@ def argument_body(intro, ii, roman, run=None):
         s = '\x02' if t in INNER_ARGUMENT_NOTES else '\x01'  # outer / inner: the page's parity decides
         return margin(s, finish(t, run=run)) + ('* ' if t.startswith('*') and not re.match(r'\*\s*\d', t) else '')
 
-    paras = []
-    # the four parts each start a printed line: paragraphs here (the linter allows no <br/>)
-    for k, ptext in enumerate(re.split(r'\n\n|<br/?>', intro['text'])):
-        ptext = re.sub(r'\s*<mn>([^<]*)</mn>\s*', lambda m: ' ⟦mn' + m.group(1) + '⟧', ptext.strip())
-        out = ''
-        for j, seg in enumerate(re.split(r'</?i>', ptext)):  # odd segments were <i>: roman in the print
-            # margin marks at a run's edge stay outside the italic
-            lead, core, trail = re.match(r'^((?:\s|⟦[^⟧]*⟧)*)(.*?)((?:\s|⟦[^⟧]*⟧)*)$', seg, re.S).groups()
-            if core:
-                core = core if (j % 2) != roman else f"''{core}''"
-            out += lead + core + trail
-        # a margin note inside an italic run: close the run around it
-        parts = re.split(r'(⟦mn[^⟧]*⟧ ?)', out)
-        for q in range(1, len(parts), 2):
-            m = re.match(r'⟦mn([^⟧]*)⟧', parts[q])
-            ital = len(re.findall(r"(?<!')''(?!')", ''.join(parts[:q]))) % 2
-            parts[q] = ("''" if ital else '') + mark(m) + ("''" if ital else '')
-        out = re.sub(r"(?<!')''''(?!')", '', ''.join(parts))
-        out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0), run=run))
-        out = re.sub(r'\s+([),.;:])', r'\1', re.sub(r'\(\s+', '(', out))
-        paras.append(re.sub(r'  +', ' ', out).strip())
+    paras = render_argument_paras(intro, roman, mark, run=run)
     lines = ARGUMENT_TITLES.get((book_name, ii))
     if not lines:
         t1, t2 = re.match(r'(.* OF) (.*)', intro['title']).groups()
@@ -1188,6 +914,7 @@ def argument_body(intro, ii, roman, run=None):
 def write_argument_pages(body, wiki, run=None):
     book_name = run.book if run is not None else BOOK
     out_dir = run.out if run is not None else OUT
+    page_offset = run.vol.page_offset if run is not None else volume.load().page_offset
     sp = ARGUMENT_SPLIT.get(book_name)
     pages = [body]
     if sp:  # the Argument runs over two scan pages, the second word broken across them
@@ -1224,7 +951,7 @@ def write_argument_pages(body, wiki, run=None):
         if k == len(pages) - 1 and book_name in ARGUMENT_BREAKS:
             arg_text += '\n{{nop}}'  # the next page opens a book
         left = pg % 2 == 0 or (k == 0 and book_name in ('mark', 'luke'))  # Mark's and Luke's published first page
-        head = f'{{{{rh|{pg - 28}||}}}}' if left else f'{{{{rh|||{pg - 28}}}}}'
+        head = f'{{{{rh|{pg - page_offset}||}}}}' if left else f'{{{{rh|||{pg - page_offset}}}}}'
         arg_text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', arg_text)  # John: the print's centred heading
         arg_body = text.unitalic_digits(to_ls(sc_wiki(arg_text)))
         (out_dir / f'{pg}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + head_open + to_ls(rh_small_caps(head)) +
@@ -1237,13 +964,14 @@ def main(argv):
     argv = [a for a in argv if a != '--ornaments']
     repo, book_name, first, out_dir = Path(argv[0]), argv[1], int(argv[2]), Path(argv[3])
     data_dir = repo / 'static/data/odr-original'
+    vol = volume.load(repo / paths.WS_REL)
     cfg_raw = load_books(repo).get(book_name, {})
     cfg = config.from_dict(book_name, cfg_raw or {'first': first, 'last': 0})  # a book not in books.json: defaults
     maxp = int(argv[4]) if len(argv) > 4 else None  # None: stop at books.json "last"
     orn = repo / ORN_JSON
     ornaments = json.loads(orn.read_text()) if orn.exists() and (orn_flag or cfg_raw.get('ornaments')) else {}
     run = BookRun(repo=repo, book=book_name, first=first, out=out_dir, maxp=maxp or 10 ** 6,
-                  cfg=cfg, data=data_dir, ornaments=ornaments)
+                  cfg=cfg, vol=vol, data=data_dir, ornaments=ornaments)
     book = json.loads((run.data / f'{run.book}.json').read_text())
     if run.cfg.argument_page == run.first:
         run.out.mkdir(parents=True, exist_ok=True)
@@ -1277,7 +1005,7 @@ def main(argv):
     for n, p in enumerate(pages):
         wiki = run.first + n
         a, b = starts[n], (starts[n + 1] if n + 1 < len(starts) else len(S))
-        printed = wiki - 28
+        printed = wiki - run.vol.page_offset
         side_inner, side_outer = ('left', 'right') if wiki % 2 else ('right', 'left')
         chs = [t['ch'] for t in S[a:b] if t['kind'] == 'verse'] or [S[a]['ch'] if a < len(S) else 0]
         cha = f'CHA. {ROMAN[max(chs)]}.'
@@ -1286,34 +1014,9 @@ def main(argv):
         if hw and hw[0] <= wiki <= hw[1] and wiki not in hw[2]:
             num = f'{printed} HOLY weeke.' if wiki % 2 else f'HOLY weeke. {printed}'
         header = (f'{{{{rh|{cha}|{recto_t}|{num}}}}}' if wiki % 2 else f'{{{{rh|{num}|{verso_t}|{cha}}}}}')
-        if run.book == 'philemon':
-            if wiki == 628:
-                header = f'{{{{rh|{printed}|{verso_t}|}}}}'
-            elif wiki == 629:
-                header = f'{{{{rh||{recto_t}|{printed}}}}}'
-            else:
-                header = f'{{{{rh|{printed}||}}}}'
-        elif run.book == '1-peter' and wiki == 694:
-            header = f'{{{{rh|{printed}|{{{{sc|the second epistle.}}}}|{cha}}}}}'
-        elif run.book == '1-john' and wiki == 716:
-            header = f'{{{{rh|{printed}|{{{{sc|the second epistle}}}}|}}}}'
-        elif run.book == '2-john':
-            if wiki == 717:
-                header = f'{{{{rh||{recto_t}|{printed}}}}}'
-            elif wiki == 718:
-                header = f'{{{{rh|{printed}|THE THIRD EPISTLE|}}}}'
-        elif run.book == '3-john' and wiki == 719:
-            header = f'{{{{rh||{recto_t}|{printed}}}}}'
-        elif run.book == 'jude':
-            if wiki == 721:
-                header = f'{{{{rh|||{printed}}}}}'
-            elif wiki == 722:
-                header = f'{{{{rh|{printed}|{verso_t}|}}}}'
-            elif wiki == 723:
-                header = f'{{{{rh||{recto_t}|{printed}}}}}'
-        elif run.book == 'apocalypse':
-            if wiki == 726:
-                header = f'{{{{rh|{printed}||}}}}'
+        ov_head = run.vol.render_running(wiki, printed=printed, verso=verso_t, recto=recto_t, cha=cha)
+        if ov_head is not None:
+            header = ov_head
         elif n == 0 and run.book not in ('2-peter', '2-john', '3-john', 'jude', 'apocalypse'):
             fc = (cha if run.book == 'mark' else cha.replace('CHA.', 'CHAP.')) if run.cfg.first_head_cha else ''
             header = f'{{{{rh|{fc}||{printed}}}}}' if wiki % 2 else f'{{{{rh|{printed}||{fc}}}}}'
@@ -1343,7 +1046,7 @@ def main(argv):
             ital_carry = True
         else:
             ital_carry = False
-        body = end_body(body, (b < len(S) and (opens_para(S, b, paras) or S[b]['text'].startswith('<col-left>'))) or (run.book == 'titus' and wiki == 627))
+        body = end_body(body, (b < len(S) and (opens_para(S, b, paras) or S[b]['text'].startswith('<col-left>'))) or (wiki in run.vol.nop_pages))
         sidenotes = sidenotes_page(wiki, run=run)
         if sidenotes:
             body = sidenotes_body(body, side_inner, side_outer)
@@ -1386,17 +1089,12 @@ def main(argv):
             ratio = wiki_w / ocr_w
             if ratio < 0.78 or ratio > 1.28:
                 qa_warnings.append(f'  p.{wiki}: word-count ratio {ratio:.2f} (wiki={wiki_w}, ocr={ocr_w}) — check PAGE_STARTS or missing Argument')
-        end_clean = re.sub(r'\n?\{\{nop\}\}\s*$', '', page_body.rstrip())
-        paras_q = [pp.strip() for pp in end_clean.split('\n\n') if pp.strip()]
-        if len(paras_q) >= 2:
-            lp = paras_q[-1]
-            if (re.fullmatch(r'(?:\{\{c\|\{\{(?:larger|x-larger|xx-larger|sc)\|[^\n]+\}\}\}\}\s*)+', lp)
-                    and not re.search(r'\b(?:LAVS DEO|FINIS|AMEN)\b', lp, re.I)):
+        orphan = text.orphan_foot_kind(page_body)
+        if orphan:
+            if orphan[0] == 'heading':
                 qa_warnings.append(f'  p.{wiki}: trailing heading at page foot — check PAGE_STARTS')
-            elif '{{dropinitial|' in lp:
-                after_di = re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', ' ', lp.split('{{dropinitial|', 1)[1])
-                if len(re.findall(r'[A-Za-z]+', after_di)) < 10:
-                    qa_warnings.append(f'  p.{wiki}: short drop-initial tail at page foot — check PAGE_STARTS')
+            else:
+                qa_warnings.append(f'  p.{wiki}: short drop-initial tail at page foot — check PAGE_STARTS')
         if not sn and page_body:
             for nm in re.finditer(r'\{\{outside (?:R?L|R)\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}', page_body):
                 if nm.start() >= len(page_body) * 0.82 and len(nm.group(1)) >= 140:
