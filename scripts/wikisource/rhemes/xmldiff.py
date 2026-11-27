@@ -147,9 +147,9 @@ def xml_chapters(book):
         btype, bname = BOOKN[book]
         gos = next((d for d in root.iter() if ln(d) == 'div' and d.get('type') == btype and d.get('n') == bname), None)
     else:
-        raw = sources.xml_path().read_text()
-        span = next(((s, e) for k, s, e in xmlspan.spans(raw) if k == book), None)
-        gos = ET.fromstring(raw[span[0]:span[1]]) if span else None
+        root = xml_root()
+        gos = next((d for d in root.iter() if ln(d) == 'div' and d.get('type') in xmlspan._BOOK_TYPES
+                    and xmlspan.book_key(d.get('type', ''), d.get('n', '')) == book), None)
     if gos is None:
         raise ValueError(f"Book {book} not found")
     chs = {}

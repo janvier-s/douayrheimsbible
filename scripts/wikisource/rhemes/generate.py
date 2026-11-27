@@ -581,6 +581,8 @@ def build_stream(book, ann, run=None):
             "{{c|{{smaller|Vvherevnto we ioyne for the readers behalfe, tvvo Tables of the tvvo cheefe Apoſtles, and a note of the reſt, as an abridgement of the ſaid booke, and a ſupply of ſome things not there mentioned.}}}}"
         )
         S[-1]['text'] += trailer
+    elif book_name == 'deuteronomy':
+        S[-1]['text'] += "\n\n{{c|''The end of the fiue bookes of Moyſes,''}}\n{{c|''conteining the Law.''}}"
     elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon'):
         next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews'}[book_name]
         ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1}[book_name]

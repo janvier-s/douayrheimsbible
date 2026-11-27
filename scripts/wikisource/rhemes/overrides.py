@@ -270,7 +270,16 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('numbers', 403): 'os slowre tempered with oile',
                ('numbers', 408): 'os the hoste were come',
                ('numbers', 409): 'coastes which ovr lord gave',
-               ('numbers', 413): '@annhead'}
+               ('numbers', 413): '@annhead',
+               # 1609 Douai OT Vol. 1 — Deuteronomy (verified against A11777.xml <pb> & scans)
+               ('deuteronomy', 421): 'tabernacles and said ovr lord',
+               ('deuteronomy', 434): 'al the daies os ovr',
+               ('deuteronomy', 436): '@chap',
+               ('deuteronomy', 439): 'pray and yovr sinne that',
+               ('deuteronomy', 452): '@chap',
+               ('deuteronomy', 468): 'when the sirst brother dying',
+               ('deuteronomy', 473): 'thy hand the srvites os',
+               ('deuteronomy', 488): '@chap'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -363,7 +372,9 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('1-corinthians', 468): 'CHAP.',
               ('2-corinthians', 507): 'mend', ('2-corinthians', 511): 'CHAP.',
               ('hebrews', 633): "''By''", ('hebrews', 641): 'terpretation,',
-              ('1-peter', 684): "''Novv''", ('1-peter', 688): 'ANNOT.', ('1-peter', 689): 'CHAP.'}
+              ('1-peter', 684): "''Novv''", ('1-peter', 688): 'ANNOT.', ('1-peter', 689): 'CHAP.',
+              # 1609 Douai OT Vol. 1
+              ('deuteronomy', 418): 'THE'}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -457,4 +468,10 @@ SPLIT_NOTES = {
     ('numbers', 382): 'to the toppe',
     ('numbers', 394): 'of the Iudges,',
     ('numbers', 410): 'by what degrees',
+    # 1609 Douai OT Vol. 1 — Deuteronomy (verified on scans)
+    ('deuteronomy', 427): ('old law, ', ('ſigni', 'fied', 'ſignified')),
+    ('deuteronomy', 462): 'not able to',
+    ('deuteronomy', 466): 'in Gods Church;',
+    ('deuteronomy', 468): 'payed euerie',
+    ('deuteronomy', 480): ('they were ', ('a', 'bundantly', 'abundantly')),
 }

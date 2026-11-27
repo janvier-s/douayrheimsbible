@@ -171,5 +171,57 @@
 			[414, 415, ["Cities for Leuites", "and of refuge."]],
 			[416, 417, ["Mariages within", "the ſame tribes."]]
 		]
+	},
+	"deuteronomy": {
+		"first": 418,
+		"last": 488,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 418,
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE BOOKE OF"],
+			["x-larger", "DEVTERONOMIE, IN"],
+			["larger", "HEBREW ELLE HADDEBARIM."]
+		],
+		"running": ["DEVTERONOMIE.", "DEVTERONOMIE."],
+		"running_topics": [
+			[419, 419, ""],
+			[420, 421, ["Repetition.", "of benefites"]],
+			[422, 423, ["Againſt whom", "Iſrael muſt fight."]],
+			[424, 425, ["Repetition", "of victories."]],
+			[426, 427, ["Precepts", "Againſt Idoles."]],
+			[428, 428, "Threates."],
+			[429, 429, "Cities of refuge."],
+			[430, 431, ["The tenne", "commandmentes."]],
+			[432, 435, ["Preceptes and", "Iudgementes."]],
+			[436, 437, ["Precepts and", "Iudgementes."]],
+			[438, 439, ["Precepts and", "Iudgements."]],
+			[440, 441, ["Preceptes and", "Iudgementes."]],
+			[442, 445, ["Precepts and", "Iudgements."]],
+			[446, 447, ["Precepts and", "Iudgementes."]],
+			[448, 449, ["Precepts and", "Iudgements."]],
+			[450, 451, ["Preceptes and", "Iudgementes."]],
+			[452, 452, "Iudge of controuerſies."],
+			[453, 453, "Offices of a King."],
+			[454, 454, "Prieſts prouiſion"],
+			[455, 455, "True and falſe Prophetes."],
+			[456, 457, ["Cities of", "refuge."]],
+			[458, 459, ["Preceptes and", "Iudgementes."]],
+			[460, 463, ["Precepts and", "Iudgementes."]],
+			[464, 467, ["Preceptes and", "Iudgementes."]],
+			[468, 469, ["Precepts and", "Iudgementes."]],
+			[470, 475, ["Bleſſinges", "and curſes"]],
+			[476, 477, ["Couenant betwen", "God and his people."]],
+			[478, 479, ["Gods Couenant", "with his people."]],
+			[480, 480, "Forwarninges."],
+			[481, 481, "A Canticle of the law."],
+			[482, 483, ["A Canticle,", "of the law."]],
+			[484, 484, "A canticle of the law."],
+			[485, 485, "Bleſſing of the tribes."],
+			[486, 487, ["Bleſſinges of", "the tribes."]],
+			[488, 488, "Moyſes dieth."]
+		]
 	}
 }
