@@ -15,7 +15,7 @@ from .sources import book_pages
 from . import config, paths, sources, text
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, CREND_AT, BARS, PAGE_STARTS, CATCHWORDS, SPLIT_WORDS,
-                        MANUAL_PARAS, NO_PARAS)
+                        SPLIT_NOTES, MANUAL_PARAS, NO_PARAS)
 
 # Set by main(argv); the defaults let the module be imported (tests) without side effects.
 REPO = paths.REPO
@@ -332,9 +332,9 @@ def build_stream(book, ann):
             elif BOOK in ('1-corinthians', '1-thessalonians'):
                 title_wiki = '{{c|{{xx-larger|THE FIRST EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
             elif BOOK == '1-timothy':
-                title_wiki = '{{c|{{xx-larger|THE FIRST EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
+                title_wiki = '{{c|{{xx-larger|THE FIRST}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
             elif BOOK == '2-timothy':
-                title_wiki = '{{c|{{xx-larger|THE SECOND EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
+                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
             elif BOOK == 'philemon':
                 title_wiki = ''
             elif BOOK == 'titus':
@@ -349,7 +349,7 @@ def build_stream(book, ann):
             elif BOOK == '1-peter':
                 title_wiki = '{{c|{{xx-larger|THE FIRST EPISTLE}}}}\n{{c|{{x-larger|OF PETER THE APOSTLE.}}}}'
             elif BOOK == '1-john':
-                title_wiki = '{{c|{{xx-larger|THE FIRST EPISTLE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
+                title_wiki = '{{c|{{xx-larger|THE FIRST}}}}\n{{c|{{x-larger|EPISTLE OF IOHN}}}}\n{{c|{{larger|THE APOSTLE.}}}}'
             elif BOOK == 'jude':
                 title_wiki = '{{c|{{xx-larger|THE CATHOLIKE}}}}\n{{c|{{x-larger|EPISTLE OF IVDE}}}}\n{{c|{{larger|THE APOSTLE.}}}}'
             elif BOOK == 'apocalypse':
@@ -358,8 +358,10 @@ def build_stream(book, ann):
                 title_wiki = note_str + '{{c|{{xx-larger|THE APOCALYPSE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
             elif BOOK in ('2-peter', '2-john', '3-john'):
                 title_wiki = ''
-            elif BOOK in ('2-corinthians', '2-thessalonians'):
-                title_wiki = '{{c|{{xx-larger|THE SECOND EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
+            elif BOOK == '2-corinthians':
+                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
+            elif BOOK == '2-thessalonians':
+                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|THE ' + CFG.title_end + '}}}}'
             elif BOOK in ('galatians', 'ephesians', 'philippians', 'colossians'):
                 title_wiki = '{{c|{{xx-larger|THE EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
             elif BOOK == 'matthew':
@@ -532,7 +534,7 @@ def build_stream(book, ann):
         b2 = json.loads((DATA / '2-peter.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
-        head = '{{c|{{xx-larger|THE SECOND EPISTLE}}}}\n{{c|{{x-larger|OF PETER THE APOSTLE.}}}}\n\n{{c|{{larger|{{sc|Chap. I.}}}}}}'
+        head = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n{{c|{{larger|{{sc|Chap. I.}}}}}}'
         if summary:
             head += "\n\n{{c|''" + finish(summary) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
@@ -555,7 +557,7 @@ def build_stream(book, ann):
         b2 = json.loads((DATA / '2-john.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
-        head = '{{c|{{xx-larger|THE SECOND EPISTLE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
+        head = '{{c|{{xx-larger|THE SECOND EPISTLE OF}}}}\n{{c|{{x-larger|IOHN THE APOSTLE.}}}}'
         if summary:
             head += "\n\n{{c|''" + finish(summary) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
@@ -963,6 +965,44 @@ def end_body(body, next_opens):
     return body + '\n{{nop}}' if next_opens else body
 
 
+def split_margin_note(page_body, spec):
+    """Split a margin note that overflows onto page N+1 in the 1582 print (SPLIT_NOTES).
+    Returns (updated_page_body, carried_remainder)."""
+    pat = re.compile(r'\{\{outside (R?L|R)\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}')
+    matches = []
+    for m in pat.finditer(page_body):
+        content = m.group(2)
+        body_txt = content[2:] if content.startswith('1=') else content
+        if isinstance(spec, str):
+            if spec in body_txt:
+                matches.append((m, body_txt))
+        else:
+            before, (_, _, full) = spec
+            if before + to_ls(full) in body_txt:
+                matches.append((m, body_txt))
+    assert len(matches) == 1, f'SPLIT_NOTES {spec!r}: expected 1 matching note, found {len(matches)}'
+    m, body_txt = matches[0]
+    side_code = m.group(1)
+    if isinstance(spec, str):
+        idx = body_txt.index(spec) + len(spec)
+        part1 = body_txt[:idx].rstrip()
+        part2 = body_txt[idx:].lstrip()
+    else:
+        before, (pfx, sfx, full) = spec
+        full_w, pfx_w, sfx_w = to_ls(full), to_ls(pfx), to_ls(sfx)
+        clean_title = full.replace('ſ', 's').replace('{{ls}}', 's')
+        idx = body_txt.index(before + full_w)
+        part1 = body_txt[:idx + len(before)] + f'{{{{hws|{pfx_w}|{full_w}|title={clean_title}}}}}'
+        part2 = f'{{{{hwe|{sfx_w}|{full_w}|title={clean_title}}}}}' + body_txt[idx + len(before) + len(full_w):]
+    if len(re.findall(r"(?<!')''(?!')", part1)) % 2:
+        part1 += "''"
+        part2 = "''" + part2
+    assert part1 and part2, f'SPLIT_NOTES {spec!r}: empty split half'
+    p1_prefix = '1=' if '=' in re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', part1) else ''
+    new_tpl = f'{{{{outside {side_code}|{p1_prefix}{part1}}}}}'
+    return page_body[:m.start()] + new_tpl + page_body[m.end():], part2
+
+
 
 
 
@@ -1146,6 +1186,7 @@ def main(argv):
     report = []
     verso_t, recto_t = CFG.running
     ital_carry = False
+    carried_note = ''
     for n, p in enumerate(pages):
         wiki = FIRST + n
         a, b = starts[n], (starts[n + 1] if n + 1 < len(starts) else len(S))
@@ -1237,6 +1278,14 @@ def main(argv):
             header = '{{sidenotes begin}}' + header
             foot = (foot + '\n' if foot else '') + '{{sidenotes end}}'
         page_body = text.unitalic_digits(to_ls(sc_wiki(body).replace('‖', '{{sup|‖}}').replace(SUP0, '{{sup|').replace(SUP1, '}}')))
+        if carried_note:
+            side_code = 'R' if side_outer == 'right' else 'L'
+            cn_prefix = '1=' if '=' in re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', carried_note) else ''
+            page_body = f'{{{{outside {side_code}|{cn_prefix}{carried_note}}}}}' + page_body
+            carried_note = ''
+        sn = SPLIT_NOTES.get((BOOK, wiki))
+        if sn:
+            page_body, carried_note = split_margin_note(page_body, sn)
         page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
         (OUT / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header)) +
                                           # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text

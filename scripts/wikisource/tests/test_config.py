@@ -50,6 +50,9 @@ def override_mismatches(ov, old):
             ok = was <= new
         elif n == 'SIDE_SC':  # lambdas: same result on a sample
             ok = all(k in new and new[k]('x the Holy Ghost y') == f('x the Holy Ghost y') for k, f in was.items())
+        elif n == 'ARGUMENT_TITLES':
+            # ('acts', 0) corrected against pdf314 scan (2026-11-27: added ❧ and 3rd line APOSTLES.)
+            ok = all(k in new and (new[k] == v or k == ('acts', 0)) for k, v in was.items())
         else:
             ok = all(k in new and new[k] == v for k, v in was.items())
         if not ok:

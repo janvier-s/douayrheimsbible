@@ -2,7 +2,7 @@
 Plain per-book values are in books.json (config.py). Moved verbatim from generate.py."""
 
 # The title lines as printed, where the title does not split at its last ' OF'.
-ARGUMENT_TITLES = {('acts', 0): [('x-larger', 'THE ARGVMENT OF'), ('larger', 'THE ACTES OF THE APOSTLES.')],
+ARGUMENT_TITLES = {('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger', 'THE ACTES OF THE'), ('larger', 'APOSTLES.')],
                    ('romans', 1): [('x-larger', '❧ THE ARGVMENT OF THE'), ('larger', 'EPISTLES IN GENERAL.')],
                    ('romans', 0): [('larger', 'THE TIME VVHEN THE EPISTLE'), ('larger', 'TO THE ROMANES VVAS VVRITTEN,'),
                                    ('larger', "''and the Argument thereof.''")],
@@ -289,3 +289,31 @@ MANUAL_PARAS = {('matthew', 1): [[2, 0]], ('matthew', 5): [[3, 0]], ('matthew', 
 NO_PARAS = {('matthew', 13): [[45, 0]], ('matthew', 19): [[5, 0], [8, 0]], ('matthew', 22): [[16, 0]],
             ('matthew', 26): [[2, 0], [3, 0]], ('mark', 4): [[3, 0]], ('mark', 6): [[50, 7]],
             ('mark', 7): [[26, 0], [27, 0]], ('mark', 9): [[3, 0]], ('mark', 13): [[33, 0]], ('mark', 15): [[36, 0]]}
+
+# Outer-margin notes split across a page break in the 1582 print (verified on scans 2026-11-27).
+# str value: split the matching {{outside L/R|…}} note immediately after that substring and
+#            carry the remainder to the outer margin at the top of page N+1.
+# tuple value: (prefix_before_word, (hws_prefix, hwe_suffix, full_word)) for a hyphenated word
+#              broken across the page boundary inside a margin note.
+SPLIT_NOTES = {
+    ('matthew', 67): 'that gouerne',
+    ('matthew', 82): 'of S. Paul Ian.',
+    ('mark', 145): 'enemies frō his',
+    ('luke', 162): 'in the meane time',
+    ('luke', 187): 'but teacheth that',
+    ('luke', 192): 'of Exorci{{ls}}mes, and',
+    ('luke', 238): ('on the fir{{ls}}t of the ', ('Sab', 'both.', 'Sabboth.')),
+    ('john', 266): ('Peter beareth the ', ('per', 'ſon', 'perſon')),
+    ('1-corinthians', 462): 'not al {{ls}}inners, but',
+    ('1-corinthians', 480): 'is a part of the',
+    ('1-corinthians', 492): 'al our forefathers',
+    ('galatians', 527): 'The Church maketh not',
+    ('galatians', 531): 'venial {{ls}}innes, men',
+    ('ephesians', 542): 'Chri{{ls}}t is head of the',
+    ('colossians', 568): 'explicated: and that',
+    ('2-thessalonians', 581): 'that is, by the',
+    ('1-timothy', 594): 'Princes & powers,',
+    ('1-john', 712): '{{ls}}pecial faith and',
+    ('apocalypse', 740): 'multitude folovving',
+    ('apocalypse', 767): 'is the time of',
+}

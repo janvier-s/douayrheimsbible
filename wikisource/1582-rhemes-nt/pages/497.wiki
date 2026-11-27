@@ -1,5 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||469}}</noinclude>{{c|{{xx-larger|THE SECOND EPISTLE}}}}
-{{c|{{x-larger|OF PAVL TO THE}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||469}}</noinclude>{{c|{{xx-larger|THE SECOND}}}}
+{{c|{{x-larger|EPISTLE OF PAVL TO THE}}}}
 {{c|{{larger|CORINTHIANS.}}}}
 
 {{c|{{larger|{{sc|Chap. I.}}}}}}

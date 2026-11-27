@@ -1,5 +1,6 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||675}}</noinclude>{{c|{{xx-larger|THE FIRST EPISTLE}}}}
-{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||675}}</noinclude>{{c|{{xx-larger|THE FIRST}}}}
+{{c|{{x-larger|EPISTLE OF IOHN}}}}
+{{c|{{larger|THE APOSTLE.}}}}
 
 {{c|{{larger|{{sc|Chap. I.}}}}}}
 

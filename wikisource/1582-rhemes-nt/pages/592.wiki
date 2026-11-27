@@ -1,5 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|564||}}</noinclude>{{c|{{xx-larger|THE FIRST EPISTLE}}}}
-{{c|{{x-larger|OF PAVL TO}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|564||}}</noinclude>{{c|{{xx-larger|THE FIRST}}}}
+{{c|{{x-larger|EPISTLE OF PAVL TO}}}}
 {{c|{{larger|TIMOTHEE.}}}}
 
 {{c|{{larger|{{sc|Chap. I.}}}}}}

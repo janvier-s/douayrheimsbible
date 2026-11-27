@@ -346,3 +346,16 @@ def test_sidenotes_drop_opening():
     assert b.startswith("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}"
                         "{{dropinitial|T}}HE of the * generation. x ")
     assert "x * {{outside L|''Late.''}} y\n\nz" in b  # far from the initial: stays by its anchor
+
+
+def test_split_margin_note():
+    from rhemes import generate
+    body = "text {{outside R|∷ Chri{{ls}}t {{ls}}hal be glorified, that is, by the great honour.}} end"
+    updated, rem = generate.split_margin_note(body, 'that is, by the')
+    assert updated == "text {{outside R|∷ Chri{{ls}}t {{ls}}hal be glorified, that is, by the}} end"
+    assert rem == "great honour."
+
+    body_hw = "text {{outside L|Peter beareth the per{{ls}}on of al.}} end"
+    updated_hw, rem_hw = generate.split_margin_note(body_hw, ('Peter beareth the ', ('per', 'ſon', 'perſon')))
+    assert updated_hw == "text {{outside L|Peter beareth the {{hws|per|per{{ls}}on|title=person}}}} end"
+    assert rem_hw == "{{hwe|{{ls}}on|per{{ls}}on|title=person}} of al."
