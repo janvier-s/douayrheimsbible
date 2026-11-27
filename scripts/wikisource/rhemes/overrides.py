@@ -44,7 +44,9 @@ ARGUMENT_TITLES = {('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger',
                                   ('x-larger', 'OF THE OLD TESTAMENT:'),
                                   ('larger', 'CONTEINING HISTORICAL'),
                                   ('larger', 'BOOKES.'),
-                                  ('x-larger', 'The argument of the booke of Ioſue.')]}
+                                  ('x-larger', 'The argument of the booke of Ioſue.')],
+                   ('judges', 0): [('x-larger', 'THE ARGVMENT OF THE'),
+                                   ('larger', 'BOOKE OF IVDGES.')]}
 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
@@ -297,7 +299,23 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('josue', 524): 'and the second lotte came',
                ('josue', 526): 'an end os dividing the',
                ('josue', 528): 'to caleb the sonne os',
-               ('josue', 532): '@chap'}
+               ('josue', 532): '@chap',
+               # 1609 Douai OT Vol. 1 — Judges (verified against A11777.xml <pb> & scans)
+               ('judges', 539): 'inhabitantes os cetron naalol',
+               ('judges', 540): 'he had done with israel',
+               ('judges', 541): '@chap',
+               ('judges', 543): '@chap',
+               ('judges', 544): 'to the torrent cison',
+               ('judges', 547): '@chap',
+               ('judges', 550): 'in the valley on the',
+               ('judges', 551): 'into the campe os madian',
+               ('judges', 552): '@chap',
+               ('judges', 558): 'and approching to the doore',
+               ('judges', 560): '@chap',
+               ('judges', 561): 'to the king os ammon',
+               ('judges', 566): 'my name which is merveilovs',
+               ('judges', 579): '@chap',
+               ('judges', 581): 'as once and twise they'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -394,7 +412,10 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               # 1609 Douai OT Vol. 1
               ('deuteronomy', 418): 'THE',
               ('josue', 495): 'CHAP.', ('josue', 498): 'CHAP.', ('josue', 516): 'CHAP.',
-              ('josue', 521): 'CHAP.', ('josue', 531): 'CHAP.'}
+              ('josue', 521): 'CHAP.', ('josue', 531): 'CHAP.',
+              ('judges', 536): 'THE', ('judges', 540): 'CHAP.', ('judges', 542): '',
+              ('judges', 546): 'CHAP.', ('judges', 551): 'CHAP.', ('judges', 559): 'CHAP.',
+              ('judges', 578): 'CHAP.', ('judges', 584): 'THE'}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -498,4 +519,12 @@ SPLIT_NOTES = {
     ('josue', 493): 'that Io{{ls}}ue',
     ('josue', 503): 'thou{{ls}}and were',
     ('josue', 506): 'dore of the tabernacle,',
+    # 1609 Douai OT Vol. 1 — Judges (verified on scans)
+    ('judges', 539): 'lawfully offered in other',
+    ('judges', 544): 'ble{{ls}}{{ls}}e the le{{ls}}{{ls}}e,',
+    ('judges', 550): "''Leuit.'' 19,",
+    ('judges', 555): 'God doth {{ls}}ugge{{ls}}t only',
+    ('judges', 567): 'her betray her',
+    ('judges', 568): ('nettes, or ', ('o', 'therwiſe,', 'otherwiſe,')),
+    ('judges', 580): ('his {{ls}}onne ', ('Phi', 'nees', 'Phinees')),
 }

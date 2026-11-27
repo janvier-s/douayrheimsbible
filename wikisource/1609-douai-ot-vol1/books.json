@@ -270,5 +270,48 @@
 			[532, 533, ["Ioſue exhorteth", "the people."]],
 			[534, 535, ["Gods couenant", "renewed."]]
 		]
+	},
+	"judges": {
+		"first": 536,
+		"last": 584,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 536,
+		"first_head_cha": false,
+		"title_lines": [
+			["x-larger", "THE BOOKE OF"],
+			["xxx-larger", "IVDGES,"],
+			["larger", "IN HEBREW SOPHETIM."]
+		],
+		"running": ["IVDGES.", "IVDGES."],
+		"running_topics": [
+			[537, 537, ""],
+			[538, 539, ["Gentiles mixt", "with Iſraelites."]],
+			[540, 540, "The people often"],
+			[541, 541, "Othoniel."],
+			[542, 542, "Aod. Samgar."],
+			[543, 543, "Debbora and Barac."],
+			[544, 544, "Debbora. Barac. Iahel."],
+			[545, 545, "Debora and Barac."],
+			[546, 546, "Debbora and Barac."],
+			[547, 553, "Gedeon."],
+			[554, 555, ["Abimelech.", "an vſurper."]],
+			[556, 556, "Abimelec."],
+			[557, 557, "Gedeon."],
+			[558, 558, "Thola."],
+			[559, 559, "Iair."],
+			[560, 563, "Iephte."],
+			[564, 564, "Abeſan. Aialon. Abdon."],
+			[565, 572, "Samſon."],
+			[573, 573, "Michas idol."],
+			[574, 575, ["The tribe of Dan", "ſetteth vp idolatrie."]],
+			[576, 577, ["A Leuites", "wife ſlaine."]],
+			[578, 578, "A Leuites wife ſlaine."],
+			[579, 579, "Battle againſt Beniamin."],
+			[580, 581, ["400000. fight", "againſt Beniamin."]],
+			[582, 583, ["The tribe of", "Beniamin repaired"]],
+			[584, 584, ""]
+		]
 	}
 }

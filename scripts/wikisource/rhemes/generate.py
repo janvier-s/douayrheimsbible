@@ -647,9 +647,9 @@ def build_stream(book, ann, run=None):
         S[-1]['text'] += trailer
     elif book_name == 'deuteronomy':
         S[-1]['text'] += "\n\n{{c|''The end of the fiue bookes of Moyſes,''}}\n{{c|''conteining the Law.''}}"
-    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon'):
-        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews'}[book_name]
-        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1}[book_name]
+    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'judges'):
+        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth'}[book_name]
+        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1, 'judges': 21}[book_name]
         b2 = json.loads((data_dir / f'{next_book}.json').read_text())
         if book_name == 'titus':
             intro = {'text': b2['chapters'][0]['summary'], 'notes': []}
@@ -657,6 +657,9 @@ def build_stream(book, ann, run=None):
         elif book_name == 'philemon':
             intro = b2['intros'][0]
             lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'EPISTLE OF S. PAVL TO THE'), ('larger', 'HEBREVVES.')]
+        elif book_name == 'judges':
+            intro = b2['intros'][0]
+            lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF RVTH.')]
         else:
             intro = b2['intros'][0]
             if book_name == '1-corinthians':
@@ -667,12 +670,15 @@ def build_stream(book, ann, run=None):
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE OF S. PAVL'), ('larger', 'TO TIMOTHEE.')]
             else:
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'EPISTLE OF S. PAVL'), ('larger', 'TO TITVS.')]
-        head = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in lines)
+        head = ('{{rule|80%}}\n\n' if book_name == 'judges' else '') + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in lines)
         notes = iter(n['text'] for n in intro.get('notes', []))
         def mark(m):
             t = next(notes)
-            return '{{MOUTER|' + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
-        arg_ital = (book_name == '1-corinthians')  # 2 Corinthians Argument is set in italic on p. 496 (pdf496.jpg)
+            is_in = (run is not None and run.vol.unstarred_refs
+                     and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t))))
+            tag = '{{MINNER|' if is_in else '{{MOUTER|'
+            return tag + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
+        arg_ital = (book_name in ('1-corinthians', 'judges'))  # 2 Corinthians (p. 496) & Ruth (p. 564) Arguments are set in italic
         paras = render_argument_paras(intro, 0 if arg_ital else 1, mark, run=run)
         p0 = head + '\n\n' + paras[0]
         tt0 = tokens_of(p0, ch=ch_num, kind='ann')
