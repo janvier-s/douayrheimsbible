@@ -39,7 +39,12 @@ ARGUMENT_TITLES = {('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger',
                    ('apocalypse', 0): [('x-larger', 'THE ARGVMENT OF THE'),
                                        ('larger', 'APOCALYPSE OF S. IOHN.')],
                    ('numbers', 0): [('x-larger', 'THE ARGVMENT OF THE'),
-                                    ('larger', 'BOOKE OF NVMERI.')]}
+                                    ('larger', 'BOOKE OF NVMERI.')],
+                   ('josue', 0): [('xx-larger', 'THE SECOND PART'),
+                                  ('x-larger', 'OF THE OLD TESTAMENT:'),
+                                  ('larger', 'CONTEINING HISTORICAL'),
+                                  ('larger', 'BOOKES.'),
+                                  ('x-larger', 'The argument of the booke of Ioſue.')]}
 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
@@ -279,7 +284,20 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('deuteronomy', 452): '@chap',
                ('deuteronomy', 468): 'when the sirst brother dying',
                ('deuteronomy', 473): 'thy hand the srvites os',
-               ('deuteronomy', 488): '@chap'}
+               ('deuteronomy', 488): '@chap',
+               # 1609 Douai OT Vol. 1 — Josue (verified against A11777.xml <pb> & scans)
+               ('josue', 493): 'os the doore os thy',
+               ('josue', 496): '@chap',
+               ('josue', 497): 'marched throvgh the plaine and',
+               ('josue', 499): '@chap',
+               ('josue', 501): '@chap',
+               ('josue', 517): '@chap',
+               ('josue', 520): 'sea bvt machmethath looketh to',
+               ('josue', 522): '@chap',
+               ('josue', 524): 'and the second lotte came',
+               ('josue', 526): 'an end os dividing the',
+               ('josue', 528): 'to caleb the sonne os',
+               ('josue', 532): '@chap'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -374,7 +392,9 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('hebrews', 633): "''By''", ('hebrews', 641): 'terpretation,',
               ('1-peter', 684): "''Novv''", ('1-peter', 688): 'ANNOT.', ('1-peter', 689): 'CHAP.',
               # 1609 Douai OT Vol. 1
-              ('deuteronomy', 418): 'THE'}
+              ('deuteronomy', 418): 'THE',
+              ('josue', 495): 'CHAP.', ('josue', 498): 'CHAP.', ('josue', 516): 'CHAP.',
+              ('josue', 521): 'CHAP.', ('josue', 531): 'CHAP.'}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -474,4 +494,8 @@ SPLIT_NOTES = {
     ('deuteronomy', 466): 'in Gods Church;',
     ('deuteronomy', 468): 'payed euerie',
     ('deuteronomy', 480): ('they were ', ('a', 'bundantly', 'abundantly')),
+    # 1609 Douai OT Vol. 1 — Josue (verified on scans)
+    ('josue', 493): 'that Io{{ls}}ue',
+    ('josue', 503): 'thou{{ls}}and were',
+    ('josue', 506): 'dore of the tabernacle,',
 }

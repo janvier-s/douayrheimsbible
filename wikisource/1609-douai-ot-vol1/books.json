@@ -223,5 +223,52 @@
 			[486, 487, ["Bleſſinges of", "the tribes."]],
 			[488, 488, "Moyſes dieth."]
 		]
+	},
+	"josue": {
+		"first": 489,
+		"last": 535,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 489,
+		"first_head_cha": true,
+		"title_lines": [
+			["xx-larger", "THE BOOKE OF"],
+			["x-larger", "IOSVE, IN HEBREW"],
+			["larger", "IEHOSVA."]
+		],
+		"running": ["IOSVE.", "IOSVE."],
+		"running_topics": [
+			[490, 491, ["Preparation to", "paſſe Iordan"]],
+			[492, 493, ["Diſcouer erſnte", "into Iericho"]],
+			[494, 495, ["Drie paſſage", "through Iordan."]],
+			[496, 497, ["Monument of", "twelue ſtones."]],
+			[498, 498, "Circumciſion. Paſch."],
+			[499, 500, "Proceſſion about Iericho."],
+			[501, 501, "Achans ſinne puniſhed."],
+			[502, 502, "Achan puniſhed"],
+			[503, 503, "Hai deſtroyed"],
+			[504, 504, "Hai deſtroyed."],
+			[505, 505, "Gabaon"],
+			[506, 507, ["Gabaonites", "made ſeruantes."]],
+			[508, 508, "The ſunne ſtandeth."],
+			[509, 509, "Fiue kinges ſlaine."],
+			[510, 510, "Other cities taken."],
+			[511, 511, "More cities taken."],
+			[512, 513, ["Thirtie three", "kinges ſlaine."]],
+			[514, 515, ["The portions of two,", "tribes and a halfe."]],
+			[516, 516, "Calebs portion."],
+			[517, 517, "The portion of Iuda."],
+			[518, 519, ["The portion of", "Iuda deſcribed."]],
+			[520, 521, ["Ephraim and", "Manaſſes portions."]],
+			[522, 522, "Surueyers diuide ſeuen partes."],
+			[523, 523, "Beniamins portion."],
+			[524, 525, ["Other ſix tribes", "receiue portions."]],
+			[526, 527, ["Cities of refuge", "are appointed."]],
+			[528, 529, ["48. cities appointed.", "for the Leuites"]],
+			[530, 531, ["Suſpition of", "ſchiſme ſatisfied."]],
+			[532, 533, ["Ioſue exhorteth", "the people."]],
+			[534, 535, ["Gods couenant", "renewed."]]
+		]
 	}
 }
