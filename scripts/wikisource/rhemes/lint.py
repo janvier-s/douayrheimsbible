@@ -389,9 +389,10 @@ def _check_orthography_artifacts(n, body, out):
         if m.group(0).replace(' ', '') != 'ANNOTATIONS':
             out.append(('W-spaced-caps', n, f'spaced capitals {m.group(0)!r} (use {{{{sc|…}}}} if small caps)'))
 
-    # modern j/J in early-print text (RULES §3.3; excludes Roman numerals & Latin -ij/-ijs)
+    # modern j/J in early-print text (RULES §3.3; excludes Roman numerals, Latin -ij/-ijs & File: links)
     if 'j' in body_no_lang or 'J' in body_no_lang:
-        j_txt = _TPL_OPEN.sub(' ', body_no_lang)
+        j_txt = re.sub(r'\[\[File:[^\]]*\]\]', ' ', body_no_lang)
+        j_txt = _TPL_OPEN.sub(' ', j_txt)
         j_txt = _TPL_BARE.sub(' ', j_txt)
         j_txt = _TAG_OR_ATTR.sub(' ', j_txt)
         for m in _J_WORD.finditer(j_txt):

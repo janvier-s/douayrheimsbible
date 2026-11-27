@@ -1,0 +1,9 @@
+<noinclude><pagequality level="1" user="" /></noinclude>[[File:DOUAY.jpg|center|frameless|alt=APPROBATIO.]]
+
+{{dropinitial|N}}''os infra{{ls}}cripti, in alma Duacen{{ls}}i vniuer{{ls}}itate Sacræ Theologiæ Doctores & Profe{{ls}}{{ls}}ores, hanc Anglicanam Veteris Te{{ls}}tamenti tran{{ls}}lationem, quam tres diuer{{ls}}i eius nationis eruditi{{ls}}{{ls}}imi Theologi, non {{ls}}olum fidelem, {{ls}}ed propter diuer{{ls}}a quæ ei {{ls}}unt adiuncta, valde vtilem fidei Catholicæ propagandæ ac tuendæ, & bonis moribus promouendis, {{ls}}unt te{{ls}}tati: quorum te{{ls}}timonia ip{{ls}}orum {{ls}}yngraphis munita vidimus; cuius item Tran{{ls}}lationis, & Annotationum auctores nobis de fidei integritate, & eruditionis præ{{ls}}tantia probè {{ls}}unt noti: his rebus adducti & nixi, fructuo{{ls}}e euulgari po{{ls}}{{ls}}e cen{{ls}}uimus. Duaci.'' 8. ''Nouembris.'' 1609.
+
+{{hanging indent|::{{sc|Gvilielmvs Estivs}} Sacræ Theologiæ Doctor, & in Academia Duacen{{ls}}i Profe{{ls}}{{ls}}or.}}
+
+{{hanging indent|::{{sc|Bartholomævs Petrvs}} Sacræ Theologiæ Doctor, & in Vniuer{{ls}}itate Duacen{{ls}}i Profe{{ls}}{{ls}}or.}}
+
+{{hanging indent|::{{sc|Georgivs Colvenerivs}} S. Theologiæ Doctor, & eiu{{ls}}dem in Academia Duacena Profe{{ls}}{{ls}}or.}}<noinclude></noinclude>
