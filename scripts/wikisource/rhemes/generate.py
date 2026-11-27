@@ -698,9 +698,11 @@ def render_annotation(a, ch=None, ai=None):
         k, n = mns.pop(0) if mns else (None, None)
         if not n:
             return ''
-        # citations are set in italic, some behind the print's margin star ("* <i>Act. 15</i>.")
-        # or a letter keyed to the text ("a <i>Aug. Ser. de tēp. 251</i>", 15:9 on page 71)
-        if re.match(r'\s*(?:\* |[a-z] )?<i>', n['text']) and (BOOK, ch, ai, k) not in OUTER_NOTES:
+        # citations are set in italic, some behind the print's margin star ("* <i>Act. 15</i>."),
+        # a letter keyed to the text ("a <i>Aug. Ser. de tēp. 251</i>", 15:9 on page 71),
+        # or upright leading numerals ("1. <i>Cor.</i> 7.", "18, 1. 21, 36.")
+        if (re.match(r'\s*(?:\* |[a-z] )?(?:\(?\d+[.,:;]?\s*)*<i>', n['text'])
+                or re.fullmatch(r'\s*(?:\* )?\d+,\s*\d[\d.,:;\s]*', n['text'])) and (BOOK, ch, ai, k) not in OUTER_NOTES:
             return f'⟦mn:{k}⟧' + '{{MINNER|' + n['text'] + '}}' + ('* ' if n.get('star') else '')
         return f'⟦mn:{k}⟧' + '{{MOUTER|' + n['text'] + '}}'
 
@@ -1029,7 +1031,7 @@ def argument_body(intro, ii, roman):
     def mark(m):
         t = next(notes)
         s = '\x02' if t in INNER_ARGUMENT_NOTES else '\x01'  # outer / inner: the page's parity decides
-        return margin(s, finish(t)) + ('* ' if t.startswith('*') else '')
+        return margin(s, finish(t)) + ('* ' if t.startswith('*') and not re.match(r'\*\s*\d', t) else '')
 
     paras = []
     # the four parts each start a printed line: paragraphs here (the linter allows no <br/>)

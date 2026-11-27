@@ -12,7 +12,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>li. de Noe & Arca c. 22</i>."
+          "text": "<i>li. de Noe & Arca c.</i> 22."
         },
         {
           "marker": 3,
@@ -28,7 +28,7 @@
         },
         {
           "marker": 6,
-          "text": "<i>Heb. 13, 10</i>."
+          "text": "<i>Heb.</i> 13, 10."
         },
         {
           "marker": 7,
@@ -48,7 +48,7 @@
         },
         {
           "marker": 11,
-          "text": "<i>Leuit. 1. Pſal. 50. Iſaie 1. Amos. 5. Mal. 1. Iuſt Mar. li 3. q. 4. S. Hiero. Q. Heb</i>."
+          "text": "<i>Leuit.</i> 1. <i>Pſal.</i> 50. <i>Iſaie</i> 1. <i>Amos.</i> 5. <i>Mal.</i> 1. <i>Iuſt Mar. li</i> 3. <i>q.</i> 4. <i>S. Hiero. Q. Heb</i>."
         }
       ]
     }

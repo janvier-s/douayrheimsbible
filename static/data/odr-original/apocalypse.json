@@ -15,51 +15,51 @@
         },
         {
           "marker": 1,
-          "text": "<i>1. part.</i>"
+          "text": "1. <i>part.</i>"
         },
         {
           "marker": 2,
-          "text": "<i>Ca. 1. 2. 3.</i>"
+          "text": "<i>Ca.</i> 1. 2. 3."
         },
         {
           "marker": 1,
-          "text": "<i>2.</i>"
+          "text": "2."
         },
         {
           "marker": 2,
-          "text": "<i>Ca. 4. to the 8.</i>"
+          "text": "<i>Ca.</i> 4. <i>to the</i> 8."
         },
         {
           "marker": 3,
-          "text": "<i>Ca. 8. to the 12.</i>"
+          "text": "<i>Ca.</i> 8. <i>to the</i> 12."
         },
         {
           "marker": 1,
-          "text": "<i>3.</i>"
+          "text": "3."
         },
         {
           "marker": 2,
-          "text": "<i>C. 12. 13. 14.</i>"
+          "text": "<i>C.</i> 12. 13. 14."
         },
         {
           "marker": 1,
-          "text": "<i>4.</i>"
+          "text": "4."
         },
         {
           "marker": 2,
-          "text": "<i>C. 15. to the 21.</i>"
+          "text": "<i>C.</i> 15. <i>to the</i> 21."
         },
         {
           "marker": 3,
-          "text": "<i>1. Io. 2. Apoc. 17.</i>"
+          "text": "1. <i>Io.</i> 2. <i>Apoc.</i> 17."
         },
         {
           "marker": 1,
-          "text": "<i>5.</i>"
+          "text": "5."
         },
         {
           "marker": 2,
-          "text": "<i>C. 21. 22.</i>"
+          "text": "<i>C.</i> 21. 22."
         }
       ]
     }
@@ -82,7 +82,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The Epiſtle vpon Michelmas day Septemb. 29, & on the Apparition of S. Michael <i>Mai. 8</i>.",
+              "text": "The Epiſtle vpon Michelmas day Septemb. 29, & on the Apparition of S. Michael <i>Mai.</i> 8.",
               "kind": "lectionary"
             }
           ]
@@ -97,7 +97,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "There be many (ſpecially now a daies) that be great readers, hearers and talkers of Scriptures. but that is not ynough to make them good or bleſſed before God, except they keepe the things preſcribed and taught therein, according to our Sauiours ſaying <i>(Luc. 11</i>.) Bleſſed are they that heare the vvord of God, and keepe it.",
+              "text": "There be many (ſpecially now a daies) that be great readers, hearers and talkers of Scriptures. but that is not ynough to make them good or bleſſed before God, except they keepe the things preſcribed and taught therein, according to our Sauiours ſaying <i>(Luc.</i> 11.) Bleſſed are they that heare the vvord of God, and keepe it.",
               "kind": "gloss"
             }
           ]
@@ -181,7 +181,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Baniſhed thither for religion by Nero, or rather by Domitian, almoſt <i>60</i> yeres after Chriſtes Aſcenſion.",
+              "text": "Baniſhed thither for religion by Nero, or rather by Domitian, almoſt 60 yeres after Chriſtes Aſcenſion.",
               "kind": "gloss"
             }
           ]
@@ -292,7 +292,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "S. Irenæus alluding to this ſaith, <i>The Church euery where preacheth the truth, and this is the ſeuenfold candleſticke, bearing the light of Chriſt</i> &c. Li. <i>5. aduers. hær</i>.",
+              "text": "S. Irenæus alluding to this ſaith, <i>The Church euery where preacheth the truth, and this is the ſeuenfold candleſticke, bearing the light of Chriſt</i> &c. Li. 5. <i>aduers. hær</i>.",
               "kind": "gloss"
             }
           ]
@@ -819,7 +819,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Theſe foure beaſtes, and the like deſcribed <i>Ezech. 1</i>. by the iudgement of the holy Doctors ſignifie the 4 Euangeliſtes, and in them al true preachers. the man, Mathevv: the lion, Marke: the calfe, Luke: the egle, Iohn: See the cauſes hereof in the Summe of the 4 Euangeliſt. <i>pag. 1. S. Grego. in 1 Ezech</i>.",
+              "text": "Theſe foure beaſtes, and the like deſcribed <i>Ezech.</i> 1. by the iudgement of the holy Doctors ſignifie the 4 Euangeliſtes, and in them al true preachers. the man, Mathevv: the lion, Marke: the calfe, Luke: the egle, Iohn: See the cauſes hereof in the Summe of the 4 Euangeliſt. <i>pag.</i> 1. <i>S. Grego. in</i> 1 <i>Ezech</i>.",
               "kind": "gloss"
             }
           ]
@@ -883,7 +883,7 @@
             },
             {
               "label": "2",
-              "text": "S. Gregorie taketh it to be the booke of holy Scripture. <i>li. 4. Dialog. c. 42</i>.",
+              "text": "S. Gregorie taketh it to be the booke of holy Scripture. <i>li.</i> 4. <i>Dialog. c.</i> 42.",
               "kind": "gloss"
             }
           ]
@@ -918,7 +918,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "c So did Iacob <i>(Gen. 49</i>) call Chriſt, for his kingly fortitude in ſubduing the vvorld vnto him.",
+              "text": "c So did Iacob <i>(Gen.</i> 49) call Chriſt, for his kingly fortitude in ſubduing the vvorld vnto him.",
               "kind": "gloss"
             }
           ],
@@ -964,7 +964,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "This maketh againſt the Caluiniſtes vvho are not content to ſay that vve merite not, but that Chriſt merited not for him ſelf. Calu. <i>Philip. 2. v. 9</i>.",
+              "text": "This maketh againſt the Caluiniſtes vvho are not content to ſay that vve merite not, but that Chriſt merited not for him ſelf. Calu. <i>Philip.</i> 2. <i>v.</i> 9.",
               "kind": "gloss"
             }
           ]
@@ -1205,7 +1205,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "It is an alluſion to the ſigne of the Croſſe vvhich the faithful beare in their foreheads, to ſhevv they be not aſhamed of Chriſt. <i>S. Auguſt. tract. 43. in Io</i>.",
+              "text": "It is an alluſion to the ſigne of the Croſſe vvhich the faithful beare in their foreheads, to ſhevv they be not aſhamed of Chriſt. <i>S. Auguſt. tract.</i> 43. <i>in Io</i>.",
               "kind": "gloss"
             }
           ]
@@ -1357,7 +1357,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c If this be S. Michael or any Angel, and not Chriſt him ſelf, as ſome take it, Angels offer vp the praiers of the faithful, as the 24 Elders did chap. 5. for this vvord, <i>Saincts</i>, is taken here for the holy perſons on earth, as often in the Scripture: though it be not againſt the Scriptures, that the inferior Sainct or Angel in heauen ſhould offer their praiers to God by their ſuperiors there. But hereby vve conclude againſt the Proteſtants, that it derogateth not from Chriſt, that Angels or Saincts offer our praiers to God. as alſo it is plaine of Raphael <i>Tob. 12, 12</i>.",
+              "text": "c If this be S. Michael or any Angel, and not Chriſt him ſelf, as ſome take it, Angels offer vp the praiers of the faithful, as the 24 Elders did chap. 5. for this vvord, <i>Saincts</i>, is taken here for the holy perſons on earth, as often in the Scripture: though it be not againſt the Scriptures, that the inferior Sainct or Angel in heauen ſhould offer their praiers to God by their ſuperiors there. But hereby vve conclude againſt the Proteſtants, that it derogateth not from Chriſt, that Angels or Saincts offer our praiers to God. as alſo it is plaine of Raphael <i>Tob.</i> 12, 12.",
               "kind": "gloss"
             }
           ]
@@ -1558,7 +1558,7 @@
             },
             {
               "label": "2",
-              "text": "This phraſe being the like both in greeke and latin, ſignifieth ſuch ſorowful & penal repentance as cauſeth a man to forſake his former ſinnes and depart from them. <i>οὐ μετενόησαν ἐκ τῶν ἔργων</i>. See the ſame phraſe. <i>c. 2, 21, 22. & Act. 8. v. 22</i>.",
+              "text": "This phraſe being the like both in greeke and latin, ſignifieth ſuch ſorowful & penal repentance as cauſeth a man to forſake his former ſinnes and depart from them. <i>οὐ μετενόησαν ἐκ τῶν ἔργων</i>. See the ſame phraſe. <i>c.</i> 2, 21, 22. <i>& Act.</i> 8. <i>v.</i> 22.",
               "kind": "gloss"
             }
           ]
@@ -2126,7 +2126,7 @@
             },
             {
               "label": "2",
-              "text": "Chriſt, and the ſame number of elect that vvere ſigned <i>chap. 7</i>.",
+              "text": "Chriſt, and the ſame number of elect that vvere ſigned <i>chap.</i> 7.",
               "kind": "gloss"
             }
           ]
@@ -2437,7 +2437,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c See chap. <i>9. v. 20</i> in the margent.",
+              "text": "c See chap. 9. <i>v.</i> 20 in the margent.",
               "kind": "gloss"
             }
           ]
@@ -2509,7 +2509,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The citie or commonvvealth of the vvicked deuided into three partes: into infidels, Heretikes, and euil Catholikes. This citie is here called Babylon, vvhereof ſee the Annotat. vpon the next chapter <i>v. 5</i>. · Ier. 25, 15.",
+              "text": "The citie or commonvvealth of the vvicked deuided into three partes: into infidels, Heretikes, and euil Catholikes. This citie is here called Babylon, vvhereof ſee the Annotat. vpon the next chapter <i>v.</i> 5. · Ier. 25, 15.",
               "kind": "gloss"
             }
           ]
@@ -2539,7 +2539,7 @@
             },
             {
               "label": "2",
-              "text": "c Theſe many vvaters are many peoples. <i>v. 15</i>.",
+              "text": "c Theſe many vvaters are many peoples. <i>v.</i> 15.",
               "kind": "gloss"
             }
           ]
@@ -2811,7 +2811,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c The Angels and al Saincts ſhal reioyce and laude God to ſee the vvicked confounded, and Gods iuſtice executed vpon their oppreſſors & perſecutors. and this is that vvhich the Martyrs praied for, <i>chap. 6</i>.",
+              "text": "c The Angels and al Saincts ſhal reioyce and laude God to ſee the vvicked confounded, and Gods iuſtice executed vpon their oppreſſors & perſecutors. and this is that vvhich the Martyrs praied for, <i>chap.</i> 6.",
               "kind": "gloss"
             }
           ]
@@ -2827,7 +2827,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "Ier. 51, 63. · By this it ſeemeth cleere that the Apoſtle meaneth not any one citie, but the vniuerſal companie of the reprobate, vvhich ſhal periſh in the day of iudgement: the old prophets alſo naming the vvhole number of Gods enemies myſtically, Babylon. aſ <i>Ierem. c. 52</i>.",
+              "text": "Ier. 51, 63. · By this it ſeemeth cleere that the Apoſtle meaneth not any one citie, but the vniuerſal companie of the reprobate, vvhich ſhal periſh in the day of iudgement: the old prophets alſo naming the vvhole number of Gods enemies myſtically, Babylon. aſ <i>Ierem. c.</i> 52.",
               "kind": "gloss"
             }
           ],
@@ -2982,7 +2982,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "c Es. 63, 1. · ᶜ The ſecond perſon in Trinitie, the Sonne or the Vvord of God, vvhich vvas made fleſh. <i>Io. 1</i>.",
+              "text": "c Es. 63, 1. · ᶜ The ſecond perſon in Trinitie, the Sonne or the Vvord of God, vvhich vvas made fleſh. <i>Io.</i> 1.",
               "kind": "gloss"
             }
           ],
@@ -3051,7 +3051,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "See in S. Auguſtine ( <i>li. 20. de Ciuit. c. 7. 8. & ſeq</i>. ) the expoſition of this chapter.",
+              "text": "See in S. Auguſtine ( <i>li.</i> 20. <i>de Ciuit. c.</i> 7. 8. <i>& ſeq</i>. ) the expoſition of this chapter.",
               "kind": "head"
             }
           ]
@@ -3091,7 +3091,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "<i>Quid in millenario numero niſi ad proferendam nouam ſobolem perfecta vniuerſitas præſcita generationis exprimitur? hinc per Ioannem dicitur, Et regnabunt cum illo mille annis, quia regnum ſanctæ Eccleſiæ, vniuerſitatis perfectione ſolidatur. D. Gregor. li. 9. Moral. c. 1</i>.",
+              "text": "<i>Quid in millenario numero niſi ad proferendam nouam ſobolem perfecta vniuerſitas præſcita generationis exprimitur? hinc per Ioannem dicitur, Et regnabunt cum illo mille annis, quia regnum ſanctæ Eccleſiæ, vniuerſitatis perfectione ſolidatur. D. Gregor. li.</i> 9. <i>Moral. c.</i> 1.",
               "kind": "gloss"
             }
           ]
@@ -3144,7 +3144,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "Ezec. 38, 14. 39, 2. · S. Auguſtine thinketh that theſe do not ſignifie any certaine nations but al that ſhal then be ioyned vvith the Diuel and Antichriſt againſt the Church. <i>li. 20. de Ciuit. c. 11</i>. See S. Hierom <i>in Ezech. li. 11</i>.",
+              "text": "Ezec. 38, 14. 39, 2. · S. Auguſtine thinketh that theſe do not ſignifie any certaine nations but al that ſhal then be ioyned vvith the Diuel and Antichriſt againſt the Church. <i>li.</i> 20. <i>de Ciuit. c.</i> 11. See S. Hierom <i>in Ezech. li.</i> 11.",
               "kind": "gloss"
             }
           ]
@@ -3188,7 +3188,7 @@
             },
             {
               "label": "2",
-              "text": "They ſhal then be new, not the ſubſtance, but the ſhape changed. <i>2 Pet. 3</i>. See S. Auguſtine. <i>li. 20. de Ciuit. c. 14</i>.",
+              "text": "They ſhal then be new, not the ſubſtance, but the ſhape changed. 2 <i>Pet.</i> 3. See S. Auguſtine. <i>li.</i> 20. <i>de Ciuit. c.</i> 14.",
               "kind": "gloss"
             }
           ]
@@ -3400,7 +3400,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "See S. Hierom <i>ep. 17</i>. touching this deſcription of the heauenly Hieruſalem, vvhich is the Church triumphant, teaching that theſe things muſt be taken ſpiritually, not carnally.",
+              "text": "See S. Hierom <i>ep.</i> 17. touching this deſcription of the heauenly Hieruſalem, vvhich is the Church triumphant, teaching that theſe things muſt be taken ſpiritually, not carnally.",
               "kind": "gloss"
             }
           ]
@@ -3525,7 +3525,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Chriſt is our tree of life: in the Church, by the B. Sacramēt: & in heauen, by his viſible preſence and influence of life euerlaſting both to our bodies and ſoules: of vvhō Salomon ſaith, <i>The tree of life to al that apprehend him. Prou. 3</i>.",
+              "text": "Chriſt is our tree of life: in the Church, by the B. Sacramēt: & in heauen, by his viſible preſence and influence of life euerlaſting both to our bodies and ſoules: of vvhō Salomon ſaith, <i>The tree of life to al that apprehend him. Prou.</i> 3.",
               "kind": "gloss"
             }
           ]
@@ -3573,7 +3573,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "You ſee it is al one to adore before the feete of the angel, & to adore the Angel: though, to adore him, be not expreſſed as in the 19 chap. <i>See the anōtatiō there v. 10</i>.",
+              "text": "You ſee it is al one to adore before the feete of the angel, & to adore the Angel: though, to adore him, be not expreſſed as in the 19 chap. <i>See the anōtatiō there v.</i> 10.",
               "kind": "gloss"
             }
           ],

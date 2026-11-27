@@ -177,3 +177,37 @@ def unitalic_digits(wikitext: str) -> str:
             i += 1
         return ''.join(out)
     return '\n'.join(fix_line(line) for line in wikitext.split('\n'))
+
+
+_HTML_ITAL = re.compile(r'<i>([^<]*)</i>')
+
+
+def _split_html_italic_digits(inner: str) -> str:
+    if not re.search(r'\d', inner):
+        return f'<i>{inner}</i>'
+    pieces = []
+    pos = 0
+    for m in _ITAL_DIGITS.finditer(inner):
+        if m.start() > pos:
+            pieces.append((False, inner[pos:m.start()]))
+        pieces.append((True, m.group(0)))
+        pos = m.end()
+    if pos < len(inner):
+        pieces.append((False, inner[pos:]))
+    out = []
+    for is_d, txt in pieces:
+        if is_d or not _HAS_LETTER.search(txt):
+            out.append(txt)
+        else:
+            lead = txt[:len(txt) - len(txt.lstrip())]
+            trail = txt[len(txt.rstrip()):]
+            core = txt.strip()
+            out.append(f'{lead}<i>{core}</i>{trail}')
+    return ''.join(out)
+
+
+def unitalic_html_digits(html: str) -> str:
+    """Keep Arabic numerals (0–9) upright by closing <i>…</i> italic spans around them."""
+    if '<i>' not in html or not re.search(r'\d', html):
+        return html
+    return _HTML_ITAL.sub(lambda m: _split_html_italic_digits(m.group(1)), html)

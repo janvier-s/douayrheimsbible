@@ -12,7 +12,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>li. de Noe and arca, c. 15.</i>"
+          "text": "<i>li. de Noe and arca, c.</i> 15."
         }
       ]
     },
@@ -23,7 +23,7 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>1 Cor. 10.</i>"
+          "text": "1 <i>Cor.</i> 10."
         },
         {
           "marker": 2,
@@ -31,7 +31,7 @@
         },
         {
           "marker": 3,
-          "text": "<i>Ep. 99. l. 5. de Baptis. c. 28. de unitate Eccles. ca. 5. In Psal. 103. and 131. Ser. 69. de tempore.</i>"
+          "text": "<i>Ep.</i> 99. <i>l.</i> 5. <i>de Baptis. c.</i> 28. <i>de unitate Eccles. ca.</i> 5. <i>In Psal.</i> 103. <i>and</i> 131. <i>Ser.</i> 69. <i>de tempore.</i>"
         },
         {
           "marker": 4,
@@ -39,7 +39,7 @@
         },
         {
           "marker": 5,
-          "text": "<i>1. Pet. 3. Mat. 24. Luc. 17.</i>"
+          "text": "1. <i>Pet.</i> 3. <i>Mat.</i> 24. <i>Luc.</i> 17."
         },
         {
           "marker": 6,
@@ -55,7 +55,7 @@
         },
         {
           "marker": 9,
-          "text": "<i>li. 12. de Baptis. c. 14.</i>"
+          "text": "<i>li.</i> 12. <i>de Baptis. c.</i> 14."
         },
         {
           "marker": 10,
@@ -91,7 +91,7 @@
         },
         {
           "marker": 18,
-          "text": "<i>Ep. 57. ad Damasum.</i>"
+          "text": "<i>Ep.</i> 57. <i>ad Damasum.</i>"
         }
       ]
     }

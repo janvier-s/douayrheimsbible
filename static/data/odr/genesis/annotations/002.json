@@ -12,11 +12,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>in Psal 4. and 11.</i>"
+          "text": "<i>in Psal</i> 4. <i>and</i> 11."
         },
         {
           "marker": 3,
-          "text": "<i>Act. 13, 14. Levit. 23.</i>"
+          "text": "<i>Act.</i> 13, 14. <i>Levit.</i> 23."
         },
         {
           "marker": 4,
@@ -28,7 +28,7 @@
         },
         {
           "marker": 6,
-          "text": "<i>Homil. in 40 Martyres.</i>"
+          "text": "<i>Homil. in</i> 40 <i>Martyres.</i>"
         }
       ]
     },
@@ -44,7 +44,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>lib. 8. de Gen. ad lit. c. 11. Psal. 15.</i>"
+          "text": "<i>lib.</i> 8. <i>de Gen. ad lit. c.</i> 11. <i>Psal.</i> 15."
         },
         {
           "marker": 3,
@@ -84,7 +84,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Math. 9, Luc. 10. S. Epiph. in compen. fidei Cat. S. Aug. ep. 80.</i>"
+          "text": "<i>Math.</i> 9, <i>Luc.</i> 10. <i>S. Epiph. in compen. fidei Cat. S. Aug. ep.</i> 80."
         },
         {
           "marker": 3,
@@ -100,7 +100,7 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Calvin l. 3. inst. c. 4. parag. 31. and 32.</i>"
+          "text": "<i>Calvin l.</i> 3. <i>inst. c.</i> 4. <i>parag.</i> 31. <i>and</i> 32."
         },
         {
           "marker": 2,
@@ -112,7 +112,7 @@
         },
         {
           "marker": 4,
-          "text": "<i>Rom. 5.</i>"
+          "text": "<i>Rom.</i> 5."
         },
         {
           "marker": 5,
@@ -120,7 +120,7 @@
         },
         {
           "marker": 6,
-          "text": "<i>Lib. 13. de civit. c. 6. l. 2. de pec. mer. and remis. c. 34.</i>"
+          "text": "<i>Lib.</i> 13. <i>de civit. c.</i> 6. <i>l.</i> 2. <i>de pec. mer. and remis. c.</i> 34."
         },
         {
           "marker": 7,
@@ -128,7 +128,7 @@
         },
         {
           "marker": 8,
-          "text": "<i>Gen. 17. Ioan. 3. S. Greg. li. 4. Moral. c. 2.</i>"
+          "text": "<i>Gen.</i> 17. <i>Ioan.</i> 3. <i>S. Greg. li.</i> 4. <i>Moral. c.</i> 2."
         }
       ]
     }

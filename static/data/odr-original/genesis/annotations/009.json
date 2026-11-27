@@ -12,7 +12,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Ad. q. 119. Ho. 27. in Gen</i>."
+          "text": "<i>Ad. q.</i> 119. <i>Ho.</i> 27. <i>in Gen</i>."
         }
       ]
     },
@@ -27,15 +27,15 @@
         },
         {
           "marker": 2,
-          "text": "<i>Levi. 17.</i>"
+          "text": "<i>Levi.</i> 17."
         },
         {
           "marker": 3,
-          "text": "<i>Act. 15</i>."
+          "text": "<i>Act.</i> 15."
         },
         {
           "marker": 4,
-          "text": "<i>l. 32. c. 13</i>."
+          "text": "<i>l.</i> 32. <i>c.</i> 13."
         }
       ]
     },
@@ -50,7 +50,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>S. Chriſoſt. ho. 29. S. Theo. q. 65. S. Am. c. 30. de Noe & Arca.</i>"
+          "text": "<i>S. Chriſoſt. ho.</i> 29. <i>S. Theo. q.</i> 65. <i>S. Am. c.</i> 30. <i>de Noe & Arca.</i>"
         },
         {
           "marker": 3,
@@ -62,7 +62,7 @@
         },
         {
           "marker": 5,
-          "text": "<i>Li. 12. c. 24. cont. Fauſt</i>."
+          "text": "<i>Li.</i> 12. <i>c.</i> 24. <i>cont. Fauſt</i>."
         }
       ]
     },
@@ -77,11 +77,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>q. 57. in Gen</i>."
+          "text": "<i>q.</i> 57. <i>in Gen</i>."
         },
         {
           "marker": 3,
-          "text": "<i>Ho. 29</i>."
+          "text": "<i>Ho.</i> 29."
         },
         {
           "marker": 4,
@@ -89,7 +89,7 @@
         },
         {
           "marker": 5,
-          "text": "<i>Li. 26. Moral. c. 18</i>."
+          "text": "<i>Li.</i> 26. <i>Moral. c.</i> 18."
         },
         {
           "marker": 6,
@@ -120,7 +120,7 @@
         },
         {
           "marker": 5,
-          "text": "<i>Act. 13. Rom. 11. Epheſ. 2. Tradit Hebra. Li. 16. ciuit. c. 2. Li 12. c. 24. cont Eauſt. Li 4. c. 38. in Gen</i>."
+          "text": "<i>Act.</i> 13. <i>Rom.</i> 11. <i>Epheſ.</i> 2. <i>Tradit Hebra. Li.</i> 16. <i>ciuit. c.</i> 2. <i>Li</i> 12. <i>c.</i> 24. <i>cont Eauſt. Li</i> 4. <i>c.</i> 38. <i>in Gen</i>."
         }
       ]
     }

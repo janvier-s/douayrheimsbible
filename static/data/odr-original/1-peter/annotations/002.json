@@ -24,7 +24,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Ro. 13.</i>"
+          "text": "<i>Ro.</i> 13."
         }
       ]
     },
@@ -37,19 +37,19 @@
         },
         {
           "marker": 2,
-          "text": "<i>Act. 1.</i>"
+          "text": "<i>Act.</i> 1."
         },
         {
           "marker": 3,
-          "text": "<i>Act. 20.</i>"
+          "text": "<i>Act.</i> 20."
         },
         {
           "marker": "◦",
-          "text": "<i>Eph. 4</i>."
+          "text": "<i>Eph.</i> 4."
         },
         {
           "marker": "◦",
-          "text": "<i>Hebr. 13.</i>"
+          "text": "<i>Hebr.</i> 13."
         }
       ],
       "verse": 13,

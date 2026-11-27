@@ -209,7 +209,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "How all sin and temptation proceed of these three, see S. Thomas Sum. 1. 2. <i>quæst. 77. art. 5.</i>",
+              "text": "How all sin and temptation proceed of these three, see S. Thomas Sum. 1. 2. <i>quæst.</i> 77. <i>art.</i> 5.",
               "kind": "gloss"
             }
           ]
@@ -365,7 +365,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "How we shall see God and be like unto him in the next life, see S. Augustine. <i>ep. 111. 112. and li. 12. de civit. Dei c. 29.</i>",
+              "text": "How we shall see God and be like unto him in the next life, see S. Augustine. <i>ep.</i> 111. 112. <i>and li.</i> 12. <i>de civit. Dei c.</i> 29.",
               "kind": "gloss"
             }
           ]
@@ -465,7 +465,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Epistle for S. Polycarpus, <i>Ian. 26.</i>",
+              "text": "The Epistle for S. Polycarpus, <i>Ian.</i> 26.",
               "kind": "lectionary"
             }
           ],
@@ -978,19 +978,19 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>* Higinus ep. 1. to. 1. Concil. August. li. 2. Evang. quaest. q. 39.</i>"
+          "text": "<i>* Higinus ep.</i> 1. <i>to.</i> 1. <i>Concil. August. li.</i> 2. <i>Evang. quaest. q.</i> 39."
         },
         {
           "marker": 2,
-          "text": "<i>1. Ioh. 2. v. 24.</i>"
+          "text": "1. <i>Ioh.</i> 2. <i>v.</i> 24."
         },
         {
           "marker": 3,
-          "text": "<i>De fid. and op. c. 14.</i>"
+          "text": "<i>De fid. and op. c.</i> 14."
         },
         {
           "marker": 4,
-          "text": "<i>1. Ioh. 2. and 5.</i>"
+          "text": "1. <i>Ioh.</i> 2. <i>and</i> 5."
         }
       ]
     }

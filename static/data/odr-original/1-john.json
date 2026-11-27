@@ -209,7 +209,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "Hovv al ſinne & tentation procede of theſe three, ſee S. Thomas Summe, 1. 2. <i>quæſt. 77. art. 5</i>.",
+              "text": "Hovv al ſinne & tentation procede of theſe three, ſee S. Thomas Summe, 1. 2. <i>quæſt.</i> 77. <i>art.</i> 5.",
               "kind": "gloss"
             }
           ]
@@ -365,7 +365,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "c How we ſhal ſee God, & be like vnto him in the next life, ſee S. Auguſtine <i>ep. 111. 112. & li. 12. de ciuit. Dei c. 29</i>.",
+              "text": "c How we ſhal ſee God, & be like vnto him in the next life, ſee S. Auguſtine <i>ep.</i> 111. 112. <i>& li.</i> 12. <i>de ciuit. Dei c.</i> 29.",
               "kind": "gloss"
             }
           ]
@@ -465,7 +465,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The Epiſtle for S. Polycarpus, <i>Ian. 26.</i>",
+              "text": "The Epiſtle for S. Polycarpus, <i>Ian.</i> 26.",
               "kind": "lectionary"
             }
           ],
@@ -978,19 +978,19 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>* Higinus ep. 1. to. 1. Concil. Auguſt. li. 2. Euang. quæſt. q. 39.</i>"
+          "text": "<i>* Higinus ep.</i> 1. <i>to.</i> 1. <i>Concil. Auguſt. li.</i> 2. <i>Euang. quæſt. q.</i> 39."
         },
         {
           "marker": 2,
-          "text": "<i>1. Ioh. 2. v. 24.</i>"
+          "text": "1. <i>Ioh.</i> 2. <i>v.</i> 24."
         },
         {
           "marker": 3,
-          "text": "<i>De fid. & op. c. 14.</i>"
+          "text": "<i>De fid. & op. c.</i> 14."
         },
         {
           "marker": 4,
-          "text": "<i>1. Ioh. 2. & 5.</i>"
+          "text": "1. <i>Ioh.</i> 2. & 5."
         }
       ]
     }

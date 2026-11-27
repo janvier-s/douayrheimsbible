@@ -12,11 +12,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>1. Ioan. 4.</i>"
+          "text": "1. <i>Ioan.</i> 4."
         },
         {
           "marker": 3,
-          "text": "<i>q. 102. in Gen</i>."
+          "text": "<i>q.</i> 102. <i>in Gen</i>."
         },
         {
           "marker": 4,
@@ -28,7 +28,7 @@
         },
         {
           "marker": 6,
-          "text": "<i>Eccle. 9.</i>"
+          "text": "<i>Eccle.</i> 9."
         },
         {
           "marker": 7,
@@ -63,7 +63,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Oſee. 12</i>."
+          "text": "<i>Oſee.</i> 12."
         }
       ]
     }
