@@ -678,9 +678,9 @@ def build_stream(book, ann, run=None):
         S[-1]['text'] += trailer
     elif book_name == 'deuteronomy':
         S[-1]['text'] += "\n\n{{c|''The end of the fiue bookes of Moyſes,''}}\n{{c|''conteining the Law.''}}"
-    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'judges', 'ruth', '1-kings', '2-kings', '4-kings'):
-        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth', 'ruth': '1-kings', '1-kings': '2-kings', '2-kings': '3-kings', '4-kings': '1-paralipomenon'}[book_name]
-        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1, 'judges': 21, 'ruth': 4, '1-kings': 31, '2-kings': 24, '4-kings': 25}[book_name]
+    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'judges', 'ruth', '1-kings', '2-kings', '4-kings', '1-paralipomenon'):
+        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth', 'ruth': '1-kings', '1-kings': '2-kings', '2-kings': '3-kings', '4-kings': '1-paralipomenon', '1-paralipomenon': '2-paralipomenon'}[book_name]
+        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1, 'judges': 21, 'ruth': 4, '1-kings': 31, '2-kings': 24, '4-kings': 25, '1-paralipomenon': 29}[book_name]
         b2 = json.loads((data_dir / f'{next_book}.json').read_text())
         if book_name == 'titus':
             intro = {'text': b2['chapters'][0]['summary'], 'notes': []}
@@ -705,6 +705,9 @@ def build_stream(book, ann, run=None):
         elif book_name == '4-kings':
             intro = b2['intros'][0]
             lines = [('x-larger', 'THE ARGVMENT OF'), ('larger', 'PARALIPOMENON.')]
+        elif book_name == '1-paralipomenon':
+            intro = b2['intros'][0]
+            lines = [('x-larger', 'THE ARGVMENT OF'), ('larger', 'SECOND BOOKE OF'), ('larger', 'PARALIPOMENON.')]
         else:
             intro = b2['intros'][0]
             if book_name == '1-corinthians':

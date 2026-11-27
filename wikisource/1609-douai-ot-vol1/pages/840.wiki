@@ -1,0 +1,8 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|820|{{sc|First Booke Of}}|Genealogies.}}</noinclude>{{verse|chapter=1|verse=51|align=float}}† And Adad being dead, there began to be dukes in Edom for kinges: duke Thamna, duke Alua, duke Ietheth, {{verse|chapter=1|verse=52|align=float|notext=52, 53}}† duke Oolibama, duke Ela, duke Phinon, {{verse|chapter=1|verse=53|align=float|notext=}}† duke Cenez, duke Theman, duke Mab{{ls}}ar, {{verse|chapter=1|verse=54|align=float}}† duke Magdiel, duke Hiram. the{{ls}}e be the dukes of Edom.
+
+{{c|{{larger|{{sc|Chap. II.}}}}}}
+
+{{c|''The names of I{{ls}}raels twelue {{ls}}onnes.'' 3. ''The geneologie of Iuda, fir{{ls}}t in the right line to Dauid, the {{ls}}euenth {{ls}}onne of I{{ls}}ai:'' 16. ''then other genealogies of the {{ls}}ame Iuda.''}}
+
+{{verse|chapter=2|verse=1|align=float}}{{dropinitial|A}}ND<noinclude>{{continues|the}}
+{{sidenotes end}}</noinclude>

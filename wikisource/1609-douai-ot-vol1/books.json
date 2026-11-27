@@ -502,5 +502,27 @@
 			[836, 836, "Iuda captiue in Babylon."],
 			[837, 837, "Ioachin exalted."]
 		]
+	},
+	"1-paralipomenon": {
+		"first": 838,
+		"last": 889,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE FIRST BOOKE OF"],
+			["x-larger", "PARALIPOMENON."],
+			["larger", "IN HEBREW, DIBRE HAIAMIM:"]
+		],
+		"running": ["FIRST BOOKE OF", "PARALIPOMENON."],
+		"running_topics": [
+			[838, 838, ""],
+			[839, 856, "Genealogies."],
+			[857, 857, "Saul."],
+			[858, 859, "Dauid."],
+			[860, 860, "Genealogies."],
+			[861, 889, "Dauid."]
+		]
 	}
 }
