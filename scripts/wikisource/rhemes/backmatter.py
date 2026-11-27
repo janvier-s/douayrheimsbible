@@ -518,7 +518,7 @@ def update_manifest(out_dir: Path, manifest_path: Path) -> None:
         manifest = json.loads(manifest_path.read_text())
         for p in range(774, 801):
             txt = (out_dir / f"{p}.wiki").read_text()
-            sha1 = hashlib.sha1(txt.encode("utf-8")).hexdigest()
+            sha1 = textmod.page_sha1(txt)
             ent = manifest.get(str(p), {})
             ent["sha1"] = sha1
             ent["source"] = "frozen"

@@ -68,11 +68,58 @@ BLOCKLINE = re.compile(r'^(?:\{\{c\||\{\||\||\{\{nop\}\}|==|:)')  # centred, tab
 OPENS_PARA = re.compile(r"^(?:\{\{c\||\{\{dropinitial|\{\{verse\|chapter=\d+\|verse=1\|align=float\}\}|\{\{verseline\|\d+\|1\}\}\{\{di\||\{\||CHAP\.|''\d+\. |\d+\. '')")  # 12. ''Word.''] heads an annotation
 LEAD_NOTES = re.compile(r'^(?:\s|\{\{(?:MarginNote|outside (?:R?L|R))\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\})*')
 
+_RH_OPEN = re.compile(r'\{\{rh\|')
+_BRACE_TOK = re.compile(r'\{\{|\}\}|\n')
+_MN_OPEN = re.compile(r'\{\{(?:MarginNote|outside (?:R?L|R))\|')
+_NOINC_CAP = re.compile(r'<noinclude>(.*?)</noinclude>', re.S)
+_RH_TPL = re.compile(r'\{\{rh\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}')
+_RH1_TPL = re.compile(r'\{\{rh/1\|(.*)\}\}')
+_SC_TPL = re.compile(r'\{\{sc\|[^{}]*\}\}')
+_ROMAN_DOT = re.compile(r'\b[IVXLC]+\.')
+_CAPS2 = re.compile(r'\b[A-Z]{2,}')
+_PAGEQUALITY = re.compile(r'<pagequality level="(\d)" user="([^"]*)"')
+_FOUR_QUOTES = re.compile(r"'{4,}")
+_OPAQUE = re.compile(r'\{\{(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}|\[\[[^\]]*\]\]|<[^>]+>')
+_DIGIT = re.compile(r'\d')
+_OUTSIDE_PFX = re.compile(r'^outside (?:R?L|R)\|(?:1=)?')
+_LANG_OR_SC = re.compile(r'\{\{(?:lang\|[^|{}]*|sc)\|([^{}]*)\}\}')
+_MN_MARGIN = re.compile(r'\|margin=(left|right)\b')
+_MN_WIDTH = re.compile(r'\|margin-width=\d+\b')
+_HW_OPEN = re.compile(r'\{\{(?:hwe|hws)\|')
+_HWS_PFX = re.compile(r'\{\{hws\|((?:[^{}|]|\{\{[^{}]*\}\})*)')
+_HW_TITLE = re.compile(r'\|title=((?:[^{}|]|\{\{[^{}]*\}\})*)')
+_HW_BAD_TITLE = re.compile(r"\{\{|''|ſ")
+_SUP_SPLIT = re.compile(r'(?:[^\W\d_]|[\u0300-\u036f])\{\{sup\|[a-d]\}\}|\{\{sup\|[a-d]\}\}(?:[^\W\d_]|[\u0300-\u036f])')
+_LEMMA_SPLIT = re.compile(r"(?:^|[\s(])[^\W\d_]{1,2}\{\{sup\|‖\}\} [a-zſ]")
+_TABLE = re.compile(r'\{[|].*?\|\}', re.S)
+_TBL_BG = re.compile(r'style=[\'"][^\'"]*\bbackground\b', re.I)
+_TBL_TH = re.compile(r'^\s*!(?:[^\n]*\||[^\n]+)', re.M)
+_BAD_SPACE = re.compile(r'\S  +\S|\s[,.;:?!)]|\(\s')
+_NOTE_SPACE_PUNCT = re.compile(r'\s\{\{(?:MarginNote|outside (?:R?L|R))\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[,.;:?!)]')
+_DBL_QUOTE = re.compile(r'["“”]')
+_ILLEGAL_LONGS = re.compile(r'[sS]\{\{ls\}\}|\b[ia]\{\{ls\}\}(?![A-Za-z{])')
+_LANG_TPL = re.compile(r'\{\{lang\|[^|}]+\|[^}]*\}\}')
+_FOREIGN_SCRIPT = re.compile(r'[\u0370-\u03FF\u1F00-\u1FFF\u0590-\u05FF]+')
+_ARTIFACT = re.compile(r'[āēīōūĀĒĪŌŪ]\u0304|[˹˺│┘┐┌└├┤ᶜ‘’]|&(?:amp|lt|gt|nbsp);|\{\{sc\|\{\{sc\|')
+_SPACED_CAPS = re.compile(r'\b(?:[A-Z] ){3,}[A-Z]\b')
+_TPL_OPEN = re.compile(r'\{\{[a-zA-Z0-9 _/-]+\|')
+_TPL_BARE = re.compile(r'\{\{[a-zA-Z0-9 _/-]+\}\}')
+_TAG_OR_ATTR = re.compile(r'<[^>]+>|\b[a-zA-Z0-9_-]+="[^"]*"')
+_J_WORD = re.compile(r'\b[A-Za-z]*[jJ][A-Za-z]*\b')
+_ROMAN_J = re.compile(r'[ivxlcdm]+j', re.I)
+_LATIN_IJ = re.compile(r'[A-Za-z]*ij[s]?')
+_TRAIL_NOP = re.compile(r'\n?\{\{nop\}\}\s*$')
+_ORPHAN_HEAD = re.compile(r'(?:\{\{c\|\{\{(?:larger|x-larger|xx-larger|sc)\|[^\n]+\}\}\}\}\s*)+')
+_COLOPHON = re.compile(r'\b(?:LAVS DEO|FINIS|AMEN)\b', re.I)
+_NESTED_TPL = re.compile(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}')
+_ASCII_WORD = re.compile(r'[A-Za-z]+')
+_CHAP_OR_ANNOT = re.compile(r'\{\{c\|\{\{larger\|(?:\{\{sc\|Chap|A N N O T)')
+
 
 def rh_cells(block):
     """The cells of each {{rh|…}} in a block, split at top-level pipes."""
     out = []
-    for m in re.finditer(r'\{\{rh\|', block):
+    for m in _RH_OPEN.finditer(block):
         depth, j, cells, cur = 1, m.end(), [], ''
         while j < len(block) and depth:
             if block.startswith('{{', j):
@@ -93,29 +140,24 @@ def rh_cells(block):
 def braces(t):
     """Problem string or ''. Counts {{ and }} left to right."""
     depth, line, first = 0, 1, 1
-    i = 0
-    while i < len(t):
-        two = t[i:i + 2]
-        if two == '{{':
+    for m in _BRACE_TOK.finditer(t):
+        tok = m.group(0)
+        if tok == '{{':
             if depth == 0:
                 first = line
             depth += 1
-            i += 2
-        elif two == '}}':
+        elif tok == '}}':
             depth -= 1
             if depth < 0:
                 return f'line {line}: }}}} without a matching {{{{'
-            i += 2
         else:
-            if t[i] == '\n':
-                line += 1
-            i += 1
+            line += 1
     return f'{depth} unclosed {{{{ (outermost opened on line {first})' if depth else ''
 
 
 def margin_notes(t):
     """Yield the text of each {{MarginNote|...}}, {{outside L|...}}, {{outside R|...}} and {{outside RL|...}}, nesting respected."""
-    for m in re.finditer(r'\{\{(?:MarginNote|outside (?:R?L|R))\|', t):
+    for m in _MN_OPEN.finditer(t):
         depth, j = 1, m.end()
         while j < len(t) and depth:
             if t.startswith('{{', j):
@@ -157,7 +199,10 @@ def fidelity_vs_head(d, ov):
     base = head_texts(d, sorted(files))
     out = []
     for n in sorted(base):
-        for msg in fidelity.refusals(n, base[n], files[n].read_text(), ov, with_where=True):
+        cur = files[n].read_text()
+        if base[n] == cur:
+            continue
+        for msg in fidelity.refusals(n, base[n], cur, ov, with_where=True):
             out.append(('E-shift' if ' shift ' in msg else 'E-loss', n, msg + ' vs HEAD'))
     return out
 
@@ -189,7 +234,7 @@ def lint(d, ov=None):
                 last_ch, last_v = 1, 7
         t = f.read_text()
         body = NOINC.sub('', t)
-        if unicodedata.normalize('NFC', t) != t:
+        if not t.isascii() and unicodedata.normalize('NFC', t) != t:
             out.append(('E-nfc', n, 'text is not NFC-normalised'))
 
         # page structure
@@ -201,22 +246,22 @@ def lint(d, ov=None):
             out.append(('E-tag', n, 'does not end with </noinclude>'))
         for m in TAGS.finditer(body):
             out.append(('E-tag', n, f'stray tag {m.group(0)!r}'))
+        blocks = _NOINC_CAP.findall(t)
         if '{{outside' in body or '{{sidenotes' in t:
-            blocks_ = re.findall(r'<noinclude>(.*?)</noinclude>', t, re.S)
-            if len(blocks_) != 2 or '{{sidenotes begin}}' not in blocks_[0] or not blocks_[1].rstrip().endswith('{{sidenotes end}}'):
+            if len(blocks) != 2 or '{{sidenotes begin}}' not in blocks[0] or not blocks[1].rstrip().endswith('{{sidenotes end}}'):
                 out.append(('E-margin', n, '{{outside …}} notes need {{sidenotes begin}} in the header and {{sidenotes end}} at the end of the footer'))
-        blocks = re.findall(r'<noinclude>(.*?)</noinclude>', t, re.S)
         if not blocks or '{{rh|' not in blocks[0]:
             out.append(('W-header', n, 'no {{rh}} running head'))
-        for m in re.finditer(r'\{\{rh\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}', blocks[0] if blocks else ''):
-            bare = re.sub(r'\{\{sc\|[^{}]*\}\}', '', m.group(1))
-            if re.search(r'\b[A-Z]{2,}', re.sub(r'\b[IVXLC]+\.', '', bare)):
-                out.append(('W-rh-caps', n, f'capitals in the running head: use small caps ({m.group(0)[:50]})'))
-        for m in re.finditer(r'\{\{rh/1\|(.*)\}\}', blocks[0] if blocks else ''):  # centred head (front matter)
-            bare = re.sub(r'\{\{sc\|[^{}]*\}\}', '', m.group(1))
-            if re.search(r'\b[A-Z]{2,}', bare):
-                out.append(('W-rh-caps', n, f'capitals in the centred running head: use small caps ({m.group(0)[:50]})'))
-        m = re.search(r'<pagequality level="(\d)" user="([^"]*)"', t)
+        if blocks:
+            for m in _RH_TPL.finditer(blocks[0]):
+                bare = _SC_TPL.sub('', m.group(1))
+                if _CAPS2.search(_ROMAN_DOT.sub('', bare)):
+                    out.append(('W-rh-caps', n, f'capitals in the running head: use small caps ({m.group(0)[:50]})'))
+            for m in _RH1_TPL.finditer(blocks[0]):  # centred head (front matter)
+                bare = _SC_TPL.sub('', m.group(1))
+                if _CAPS2.search(bare):
+                    out.append(('W-rh-caps', n, f'capitals in the centred running head: use small caps ({m.group(0)[:50]})'))
+        m = _PAGEQUALITY.search(t)
         if m and int(m.group(1)) >= 3 and not m.group(2).strip():
             out.append(('E-status', n, f'pagequality level {m.group(1)} without a named proofreader: use level 1'))
         foot = blocks[-1] if len(blocks) > 1 else ''
@@ -234,18 +279,17 @@ def lint(d, ov=None):
         for blk in blocks:
             if len(ITAL.findall(blk)) % 2:
                 out.append(('E-foot-ital', n, f'unbalanced italics in running head/footer: {blk[-60:]!r}'))
-            for m in re.finditer(r"'{4,}", blk):
+            for m in _FOUR_QUOTES.finditer(blk):
                 out.append(('E-foot-ital', n, f'{len(m.group(0))} apostrophes in a row in running head/footer near …{near(blk, m.start(), m.end())}'))
         nb = len(BOLD.findall(body))
         if nb % 2:
             out.append(('E-bold', n, f"odd number of ''' ({nb})"))
-        for m in re.finditer(r"'{4,}", body):
+        for m in _FOUR_QUOTES.finditer(body):
             out.append(('E-ital', n, f'{len(m.group(0))} apostrophes in a row near …{near(body, m.start(), m.end())}'))
         # Arabic numerals are never set in italic in the 1582 print (owner 2026-11-26)
-        _opaque_re = re.compile(r'\{\{(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}|\[\[[^\]]*\]\]|<[^>]+>')
         for region in (body, foot):
             for line in region.split('\n'):
-                if "''" not in line or not re.search(r'\d', line):
+                if "''" not in line or not _DIGIT.search(line):
                     continue
                 pos_i, ln_len = 0, len(line)
                 while pos_i < ln_len:
@@ -262,8 +306,8 @@ def lint(d, ov=None):
                             else:
                                 end_i += 1
                         if end_i < ln_len:
-                            plain_inner = _opaque_re.sub('', line[pos_i + 2:end_i])
-                            if re.search(r'\d', plain_inner):
+                            plain_inner = _OPAQUE.sub('', line[pos_i + 2:end_i])
+                            if _DIGIT.search(plain_inner):
                                 out.append(('E-ital', n, f'numeral inside italics near …{near(line, pos_i, min(end_i + 2, pos_i + 40))}'))
                             pos_i = end_i + 2
                             continue
@@ -277,17 +321,17 @@ def lint(d, ov=None):
             out.append(('E-sentinel', n, f'leftover {m.group(0)!r} near …{near(t, m.start(), m.end())}'))
         for tpl in margin_notes(body):
             if tpl.startswith('outside'):
-                note = re.sub(r'^outside (?:R?L|R)\|(?:1=)?', '', tpl)
-                if not INNER.sub('', re.sub(r'\{\{(?:lang\|[^|{}]*|sc)\|([^{}]*)\}\}', r'\1', note)).strip():
+                note = _OUTSIDE_PFX.sub('', tpl)
+                if not INNER.sub('', _LANG_OR_SC.sub(r'\1', note)).strip():
                     out.append(('E-margin', n, 'empty margin note'))
                 continue
-            if not (re.search(r'\|margin=(left|right)\b', tpl) and re.search(r'\|margin-width=\d+\b', tpl) and '|text=' in tpl):
+            if not (_MN_MARGIN.search(tpl) and _MN_WIDTH.search(tpl) and '|text=' in tpl):
                 out.append(('E-margin', n, f'malformed margin note: {tpl[:70]!r}'))
-            elif not INNER.sub('', re.sub(r'\{\{(?:lang\|[^|{}]*|sc)\|([^{}]*)\}\}', r'\1', tpl.split('|text=', 1)[1])).strip():
+            elif not INNER.sub('', _LANG_OR_SC.sub(r'\1', tpl.split('|text=', 1)[1])).strip():
                 out.append(('E-margin', n, 'empty margin note'))
 
         # hws/hwe title parameter check (required when param 2 has {{ls}} to avoid malformed HTML in Page: space)
-        for m in re.finditer(r'\{\{(?:hwe|hws)\|', body):
+        for m in _HW_OPEN.finditer(body):
             depth, j = 1, m.end()
             while j < len(body) and depth:
                 if body.startswith('{{', j):
@@ -298,21 +342,22 @@ def lint(d, ov=None):
                     j += 1
             tpl = body[m.start():j]
             if tpl.startswith('{{hws|'):
-                prefix = re.match(r'\{\{hws\|((?:[^{}|]|\{\{[^{}]*\}\})*)', tpl)
+                prefix = _HWS_PFX.match(tpl)
                 if prefix and prefix.group(1).endswith('-'):
                     out.append(('E-hw-title', n, f'hws prefix ends with hyphen (template adds one automatically): {tpl[:60]}'))
-            title = re.search(r'\|title=((?:[^{}|]|\{\{[^{}]*\}\})*)', tpl)
+            title = _HW_TITLE.search(tpl)
             if not title:
                 out.append(('E-hw-title', n, f'hyphen template without |title=: {tpl[:50]}'))
-            elif re.search(r"\{\{|''|ſ", title.group(1)):
+            elif _HW_BAD_TITLE.search(title.group(1)):
                 out.append(('E-hw-title', n, f'hyphen template title must be plain text: {tpl[:60]}'))
 
-        for m in re.finditer(r'(?:[^\W\d_]|[\u0300-\u036f])\{\{sup\|[a-d]\}\}|\{\{sup\|[a-d]\}\}(?:[^\W\d_]|[\u0300-\u036f])', body):
+        for m in _SUP_SPLIT.finditer(body):
             out.append(('E-margin', n, f'margin letter {{{{sup|…}}}} splits a word near …{near(body, m.start(), m.end())}'))
-        for m in re.finditer(r"(?:^|[\s(])[^\W\d_]{1,2}\{\{sup\|‖\}\} [a-zſ]", body):  # 'l{{sup|‖}} et': the mark inside 'let'
+        for m in _LEMMA_SPLIT.finditer(body):  # 'l{{sup|‖}} et': the mark inside 'let'
             out.append(('E-lemma-split', n, f'‖ splits a word: {body[max(0, m.start() - 15):m.end() + 10]}'))
         depth = 0  # template depth at the start of each line: breaks inside {{center|…}} blocks are layout
-        for a_line, b_line in zip(body.split('\n'), body.split('\n')[1:]):
+        body_lines = body.split('\n')
+        for a_line, b_line in zip(body_lines, body_lines[1:]):
             depth += a_line.count('{{') - a_line.count('}}')
             if depth == 0 and a_line.strip() and b_line.strip() and not (
                     BLOCKLINE.match(a_line) or BLOCKLINE.match(b_line) or a_line.rstrip().endswith('}}')):
@@ -349,12 +394,13 @@ def lint(d, ov=None):
                     pos += 1
 
         # dark mode / table checks
-        for tbl in re.finditer(r'\{[|].*?\|\}', body, re.S):
-            tbl_text = tbl.group(0)
-            for m in re.finditer(r'style=[\'"][^\'"]*\bbackground\b', tbl_text, re.I):
-                out.append(('E-darkmode', n, "table style contains 'background' which triggers MediaWiki night-mode color:#202122; omit background entirely"))
-            for m in re.finditer(r'^\s*!(?:[^\n]*\||[^\n]+)', tbl_text, re.M):
-                out.append(('E-darkmode', n, "table header '!' (th) creates default browser/skin borders and shading; use standard '|' (td) with bold text instead"))
+        if '{|' in body:
+            for tbl in _TABLE.finditer(body):
+                tbl_text = tbl.group(0)
+                for m in _TBL_BG.finditer(tbl_text):
+                    out.append(('E-darkmode', n, "table style contains 'background' which triggers MediaWiki night-mode color:#202122; omit background entirely"))
+                for m in _TBL_TH.finditer(tbl_text):
+                    out.append(('E-darkmode', n, "table header '!' (th) creates default browser/skin borders and shading; use standard '|' (td) with bold text instead"))
 
         # verse sequence and marks
         for m in VERSE.finditer(body):
@@ -374,62 +420,63 @@ def lint(d, ov=None):
                 out.append(('W-mark', n, f'{ch}:{v} lacks the print\'s † after the verse number'))
 
         # spacing and quotes
-        for lineno, line in enumerate(body.split('\n'), 1):
+        for lineno, line in enumerate(body_lines, 1):
             if line != line.rstrip():
                 out.append(('W-space', n, f'trailing space on body line {lineno}'))
             plain = line
             while INNER.search(plain):
                 plain = INNER.sub('X', plain)
-            for m in re.finditer(r'\S  +\S|\s[,.;:?!)]|\(\s', plain):
+            for m in _BAD_SPACE.finditer(plain):
                 out.append(('W-space', n, f'{m.group(0)!r} near …{near(plain, m.start(), m.end())}'))
-        for m in re.finditer(r'\s\{\{(?:MarginNote|outside (?:R?L|R))\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[,.;:?!)]', body):
+        for m in _NOTE_SPACE_PUNCT.finditer(body):
             out.append(('W-space', n, f'space before a margin note that precedes punctuation near …{near(body, m.start(), m.start() + 1)}'))
         flat = body
         while INNER.search(flat):
             flat = INNER.sub('', flat)
-        for m in re.finditer(r'["“”]', flat):
+        for m in _DBL_QUOTE.finditer(flat):
             out.append(('W-quote', n, f'quote mark near …{near(flat, m.start(), m.end())}'))
 
         # long-s hygiene (RULES §3.1): never s{{ls}} or word-final i{{ls}}/a{{ls}}
-        for m in re.finditer(r'[sS]\{\{ls\}\}|\b[ia]\{\{ls\}\}(?![A-Za-z{])', body):
+        for m in _ILLEGAL_LONGS.finditer(body):
             out.append(('E-longs', n, f'illegal long-s {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
 
         # foreign scripts must be wrapped in {{lang|…}} (RULES §3.9)
-        body_no_lang = re.sub(r'\{\{lang\|[^|}]+\|[^}]*\}\}', ' ', body)
-        for m in re.finditer(r'[\u0370-\u03FF\u1F00-\u1FFF\u0590-\u05FF]+', body_no_lang):
-            out.append(('E-lang', n, f'unwrapped foreign script {m.group(0)!r} (use {{{{lang|…}}}}): …{near(body_no_lang, m.start(), m.end())}'))
+        body_no_lang = _LANG_TPL.sub(' ', body) if '{{lang|' in body else body
+        if not body_no_lang.isascii():
+            for m in _FOREIGN_SCRIPT.finditer(body_no_lang):
+                out.append(('E-lang', n, f'unwrapped foreign script {m.group(0)!r} (use {{{{lang|…}}}}): …{near(body_no_lang, m.start(), m.end())}'))
 
         # editorial / encoding artifacts
-        for m in re.finditer(r'[āēīōūĀĒĪŌŪ]\u0304|[˹˺│┘┐┌└├┤ᶜ‘’]|&(?:amp|lt|gt|nbsp);|\{\{sc\|\{\{sc\|', body):
+        for m in _ARTIFACT.finditer(body):
             out.append(('E-artifact', n, f'encoding/editorial artifact {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
 
         # spaced ALL-CAPS words other than A N N O T A T I O N S (RULES §4.4)
-        for m in re.finditer(r'\b(?:[A-Z] ){3,}[A-Z]\b', body):
+        for m in _SPACED_CAPS.finditer(body):
             if m.group(0).replace(' ', '') != 'ANNOTATIONS':
                 out.append(('W-spaced-caps', n, f'spaced capitals {m.group(0)!r} (use {{{{sc|…}}}} if small caps)'))
 
         # modern j/J in early-print text (RULES §3.3; excludes Roman numerals & Latin -ij/-ijs)
-        j_txt = re.sub(r'\{\{[a-zA-Z0-9 _/-]+\|', ' ', body_no_lang)
-        j_txt = re.sub(r'\{\{[a-zA-Z0-9 _/-]+\}\}', ' ', j_txt)
-        j_txt = re.sub(r'<[^>]+>|\b[a-zA-Z0-9_-]+="[^"]*"', ' ', j_txt)
-        for m in re.finditer(r'\b[A-Za-z]*[jJ][A-Za-z]*\b', j_txt):
-            w = m.group(0)
-            if not (re.fullmatch(r'[ivxlcdm]+j', w, re.I) or re.fullmatch(r'[A-Za-z]*ij[s]?', w)
-                    or w.lower() in ('justify', 'adjust', 'object')):
-                out.append(('W-modern-j', n, f'modern j/J word {w!r} near …{near(j_txt, m.start(), m.end())}'))
+        if 'j' in body_no_lang or 'J' in body_no_lang:
+            j_txt = _TPL_OPEN.sub(' ', body_no_lang)
+            j_txt = _TPL_BARE.sub(' ', j_txt)
+            j_txt = _TAG_OR_ATTR.sub(' ', j_txt)
+            for m in _J_WORD.finditer(j_txt):
+                w = m.group(0)
+                if not (_ROMAN_J.fullmatch(w) or _LATIN_IJ.fullmatch(w)
+                        or w.lower() in ('justify', 'adjust', 'object')):
+                    out.append(('W-modern-j', n, f'modern j/J word {w!r} near …{near(j_txt, m.start(), m.end())}'))
 
         # orphaned trailing heading or short drop-initial tail (shifted page-break candidate)
-        end_clean = re.sub(r'\n?\{\{nop\}\}\s*$', '', body.rstrip())
+        end_clean = _TRAIL_NOP.sub('', body.rstrip())
         paras_list = [pp.strip() for pp in end_clean.split('\n\n') if pp.strip()]
         if len(paras_list) >= 2:
             last_para = paras_list[-1]
-            if (re.fullmatch(r'(?:\{\{c\|\{\{(?:larger|x-larger|xx-larger|sc)\|[^\n]+\}\}\}\}\s*)+', last_para)
-                    and not re.search(r'\b(?:LAVS DEO|FINIS|AMEN)\b', last_para, re.I)):
+            if _ORPHAN_HEAD.fullmatch(last_para) and not _COLOPHON.search(last_para):
                 out.append(('W-orphan', n, f'trailing heading at page foot: {last_para[:60]!r}'))
             elif '{{dropinitial|' in last_para:
                 after_di = last_para.split('{{dropinitial|', 1)[1]
-                plain_di = re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', ' ', after_di)
-                if len(re.findall(r'[A-Za-z]+', plain_di)) < 10:
+                plain_di = _NESTED_TPL.sub(' ', after_di)
+                if len(_ASCII_WORD.findall(plain_di)) < 10:
                     out.append(('W-orphan', n, f'short drop-initial tail at page foot: {last_para[:60]!r}'))
     for n, body in bodies.items():
         nxt = bodies.get(n + 1)
@@ -437,7 +484,7 @@ def lint(d, ov=None):
         lead = LEAD_NOTES.sub('', nxt or '')
         # a book, Argument or section title (THE SVMME…): its own transclusion; chapter headings are not
         new_work = lead.startswith(('{{c|{{x-larger|', '{{c|{{xx-larger|', '{{c|[[File:')) or (
-            lead.startswith('{{c|{{larger|') and not re.match(r'\{\{c\|\{\{larger\|(?:\{\{sc\|Chap|A N N O T)', lead))
+            lead.startswith('{{c|{{larger|') and not _CHAP_OR_ANNOT.match(lead))
         if nxt is not None and OPENS_PARA.match(lead) and not new_work and not ends.endswith(('\n{{nop}}', '|}')):
             out.append(('W-nop', n, f'page {n + 1} opens a paragraph: end this page with {{{{nop}}}} on its own line'))
     return out

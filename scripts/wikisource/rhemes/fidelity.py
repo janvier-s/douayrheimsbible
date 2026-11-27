@@ -86,6 +86,8 @@ def count(text: str) -> Counter:
 
 
 def compare(before: str, after: str) -> list:
+    if before == after:
+        return []
     a, b = count(before), count(after)
     out = []
     for f in FEATURES.values():

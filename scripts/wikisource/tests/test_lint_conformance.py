@@ -195,3 +195,10 @@ def test_pipeline_guard_rules(tmp_path):
     assert 'W-orphan' in codes(tmp_path, 'Body paragraph.\n\n{{c|{{larger|A N N O T A T I O N S}}}}\n{{c|{{sc|Chap. II.}}}}')
     assert 'W-orphan' in codes(tmp_path, 'Body paragraph.\n\n{{dropinitial|A}}ND three words.')
     assert 'W-orphan' not in codes(tmp_path, 'Body paragraph.\n\n{{dropinitial|A}}ND here are plenty of words continuing well past ten words on the page.')
+
+
+def test_braces_edge_cases():
+    assert lint.braces('plain {{a|{{b}}}} text') == ''
+    assert lint.braces('{{{}}}') == ''
+    assert lint.braces('line1\n{{open\nstill') == '1 unclosed {{ (outermost opened on line 2)'
+    assert lint.braces('ok\nline2\n}}') == 'line 3: }} without a matching {{'

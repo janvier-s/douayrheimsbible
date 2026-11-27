@@ -29,13 +29,17 @@ def _problems(root):
         if f.name.startswith('search-'):
             continue
         for path, s in _strings(json.loads(f.read_text(encoding='utf-8'))):
-            if unicodedata.normalize('NFC', s) != s:
-                bad.append(f'{f.relative_to(root)} {list(path)}: not NFC')
-            elif '\u0303' in unicodedata.normalize('NFD', s):
-                bad.append(f'{f.relative_to(root)} {list(path)}: tilde (write the macron U+0304)')
-            elif '\ufffd' in s:
-                bad.append(f'{f.relative_to(root)} {list(path)}: U+FFFD replacement character')
-            else:
+            if not s.isascii():
+                if unicodedata.normalize('NFC', s) != s:
+                    bad.append(f'{f.relative_to(root)} {list(path)}: not NFC')
+                    continue
+                if '\u0303' in unicodedata.normalize('NFD', s):
+                    bad.append(f'{f.relative_to(root)} {list(path)}: tilde (write the macron U+0304)')
+                    continue
+                if '\ufffd' in s:
+                    bad.append(f'{f.relative_to(root)} {list(path)}: U+FFFD replacement character')
+                    continue
+            if '<sc><sc>' in s or (not s.isascii() and _BAD_ARTIFACT.search(s)):
                 m = _BAD_ARTIFACT.search(s)
                 if m:
                     bad.append(f'{f.relative_to(root)} {list(path)}: artifact {m.group(0)!r}')

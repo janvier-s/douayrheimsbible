@@ -8,6 +8,7 @@ at the page starts and opens a paragraph wherever the print indents a line.
 Also writes report.txt: alignment quality per page and macron candidates.
 """
 import unicodedata
+from dataclasses import dataclass, field
 import json, os, re, sys, difflib
 from pathlib import Path
 
@@ -17,11 +18,27 @@ from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, CREND_AT, BARS, PAGE_STARTS, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, MANUAL_PARAS, NO_PARAS)
 
-# Set by main(argv); the defaults let the module be imported (tests) without side effects.
+# Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
+# main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
 REPO = paths.REPO
 BOOK, FIRST, OUT, MAXP = '', 0, None, 10 ** 6
-CFG = config.from_dict('', {'first': 0, 'last': 0})  # the book's books.json entry, set by main
+CFG = config.from_dict('', {'first': 0, 'last': 0})
 DATA = REPO / 'static/data/odr-original'
+
+
+@dataclass
+class BookRun:
+    """Isolated per-book execution context for generate.main() (thread-safe, no leaked globals)."""
+    repo: Path = paths.REPO
+    book: str = ''
+    first: int = 0
+    out: Path | None = None
+    maxp: int = 10 ** 6
+    cfg: object = field(default_factory=lambda: config.from_dict('', {'first': 0, 'last': 0}))
+    data: Path = paths.REPO / 'static/data/odr-original'
+    ornaments: dict = field(default_factory=dict)
+    markdiff: list = field(default_factory=list)
+    macron: list = field(default_factory=list)
 
 
 load_books = sources.load_books
@@ -125,8 +142,9 @@ def _drop_opening(body):
     return ''.join(out) + body[i:]
 
 
-def sidenotes_page(wiki):
-    s = CFG.sidenotes
+def sidenotes_page(wiki, run=None):
+    cfg = run.cfg if run is not None else CFG
+    s = cfg.sidenotes
     if isinstance(s, tuple):
         return s[0] <= wiki <= s[1]
     return bool(s)
@@ -216,11 +234,13 @@ def sc_wiki(s):
     return s.replace(SC0, '{{sc|').replace(SC1, '}}')
 
 
-def drop_initial(s, ch=None):
+def drop_initial(s, ch=None, run=None):
     """The first letter of a chapter's verse 1 is a drop cap: {{dropinitial|T}}HE. The verse
     number goes inside the float (fl=), or the floated cap lands before it: "T1AKE". With
     the chapter's woodcut on Commons, the cap is that image and the letter its alt text."""
-    orn = ORNAMENTS.get('initial', {}).get(f'{BOOK}/{ch}')
+    book_name = run.book if run is not None else BOOK
+    ornaments = run.ornaments if run is not None else ORNAMENTS
+    orn = ornaments.get('initial', {}).get(f'{book_name}/{ch}')
     parts = re.split(r'(\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|⟦[^⟧]*⟧|<[^>]*>|' + SUP0 + r'[a-d]' + SUP1 + r')', s)
     for k in range(0, len(parts), 2):
         m = re.search(r'[A-Za-zæœ]', parts[k])
@@ -232,7 +252,7 @@ def drop_initial(s, ch=None):
             img = ''
             if orn:
                 if orn['letter'] != m.group(0).upper():
-                    print(f'warning: {BOOK} {ch}: woodcut {orn["letter"]}, data starts {m.group(0)}')
+                    print(f'warning: {book_name} {ch}: woodcut {orn["letter"]}, data starts {m.group(0)}')
                 img = f"|image={orn['file']}|imgsize={orn['imgsize']}"
             parts[k] = parts[k][:m.start()] + '{{dropinitial|' + m.group(0) + img + fl + '}}' + parts[k][m.end():]
             break
@@ -289,13 +309,13 @@ def tidy_space(s):
     return re.sub(r'  +', ' ', re.sub(r'\( +', '(', re.sub(r' +([),.;:])', r'\1', s)))
 
 
-def finish(s, dropcap=False, ch=None, caps=True):
+def finish(s, dropcap=False, ch=None, caps=True, run=None):
     s = s.replace('⊢', '⊣')
     s = sc_marks(caps_to_sc(s) if caps else s, dropcap)
     if dropcap:
         # The word after a drop initial stays in plain capitals (owner 2026-11-26):
         # {{dropinitial|T}}HE, {{dropinitial|A}}ND — no {{sc|…}}, no exceptions.
-        s = drop_initial(s, ch)
+        s = drop_initial(s, ch, run=run)
     s = greek_lang(s)
     s = hebrew_lang(s)
     s = re.sub(r'</?i>', "''", s)
@@ -330,146 +350,150 @@ def tokens_of(text, **meta):
     return [dict(text=t, norm=norm(t), **meta) for t in toks]
 
 
-def build_stream(book, ann):
+def build_stream(book, ann, run=None):
+    book_name = run.book if run is not None else BOOK
+    ornaments = run.ornaments if run is not None else ORNAMENTS
+    cfg = run.cfg if run is not None else CFG
+    data_dir = run.data if run is not None else DATA
     S = []
     for chap in book['chapters']:
         ch = chap['chapter']
         if ch == 1:
-            hp = ORNAMENTS.get('headpiece', {}).get(BOOK)
-            if BOOK == 'acts':
+            hp = ornaments.get('headpiece', {}).get(book_name)
+            if book_name == 'acts':
                 ch_note = (chap.get('summary_notes') or [{}])[0].get('text', '')
-                title_wiki = '{{MOUTER|' + finish(ch_note) + '}}\n{{c|{{xx-larger|THE ACTES OF THE}}}}\n{{c|{{x-larger|APOSTLES.}}}}'
-            elif BOOK == 'romans':
+                title_wiki = '{{MOUTER|' + finish(ch_note, run=run) + '}}\n{{c|{{xx-larger|THE ACTES OF THE}}}}\n{{c|{{x-larger|APOSTLES.}}}}'
+            elif book_name == 'romans':
                 ch_note = (chap.get('summary_notes') or [{}])[0].get('text', '')
-                note_str = ('{{MOUTER|' + finish(ch_note) + '}}\n') if ch_note else ''
+                note_str = ('{{MOUTER|' + finish(ch_note, run=run) + '}}\n') if ch_note else ''
                 title_wiki = note_str + '{{c|{{xx-larger|THE EPISTLE OF}}}}\n{{c|{{x-larger|PAVL THE APOSTLE}}}}\n{{c|{{larger|TO THE ROMANES.}}}}'
-            elif BOOK in ('1-corinthians', '1-thessalonians'):
-                title_wiki = '{{c|{{xx-larger|THE FIRST EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
-            elif BOOK == '1-timothy':
-                title_wiki = '{{c|{{xx-larger|THE FIRST}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
-            elif BOOK == '2-timothy':
-                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
-            elif BOOK == 'philemon':
+            elif book_name in ('1-corinthians', '1-thessalonians'):
+                title_wiki = '{{c|{{xx-larger|THE FIRST EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
+            elif book_name == '1-timothy':
+                title_wiki = '{{c|{{xx-larger|THE FIRST}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
+            elif book_name == '2-timothy':
+                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
+            elif book_name == 'philemon':
                 title_wiki = ''
-            elif BOOK == 'titus':
+            elif book_name == 'titus':
                 title_wiki = '{{c|{{xx-larger|THE EPISTLE}}}}\n{{c|{{larger|OF PAVL TO TITVS.}}}}'
-            elif BOOK == 'hebrews':
-                title_wiki = '{{c|{{xx-larger|THE EPISTLE}}}}\n{{c|{{x-larger|OF PAVL THE APOSTLE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
-            elif BOOK == 'james':
+            elif book_name == 'hebrews':
+                title_wiki = '{{c|{{xx-larger|THE EPISTLE}}}}\n{{c|{{x-larger|OF PAVL THE APOSTLE}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
+            elif book_name == 'james':
                 intro = book['intros'][1]
                 ch_note, _, _ = intro['text'].partition('\n\n')
-                note_str = ('{{MOUTER|' + finish(ch_note) + '}}\n') if ch_note else ''
-                title_wiki = note_str + '{{c|{{xx-larger|THE CATHOLIKE}}}}\n{{c|{{x-larger|EPISTLE OF IAMES}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
-            elif BOOK == '1-peter':
+                note_str = ('{{MOUTER|' + finish(ch_note, run=run) + '}}\n') if ch_note else ''
+                title_wiki = note_str + '{{c|{{xx-larger|THE CATHOLIKE}}}}\n{{c|{{x-larger|EPISTLE OF IAMES}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
+            elif book_name == '1-peter':
                 title_wiki = '{{c|{{xx-larger|THE FIRST EPISTLE}}}}\n{{c|{{x-larger|OF PETER THE APOSTLE.}}}}'
-            elif BOOK == '1-john':
+            elif book_name == '1-john':
                 title_wiki = '{{c|{{xx-larger|THE FIRST}}}}\n{{c|{{x-larger|EPISTLE OF IOHN}}}}\n{{c|{{larger|THE APOSTLE.}}}}'
-            elif BOOK == 'jude':
+            elif book_name == 'jude':
                 title_wiki = '{{c|{{xx-larger|THE CATHOLIKE}}}}\n{{c|{{x-larger|EPISTLE OF IVDE}}}}\n{{c|{{larger|THE APOSTLE.}}}}'
-            elif BOOK == 'apocalypse':
+            elif book_name == 'apocalypse':
                 title_note = 'The Church readeth this booke at Mattins frō the 3. Sonday after Eaſter vnto the 4.'
-                note_str = '{{MOUTER|' + finish(title_note) + '}}\n'
+                note_str = '{{MOUTER|' + finish(title_note, run=run) + '}}\n'
                 title_wiki = note_str + '{{c|{{xx-larger|THE APOCALYPSE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
-            elif BOOK in ('2-peter', '2-john', '3-john'):
+            elif book_name in ('2-peter', '2-john', '3-john'):
                 title_wiki = ''
-            elif BOOK == '2-corinthians':
-                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
-            elif BOOK == '2-thessalonians':
-                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|THE ' + CFG.title_end + '}}}}'
-            elif BOOK in ('galatians', 'ephesians', 'philippians', 'colossians'):
-                title_wiki = '{{c|{{xx-larger|THE EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
-            elif BOOK == 'matthew':
-                title_wiki = '{{c|{{xxx-larger|THE HOLY GOSPEL}}}}\n{{c|{{larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|' + CFG.title_end + '}}'
+            elif book_name == '2-corinthians':
+                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO THE}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
+            elif book_name == '2-thessalonians':
+                title_wiki = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PAVL TO}}}}\n{{c|{{larger|THE ' + cfg.title_end + '}}}}'
+            elif book_name in ('galatians', 'ephesians', 'philippians', 'colossians'):
+                title_wiki = '{{c|{{xx-larger|THE EPISTLE}}}}\n{{c|{{x-larger|OF PAVL TO THE}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
+            elif book_name == 'matthew':
+                title_wiki = '{{c|{{xxx-larger|THE HOLY GOSPEL}}}}\n{{c|{{larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|' + cfg.title_end + '}}'
             else:
-                title_wiki = '{{c|{{xx-larger|THE HOLY GOSPEL}}}}\n{{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|{{larger|' + CFG.title_end + '}}}}'
+                title_wiki = '{{c|{{xx-larger|THE HOLY GOSPEL}}}}\n{{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
             if title_wiki:
                 tt = tokens_of(title_wiki, block=True, ch=ch, kind='title')
                 if hp:  # the woodcut band above the book title, riding on the title's first word
                     tt[0]['text'] = f"{{{{c|[[File:{hp['file']}|{hp['width']}]]}}}}\n" + tt[0]['text']
                 S += tt
-                if BOOK == 'hebrews':
+                if book_name == 'hebrews':
                     intro = book['intros'][1]
                     notes = intro.get('notes', [])
                     note_tpls = {
-                        1: '{{MOUTER|' + finish(notes[0]['text']) + '}}',
-                        2: '{{MINNER|' + finish(notes[1]['text']) + '}}* ',
-                        3: '{{MOUTER|' + finish(notes[2]['text']) + '}}',
+                        1: '{{MOUTER|' + finish(notes[0]['text'], run=run) + '}}',
+                        2: '{{MINNER|' + finish(notes[1]['text'], run=run) + '}}* ',
+                        3: '{{MOUTER|' + finish(notes[2]['text'], run=run) + '}}',
                     }
                     ptext = intro['text']
                     for m_num, tpl in note_tpls.items():
                         ptext = re.sub(rf'<mn>\[{m_num}\]</mn>\s*', tpl, ptext)
-                    ptext = finish(ptext)
+                    ptext = finish(ptext, run=run)
                     tt_intro = tokens_of(ptext, ch=ch, kind='intro')
                     tt_intro[0]['block'] = True
                     S += tt_intro
-                if BOOK == 'james':
+                if book_name == 'james':
                     intro = book['intros'][1]
                     _, _, ptext = intro['text'].partition('\n\n')
                     notes = intro.get('notes', [])
                     note_tpls = {
-                        1: '{{MOUTER|' + finish(notes[0]['text']) + '}}',
-                        2: '{{MOUTER|' + finish(notes[1]['text']) + '}}* ',
+                        1: '{{MOUTER|' + finish(notes[0]['text'], run=run) + '}}',
+                        2: '{{MOUTER|' + finish(notes[1]['text'], run=run) + '}}* ',
                     }
                     for m_num, tpl in note_tpls.items():
                         ptext = re.sub(rf'<mn>\[{m_num}\]</mn>\s*', tpl, ptext)
-                    ptext = finish(ptext)
+                    ptext = finish(ptext, run=run)
                     tt_intro = tokens_of(ptext, ch=ch, kind='intro')
                     tt_intro[0]['block'] = True
                     S += tt_intro
-        if BOOK != 'philemon' and not (BOOK in ('2-peter', '2-john', '3-john', 'jude') and ch == 1):
-            if (BOOK == 'acts' or BOOK == 'romans') and ch == 1:
-                side = (chap.get('summary_notes') or [{}, {}])[1].get('text', '') if BOOK == 'acts' else ''
+        if book_name != 'philemon' and not (book_name in ('2-peter', '2-john', '3-john', 'jude') and ch == 1):
+            if (book_name == 'acts' or book_name == 'romans') and ch == 1:
+                side = (chap.get('summary_notes') or [{}, {}])[1].get('text', '') if book_name == 'acts' else ''
             else:
                 side = (chap.get('summary_notes') or [{}])[0].get('text', '')
             head = ''
             if side and not ITALIC_REF.match(side):
                 # "THE THIRD part": both words in small caps; "THE fourth part": the lower-case word stays roman
-                m = re.match(r'(\S+(?: [A-Z]{2,}\b)?)(.*)', finish(side, caps=False))  # the side head sets its own small caps (SIDE_SC)
-                head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((BOOK, ch), lambda x: x)(m.group(2)) + '}}'
+                m = re.match(r'(\S+(?: [A-Z]{2,}\b)?)(.*)', finish(side, caps=False, run=run))  # the side head sets its own small caps (SIDE_SC)
+                head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((book_name, ch), lambda x: x)(m.group(2)) + '}}'
             S += tokens_of(head + '{{c|{{larger|{{sc|Chap. ' + ROMAN[ch] + '.}}}}}}', block=True, ch=ch, kind='chap')
             s = re.sub(r'<na>\[\d+\]</na>\s*', '', chap.get('summary', '')).strip()
-            for w in SUMMARY_STARS.get((BOOK, ch), []):
+            for w in SUMMARY_STARS.get((book_name, ch), []):
                 s = s.replace(w, '* ' + w, 1)
             refs = [n['text'] for n in chap.get('summary_notes', []) if ITALIC_REF.match(n['text'])]
-            pre = ''.join('{{MINNER|' + f"''{finish(r)}''" + '}}' for r in refs)
+            pre = ''.join('{{MINNER|' + f"''{finish(r, run=run)}''" + '}}' for r in refs)
             if s:
-                S += tokens_of(pre + "{{c|''" + finish(s) + "''}}", block=True, ch=ch, kind='summary')
+                S += tokens_of(pre + "{{c|''" + finish(s, run=run) + "''}}", block=True, ch=ch, kind='summary')
         for v in chap['verses']:
-            if BOOK == '2-peter' and ch == 1:
+            if book_name == '2-peter' and ch == 1:
                 if v['verse'] in (1, 2, 3):
                     continue
                 if v['verse'] == 4:
                     cut = 'that by theſe you may be'
                     idx = v['text'].index(cut) + len(cut)
                     rem = v['text'][idx:].strip()
-                    vt = tokens_of(finish(rem), ch=ch, kind='verse', verse=4)
+                    vt = tokens_of(finish(rem, run=run), ch=ch, kind='verse', verse=4)
                     vt[0]['vstart'] = True
                     for k, t in enumerate(vt):
                         t['w'] = k
                     S += vt
                     continue
-            if BOOK == '2-john' and ch == 1:
+            if book_name == '2-john' and ch == 1:
                 if v['verse'] in (1, 2, 3):
                     continue
-            if BOOK == '3-john' and ch == 1:
+            if book_name == '3-john' and ch == 1:
                 if v['verse'] < 7:
                     continue
                 if v['verse'] == 7:
                     cut = 'taking nothing'
                     idx = v['text'].index(cut) + len(cut)
                     rem = v['text'][idx:].strip()
-                    vt = tokens_of(finish(rem), ch=ch, kind='verse', verse=7)
+                    vt = tokens_of(finish(rem, run=run), ch=ch, kind='verse', verse=7)
                     vt[0]['vstart'] = True
                     for k, t in enumerate(vt):
                         t['w'] = k
                     S += vt
                     continue
-            vt = tokens_of(finish(render_verse(v, ch), dropcap=v['verse'] == 1, ch=ch), ch=ch, kind='verse', verse=v['verse'])
+            vt = tokens_of(finish(render_verse(v, ch, run=run), dropcap=v['verse'] == 1, ch=ch, run=run), ch=ch, kind='verse', verse=v['verse'])
             vt[0]['vstart'] = True
             for k, t in enumerate(vt):
                 t['w'] = k
             # a verse-end citation printed beside an earlier line (it may be on another page)
-            to = CREND_AT.get((BOOK, ch, v['verse']))
+            to = CREND_AT.get((book_name, ch, v['verse']))
             if to is not None:
                 m = next(re.search(r'⟦crend:\d+⟧\{\{MINNER\|[^{}]*\}\}', t['text']) for t in vt if '⟦crend:' in t['text'])
                 for t in vt:
@@ -481,37 +505,37 @@ def build_stream(book, ann):
             S += vt
         anns = ann.get(ch, [])
         if anns:
-            if BOOK in ('philemon', '2-john', 'jude'):
+            if book_name in ('philemon', '2-john', 'jude'):
                 S += tokens_of('{{c|{{larger|ANNOT.}}}}', block=True, ch=ch, kind='annhead')
             else:
                 S += tokens_of('{{c|{{larger|A N N O T A T I O N S}}}} {{c|{{sc|Chap. ' + ROMAN[ch] + '.}}}}', block=True, ch=ch, kind='annhead')
             for ai, a in enumerate(anns):
-                at = tokens_of(finish(render_annotation(a, ch, ai)), ch=ch, kind='ann', ann=ai)
+                at = tokens_of(finish(render_annotation(a, ch, ai, run=run), run=run), ch=ch, kind='ann', ann=ai)
                 at[0]['block'] = True
                 S += at
-    if BOOK == 'acts':
+    if book_name == 'acts':
         trailer = (
             "\n\n{{c|{{smaller|The end of the Actes of the Apoſtles.}}}}\n"
             "{{c|{{smaller|Vvherevnto we ioyne for the readers behalfe, tvvo Tables of the tvvo cheefe Apoſtles, and a note of the reſt, as an abridgement of the ſaid booke, and a ſupply of ſome things not there mentioned.}}}}"
         )
         S[-1]['text'] += trailer
-    elif BOOK in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon'):
-        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews'}[BOOK]
-        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1}[BOOK]
-        b2 = json.loads((DATA / f'{next_book}.json').read_text())
-        if BOOK == 'titus':
+    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon'):
+        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews'}[book_name]
+        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1}[book_name]
+        b2 = json.loads((data_dir / f'{next_book}.json').read_text())
+        if book_name == 'titus':
             intro = {'text': b2['chapters'][0]['summary'], 'notes': []}
             lines = [('larger', 'THE EPISTLE OF PAVL TO PHILEMON.'), ('larger', 'THE ARGVMENT.')]
-        elif BOOK == 'philemon':
+        elif book_name == 'philemon':
             intro = b2['intros'][0]
             lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'EPISTLE OF S. PAVL TO THE'), ('larger', 'HEBREVVES.')]
         else:
             intro = b2['intros'][0]
-            if BOOK == '1-corinthians':
+            if book_name == '1-corinthians':
                 lines = [('x-larger', '❧ THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE TO THE'), ('larger', 'CORINTHIANS.')]
-            elif BOOK == '1-thessalonians':
+            elif book_name == '1-thessalonians':
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE OF S. PAVL'), ('larger', 'TO THE THESSALONIANS.')]
-            elif BOOK == '1-timothy':
+            elif book_name == '1-timothy':
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE OF S. PAVL'), ('larger', 'TO TIMOTHEE.')]
             else:
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'EPISTLE OF S. PAVL'), ('larger', 'TO TITVS.')]
@@ -519,8 +543,8 @@ def build_stream(book, ann):
         notes = iter(n['text'] for n in intro.get('notes', []))
         def mark(m):
             t = next(notes)
-            return '{{MOUTER|' + finish(t) + '}}' + ('* ' if t.startswith('*') else '')
-        arg_ital = (BOOK == '1-corinthians')  # 2 Corinthians Argument is set in italic on p. 496 (pdf496.jpg)
+            return '{{MOUTER|' + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
+        arg_ital = (book_name == '1-corinthians')  # 2 Corinthians Argument is set in italic on p. 496 (pdf496.jpg)
         paras = []
         for k, ptext in enumerate(re.split(r'\n\n|<br/?>', intro['text'])):
             ptext = re.sub(r'\s*<mn>([^<]*)</mn>\s*', lambda m: ' ⟦mn' + m.group(1) + '⟧', ptext.strip())
@@ -536,7 +560,7 @@ def build_stream(book, ann):
                 ital = len(re.findall(r"(?<!')''(?!')", ''.join(parts[:q]))) % 2
                 parts[q] = ("''" if ital else '') + mark(m) + ("''" if ital else '')
             out = re.sub(r"(?<!')''''(?!')", '', ''.join(parts))
-            out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0)))
+            out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0), run=run))
             out = re.sub(r'\s+([),.;:])', r'\1', re.sub(r'\(\s+', '(', out))
             paras.append(re.sub(r'  +', ' ', out).strip())
         p0 = head + '\n\n' + paras[0]
@@ -547,22 +571,22 @@ def build_stream(book, ann):
             tt_p = tokens_of(p, ch=ch_num, kind='ann')
             tt_p[0]['block'] = True
             S += tt_p
-    elif BOOK == '1-peter':
-        b2 = json.loads((DATA / '2-peter.json').read_text())
+    elif book_name == '1-peter':
+        b2 = json.loads((data_dir / '2-peter.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
         head = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n{{c|{{larger|{{sc|Chap. I.}}}}}}'
         if summary:
-            head += "\n\n{{c|''" + finish(summary) + "''}}"
+            head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
         tt_head[0]['block'] = True
         S += tt_head
         for v in ch1['verses'][:4]:
-            raw_v = render_verse(v, 1)
+            raw_v = render_verse(v, 1, run=run)
             if v['verse'] == 4:
                 cut_idx = raw_v.index('that by theſe you may be') + len('that by theſe you may be')
                 raw_v = raw_v[:cut_idx]
-            vt = tokens_of(finish(raw_v, dropcap=(v['verse'] == 1), ch=1), ch=5, kind='verse', verse=v['verse'])
+            vt = tokens_of(finish(raw_v, dropcap=(v['verse'] == 1), ch=1, run=run), ch=5, kind='verse', verse=v['verse'])
             vt[0]['vstart'] = True
             for k, t in enumerate(vt):
                 t['w'] = k
@@ -570,19 +594,19 @@ def build_stream(book, ann):
                 for t in vt[:14]:
                     t['nopara'] = True
             S += vt
-    elif BOOK == '1-john':
-        b2 = json.loads((DATA / '2-john.json').read_text())
+    elif book_name == '1-john':
+        b2 = json.loads((data_dir / '2-john.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
         head = '{{c|{{xx-larger|THE SECOND EPISTLE OF}}}}\n{{c|{{x-larger|IOHN THE APOSTLE.}}}}'
         if summary:
-            head += "\n\n{{c|''" + finish(summary) + "''}}"
+            head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
         tt_head[0]['block'] = True
         S += tt_head
         for v in ch1['verses'][:3]:
-            raw_v = render_verse(v, 1)
-            vt = tokens_of(finish(raw_v, dropcap=(v['verse'] == 1), ch=1), ch=5, kind='verse', verse=v['verse'])
+            raw_v = render_verse(v, 1, run=run)
+            vt = tokens_of(finish(raw_v, dropcap=(v['verse'] == 1), ch=1, run=run), ch=5, kind='verse', verse=v['verse'])
             vt[0]['vstart'] = True
             for k, t in enumerate(vt):
                 t['w'] = k
@@ -590,24 +614,24 @@ def build_stream(book, ann):
                 for t in vt[:14]:
                     t['nopara'] = True
             S += vt
-    elif BOOK == '2-john':
-        b3 = json.loads((DATA / '3-john.json').read_text())
+    elif book_name == '2-john':
+        b3 = json.loads((data_dir / '3-john.json').read_text())
         ch1 = b3['chapters'][0]
         summary = ch1.get('summary', '')
         head = '{{c|{{xx-larger|THE THIRD EPISTLE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
         if summary:
-            head += "\n\n{{c|''" + finish(summary) + "''}}"
+            head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=1, kind='ann')
         tt_head[0]['block'] = True
         S += tt_head
         for v in ch1['verses']:
             if v['verse'] > 7:
                 break
-            raw_v = render_verse(v, 1)
+            raw_v = render_verse(v, 1, run=run)
             if v['verse'] == 7:
                 cut_idx = raw_v.index('taking nothing') + len('taking nothing')
                 raw_v = raw_v[:cut_idx]
-            vt = tokens_of(finish(raw_v, dropcap=(v['verse'] == 1), ch=1), ch=1, kind='verse', verse=v['verse'])
+            vt = tokens_of(finish(raw_v, dropcap=(v['verse'] == 1), ch=1, run=run), ch=1, kind='verse', verse=v['verse'])
             vt[0]['vstart'] = True
             for k, t in enumerate(vt):
                 t['w'] = k
@@ -615,13 +639,14 @@ def build_stream(book, ann):
                 for t in vt[:14]:
                     t['nopara'] = True
             S += vt
-    tp = ORNAMENTS.get('tailpiece', {}).get(BOOK)
+    tp = ornaments.get('tailpiece', {}).get(book_name)
     if tp:  # the fleuron closing the book, after its last annotation
         S[-1]['text'] += f"\n\n{{{{c|[[File:{tp['file']}|{tp['width']}]]}}}}"
     return S
 
 
-def render_verse(v, ch):
+def render_verse(v, ch, run=None):
+    book_name = run.book if run is not None else BOOK
     raw = v['text']
     for start in sorted({l[0] for l in v.get('lemmas', [])}, reverse=True):
         if 0 < start < len(raw) and raw[start - 1].isalpha() and raw[start].isalpha() and not os.environ.get('WS_OLD_LEMMAS'):
@@ -683,7 +708,7 @@ def render_verse(v, ch):
         # (checked on the scans: 14:3, 19:4, 23:25).
         if lbl in variants:
             return tag + '{{MINNER|' + n['text'] + '}}'
-        side = 'MINNER' if n.get('kind') == 'word' or (BOOK, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
+        side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
             return tag + '{{' + side + '|' + n['text'] + '}}'
         if lbl in lettered:
@@ -707,7 +732,8 @@ def render_verse(v, ch):
 
 
 
-def render_annotation(a, ch=None, ai=None):
+def render_annotation(a, ch=None, ai=None, run=None):
+    book_name = run.book if run is not None else BOOK
     text = a['text'].strip()
     # a note with "place": "before" is a margin heading beside the annotation's title (Matt 16:18 "PETER.")
     before = ''.join('{{MOUTER|' + n['text'] + '}}' for n in a.get('notes', []) if n.get('place') == 'before')
@@ -721,7 +747,7 @@ def render_annotation(a, ch=None, ai=None):
         # a letter keyed to the text ("a <i>Aug. Ser. de tēp. 251</i>", 15:9 on page 71),
         # or upright leading numerals ("1. <i>Cor.</i> 7.", "18, 1. 21, 36.")
         if (re.match(r'\s*(?:\* |[a-z] )?(?:\(?\d+[.,:;]?\s*)*<i>', n['text'])
-                or re.fullmatch(r'\s*(?:\* )?\d+,\s*\d[\d.,:;\s]*', n['text'])) and (BOOK, ch, ai, k) not in OUTER_NOTES:
+                or re.fullmatch(r'\s*(?:\* )?\d+,\s*\d[\d.,:;\s]*', n['text'])) and (book_name, ch, ai, k) not in OUTER_NOTES:
             return f'⟦mn:{k}⟧' + '{{MINNER|' + n['text'] + '}}' + ('* ' if n.get('star') else '')
         return f'⟦mn:{k}⟧' + '{{MOUTER|' + n['text'] + '}}'
 
@@ -736,7 +762,7 @@ def render_annotation(a, ch=None, ai=None):
             return pre + SUP0 + ltr + SUP1 + ' ' + mn(m)
         return (pre + ltr + ' ' if ltr else pre) + mn(m)
     text = re.sub(r'(?:(^|[\s(>])([a-d])\s+)?(<mn>[^<]*</mn>)\s*', mn_with_letter, text)
-    close = ')' if (BOOK, ch, ai) in PAREN_TITLES else ']'
+    close = ')' if (book_name, ch, ai) in PAREN_TITLES else ']'
     return f"{before}''{a['verse']}. {a['title']}''{close} {text}"
 
 
@@ -744,8 +770,14 @@ MARKDIFF = []
 MACRON = []
 
 
-def align(pages, S):
+def align(pages, S, run=None):
     """Returns the stream index where each page starts, plus paragraph starts."""
+    if run is not None:
+        markdiff, macron = run.markdiff, run.macron
+    else:
+        MARKDIFF.clear()
+        MACRON.clear()
+        markdiff, macron = MARKDIFF, MACRON
     idx = [i for i, t in enumerate(S) if t['norm']]
     words = [S[i]['norm'] for i in idx]
     starts, paras, quality = [], set(), []
@@ -828,7 +860,7 @@ def align(pages, S):
                     on = norm(o.replace('6', 'o'))
                     for q in range(1, len(u)):
                         if u[q] in 'nm' and u[q - 1] in 'aeiov' and u[:q] + u[q + 1:] == on:
-                            MACRON.append((len(starts) - 1, o, S[idx[lo + j1 + k]]['text'][-30:]))
+                            macron.append((len(starts) - 1, o, S[idx[lo + j1 + k]]['text'][-30:]))
         matched = sum(b.size for b in blocks)
         quality.append(matched / max(1, len(W)))
         seen_lines = set()
@@ -861,7 +893,7 @@ def align(pages, S):
                 t['ocr'] = Wmark[b.a + k]
                 t['box'] = Wbox[b.a + k]
                 if ours != Wmark[b.a + k]:
-                    MARKDIFF.append(dict(page=len(starts) - 1, box=Wbox[b.a + k], ch=t.get('ch'), verse=t.get('verse'), w=t.get('w'),
+                    markdiff.append(dict(page=len(starts) - 1, box=Wbox[b.a + k], ch=t.get('ch'), verse=t.get('verse'), w=t.get('w'),
                                          ann=t.get('ann'), tags=re.findall(r'⟦([^⟧]*)⟧', t['text']),
                                          token=SENT.sub('', t['text'])[-40:], ocr=Wmark[b.a + k], ours=ours))
         # An indented line with no solid match (glued or garbled OCR words):
@@ -920,9 +952,10 @@ def snap_para(S, est, ti):
     return -1
 
 
-def move_bars(S):
+def move_bars(S, run=None):
     """The print's ‖ is not always at the catchword: follow the OCR when it sees
     the ‖ within two words of ours, in the same verse."""
+    book_name = run.book if run is not None else BOOK
     for i, t in enumerate(S):
         if t['kind'] != 'verse' or '‖' not in t['text'] or 'ocr' not in t or '‖' in t['ocr']:
             continue
@@ -939,7 +972,7 @@ def move_bars(S):
     for i, t in enumerate(S):
         if t['kind'] != 'verse':
             continue
-        for frm, to in BARS.get((BOOK, t['ch'], t['verse']), []):
+        for frm, to in BARS.get((book_name, t['ch'], t['verse']), []):
             if t['w'] == frm:
                 assert '‖ ' in t['text'], (t['ch'], t['verse'], t['text'])
                 t['text'] = t['text'].replace('‖ ', '', 1)
@@ -1051,9 +1084,11 @@ def split_margin_note(page_body, spec):
 
 
 
-def apply_page_starts(S, starts):
+def apply_page_starts(S, starts, run=None):
+    book_name = run.book if run is not None else BOOK
+    first = run.first if run is not None else FIRST
     for n in range(1, len(starts)):
-        want = PAGE_STARTS.get((BOOK, FIRST + n))
+        want = PAGE_STARTS.get((book_name, first + n))
         if not want:
             continue
         lo, hi = max(0, starts[n] - 150), min(len(S), starts[n] + 150)
@@ -1062,7 +1097,7 @@ def apply_page_starts(S, starts):
             if heads:
                 starts[n] = min(heads, key=lambda i: abs(i - starts[n]))
                 continue
-            print(f'warning: page start override for {FIRST + n} not found near the estimate')
+            print(f'warning: page start override for {first + n} not found near the estimate')
             continue
         want = want.split()
         cands = [i for i in range(lo, hi) if S[i]['norm'] == want[0]]
@@ -1076,46 +1111,50 @@ def apply_page_starts(S, starts):
                 starts[n] = i
                 break
         else:
-            print(f'warning: page start override for {FIRST + n} not found near the estimate')
+            print(f'warning: page start override for {first + n} not found near the estimate')
 
 
 
 
 
-def export_paragraphs(S, paras):
+def export_paragraphs(S, paras, run=None):
     """The print's paragraphs: chapter -> [[verse, word], ...], word 0 = verse start."""
+    book_name = run.book if run is not None else BOOK
+    out_dir = run.out if run is not None else OUT
     out = {}
     for i, t in enumerate(S):
         if t['kind'] != 'verse':
             continue
-        manual = [t.get('verse'), t.get('w')] in MANUAL_PARAS.get((BOOK, t['ch']), [])
+        manual = [t.get('verse'), t.get('w')] in MANUAL_PARAS.get((book_name, t['ch']), [])
         if manual:
             paras.add(i)
-        if [t.get('verse'), t.get('w')] in NO_PARAS.get((BOOK, t['ch']), []):
+        if [t.get('verse'), t.get('w')] in NO_PARAS.get((book_name, t['ch']), []):
             paras.discard(i)
         if (t.get('verse') == 1 and t.get('w') == 0) or manual or (i in paras and not t.get('nopara')):
             out.setdefault(str(t['ch']), []).append([t['verse'], t['w']])
-    (OUT / 'paragraphs.json').write_text(json.dumps(out))
+    (out_dir / 'paragraphs.json').write_text(json.dumps(out))
 
 
-def write_argument(book, wiki):
+def write_argument(book, wiki, run=None):
     """The Argument page before chapter 1 (mark 114), from the book's first intro. The print
     sets it in italic, with quotations in roman: the data's <i> spans are the roman ones.
     Its margin notes stand in the outer margin; a note starting with '*' prints a '*' in the text."""
-    roman = CFG.argument_roman
+    cfg = run.cfg if run is not None else CFG
+    roman = cfg.argument_roman
     body = ''
-    for ii in CFG.argument_intros:
-        body += ('\n\n' if body else '') + argument_body(book['intros'][ii], ii, roman)
-    write_argument_pages(body, wiki)
+    for ii in cfg.argument_intros:
+        body += ('\n\n' if body else '') + argument_body(book['intros'][ii], ii, roman, run=run)
+    write_argument_pages(body, wiki, run=run)
 
 
-def argument_body(intro, ii, roman):
+def argument_body(intro, ii, roman, run=None):
+    book_name = run.book if run is not None else BOOK
     notes = iter(n['text'] for n in intro.get('notes', []))  # in the order their markers appear in the text
 
     def mark(m):
         t = next(notes)
         s = '\x02' if t in INNER_ARGUMENT_NOTES else '\x01'  # outer / inner: the page's parity decides
-        return margin(s, finish(t)) + ('* ' if t.startswith('*') and not re.match(r'\*\s*\d', t) else '')
+        return margin(s, finish(t, run=run)) + ('* ' if t.startswith('*') and not re.match(r'\*\s*\d', t) else '')
 
     paras = []
     # the four parts each start a printed line: paragraphs here (the linter allows no <br/>)
@@ -1135,10 +1174,10 @@ def argument_body(intro, ii, roman):
             ital = len(re.findall(r"(?<!')''(?!')", ''.join(parts[:q]))) % 2
             parts[q] = ("''" if ital else '') + mark(m) + ("''" if ital else '')
         out = re.sub(r"(?<!')''''(?!')", '', ''.join(parts))
-        out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0)))
+        out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0), run=run))
         out = re.sub(r'\s+([),.;:])', r'\1', re.sub(r'\(\s+', '(', out))
         paras.append(re.sub(r'  +', ' ', out).strip())
-    lines = ARGUMENT_TITLES.get((BOOK, ii))
+    lines = ARGUMENT_TITLES.get((book_name, ii))
     if not lines:
         t1, t2 = re.match(r'(.* OF) (.*)', intro['title']).groups()
         lines = [('x-larger', t1), ('larger', t2)]
@@ -1146,8 +1185,10 @@ def argument_body(intro, ii, roman):
     return re.sub(r'<sup>([^<]*)</sup>', r'{{sup|\1}}', head + '\n\n' + '\n\n'.join(paras))
 
 
-def write_argument_pages(body, wiki):
-    sp = ARGUMENT_SPLIT.get(BOOK)
+def write_argument_pages(body, wiki, run=None):
+    book_name = run.book if run is not None else BOOK
+    out_dir = run.out if run is not None else OUT
+    sp = ARGUMENT_SPLIT.get(book_name)
     pages = [body]
     if sp:  # the Argument runs over two scan pages, the second word broken across them
         cut, after = sp
@@ -1157,7 +1198,7 @@ def write_argument_pages(body, wiki):
         clean_title = full.replace('ſ', 's')
         pages = [body[:i] + '{{hws|' + to_ls(first) + '|' + to_ls(full) + '|title=' + clean_title + '}}',
                  '{{hwe|' + to_ls(cont) + '|' + to_ls(full) + '|title=' + clean_title + '}}' + body[i + len(full):]]
-    for snippet in ARGUMENT_BREAKS.get(BOOK, []):
+    for snippet in ARGUMENT_BREAKS.get(book_name, []):
         i = pages[-1].index(snippet)
         left_page = pages[-1][:i].rstrip(' ')
         right_page = pages[-1][i:]
@@ -1169,111 +1210,112 @@ def write_argument_pages(body, wiki):
         pg = wiki + k
         outer = 'left' if pg % 2 == 0 else 'right'
         inner = 'right' if outer == 'left' else 'left'
-        side = sidenotes_page(pg)
+        side = sidenotes_page(pg, run=run)
         if side:  # \x01 outer, \x02 inner: the sentinels sidenotes_body() resolves
             arg_text = sidenotes_body(arg_text.replace(margin('\x01', '')[:-2], '{{MOUTER|').replace(margin('\x02', '')[:-2], '{{MINNER|'), inner, outer)
             arg_text = re.sub(r' (\{\{outside (?:R?L|R)\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[,.;:?!\)])', r'\1', arg_text)
         arg_text = arg_text.replace('\x01', outer).replace('\x02', inner)
-        nxt = pages[k + 1].split()[0] if BOOK in ARGUMENT_BREAKS and k + 1 < len(pages) else ''
-        foot = footer(CATCHWORDS.get((BOOK, pg), nxt))
+        nxt = pages[k + 1].split()[0] if book_name in ARGUMENT_BREAKS and k + 1 < len(pages) else ''
+        foot = footer(CATCHWORDS.get((book_name, pg), nxt))
         if side:
             head_open, foot = '{{sidenotes begin}}', (foot + '\n' if foot else '') + '{{sidenotes end}}'
         else:
             head_open = ''
-        if k == len(pages) - 1 and BOOK in ARGUMENT_BREAKS:
+        if k == len(pages) - 1 and book_name in ARGUMENT_BREAKS:
             arg_text += '\n{{nop}}'  # the next page opens a book
-        left = pg % 2 == 0 or (k == 0 and BOOK in ('mark', 'luke'))  # Mark's and Luke's published first page
+        left = pg % 2 == 0 or (k == 0 and book_name in ('mark', 'luke'))  # Mark's and Luke's published first page
         head = f'{{{{rh|{pg - 28}||}}}}' if left else f'{{{{rh|||{pg - 28}}}}}'
         arg_text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', arg_text)  # John: the print's centred heading
         arg_body = text.unitalic_digits(to_ls(sc_wiki(arg_text)))
-        (OUT / f'{pg}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + head_open + to_ls(rh_small_caps(head)) +
-                                        '</noinclude>' + arg_body +
-                                        '<noinclude>' + text.unitalic_digits(to_ls(foot)) + '</noinclude>\n'))
+        (out_dir / f'{pg}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + head_open + to_ls(rh_small_caps(head)) +
+                                            '</noinclude>' + arg_body +
+                                            '<noinclude>' + text.unitalic_digits(to_ls(foot)) + '</noinclude>\n'))
 
 
 def main(argv):
-    global REPO, BOOK, FIRST, OUT, MAXP, DATA, ORNAMENTS, CFG
     orn_flag = '--ornaments' in argv
     argv = [a for a in argv if a != '--ornaments']
-    REPO, BOOK, FIRST, OUT = Path(argv[0]), argv[1], int(argv[2]), Path(argv[3])
-    DATA = REPO / 'static/data/odr-original'
-    cfg = load_books(REPO).get(BOOK, {})
-    CFG = config.from_dict(BOOK, cfg or {'first': FIRST, 'last': 0})  # a book not in books.json: defaults
-    MAXP = int(argv[4]) if len(argv) > 4 else None  # None: stop at books.json "last"
-    orn = REPO / ORN_JSON
-    ORNAMENTS = json.loads(orn.read_text()) if orn.exists() and (orn_flag or cfg.get('ornaments')) else {}
-    book = json.loads((DATA / f'{BOOK}.json').read_text())
-    if CFG.argument_page == FIRST:
-        OUT.mkdir(parents=True, exist_ok=True)
-        write_argument(book, FIRST)
-        FIRST += config.argument_pages(BOOK, REPO)
-    if CFG.running is None:  # the Argument needs none; the scripture pages do
-        sys.exit(f"books.json {BOOK}: no 'running' ([verso, recto] running heads); add it before generating the scripture pages (PLAYBOOK 'Start a new book')")
-    if MAXP is None:
-        MAXP = cfg['last'] - FIRST + 1 if 'last' in cfg else 10 ** 6
+    repo, book_name, first, out_dir = Path(argv[0]), argv[1], int(argv[2]), Path(argv[3])
+    data_dir = repo / 'static/data/odr-original'
+    cfg_raw = load_books(repo).get(book_name, {})
+    cfg = config.from_dict(book_name, cfg_raw or {'first': first, 'last': 0})  # a book not in books.json: defaults
+    maxp = int(argv[4]) if len(argv) > 4 else None  # None: stop at books.json "last"
+    orn = repo / ORN_JSON
+    ornaments = json.loads(orn.read_text()) if orn.exists() and (orn_flag or cfg_raw.get('ornaments')) else {}
+    run = BookRun(repo=repo, book=book_name, first=first, out=out_dir, maxp=maxp or 10 ** 6,
+                  cfg=cfg, data=data_dir, ornaments=ornaments)
+    book = json.loads((run.data / f'{run.book}.json').read_text())
+    if run.cfg.argument_page == run.first:
+        run.out.mkdir(parents=True, exist_ok=True)
+        write_argument(book, run.first, run=run)
+        run.first += config.argument_pages(run.book, run.repo)
+    if run.cfg.running is None:  # the Argument needs none; the scripture pages do
+        sys.exit(f"books.json {run.book}: no 'running' ([verso, recto] running heads); add it before generating the scripture pages (PLAYBOOK 'Start a new book')")
+    if maxp is None:
+        run.maxp = cfg_raw['last'] - run.first + 1 if 'last' in cfg_raw else 10 ** 6
     ann = {}
-    for f in sorted((DATA / BOOK / 'annotations').glob('*.json')):
+    for f in sorted((run.data / run.book / 'annotations').glob('*.json')):
         a = json.loads(f.read_text()); ann[a['chapter']] = a['annotations']
-    S = build_stream(book, ann)
-    max_p = min(MAXP, CFG.scripture_pages or 10 ** 6)
-    pages = book_pages(BOOK, os.environ.get('WS_OCR') or CFG.ocr)[:max_p]
-    OUT.mkdir(parents=True, exist_ok=True)
-    starts, paras, quality = align(pages, S)
-    apply_page_starts(S, starts)
-    (OUT / 'tokens.json').write_text(json.dumps(
+    S = build_stream(book, ann, run=run)
+    max_p = min(run.maxp, run.cfg.scripture_pages or 10 ** 6)
+    pages = book_pages(run.book, os.environ.get('WS_OCR') or run.cfg.ocr)[:max_p]
+    run.out.mkdir(parents=True, exist_ok=True)
+    starts, paras, quality = align(pages, S, run=run)
+    apply_page_starts(S, starts, run=run)
+    (run.out / 'tokens.json').write_text(json.dumps(
         [dict(ch=t.get('ch'), verse=t.get('verse'), w=t.get('w'), ann=t.get('ann'), kind=t['kind'], text=SENT.sub('', t['text']),
               tags=re.findall(r'⟦([^⟧]*)⟧', t['text']), ocr=t.get('ocr'), box=t.get('box'))
          for t in S if t['kind'] in ('verse', 'ann')], ensure_ascii=False))
-    move_bars(S)
-    export_paragraphs(S, paras)
-    OUT.mkdir(parents=True, exist_ok=True)
+    move_bars(S, run=run)
+    export_paragraphs(S, paras, run=run)
+    run.out.mkdir(parents=True, exist_ok=True)
     report = []
     qa_warnings = []
-    verso_t, recto_t = CFG.running
+    verso_t, recto_t = run.cfg.running
     ital_carry = False
     carried_note = ''
     for n, p in enumerate(pages):
-        wiki = FIRST + n
+        wiki = run.first + n
         a, b = starts[n], (starts[n + 1] if n + 1 < len(starts) else len(S))
         printed = wiki - 28
         side_inner, side_outer = ('left', 'right') if wiki % 2 else ('right', 'left')
         chs = [t['ch'] for t in S[a:b] if t['kind'] == 'verse'] or [S[a]['ch'] if a < len(S) else 0]
         cha = f'CHA. {ROMAN[max(chs)]}.'
-        hw = CFG.holy_week
+        hw = run.cfg.holy_week
         num = printed
         if hw and hw[0] <= wiki <= hw[1] and wiki not in hw[2]:
             num = f'{printed} HOLY weeke.' if wiki % 2 else f'HOLY weeke. {printed}'
         header = (f'{{{{rh|{cha}|{recto_t}|{num}}}}}' if wiki % 2 else f'{{{{rh|{num}|{verso_t}|{cha}}}}}')
-        if BOOK == 'philemon':
+        if run.book == 'philemon':
             if wiki == 628:
                 header = f'{{{{rh|{printed}|{verso_t}|}}}}'
             elif wiki == 629:
                 header = f'{{{{rh||{recto_t}|{printed}}}}}'
             else:
                 header = f'{{{{rh|{printed}||}}}}'
-        elif BOOK == '1-peter' and wiki == 694:
+        elif run.book == '1-peter' and wiki == 694:
             header = f'{{{{rh|{printed}|{{{{sc|the second epistle.}}}}|{cha}}}}}'
-        elif BOOK == '1-john' and wiki == 716:
+        elif run.book == '1-john' and wiki == 716:
             header = f'{{{{rh|{printed}|{{{{sc|the second epistle}}}}|}}}}'
-        elif BOOK == '2-john':
+        elif run.book == '2-john':
             if wiki == 717:
                 header = f'{{{{rh||{recto_t}|{printed}}}}}'
             elif wiki == 718:
                 header = f'{{{{rh|{printed}|THE THIRD EPISTLE|}}}}'
-        elif BOOK == '3-john' and wiki == 719:
+        elif run.book == '3-john' and wiki == 719:
             header = f'{{{{rh||{recto_t}|{printed}}}}}'
-        elif BOOK == 'jude':
+        elif run.book == 'jude':
             if wiki == 721:
                 header = f'{{{{rh|||{printed}}}}}'
             elif wiki == 722:
                 header = f'{{{{rh|{printed}|{verso_t}|}}}}'
             elif wiki == 723:
                 header = f'{{{{rh||{recto_t}|{printed}}}}}'
-        elif BOOK == 'apocalypse':
+        elif run.book == 'apocalypse':
             if wiki == 726:
                 header = f'{{{{rh|{printed}||}}}}'
-        elif n == 0 and BOOK not in ('2-peter', '2-john', '3-john', 'jude', 'apocalypse'):
-            fc = (cha if BOOK == 'mark' else cha.replace('CHA.', 'CHAP.')) if CFG.first_head_cha else ''
+        elif n == 0 and run.book not in ('2-peter', '2-john', '3-john', 'jude', 'apocalypse'):
+            fc = (cha if run.book == 'mark' else cha.replace('CHA.', 'CHAP.')) if run.cfg.first_head_cha else ''
             header = f'{{{{rh|{fc}||{printed}}}}}' if wiki % 2 else f'{{{{rh|{printed}||{fc}}}}}'
         body = ''
         for i in range(a, b):
@@ -1283,11 +1325,11 @@ def main(argv):
                 sep = '\n'
             body += sep + t['text']
         body = tidy_space(SENT.sub('', body))
-        sp = SPLIT_WORDS.get((BOOK, wiki))
+        sp = SPLIT_WORDS.get((run.book, wiki))
         if sp:
             clean_title = sp[2].replace('ſ', 's')
             body += ' {{hws|' + to_ls(sp[0].rstrip('-')) + '|' + to_ls(sp[2]) + '|title=' + clean_title + '}}'
-        sp = SPLIT_WORDS.get((BOOK, wiki - 1))
+        sp = SPLIT_WORDS.get((run.book, wiki - 1))
         if sp:
             m = re.match(r'^((?:\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[*∷†‖] ?)*)' + re.escape(sp[2]), body)
             assert m, (wiki, body[:80])
@@ -1301,8 +1343,8 @@ def main(argv):
             ital_carry = True
         else:
             ital_carry = False
-        body = end_body(body, (b < len(S) and (opens_para(S, b, paras) or S[b]['text'].startswith('<col-left>'))) or (BOOK == 'titus' and wiki == 627))
-        sidenotes = sidenotes_page(wiki)
+        body = end_body(body, (b < len(S) and (opens_para(S, b, paras) or S[b]['text'].startswith('<col-left>'))) or (run.book == 'titus' and wiki == 627))
+        sidenotes = sidenotes_page(wiki, run=run)
         if sidenotes:
             body = sidenotes_body(body, side_inner, side_outer)
         body = body.replace('{{MINNER|', '{{MarginNote|margin=' + side_inner + '|margin-width=65|text=')
@@ -1312,12 +1354,12 @@ def main(argv):
         bc = b
         while bc + 1 < len(S) and re.fullmatch(r'[a-d]', _catch(bc)):
             bc += 1  # a margin letter before the first word is not the printer's catchword
-        catch = _catch(bc) if b < len(S) else CATCHWORDS.get((BOOK, wiki), '')
+        catch = _catch(bc) if b < len(S) else CATCHWORDS.get((run.book, wiki), '')
         if b < len(S) and S[b]['kind'] in ('annhead', 'chap', 'title'):
             # the next page opens with a heading: take the print's catchword ("Annot-", "Chap.") from the OCR
             tail = [l for l in p['text'].splitlines() if l.strip()]
-            catch = CATCHWORDS.get((BOOK, wiki)) or (tail[-1].split()[-1] if tail else '')
-        catch = CATCHWORDS.get((BOOK, wiki), catch)
+            catch = CATCHWORDS.get((run.book, wiki)) or (tail[-1].split()[-1] if tail else '')
+        catch = CATCHWORDS.get((run.book, wiki), catch)
         foot = footer(catch, ital_carry=ital_carry)
         if sidenotes:
             header = '{{sidenotes begin}}' + header
@@ -1328,13 +1370,13 @@ def main(argv):
             cn_prefix = '1=' if '=' in re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', carried_note) else ''
             page_body = f'{{{{outside {side_code}|{cn_prefix}{carried_note}}}}}' + page_body
             carried_note = ''
-        sn = SPLIT_NOTES.get((BOOK, wiki))
+        sn = SPLIT_NOTES.get((run.book, wiki))
         if sn:
             page_body, carried_note = split_margin_note(page_body, sn)
         page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
-        (OUT / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header)) +
-                                          # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
-                                          '</noinclude>' + page_body + '<noinclude>' + page_foot + '</noinclude>\n'))
+        (run.out / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header)) +
+                                              # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
+                                              '</noinclude>' + page_body + '<noinclude>' + page_foot + '</noinclude>\n'))
         report.append(f'{wiki} {p["src"]} ch{p["chapters"]} tokens {a}-{b} match {quality[n]:.0%}')
         # Structural QA checks for new books: flag shifted page breaks, missing Arguments, orphans, & split-note candidates
         ocr_w = len(re.findall(r'[A-Za-zſ]{2,}', p.get('text', '')))
@@ -1363,13 +1405,13 @@ def main(argv):
         report.append('\nQA warnings (check before proofing):')
         report.extend(qa_warnings)
     report.append('\nMark differences (wiki page, ch:v, our token, OCR mark, our mark):')
-    for d in MARKDIFF:
-        report.append(f'  {FIRST + d["page"]} {d["ch"]}:{d["verse"]} …{d["token"]!r} ocr={d["ocr"] or "-"} ours={d["ours"] or "-"}')
-    (OUT / 'markdiff.json').write_text(json.dumps(MARKDIFF, ensure_ascii=False, indent=0))
+    for d in run.markdiff:
+        report.append(f'  {run.first + d["page"]} {d["ch"]}:{d["verse"]} …{d["token"]!r} ocr={d["ocr"] or "-"} ours={d["ours"] or "-"}')
+    (run.out / 'markdiff.json').write_text(json.dumps(run.markdiff, ensure_ascii=False, indent=0))
     report.append('\nMacron candidates (page, OCR, ours):')
-    for i, raw, ours in MACRON:
-        report.append(f'  {FIRST + i} ocr {raw!r}  ours …{ours!r}')
-    (OUT / 'report.txt').write_text('\n'.join(report) + '\n')
+    for i, raw, ours in run.macron:
+        report.append(f'  {run.first + i} ocr {raw!r}  ours …{ours!r}')
+    (run.out / 'report.txt').write_text('\n'.join(report) + '\n')
     print('\n'.join(report[:40]))
     if qa_warnings:
         print('\nQA warnings (check before proofing):')

@@ -371,7 +371,7 @@ def pages_section():
         e = m.get(str(n))
         if not e:
             never.append(n)
-        elif hashlib.sha1(p.read_bytes()).hexdigest() != e['sha1']:
+        elif text.page_sha1(p.read_text(encoding='utf-8')) != e['sha1']:
             changed.append(n)
     out.append(f'pages: {len(m)} in manifest; local differs from posted: {ranges(changed)}; not in manifest: {ranges(never)}')
     g = subprocess.run(['git', 'status', '--short', '--', 'wikisource/1582-rhemes-nt/pages', 'static/data/odr-original'],

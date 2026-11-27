@@ -6,6 +6,9 @@ import pytest
 from rhemes import fixes, paths, sources
 
 XML_BASE = 'ee79a5e'  # the 2014 EEBO-TCP import; every A16049.xml commit since is in the ledger
+XML_PRE_BULK = 'cd0f8bb'  # commit immediately before the bulk italic-digit split (c773dc1)
+XML_POST_BULK = 'c773dc1'  # bulk upright-numeral pass (superseded_by: "git c773dc1" on 344 earlier entries)
+XML_POST_BULK_DATE = '2026-11-27'
 
 
 def _xml_repo():
@@ -13,6 +16,10 @@ def _xml_repo():
     ok = p.exists() and subprocess.run(['git', '-C', str(p.parent), 'cat-file', '-e', XML_BASE],
                                        capture_output=True).returncode == 0
     return p if ok else None
+
+
+def _xml_has_rev(p, rev):
+    return subprocess.run(['git', '-C', str(p.parent), 'cat-file', '-e', rev], capture_output=True).returncode == 0
 
 
 def _all():
@@ -37,16 +44,47 @@ def _text(x):
 @pytest.mark.skipif(_xml_repo() is None, reason='needs the XML repo with history')
 def test_xml_ledger_replays_history(tmp_path):
     p = _xml_repo()
+    all_xml = [e for es in _all().values() for e in es if 'xml' in e.target]
+    assert all_xml
+    if not (_xml_has_rev(p, XML_PRE_BULK) and _xml_has_rev(p, XML_POST_BULK)):
+        base = subprocess.run(['git', '-C', str(p.parent), 'show', f'{XML_BASE}:A16049.xml'],
+                              capture_output=True, check=True).stdout
+        x = tmp_path / 'A16049.xml'
+        x.write_bytes(base)
+        ctx = fixes.Ctx(tmp_path, x, lock=tmp_path / 'lock')
+        rep = fixes.apply([fixes.Entry.from_dict({**e.to_dict(), 'target': ['xml']}) for e in all_xml], ctx, write=True)
+        assert rep.counts()['conflict'] == 0, [r.problems for r in rep.rows if r.problems][:5]
+        assert _text(x.read_bytes().decode()) == _text(p.read_bytes().decode())
+        return
+
+    # 1. Pre-bulk history: ee79a5e -> cd0f8bb (includes the 344 entries later superseded by bulk commit c773dc1)
     base = subprocess.run(['git', '-C', str(p.parent), 'show', f'{XML_BASE}:A16049.xml'],
                           capture_output=True, check=True).stdout
-    x = tmp_path / 'A16049.xml'
-    x.write_bytes(base)
-    ctx = fixes.Ctx(tmp_path, x, lock=tmp_path / 'lock')
-    xml_entries = [e for es in _all().values() for e in es if 'xml' in e.target]
-    assert xml_entries
-    rep = fixes.apply([fixes.Entry.from_dict({**e.to_dict(), 'target': ['xml']}) for e in xml_entries], ctx, write=True)
-    assert rep.counts()['conflict'] == 0, [r.problems for r in rep.rows if r.problems][:5]
-    assert _text(x.read_bytes().decode()) == _text(p.read_bytes().decode())
+    pre_target = subprocess.run(['git', '-C', str(p.parent), 'show', f'{XML_PRE_BULK}:A16049.xml'],
+                                capture_output=True, check=True).stdout
+    x1 = tmp_path / 'pre.xml'
+    x1.write_bytes(base)
+    pre_entries = []
+    for e in all_xml:
+        if e.date < XML_POST_BULK_DATE:
+            d = {**e.to_dict(), 'target': ['xml']}
+            if d.get('superseded_by') == f'git {XML_POST_BULK}':
+                d.pop('superseded_by', None)
+            pre_entries.append(fixes.Entry.from_dict(d))
+    rep1 = fixes.apply(pre_entries, fixes.Ctx(tmp_path, x1, lock=tmp_path / 'lock1'), write=True)
+    assert rep1.counts()['conflict'] == 0, [r.problems for r in rep1.rows if r.problems][:5]
+    assert _text(x1.read_bytes().decode()) == _text(pre_target.decode())
+
+    # 2. Post-bulk history: c773dc1 -> current A16049.xml
+    post_base = subprocess.run(['git', '-C', str(p.parent), 'show', f'{XML_POST_BULK}:A16049.xml'],
+                               capture_output=True, check=True).stdout
+    x2 = tmp_path / 'post.xml'
+    x2.write_bytes(post_base)
+    post_entries = [fixes.Entry.from_dict({**e.to_dict(), 'target': ['xml']})
+                    for e in all_xml if e.date >= XML_POST_BULK_DATE]
+    rep2 = fixes.apply(post_entries, fixes.Ctx(tmp_path, x2, lock=tmp_path / 'lock2'), write=True)
+    assert rep2.counts()['conflict'] == 0, [r.problems for r in rep2.rows if r.problems][:5]
+    assert _text(x2.read_bytes().decode()) == _text(p.read_bytes().decode())
 
 
 def _git(*args):

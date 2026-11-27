@@ -385,3 +385,22 @@ def test_render_two_cols():
     assert '1 Left one.' in out and '2 Left two.' in out
     assert '1 Right one.' in out and '2 Right two.' in out
     assert out.endswith('|}\n\nAfter')
+
+
+def test_generate_has_no_global_statement():
+    import ast
+    from rhemes import generate
+    tree = ast.parse(Path(generate.__file__).read_text(encoding='utf-8'))
+    globals_found = [n.lineno for n in ast.walk(tree) if isinstance(n, ast.Global)]
+    assert globals_found == [], f'unexpected global statements in generate.py at lines {globals_found}'
+
+
+@needs_ocr
+def test_generate_in_process_twice_does_not_leak_markdiff(tmp_path):
+    from rhemes import generate
+    out1, out2 = tmp_path / 'run1', tmp_path / 'run2'
+    generate.main([str(REPO), 'philemon', '628', str(out1)])
+    generate.main([str(REPO), 'philemon', '628', str(out2)])
+    assert (out1 / 'markdiff.json').read_text() == (out2 / 'markdiff.json').read_text()
+    assert (out1 / 'report.txt').read_text() == (out2 / 'report.txt').read_text()
+    assert (out1 / '628.wiki').read_text() == (out2 / '628.wiki').read_text()

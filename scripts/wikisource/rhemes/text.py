@@ -2,6 +2,7 @@
 
 The folding functions differ on purpose: each comparison needs its own key, so they stay separate.
 """
+import hashlib
 import re
 import unicodedata
 
@@ -78,6 +79,11 @@ def wiki_to_plain(text: str) -> str:
 
 def pagequality_bare(t):
     return re.sub(r'<pagequality level="\d" user="[^"]*"\s*/>', '<pagequality />', t).rstrip('\n')
+
+
+def page_sha1(t):
+    """SHA-1 of a page's wikitext with per-save <pagequality> metadata and trailing newlines normalised away."""
+    return hashlib.sha1(pagequality_bare(t).encode('utf-8')).hexdigest()
 
 
 def pagequality_blank_user(t):

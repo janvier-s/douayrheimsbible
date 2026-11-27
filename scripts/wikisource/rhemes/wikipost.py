@@ -2,7 +2,7 @@
 
 usage:
   rh.py post --check-login
-  rh.py post FIRST-LAST [--summary TEXT] [--post] [--diff] [--create (also create pages that do not exist yet; createonly, never overwrites)] [--delay SECONDS (default 12: Wikisource rate-limits after about 8 edits)]
+  rh.py post FIRST-LAST|--status STATUS [--summary TEXT] [--post] [--diff] [--create (also create pages that do not exist yet; createonly, never overwrites)] [--delay SECONDS (default 12: Wikisource rate-limits after about 8 edits)]
 
 Default is a DRY RUN: it logs in, fetches each live page, and prints what would change. Nothing is
 written without --post (and --summary). Rules it enforces:
@@ -20,7 +20,7 @@ written without --post (and --summary). Rules it enforces:
 Credentials: the bot password in the macOS keychain, service "wikisource-bot" (account
 "User@botname"); never printed, never stored in the repo.
 """
-import difflib, hashlib, http.cookiejar, json, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import difflib, http.cookiejar, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 from . import fidelity, paths, text
@@ -80,6 +80,35 @@ class Wiki:
         r = p['revisions'][0]
         return {'text': r['slots']['main']['content'], 'revid': r['revid'], 'user': r['user']}
 
+    def live_batch(self, nums, batch_size=50):
+        """Batch-fetch latest live revision content + metadata (up to 50 titles per MediaWiki query)."""
+        out = {}
+        uniq = list(dict.fromkeys(nums))
+        for i in range(0, len(uniq), batch_size):
+            chunk = uniq[i:i + batch_size]
+            params = {
+                'action': 'query',
+                'prop': 'revisions',
+                'rvprop': 'ids|content|user|timestamp',
+                'rvslots': 'main',
+                'titles': '|'.join(f'Page:{INDEX}/{n}' for n in chunk),
+            }
+            cont = {}
+            while True:
+                d = self.call({**params, **cont})
+                for p in d.get('query', {}).get('pages', []):
+                    n = int(p['title'].rsplit('/', 1)[1])
+                    if 'missing' in p or not p.get('revisions'):
+                        out.setdefault(n, None)
+                        continue
+                    r = p['revisions'][0]
+                    out[n] = {'text': r['slots']['main']['content'], 'revid': r['revid'], 'user': r['user']}
+                nxt = d.get('continue')
+                if not nxt:
+                    break
+                cont = dict(nxt)
+        return out
+
     def edit(self, n, text, summary, baserevid):
         return self.call({'action': 'edit', 'title': f'Page:{INDEX}/{n}', 'text': text, 'summary': summary,
                           'baserevid': baserevid, 'nocreate': 1, 'token': self.csrf}, post=True)
@@ -118,6 +147,35 @@ def check_live_lint(w, n):
     return lints, tracking
 
 
+def _atomic_write_json(path: Path, data: dict):
+    """Write JSON atomically via temp file + fsync + os.replace so crashes never corrupt manifest.json."""
+    payload = json.dumps(data, indent=1) + '\n'
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f'.{path.name}.', suffix='.tmp')
+    try:
+        with os.fdopen(fd, 'w', encoding='utf-8') as f:
+            f.write(payload)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
+
+
+def _parse_page_spec(spec: str):
+    pages = []
+    for part in spec.split(','):
+        if '-' in part:
+            first, last = map(int, part.split('-'))
+            pages.extend(range(first, last + 1))
+        else:
+            pages.append(int(part))
+    return pages
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     ov = fidelity.parse_overrides(argv)
@@ -130,20 +188,18 @@ def main(argv=None):
     if a[0] == '--check-login':
         print(f'logged in as {me}')
         return
-    pages = []
-    for part in a[0].split(','):
-        if '-' in part:
-            first, last = map(int, part.split('-'))
-            pages.extend(range(first, last + 1))
-        else:
-            pages.append(int(part))
     post = '--post' in a
     create = '--create' in a
     show_diff = '--diff' in a
     opt = lambda k, d=None: a[a.index(k) + 1] if k in a else d
     summary = opt('--summary')
     delay = float(opt('--delay', 12))
+    status_filter = opt('--status')
     adopt = {int(x) for x in opt('--adopt-others', '').split(',') if x}
+    val_flags = {'--summary', '--delay', '--adopt-others', '--status'}
+    pos = [tok for i, tok in enumerate(a) if not tok.startswith('-') and (i == 0 or a[i - 1] not in val_flags)]
+    if not pos and not status_filter:
+        sys.exit(__doc__)
     if post and not summary:
         sys.exit('--post needs --summary')
     lint = subprocess.run([sys.executable, '-I', str(paths.RH), 'lint', str(ROOT / 'pages'), '--quiet', *ov_args], capture_output=True, text=True)
@@ -151,13 +207,22 @@ def main(argv=None):
         sys.exit('lint errors; run rh.py lint first\n' + lint.stdout)
     manifest_path = ROOT / 'manifest.json'
     manifest = json.loads(manifest_path.read_text())
+    if pos:
+        pages = _parse_page_spec(pos[0])
+        if status_filter:
+            pages = [n for n in pages if manifest.get(str(n), {}).get('status') == status_filter]
+    else:
+        pages = sorted(int(k) for k, v in manifest.items() if v.get('status') == status_filter)
+    existing_pages = [n for n in pages if (ROOT / 'pages' / f'{n}.wiki').exists()]
+    if hasattr(w, 'live_batch'):
+        live_map = w.live_batch(existing_pages)
+    else:
+        live_map = {n: w.live(n) for n in existing_pages}
     todo = skipped = posted = 0
-    for n in pages:
+    for n in existing_pages:
         f = ROOT / 'pages' / f'{n}.wiki'
-        if not f.exists():
-            continue
         ours = f.read_text()
-        live = w.live(n)
+        live = live_map.get(n)
         if live is None and not create:
             print(f'{n}: not on Wikisource (add --create to create it)')
             continue
@@ -170,10 +235,10 @@ def main(argv=None):
                     print(f'{n}: ERROR {r["error"].get("code")}: {r["error"].get("info")}')
                     break
                 ent = manifest.get(str(n), {})
-                ent.update(sha1=hashlib.sha1(ours.encode()).hexdigest(), status='posted', revid=r['edit'].get('newrevid'))
+                ent.update(sha1=text.page_sha1(ours), status='posted', revid=r['edit'].get('newrevid'))
                 ent.pop('changed_since_post', None)
                 manifest[str(n)] = ent
-                manifest_path.write_text(json.dumps(manifest, indent=1) + '\n')
+                _atomic_write_json(manifest_path, manifest)
                 posted += 1
                 print(f'{n}: created (rev {ent["revid"]})')
                 time.sleep(delay)
@@ -218,10 +283,10 @@ def main(argv=None):
                 break
             e = r['edit']
             ent = manifest.get(str(n), {})
-            ent.update(sha1=hashlib.sha1(ours_post.encode()).hexdigest(), status='posted', revid=e.get('newrevid', live['revid']))
+            ent.update(sha1=text.page_sha1(ours_post), status='posted', revid=e.get('newrevid', live['revid']))
             ent.pop('changed_since_post', None)
             manifest[str(n)] = ent
-            manifest_path.write_text(json.dumps(manifest, indent=1) + '\n')
+            _atomic_write_json(manifest_path, manifest)
             posted += 1
             print(f'{n}: posted (rev {ent["revid"]})')
             lints, tracking = check_live_lint(w, n)
