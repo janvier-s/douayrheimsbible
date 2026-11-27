@@ -149,6 +149,16 @@ def test_greek_lang():
     assert generate.greek_lang('no greek here') == 'no greek here'
 
 
+def test_hebrew_lang():
+    from rhemes import generate
+    assert generate.hebrew_lang("''חטאת''") == "''{{lang|he|חטאת}}''"
+    assert generate.hebrew_lang('· מרן אתה') == '· {{lang|arc|מרן אתה}}'
+    assert generate.hebrew_lang("''c אתא מרן''") == "''c {{lang|arc|אתא מרן}}''"
+    assert generate.hebrew_lang('נפש <i>{{lang|grc|ψυχή}}</i> שאול') == '{{lang|he|נפש}} <i>{{lang|grc|ψυχή}}</i> {{lang|he|שאול}}'
+    assert generate.hebrew_lang('הללויה אמן') == '{{lang|he|הללויה אמן}}'
+    assert generate.hebrew_lang('no hebrew here') == 'no hebrew here'
+
+
 def test_tidy_space():
     from rhemes import generate
     assert generate.tidy_space('them )') == 'them)'

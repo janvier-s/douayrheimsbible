@@ -59,7 +59,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 11
-| style='vertical-align: top; padding: 3px 6px;' | He rai{{ls}}eth Lazarus, and the Iewes cō̄{{ls}}ult hovv to de{{ls}}troy him.
+| style='vertical-align: top; padding: 3px 6px;' | He rai{{ls}}eth Lazarus, and the Iewes cō{{ls}}ult hovv to de{{ls}}troy him.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 20
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 10

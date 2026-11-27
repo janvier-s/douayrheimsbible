@@ -244,6 +244,8 @@ to_ls = text.ls_to_wiki
 CAPS_RUN = re.compile(r"(?<![\w{])(?<!\{\{)([A-ZÆŒ]{2,}(?:[ ][A-ZÆŒ]{2,})*)(?![\wſ|])")
 CAPS_SKIP = re.compile(r'^(?:[IVXLC]+|CHAP|CHA|ANNOT|ANNOTATIONS|SS)$')  # SS. (Saints): an abbreviation in capitals
 GREEK = re.compile(r'[\u0370-\u03ff\u1f00-\u1fff](?:[^A-Za-z{}|\n\']*[\u0370-\u03ff\u1f00-\u1fff])?')
+HEBREW = re.compile(r'[\u0590-\u05ff](?:[^A-Za-z<>{}|\n\']*[\u0590-\u05ff])?')
+ARAMAIC_RUNS = {'מרן אתה', 'אתא מרן'}
 
 
 def caps_to_sc(s):
@@ -271,6 +273,14 @@ def greek_lang(s):
     return GREEK.sub(lambda m: '{{lang|grc|' + m.group(0) + '}}', s)
 
 
+def hebrew_lang(s):
+    """Hebrew/Aramaic runs in {{lang|he|…}} (or {{lang|arc|…}} for Aramaic); italics and punctuation stay put."""
+    return HEBREW.sub(
+        lambda m: '{{lang|' + ('arc' if m.group(0) in ARAMAIC_RUNS else 'he') + '|' + m.group(0) + '}}',
+        s,
+    )
+
+
 def tidy_space(s):
     """No space before ) , . ; : and none after ( (lint W-space); line breaks are kept."""
     return re.sub(r'  +', ' ', re.sub(r'\( +', '(', re.sub(r' +([),.;:])', r'\1', s)))
@@ -284,6 +294,7 @@ def finish(s, dropcap=False, ch=None, caps=True):
         # {{dropinitial|T}}HE, {{dropinitial|A}}ND — no {{sc|…}}, no exceptions.
         s = drop_initial(s, ch)
     s = greek_lang(s)
+    s = hebrew_lang(s)
     s = re.sub(r'</?i>', "''", s)
     s = re.sub(r'</?alt>', '', s)  # variant readings: the print's ` ' marks stay in the text
     return s.replace('<br>', '<br/>')
@@ -615,7 +626,7 @@ def render_verse(v, ch):
         raw = raw[:start] + '‖ ' + raw[start:]
     refs = [r for r in v.get('cross_refs', []) if r.get('source') != 'sancta']
     notes = {n['label']: n for n in v.get('notes', [])}
-    variants = set(re.findall(r'<na>\[(\d+)\]</na>\s*<alt>', raw))
+    variants = set(re.findall(r'<na>\[(\d+)\]</na>\s*(?:<i>)?<alt>', raw))
 
     # Notes keyed by a margin letter (a, b, c, d) never take ∷ (the letter replaces ∷).
     lettered = {lbl for lbl, n in notes.items() if _ML_NOTE.match(n.get('text', ''))}
