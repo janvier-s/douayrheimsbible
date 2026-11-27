@@ -25,6 +25,7 @@ class Volume:
     nop_pages: frozenset[int] = field(default_factory=frozenset)
     unstarred_refs: bool = False
     render_articles: bool = False
+    rh_title_cap: bool = False
 
     def render_running(self, wiki: int, *, printed: int, verso: str, recto: str, cha: str) -> str | None:
         """Return an overridden {{rh|…}} for `wiki` if configured in running_overrides, else None."""
@@ -55,6 +56,7 @@ def from_dict(d: dict) -> Volume:
         nop_pages=frozenset(int(x) for x in d.get('nop_pages', [])),
         unstarred_refs=bool(d.get('unstarred_refs', False)),
         render_articles=bool(d.get('render_articles', False)),
+        rh_title_cap=bool(d.get('rh_title_cap', False)),
     )
 
 

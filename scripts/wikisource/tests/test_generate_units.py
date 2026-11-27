@@ -255,6 +255,9 @@ def test_rh_small_caps():
     assert f('{{rh|||12}}') == '{{rh|||12}}'
     done = '{{rh|82|{{sc|the gospel}}|{{sc|Cha. VI.}}}}'
     assert f(done) == done  # idempotent
+    # 1609 Douai OT running titles capitalize the initial letter in small caps ("Nvmeri.")
+    assert f('{{rh|380|NVMERI.|Sacrifices for}}', title_cap=True) == '{{rh|380|{{sc|Nvmeri.}}|Sacrifices for}}'
+    assert f('{{rh|the same tribes.|NVMERI.|397}}', title_cap=True) == '{{rh|the same tribes.|{{sc|Nvmeri.}}|397}}'
 
 
 def test_lemma_must_start_a_word():
@@ -285,10 +288,33 @@ def test_book_without_running_writes_its_argument_then_names_the_key(tmp_path):
 def test_sidenotes_body():
     from rhemes import generate
     b = generate.sidenotes_body(
-        "{{MOUTER|Lect.}}{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE of the {{MINNER|''Luc. 3.''}}* generation. "
+        "{{MOUTER|Lect.}}{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE of the {{MINNER|''Luc. 3.''}}* generation of Abraham and of Dauid the King. "
         "{{verse|chapter=1|verse=2}} name {{MOUTER|∷ a=b}}∷ {{sc|Iesvs}}.\n\n{{MINNER|''Gen. 1.''}}* And", 'left', 'right')
-    assert b == ("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}{{dropinitial|T}}HE of the * generation. "
+    assert b == ("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}{{dropinitial|T}}HE of the * generation of Abraham and of Dauid the King. "
                  "{{verse|chapter=1|verse=2|align=float}}† name {{sup|∷}} {{outside R|1=∷ a=b}} {{sc|Iesvs}}.\n\n<nowiki/>* {{outside L|''Gen. 1.''}} And")
+
+
+def test_merge_close_verses():
+    from rhemes import generate
+    # Short verse 1 beside drop cap merges 1 and 2 ("1, 2 OVR")
+    b1 = generate.sidenotes_body(
+        "{{dropinitial|O|fl={{verse|chapter=28|verse=1}}}}VR Lord also said to Moyses: "
+        "{{verse|chapter=28|verse=2}}Command the children of Israel, and thou shalt say to them:", 'right', 'left')
+    assert '{{verse|chapter=28|verse=1|align=float|notext=1, 2}}{{dropinitial|O}}VR' in b1
+    assert '{{verse|chapter=28|verse=2|align=float|notext=}}† Command' in b1
+    # Consecutive short verses in a paragraph merge ("15, 16" and 3-verse chain "16, 17, 18")
+    b2 = generate.sidenotes_body(
+        "Cades. {{verse|chapter=27|verse=15}}To whom Moyses answered: "
+        "{{verse|chapter=27|verse=16}}Our Lord the God of the spirites of al flesh prouide a man,", 'right', 'left')
+    assert '{{verse|chapter=27|verse=15|align=float|notext=15, 16}}† To whom' in b2
+    assert '{{verse|chapter=27|verse=16|align=float|notext=}}† Our Lord' in b2
+    b3 = generate.sidenotes_body(
+        "{{verse|chapter=5|verse=16}}Alvvaies reioyce. "
+        "{{verse|chapter=5|verse=17}}Pray vvithout intermission. "
+        "{{verse|chapter=5|verse=18}}In al things giue thankes: for this is the vvil of God.", 'left', 'right')
+    assert '{{verse|chapter=5|verse=16|align=float|notext=16, 17, 18}}† Alvvaies' in b3
+    assert '{{verse|chapter=5|verse=17|align=float|notext=}}† Pray' in b3
+    assert '{{verse|chapter=5|verse=18|align=float|notext=}}† In al' in b3
 
 
 def test_margin_letter_suppresses_quad_and_superscripts():

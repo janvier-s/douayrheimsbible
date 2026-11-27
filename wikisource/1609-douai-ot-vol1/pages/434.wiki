@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|414|{{sc|devteronomie.}}|Preceptes and}}</noinclude>al the daies of our life, as it is at this day.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|414|{{sc|Devteronomie.}}|Preceptes and}}</noinclude>al the daies of our life, as it is at this day.
 
 {{verse|chapter=6|verse=25|align=float}}† And he wil be merciful to vs, if we keepe and doe al his preceptes before the Lord our God, as he commanded vs.
 

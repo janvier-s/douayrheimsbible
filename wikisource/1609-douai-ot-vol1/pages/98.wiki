@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|78|{{sc|genesis.}}|Abraham.}}</noinclude>{{verse|chapter=23|verse=20|align=float}}† And the field was made {{ls}}ure to Abraham, and the caue, that was in it, for a po{{ls}}{{ls}}e{{ls}}{{ls}}ion to burie in, of the Children of Heth.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|78|{{sc|Genesis.}}|Abraham.}}</noinclude>{{verse|chapter=23|verse=20|align=float}}† And the field was made {{ls}}ure to Abraham, and the caue, that was in it, for a po{{ls}}{{ls}}e{{ls}}{{ls}}ion to burie in, of the Children of Heth.
 
 {{c|{{larger|{{sc|Chap. XXIIII.}}}}}}
 

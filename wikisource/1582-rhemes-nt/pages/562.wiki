@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|534|{{sc|the epistle of s. pavl}}|{{sc|Cha. IIII.}}}}</noinclude>al your {{sup|c}} {{outside R|c {{lang|grc|χρείαν}}}} lacke according to his riches in glorie, in Chri{{ls}}t {{sc|Iesvs}}. {{verse|chapter=4|verse=20|align=float}}† And to God & our father be glorie vvorld vvithout end. Amen.
 
-{{verse|chapter=4|verse=21|align=float}}† Salute ye euery {{ls}}aincte in Chri{{ls}}t {{sc|Iesvs}}. {{verse|chapter=4|verse=22|align=float}}† The brethren that are vvith me, {{ls}}alute you. Al the {{ls}}ainctes {{ls}}alute you: but e{{ls}}pecially they that are of Cæ{{ls}}ars hou{{ls}}e. {{verse|chapter=4|verse=23|align=float}}† The grace of our Lord {{sc|Iesvs}} Chri{{ls}}t be vvith your {{ls}}pirit. Amen.
+{{verse|chapter=4|verse=21|align=float|notext=21, 22}}† Salute ye euery {{ls}}aincte in Chri{{ls}}t {{sc|Iesvs}}. {{verse|chapter=4|verse=22|align=float|notext=}}† The brethren that are vvith me, {{ls}}alute you. Al the {{ls}}ainctes {{ls}}alute you: but e{{ls}}pecially they that are of Cæ{{ls}}ars hou{{ls}}e. {{verse|chapter=4|verse=23|align=float}}† The grace of our Lord {{sc|Iesvs}} Chri{{ls}}t be vvith your {{ls}}pirit. Amen.
 
 {{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. IIII.}}}}
 

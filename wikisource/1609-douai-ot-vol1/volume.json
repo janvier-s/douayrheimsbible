@@ -9,9 +9,10 @@
 	"midpage_resets": [],
 	"running_overrides": {
 		"282": "{{rh|261||Sacrifices.}}",
-		"283": "{{rh|Sacrifices.|{{sc|leviticvs.}}|262}}"
+		"283": "{{rh|Sacrifices.|{{sc|Leviticvs.}}|262}}"
 	},
 	"nop_pages": [],
 	"unstarred_refs": true,
-	"render_articles": true
+	"render_articles": true,
+	"rh_title_cap": true
 }

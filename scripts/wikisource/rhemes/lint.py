@@ -43,6 +43,7 @@ Checks (E = error, W = warning):
   W-mark      on a sidenotes page, a verse marker without the print's † (a chapter's drop initial has none)
   W-quote     straight or curly double quotes in the body (the print has none)
   W-orphan    page ends with a heading-only block or a short (<10 word) {{dropinitial}} tail (shifted page break candidate)
+  W-paren-letter parenthesised note letter like (a)–(h) inside a margin note (data transcription artifact not in print)
   W-spaced-caps spaced ALL-CAPS word other than A N N O T A T I O N S (use {{sc|…}} instead)
   W-modern-j  modern j/J word in early-print text (excluding Roman numerals and Latin -ij/-ijs)
 """
@@ -58,7 +59,7 @@ from . import fidelity, text, volume
 NOINC = re.compile(r'<noinclude>.*?</noinclude>', re.S)
 ITAL = re.compile(r"(?<!')''(?!')")
 BOLD = re.compile(r"(?<!')'''(?!')")
-VERSE = re.compile(r'\{\{verse\|chapter=(\d+)\|verse=(\d+)(?:\|align=float)?\}\}|\{\{verseline\|(\d+)\|(\d+)\}\}')
+VERSE = re.compile(r'\{\{verse\|chapter=(\d+)\|verse=(\d+)(?:\|align=float)?(?:\|notext=[^{}|]*)?\}\}|\{\{verseline\|(\d+)\|(\d+)\}\}')
 TAGS = re.compile(r'</?(?:i|b|br|na|cr|alt|sc|col-left|col-right|em|strong|span|div|p)\b[^>]*>', re.I)
 SENT = re.compile(r'[⟦⟧]|\{\{MINNER\||\{\{MOUTER\|')
 INNER = re.compile(r'\{\{[^{}]*\}\}')
@@ -66,7 +67,7 @@ INNER = re.compile(r'\{\{[^{}]*\}\}')
 
 SIGNATURE = re.compile(r'^([A-Z])(?:(?i:\1){1,2})?(?: ij| iij)?$')  # A, Aa, Aaa (+ ij, iij): the gathering letter
 BLOCKLINE = re.compile(r'^(?:\{\{c\||\{\||\||\{\{nop\}\}|==|:)')  # centred, table, nop, heading, indented verse
-OPENS_PARA = re.compile(r"^(?:\{\{c\||\{\{dropinitial|\{\{verse\|chapter=\d+\|verse=1\|align=float\}\}|\{\{verseline\|\d+\|1\}\}\{\{di\||\{\||CHAP\.|''\d+\. |\d+\. '')")  # 12. ''Word.''] heads an annotation
+OPENS_PARA = re.compile(r"^(?:\{\{c\||\{\{dropinitial|\{\{verse\|chapter=\d+\|verse=1\|align=float(?:\|notext=[^{}|]*)?\}\}|\{\{verseline\|\d+\|1\}\}\{\{di\||\{\||CHAP\.|''\d+\. |\d+\. '')")  # 12. ''Word.''] heads an annotation
 LEAD_NOTES = re.compile(r'^(?:\s|\{\{(?:MarginNote|outside (?:R?L|R))\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\})*')
 
 _RH_OPEN = re.compile(r'\{\{rh\|')
@@ -267,6 +268,8 @@ def _check_templates_margins(n, t, body, body_lines, out):
             note = _OUTSIDE_PFX.sub('', tpl)
             if not INNER.sub('', _LANG_OR_SC.sub(r'\1', note)).strip():
                 out.append(('E-margin', n, 'empty margin note'))
+            elif re.search(r'(?<!\w)\([a-h]\)(?!\w)', note):
+                out.append(('W-paren-letter', n, f'parenthesised note letter in margin note: {note[:60]!r}'))
             continue
         if not (_MN_MARGIN.search(tpl) and _MN_WIDTH.search(tpl) and '|text=' in tpl):
             out.append(('E-margin', n, f'malformed margin note: {tpl[:70]!r}'))

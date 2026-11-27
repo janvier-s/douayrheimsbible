@@ -111,13 +111,76 @@ def sidenotes_body(body, side_inner, side_outer):
             if _positional(t, body, i):
                 body = body[:i + len(t)] + '1=' + body[i + len(t):]
     body = _drop_opening(body)
+    body = _merge_close_verses(body)
     # a line opening with * or # would become a list
     return re.sub(r'(?m)^([*#])', r'<nowiki/>\1', body)
 
 
 _DROP = re.compile(r'\{\{dropinitial\|([^{}|]+)\|fl=\{\{verse\|(chapter=\d+\|verse=\d+)\}\}\}\}')
 _LEFT_NOTE = re.compile(r"\{\{outside L\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\} ?")
+_ANY_OUTSIDE = re.compile(r"\{\{outside (?:R?L|R)\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}")
+_FLOAT_VERSE = re.compile(r'\{\{verse\|chapter=(\d+)\|verse=(\d+)\|align=float\}\}')
 DROP_SPAN = 160  # print characters beside a drop initial (about its two lines in the reader's column)
+MERGE_DROP_CHARS = 48   # verse 1 beside a drop initial sharing line 1 with verse 2 (e.g. Num 28:1–2 -> "1, 2")
+MERGE_VERSE_CHARS = 42  # short verse sharing a line with the next verse (e.g. Num 27:15–16 -> "15, 16")
+MERGE_CHAIN_CHARS = 55  # max cumulative chars for 3+ short verses on one line (e.g. 1 Thess 5:16–18)
+
+
+def _visible_len(seg):
+    s = _ANY_OUTSIDE.sub('', seg)
+    s = re.sub(r'\{\{dropinitial\|([^{}|]+)(?:\|[^{}]*)?\}\}', r'\1', s)
+    s = re.sub(r'\{\{sup\|[^{}]*\}\}', '', s)
+    s = re.sub(r'\{\{sc\|([^{}]*)\}\}', r'\1', s)
+    s = s.replace('{{ls}}', 's').replace(SC0, '').replace(SC1, '')
+    s = re.sub(r'\{\{[^{}]*\}\}', '', s)
+    s = re.sub(r"''+", '', s)
+    return len(' '.join(s.split()))
+
+
+def _merge_close_verses(body):
+    """Combine consecutive float verse numbers in the same paragraph that would overlap on the
+    same rendered line (e.g. '1, 2' beside a drop initial or '15, 16' on a short verse). Every
+    verse keeps its {{verse}} anchor; absorbed verses pass notext= so only the combined label prints."""
+    def merge_para(para):
+        ms = list(_FLOAT_VERSE.finditer(para))
+        if len(ms) < 2:
+            return para
+        repls = {}
+        i = 0
+        while i < len(ms):
+            ch = ms[i].group(1)
+            vs = [ms[i].group(2)]
+            cum = 0
+            j = i
+            while j + 1 < len(ms) and ms[j + 1].group(1) == ch:
+                seg = para[ms[j].end():ms[j + 1].start()]
+                seg_len = _visible_len(seg)
+                if j == i:
+                    limit = MERGE_DROP_CHARS if '{{dropinitial|' in seg else MERGE_VERSE_CHARS
+                    if seg_len > limit:
+                        break
+                    cum = seg_len
+                else:
+                    if seg_len > 36 or cum + seg_len > MERGE_CHAIN_CHARS:
+                        break
+                    cum += seg_len
+                j += 1
+                vs.append(ms[j].group(2))
+            if j > i:
+                label = ', '.join(vs)
+                repls[i] = f'{{{{verse|chapter={ch}|verse={vs[0]}|align=float|notext={label}}}}}'
+                for k in range(i + 1, j + 1):
+                    repls[k] = f'{{{{verse|chapter={ch}|verse={ms[k].group(2)}|align=float|notext=}}}}'
+            i = j + 1
+        if not repls:
+            return para
+        out, pos = [], 0
+        for idx, m in enumerate(ms):
+            if idx in repls:
+                out.append(para[pos:m.start()] + repls[idx])
+                pos = m.end()
+        return ''.join(out) + para[pos:]
+    return '\n\n'.join(merge_para(p) for p in body.split('\n\n'))
 
 
 def _drop_opening(body):
@@ -219,16 +282,17 @@ def _rh_side(cell):
     return ' '.join(out)
 
 
-def rh_small_caps(text):
-    """Running heads in small caps (owner 2026-11-21): the title in the middle all lowercase,
-    the side words (CHA., HOLY) capitalized, Roman numerals kept as capitals."""
+def rh_small_caps(text, title_cap=False):
+    """Running heads in small caps (owner 2026-11-21): the title in the middle all lowercase
+    (1582 NT) or capitalized when title_cap=True (1609 OT, e.g. {{sc|Nvmeri.}}), the side
+    words (CHA., HOLY) capitalized, Roman numerals kept as capitals."""
     def one(m):
         parts = re.split(r'\|(?![^{]*\}\})', m.group(1))
         if len(parts) != 3:
             return m.group(0)
         a, b, c = parts
         if re.search(r'[A-Z]{2}', b) and '{{' not in b:
-            b = '{{sc|' + b.lower() + '}}'
+            b = _rh_side(b) if title_cap else ('{{sc|' + b.lower() + '}}')
         side = lambda x: x if '{{' in x else _rh_side(x)
         return '{{rh|' + side(a) + '|' + b + '|' + side(c) + '}}'
     return RH.sub(one, text)
@@ -1013,7 +1077,8 @@ def write_argument_pages(body, wiki, run=None):
         head = f'{{{{rh|{pg - page_offset}||}}}}' if left else f'{{{{rh|||{pg - page_offset}}}}}'
         arg_text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', arg_text)  # John: the print's centred heading
         arg_body = text.unitalic_digits(to_ls(sc_wiki(arg_text)))
-        (out_dir / f'{pg}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + head_open + to_ls(rh_small_caps(head)) +
+        title_cap = run.vol.rh_title_cap if run is not None else False
+        (out_dir / f'{pg}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + head_open + to_ls(rh_small_caps(head, title_cap=title_cap)) +
                                             '</noinclude>' + arg_body +
                                             '<noinclude>' + text.unitalic_digits(to_ls(foot)) + '</noinclude>\n'))
 
@@ -1140,7 +1205,7 @@ def main(argv):
         if sn:
             page_body, carried_note = split_margin_note(page_body, sn)
         page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
-        (run.out / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header)) +
+        (run.out / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header, title_cap=run.vol.rh_title_cap)) +
                                               # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
                                               '</noinclude>' + page_body + '<noinclude>' + page_foot + '</noinclude>\n'))
         report.append(f'{wiki} {p["src"]} ch{p["chapters"]} tokens {a}-{b} match {quality[n]:.0%}')

@@ -177,11 +177,11 @@ Notes are never empty. On recto (odd) pages the inner margin is left and the out
 
 **Margin letters.** Where the print sets a raised letter (`a`, `b`, `c`, `d`) over the annotated word, it sets the same letter at the head of the margin note (replacing `∷`), and the XML has `<note n="c">`. On Wikisource the body letter is superscript (`{{sup|c}}`) and no `∷` is added. `odr-original` keeps both: `c <na>[1]</na>` in the verse text and `c …` at the start of the note (inside the `<i>` for a Greek note). `odr` carries no letters: its note text has none and its text has no letter. A letter at the end of a verse text (Romans 8:37) is the marker for the next verse's note and stays. When the XML puts a note in a verse and the data has it in the next, move the note and its anchor in both datasets (John 10:16). A misprinted citation in such a note stays in `odr-original` and the XML and is corrected in `odr` (Acts 22:20: print `Act. 7, 38`, `odr` `7, 58`).
 
-Enforced by: `E-margin`, `margin_note`
+Enforced by: `E-margin`, `margin_note`, `W-paren-letter`
 
 ### 5.4 Verse markers
 
-Verses are `{{verse|chapter=N|verse=M}}`. In the sidenotes format they are `{{verse|chapter=N|verse=M|align=float}}` followed by the print's † (§2.1): the number floats in the left margin, as `{{verseline}}` sets it on the 1610 pages, without `{{verseline}}`'s white background, which shows in dark mode. A chapter's first verse is set before its drop initial (§4.6). Verses are in the print's order and numbering, with none repeated or skipped.
+Verses are `{{verse|chapter=N|verse=M}}`. In the sidenotes format they are `{{verse|chapter=N|verse=M|align=float}}` followed by the print's † (§2.1): the number floats in the left margin, as `{{verseline}}` sets it on the 1610 pages, without `{{verseline}}`'s white background, which shows in dark mode. A chapter's first verse is set before its drop initial (§4.6). Where consecutive verses in the same paragraph are short enough to share a rendered line (such as a short verse 1 beside a drop initial or short verses like Num 27:15–16 / 1 Thess 5:16–18), the first verse carries `|notext=N, M` and the absorbed verse(s) pass `|notext=` so every verse keeps its anchor without overlapping numbers in the margin. Verses are in the print's order and numbering, with none repeated or skipped.
 
 Enforced by: `verse`, `E-verse`
 
@@ -308,65 +308,66 @@ Enforced by: wikipost
 
 ## Enforcement index
 
-| Code or feature | Kind    | Rule  |
-| --------------- | ------- | ----- |
-| `E-loss`        | lint    | §1.1  |
-| `E-shift`       | lint    | §1.1  |
-| `W-mark`        | lint    | §2.1  |
-| `W-signature`   | lint    | §2.2  |
-| `ls`            | feature | §3.1  |
-| `s`             | feature | §3.1  |
-| `E-shift`       | lint    | §3.1  |
-| `E-longs`       | lint    | §3.1  |
-| `v_initial`     | feature | §3.3  |
-| `u_initial`     | feature | §3.3  |
-| `j`             | feature | §3.3  |
-| `W-modern-j`    | lint    | §3.3  |
-| `vv`            | feature | §3.4  |
-| `w`             | feature | §3.4  |
-| `macron`        | feature | §3.5  |
-| `ae`            | feature | §3.6  |
-| `oe`            | feature | §3.6  |
-| `etc`           | feature | §3.6  |
-| `E-nfc`         | lint    | §3.7  |
-| `E-artifact`    | lint    | §3.7  |
-| `dquote`        | feature | §3.8  |
-| `W-quote`       | lint    | §3.8  |
-| `E-lang`        | lint    | §3.9  |
-| `italic`        | feature | §4.1  |
-| `E-ital`        | lint    | §4.1  |
-| `E-foot-ital`   | lint    | §4.1  |
-| `E-tpl-italic`  | lint    | §4.2  |
-| `E-bold`        | lint    | §4.3  |
-| `sc`            | feature | §4.4  |
-| `W-spaced-caps` | lint    | §4.4  |
-| `W-rh-caps`     | lint    | §4.5  |
-| `W-header`      | lint    | §4.5  |
-| `dropinitial`   | feature | §4.6  |
-| `size`          | feature | §4.7  |
-| `star`          | feature | §4.8  |
-| `quad`          | feature | §4.8  |
-| `note_mark`     | feature | §4.8  |
-| `bar`           | feature | §4.8  |
-| `sup_bar`       | feature | §4.8  |
-| `tack`          | feature | §4.8  |
-| `dagger`        | feature | §4.8  |
-| `E-tag`         | lint    | §5.1  |
-| `E-brace`       | lint    | §5.1  |
-| `E-sentinel`    | lint    | §5.1  |
-| `E-status`      | lint    | §5.2  |
-| `E-margin`      | lint    | §5.3  |
-| `margin_note`   | feature | §5.3  |
-| `verse`         | feature | §5.4  |
-| `E-verse`       | lint    | §5.4  |
-| `E-lemma-split` | lint    | §5.5  |
-| `E-hw-title`    | lint    | §5.6  |
-| `W-catchword`   | lint    | §5.7  |
-| `W-nop`         | lint    | §5.8  |
-| `W-orphan`      | lint    | §5.8  |
-| `W-linebreak`   | lint    | §5.9  |
-| `W-space`       | lint    | §5.10 |
-| `E-darkmode`    | lint    | §5.12 |
-| `E-gap`         | lint    | §5.13 |
-| `E-loss`        | lint    | §6.1  |
-| `E-shift`       | lint    | §6.1  |
+| Code or feature  | Kind    | Rule  |
+| ---------------- | ------- | ----- |
+| `E-loss`         | lint    | §1.1  |
+| `E-shift`        | lint    | §1.1  |
+| `W-mark`         | lint    | §2.1  |
+| `W-signature`    | lint    | §2.2  |
+| `ls`             | feature | §3.1  |
+| `s`              | feature | §3.1  |
+| `E-shift`        | lint    | §3.1  |
+| `E-longs`        | lint    | §3.1  |
+| `v_initial`      | feature | §3.3  |
+| `u_initial`      | feature | §3.3  |
+| `j`              | feature | §3.3  |
+| `W-modern-j`     | lint    | §3.3  |
+| `vv`             | feature | §3.4  |
+| `w`              | feature | §3.4  |
+| `macron`         | feature | §3.5  |
+| `ae`             | feature | §3.6  |
+| `oe`             | feature | §3.6  |
+| `etc`            | feature | §3.6  |
+| `E-nfc`          | lint    | §3.7  |
+| `E-artifact`     | lint    | §3.7  |
+| `dquote`         | feature | §3.8  |
+| `W-quote`        | lint    | §3.8  |
+| `E-lang`         | lint    | §3.9  |
+| `italic`         | feature | §4.1  |
+| `E-ital`         | lint    | §4.1  |
+| `E-foot-ital`    | lint    | §4.1  |
+| `E-tpl-italic`   | lint    | §4.2  |
+| `E-bold`         | lint    | §4.3  |
+| `sc`             | feature | §4.4  |
+| `W-spaced-caps`  | lint    | §4.4  |
+| `W-rh-caps`      | lint    | §4.5  |
+| `W-header`       | lint    | §4.5  |
+| `dropinitial`    | feature | §4.6  |
+| `size`           | feature | §4.7  |
+| `star`           | feature | §4.8  |
+| `quad`           | feature | §4.8  |
+| `note_mark`      | feature | §4.8  |
+| `bar`            | feature | §4.8  |
+| `sup_bar`        | feature | §4.8  |
+| `tack`           | feature | §4.8  |
+| `dagger`         | feature | §4.8  |
+| `E-tag`          | lint    | §5.1  |
+| `E-brace`        | lint    | §5.1  |
+| `E-sentinel`     | lint    | §5.1  |
+| `E-status`       | lint    | §5.2  |
+| `E-margin`       | lint    | §5.3  |
+| `W-paren-letter` | lint    | §5.3  |
+| `margin_note`    | feature | §5.3  |
+| `verse`          | feature | §5.4  |
+| `E-verse`        | lint    | §5.4  |
+| `E-lemma-split`  | lint    | §5.5  |
+| `E-hw-title`     | lint    | §5.6  |
+| `W-catchword`    | lint    | §5.7  |
+| `W-nop`          | lint    | §5.8  |
+| `W-orphan`       | lint    | §5.8  |
+| `W-linebreak`    | lint    | §5.9  |
+| `W-space`        | lint    | §5.10 |
+| `E-darkmode`     | lint    | §5.12 |
+| `E-gap`          | lint    | §5.13 |
+| `E-loss`         | lint    | §6.1  |
+| `E-shift`        | lint    | §6.1  |
