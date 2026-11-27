@@ -13,14 +13,33 @@ import re
 from .xmldiff import BOOKN
 
 _REV = {v: k for k, v in BOOKN.items()}
+_OT_BOOKN = {
+    'Genesis': 'genesis', 'Exodus': 'exodus', 'Leviticus': 'leviticus', 'Numbers': 'numbers', 'Deuteronomy': 'deuteronomy',
+    'Joshua': 'josue', 'Judges': 'judges', 'Ruth': 'ruth',
+    '1 Kings (1 Samuel)': '1-kings', '2 Kings (2 Samuel)': '2-kings', '3 Kings (1 Kings)': '3-kings', '4 Kings (2 Kings)': '4-kings',
+    '1 Chronicles': '1-paralipomenon', '2 Chronicles': '2-paralipomenon',
+    'Ezra (1 Esdras)': '1-esdras', 'Nehemiah (2 Esdras)': '2-esdras',
+    'Tobit (Tobias)': 'tobias', 'Judith': 'judith', 'Esther': 'esther', 'Job': 'job',
+    'Psalms': 'psalms', 'Proverbs': 'proverbs', 'Ecclesiastes': 'ecclesiastes',
+    'Song of Solomon (Canticles)': 'canticle-of-canticles', 'Wisdom': 'wisdom', 'Ecclesiasticus (Sirach)': 'ecclesiasticus',
+    'Isaiah': 'isaias', 'Jeremiah': 'jeremias', 'Lamentations': 'lamentations', 'Baruch': 'baruch',
+    'Ezechiel': 'ezechiel', 'Daniel': 'daniel', 'Hosea': 'osee', 'Joel': 'joel', 'Amos': 'amos',
+    'Obadiah': 'abdias', 'Jonah': 'jonas', 'Micah': 'micheas', 'Nahum': 'nahum', 'Habbakuk': 'habacuc',
+    'Zephaniah (Sophonias)': 'sophonias', 'Haggai': 'aggeus', 'Zechariah': 'zacharias', 'Malachi': 'malachias',
+    '1 Maccabees': '1-machabees', '2 Maccabees': '2-machabees',
+    'Prayer of Manassses': 'prayer-of-manasses', '3 Esdras (1 Esdras)': '3-esdras', '4 Esdras (2 Esdras)': '4-esdras',
+}
 _BOOK_TYPES = ('gospel', 'book', 'epistle', 'prophecy', 'apocalypse')
 _DIV = re.compile(r'<div\b[^>]*>|</div\s*>')
 _ATTR = re.compile(r'(\w+)="([^"]*)"')
+_BODY_RE = re.compile(r'<body\b[^>]*>(.*?)</body>', re.S)
 
 
 def book_key(div_type, n):
     if (div_type, n) in _REV:
         return _REV[(div_type, n)]
+    if n in _OT_BOOKN:
+        return _OT_BOOKN[n]
     return re.sub(r'[^a-z0-9]+', '-', n.lower()).strip('-')
 
 
@@ -38,14 +57,45 @@ def _top_divs(xml, start, end):
     return out
 
 
+def _book_divs_in(xml, start, end):
+    """Collect book-level divs inside a <body>, descending into <div type="part|books|testament"> wrappers."""
+    out = []
+    for off, at in _top_divs(xml, start, end):
+        if at.get('type') in ('books', 'testament', 'part', 'volume', 'tome'):
+            # find matching close for this wrapper
+            depth, close = 0, end
+            for m in _DIV.finditer(xml, off, end):
+                if m.group(0).startswith('</'):
+                    depth -= 1
+                    if depth == 0:
+                        close = m.start()
+                        break
+                elif not m.group(0).endswith('/>'):
+                    depth += 1
+            inner_start = xml.index('>', off) + 1
+            sub = _book_divs_in(xml, inner_start, close)
+            if sub:
+                out.extend(sub)
+                continue
+        out.append((off, at))
+    return out
+
+
 def spans(xml):
     t = xml.index('<text')
     a = xml.index('>', t) + 1
-    body = xml.index('<body', a)
-    body_in = xml.index('>', body) + 1
-    body_close = xml.index('</body>', body_in)
-    b = xml.index('</text>', body_close)
-    divs = _top_divs(xml, body_in, body_close)
+    bodies = list(_BODY_RE.finditer(xml, a))
+    if not bodies:
+        raise ValueError('no <body> in XML')
+    b = xml.rindex('</text>')
+    if len(bodies) == 1:
+        body_in, body_close = bodies[0].start(1), bodies[0].end(1)
+        divs = _top_divs(xml, body_in, body_close)
+    else:
+        body_in, body_close = bodies[0].start(1), bodies[-1].end(1)
+        divs = []
+        for bm in bodies:
+            divs.extend(_book_divs_in(xml, bm.start(1), bm.end(1)))
     keys = []
     for i, (off, at) in enumerate(divs):
         if 'n' in at and at.get('type') in _BOOK_TYPES:

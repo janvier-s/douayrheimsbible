@@ -143,8 +143,13 @@ def body_lines(words, page_width, edge=None):
                         boxes=[(w['left'], w['top'], w['width'], w['height']) for w in body]))
     body = [l for l in out if l['right'] - l['left'] > 0.40 * page_width and l['conf'] > 45]
     body.sort(key=lambda l: l['top'])
-    if body and re.search(r'ACCORD|GOSPEL|CHA|EPISTLE|ACTES|APOCALYPSE', ' '.join(body[0]['words']), re.I) \
-            and len(body[0]['words']) <= 8:
+    if body and re.search(
+        r'ACCORD|GOSPEL|CHA|EPISTLE|ACTES|APOCALYPSE|GENESIS|EXODVS|LEVITICVS|NVMBERS|DEVTERONOM|'
+        r'IOSVE|IVDGES|RVTH|KINGES|PARALIPOM|ESDRAS|TOBIAS|IVDITH|ESTHER|IOB|PSALM|PROVERB|'
+        r'ECCLESIAST|CANTICLE|VVISDOM|ISAIAS|IEREMIAS|LAMENT|BARVCH|EZECHIEL|DANIEL|OSEE|IOEL|'
+        r'AMOS|ABDIAS|IONAS|MICHEAS|NAHVM|HABACVC|SOPHONIAS|AGGEVS|ZACHARIAS|MALACHIAS|MACHAB',
+        ' '.join(body[0]['words']), re.I
+    ) and len(body[0]['words']) <= 8:
         body = body[1:]
     return body
 
@@ -204,25 +209,46 @@ def catchword(words, page_width):
     return w['text']
 
 
-def transkribus_pages(book):
+def _tk_dir(tk_dir=None):
+    return Path(tk_dir) if tk_dir is not None else (volume.load().tk_dir or TK)
+
+
+def transkribus_pages(book, tk_dir=None):
     """Pages of one book from the Transkribus split, in strip order.
 
-    Words in TSV blocks 90/91 were tagged as left/right margin by the splitter;
-    they are kept out of the body lines but still count for the catchword."""
+    Supports both NT manifest.json layout (~/facsimiles/transkribus/pages/<book>) and
+    OT per-page numbered TSV layout (<book>-001.tess.tsv + .vision.tsv + .jpg)."""
     import json
+    tk = _tk_dir(tk_dir)
+    bdir = tk / book
     pages = []
-    for m in json.loads((TK / book / 'manifest.json').read_text()):
-        tsv = TK / book / f"{m['id']}.tsv"
+    mf = bdir / 'manifest.json'
+    if mf.exists():
+        for m in json.loads(mf.read_text()):
+            tsv = bdir / f"{m['id']}.tsv"
+            words = read_tsv(tsv)
+            width = read_page_width(tsv) or max((w['left'] + w['width'] for w in words), default=1)
+            body = body_lines([w for w in words if w['block'] < 90], width, edge=m.get('edge'))
+            img = bdir / f"{m['id']}.jpg"
+            if img.exists():
+                mark_indents(body, img, width)
+            chs = [int(m['id'].split('/')[0])] if m['src'] == 'sancta' else []
+            pages.append(dict(chapters=chs, src=f"{book}/{m['id']}", pdf=m.get('pdf'), body=body,
+                              text=(bdir / f"{m['id']}.txt").read_text(errors='replace'),
+                              catch=catchword(words, width)))
+        return pages
+    for tsv in sorted(bdir.glob('*.tess.tsv')):
+        stem = tsv.name[:-len('.tess.tsv')]
         words = read_tsv(tsv)
         width = read_page_width(tsv) or max((w['left'] + w['width'] for w in words), default=1)
-        body = body_lines([w for w in words if w['block'] < 90], width, edge=m.get('edge'))
-        img = TK / book / f"{m['id']}.jpg"
+        body = body_lines(words, width)
+        img = bdir / f'{stem}.jpg'
         if img.exists():
             mark_indents(body, img, width)
-        chs = [int(m['id'].split('/')[0])] if m['src'] == 'sancta' else []
-        pages.append(dict(chapters=chs, src=f"{book}/{m['id']}", pdf=m.get('pdf'), body=body,
-                          text=(TK / book / f"{m['id']}.txt").read_text(errors='replace'),
-                          catch=catchword(words, width)))
+        vis = bdir / f'{stem}.vision.tsv'
+        txt = tsv_text(vis) if vis.exists() else tsv_text(tsv)
+        pages.append(dict(chapters=[], src=f'{book}/{stem}', pdf=None, body=body,
+                          text=txt, catch=catchword(words, width)))
     return pages
 
 

@@ -1,0 +1,15 @@
+{
+	"genesis": {
+		"first": 21,
+		"last": 173,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"title_lines": [
+			["xx-larger", "THE BOOKE OF"],
+			["x-larger", "GENESIS, IN HEBREW"],
+			["larger", "BERESITH."]
+		],
+		"running": ["GENESIS.", "GENESIS."]
+	}
+}

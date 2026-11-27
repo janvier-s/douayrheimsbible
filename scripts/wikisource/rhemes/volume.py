@@ -18,6 +18,7 @@ class Volume:
     page_offset: int = 28
     xml_name: str = ''
     xml_path: Path | None = None
+    tk_dir: Path | None = None
     midpage_starts: dict[int, tuple[int, int]] = field(default_factory=dict)
     midpage_resets: frozenset[int] = field(default_factory=frozenset)
     running_overrides: dict[int, str] = field(default_factory=dict)
@@ -38,12 +39,14 @@ class Volume:
 
 def from_dict(d: dict) -> Volume:
     xp = d.get('xml_path')
+    tk = d.get('tk_dir')
     return Volume(
         name=d.get('name', ''),
         index_pdf=d.get('index_pdf', ''),
         page_offset=int(d.get('page_offset', 28)),
         xml_name=d.get('xml_name', ''),
         xml_path=Path(xp).expanduser() if xp else None,
+        tk_dir=Path(tk).expanduser() if tk else None,
         midpage_starts={int(k): (int(v[0]), int(v[1])) for k, v in d.get('midpage_starts', {}).items()},
         midpage_resets=frozenset(int(x) for x in d.get('midpage_resets', [])),
         running_overrides={int(k): str(v) for k, v in d.get('running_overrides', {}).items()},

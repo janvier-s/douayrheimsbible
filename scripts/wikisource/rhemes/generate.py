@@ -48,6 +48,20 @@ ROMAN = ['', 'I', 'II', 'III', 'IIII', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'
          'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIIII', 'XXV', 'XXVI', 'XXVII', 'XXVIII']
 
 
+def to_roman(n: int) -> str:
+    """16th/17th-century print Roman numerals (IIII for 4, XL for 40, up to 399 for Psalms/OT)."""
+    if 0 <= n < len(ROMAN):
+        return ROMAN[n]
+    if n <= 0:
+        return ''
+    out = []
+    for val, sym in ((100, 'C'), (90, 'XC'), (50, 'L'), (40, 'XL'), (10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IIII'), (1, 'I')):
+        while n >= val:
+            out.append(sym)
+            n -= val
+    return ''.join(out)
+
+
 SENT = text.SENT
 DROPI = text.DROPI
 # Woodcut initials, headpieces and tailpieces on Commons, from ornaments.py commons:
@@ -467,7 +481,7 @@ def build_stream(book, ann, run=None):
                 # "THE THIRD part": both words in small caps; "THE fourth part": the lower-case word stays roman
                 m = re.match(r'(\S+(?: [A-Z]{2,}\b)?)(.*)', finish(side, caps=False, run=run))  # the side head sets its own small caps (SIDE_SC)
                 head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((book_name, ch), lambda x: x)(m.group(2)) + '}}'
-            S += tokens_of(head + '{{c|{{larger|{{sc|Chap. ' + ROMAN[ch] + '.}}}}}}', block=True, ch=ch, kind='chap')
+            S += tokens_of(head + '{{c|{{larger|{{sc|Chap. ' + to_roman(ch) + '.}}}}}}', block=True, ch=ch, kind='chap')
             s = re.sub(r'<na>\[\d+\]</na>\s*', '', chap.get('summary', '')).strip()
             for w in SUMMARY_STARS.get((book_name, ch), []):
                 s = s.replace(w, '* ' + w, 1)
@@ -525,7 +539,7 @@ def build_stream(book, ann, run=None):
             if book_name in ('philemon', '2-john', 'jude'):
                 S += tokens_of('{{c|{{larger|ANNOT.}}}}', block=True, ch=ch, kind='annhead')
             else:
-                S += tokens_of('{{c|{{larger|A N N O T A T I O N S}}}} {{c|{{sc|Chap. ' + ROMAN[ch] + '.}}}}', block=True, ch=ch, kind='annhead')
+                S += tokens_of('{{c|{{larger|A N N O T A T I O N S}}}} {{c|{{sc|Chap. ' + to_roman(ch) + '.}}}}', block=True, ch=ch, kind='annhead')
             for ai, a in enumerate(anns):
                 at = tokens_of(finish(render_annotation(a, ch, ai, run=run), run=run), ch=ch, kind='ann', ann=ai)
                 at[0]['block'] = True
@@ -1008,7 +1022,7 @@ def main(argv):
         printed = wiki - run.vol.page_offset
         side_inner, side_outer = ('left', 'right') if wiki % 2 else ('right', 'left')
         chs = [t['ch'] for t in S[a:b] if t['kind'] == 'verse'] or [S[a]['ch'] if a < len(S) else 0]
-        cha = f'CHA. {ROMAN[max(chs)]}.'
+        cha = f'CHA. {to_roman(max(chs))}.'
         hw = run.cfg.holy_week
         num = printed
         if hw and hw[0] <= wiki <= hw[1] and wiki not in hw[2]:
