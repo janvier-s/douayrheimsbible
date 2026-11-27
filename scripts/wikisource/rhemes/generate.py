@@ -147,6 +147,9 @@ SC_NAMES = {'iesvs', 'iesv', 'iesu', 'marie', 'christ'}
 
 
 def sc_marks(s, dropcap=False):
+    # Collapse any accidental nested <sc><sc>…</sc></sc> tags before emitting small-cap sentinels.
+    while '<sc><sc>' in s:
+        s = re.sub(r'<sc><sc>(.*?)</sc></sc>', r'<sc>\1</sc>', s)
     def span(m):
         prefix = SENT.sub('', re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', s[:m.start()]))
         drop = dropcap and not re.search(r'[A-Za-zſ]', prefix)
@@ -1225,6 +1228,7 @@ def main(argv):
     export_paragraphs(S, paras)
     OUT.mkdir(parents=True, exist_ok=True)
     report = []
+    qa_warnings = []
     verso_t, recto_t = CFG.running
     ital_carry = False
     carried_note = ''
@@ -1332,6 +1336,32 @@ def main(argv):
                                           # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
                                           '</noinclude>' + page_body + '<noinclude>' + page_foot + '</noinclude>\n'))
         report.append(f'{wiki} {p["src"]} ch{p["chapters"]} tokens {a}-{b} match {quality[n]:.0%}')
+        # Structural QA checks for new books: flag shifted page breaks, missing Arguments, orphans, & split-note candidates
+        ocr_w = len(re.findall(r'[A-Za-zſ]{2,}', p.get('text', '')))
+        wiki_plain = re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', ' ', page_body)
+        wiki_w = len(re.findall(r'[A-Za-zſ]{2,}', wiki_plain))
+        if ocr_w >= 40:
+            ratio = wiki_w / ocr_w
+            if ratio < 0.78 or ratio > 1.28:
+                qa_warnings.append(f'  p.{wiki}: word-count ratio {ratio:.2f} (wiki={wiki_w}, ocr={ocr_w}) — check PAGE_STARTS or missing Argument')
+        end_clean = re.sub(r'\n?\{\{nop\}\}\s*$', '', page_body.rstrip())
+        paras_q = [pp.strip() for pp in end_clean.split('\n\n') if pp.strip()]
+        if len(paras_q) >= 2:
+            lp = paras_q[-1]
+            if (re.fullmatch(r'(?:\{\{c\|\{\{(?:larger|x-larger|xx-larger|sc)\|[^\n]+\}\}\}\}\s*)+', lp)
+                    and not re.search(r'\b(?:LAVS DEO|FINIS|AMEN)\b', lp, re.I)):
+                qa_warnings.append(f'  p.{wiki}: trailing heading at page foot — check PAGE_STARTS')
+            elif '{{dropinitial|' in lp:
+                after_di = re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', ' ', lp.split('{{dropinitial|', 1)[1])
+                if len(re.findall(r'[A-Za-z]+', after_di)) < 10:
+                    qa_warnings.append(f'  p.{wiki}: short drop-initial tail at page foot — check PAGE_STARTS')
+        if not sn and page_body:
+            for nm in re.finditer(r'\{\{outside (?:R?L|R)\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}', page_body):
+                if nm.start() >= len(page_body) * 0.82 and len(nm.group(1)) >= 140:
+                    qa_warnings.append(f'  p.{wiki}: long foot margin note ({len(nm.group(1))} chars) — check SPLIT_NOTES')
+    if qa_warnings:
+        report.append('\nQA warnings (check before proofing):')
+        report.extend(qa_warnings)
     report.append('\nMark differences (wiki page, ch:v, our token, OCR mark, our mark):')
     for d in MARKDIFF:
         report.append(f'  {FIRST + d["page"]} {d["ch"]}:{d["verse"]} …{d["token"]!r} ocr={d["ocr"] or "-"} ours={d["ours"] or "-"}')
@@ -1341,4 +1371,7 @@ def main(argv):
         report.append(f'  {FIRST + i} ocr {raw!r}  ours …{ours!r}')
     (OUT / 'report.txt').write_text('\n'.join(report) + '\n')
     print('\n'.join(report[:40]))
+    if qa_warnings:
+        print('\nQA warnings (check before proofing):')
+        print('\n'.join(qa_warnings))
 

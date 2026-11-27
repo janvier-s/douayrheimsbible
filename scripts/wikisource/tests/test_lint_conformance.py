@@ -166,3 +166,32 @@ def test_sidenotes_format(tmp_path):
     assert 'W-mark' in side_codes(tmp_path, f + ' And')
     assert 'E-margin' in side_codes(tmp_path, 'a {{outside R|{{nop}}}} b')
     assert 'E-tpl-italic' in side_codes(tmp_path, "''open * {{outside L|x}} close''")
+
+
+def test_pipeline_guard_rules(tmp_path):
+    # E-longs: forbidden s{{ls}} and illegal word-final i{{ls}}/a{{ls}}
+    assert 'E-longs' in codes(tmp_path, 'tran{{ls}}gres{{ls}}eth')
+    assert 'E-longs' in codes(tmp_path, 'Chri{{ls}}t i{{ls}} Gods.')
+    assert 'E-longs' in codes(tmp_path, '{{ls}}pake a{{ls}} a dragon.')
+    assert 'E-longs' not in codes(tmp_path, 'tran{{ls}}gre{{ls}}{{ls}}eth and is as')
+    # E-lang: bare Greek / Hebrew / Aramaic outside {{lang|…}}
+    assert 'E-lang' in codes(tmp_path, 'in Greeke λόγος here')
+    assert 'E-lang' in codes(tmp_path, 'in Hebrue חטאת here')
+    assert 'E-lang' not in codes(tmp_path, 'in Greeke {{lang|grc|λόγος}} and {{lang|he|חטאת}}')
+    # E-artifact: double macron, half-brackets, box-drawing, modifier c, curly single quotes, raw HTML entities, nested sc
+    assert 'E-artifact' in codes(tmp_path, 'preparatiō\u0304')
+    assert 'E-artifact' in codes(tmp_path, '˹Con{{ls}}tantinus˺')
+    assert 'E-artifact' in codes(tmp_path, 'rock. │ ┘')
+    assert 'E-artifact' in codes(tmp_path, '· ᶜ The')
+    assert 'E-artifact' in codes(tmp_path, '‘to vvhom’')
+    assert 'E-artifact' in codes(tmp_path, 'Peter &amp; Paul')
+    assert 'E-artifact' in codes(tmp_path, '{{sc|{{sc|Iesvs}}}}')
+    assert 'E-artifact' not in codes(tmp_path, "preparatiō `to vvhom' Peter & Paul {{sc|Iesvs}}")
+    # W-spaced-caps, W-modern-j, W-orphan
+    assert 'W-spaced-caps' in codes(tmp_path, 'that I E S V S is')
+    assert 'W-spaced-caps' not in codes(tmp_path, '{{c|{{larger|A N N O T A T I O N S}}}}')
+    assert 'W-modern-j' in codes(tmp_path, 'to the Jews and John')
+    assert 'W-modern-j' not in codes(tmp_path, 'Iunij 26 and ij and Ievves and Iohn')
+    assert 'W-orphan' in codes(tmp_path, 'Body paragraph.\n\n{{c|{{larger|A N N O T A T I O N S}}}}\n{{c|{{sc|Chap. II.}}}}')
+    assert 'W-orphan' in codes(tmp_path, 'Body paragraph.\n\n{{dropinitial|A}}ND three words.')
+    assert 'W-orphan' not in codes(tmp_path, 'Body paragraph.\n\n{{dropinitial|A}}ND here are plenty of words continuing well past ten words on the page.')

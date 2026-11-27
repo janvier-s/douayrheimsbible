@@ -24,6 +24,10 @@ Checks (E = error, W = warning):
   E-verse     verse numbers out of order, repeated or skipped (across pages, per chapter)
   E-darkmode  table style contains 'background' (triggers MediaWiki night-mode color:#202122) or '!' (th header borders/shading)
   E-lemma-split  the annotation mark ‖ splits a word (a lemma offset off by some letters)
+  E-longs     forbidden s{{ls}} (sſ, RULES §3.1) or illegal word-final i{{ls}}/a{{ls}} (is/as)
+  E-lang      bare Greek, Hebrew, or Aramaic outside {{lang|…}} (RULES §3.9)
+  E-artifact  double combining macron (ō̄), editorial half-brackets (˹˺), inline box-drawing (│┘),
+              modifier anchor typo (ᶜ), curly single quotes (‘’), raw HTML entities (&amp;), or nested {{sc|{{sc|
   E-nfc       text not in Unicode NFC (MediaWiki saves NFC, so live would never match: Greek oxia vs tonos)
   E-gap       page files missing from the numeric run
   E-loss      a print feature (long s, macron, vv, italics, small caps...) dropped against git HEAD,
@@ -38,6 +42,9 @@ Checks (E = error, W = warning):
   W-space     double space, space before , . ; : ? ! ), space after (, trailing space
   W-mark      on a sidenotes page, a verse marker without the print's † (a chapter's drop initial has none)
   W-quote     straight or curly double quotes in the body (the print has none)
+  W-orphan    page ends with a heading-only block or a short (<10 word) {{dropinitial}} tail (shifted page break candidate)
+  W-spaced-caps spaced ALL-CAPS word other than A N N O T A T I O N S (use {{sc|…}} instead)
+  W-modern-j  modern j/J word in early-print text (excluding Roman numerals and Latin -ij/-ijs)
 """
 import re
 import subprocess
@@ -382,6 +389,48 @@ def lint(d, ov=None):
             flat = INNER.sub('', flat)
         for m in re.finditer(r'["“”]', flat):
             out.append(('W-quote', n, f'quote mark near …{near(flat, m.start(), m.end())}'))
+
+        # long-s hygiene (RULES §3.1): never s{{ls}} or word-final i{{ls}}/a{{ls}}
+        for m in re.finditer(r'[sS]\{\{ls\}\}|\b[ia]\{\{ls\}\}(?![A-Za-z{])', body):
+            out.append(('E-longs', n, f'illegal long-s {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
+
+        # foreign scripts must be wrapped in {{lang|…}} (RULES §3.9)
+        body_no_lang = re.sub(r'\{\{lang\|[^|}]+\|[^}]*\}\}', ' ', body)
+        for m in re.finditer(r'[\u0370-\u03FF\u1F00-\u1FFF\u0590-\u05FF]+', body_no_lang):
+            out.append(('E-lang', n, f'unwrapped foreign script {m.group(0)!r} (use {{{{lang|…}}}}): …{near(body_no_lang, m.start(), m.end())}'))
+
+        # editorial / encoding artifacts
+        for m in re.finditer(r'[āēīōūĀĒĪŌŪ]\u0304|[˹˺│┘┐┌└├┤ᶜ‘’]|&(?:amp|lt|gt|nbsp);|\{\{sc\|\{\{sc\|', body):
+            out.append(('E-artifact', n, f'encoding/editorial artifact {m.group(0)!r} near …{near(body, m.start(), m.end())}'))
+
+        # spaced ALL-CAPS words other than A N N O T A T I O N S (RULES §4.4)
+        for m in re.finditer(r'\b(?:[A-Z] ){3,}[A-Z]\b', body):
+            if m.group(0).replace(' ', '') != 'ANNOTATIONS':
+                out.append(('W-spaced-caps', n, f'spaced capitals {m.group(0)!r} (use {{{{sc|…}}}} if small caps)'))
+
+        # modern j/J in early-print text (RULES §3.3; excludes Roman numerals & Latin -ij/-ijs)
+        j_txt = re.sub(r'\{\{[a-zA-Z0-9 _/-]+\|', ' ', body_no_lang)
+        j_txt = re.sub(r'\{\{[a-zA-Z0-9 _/-]+\}\}', ' ', j_txt)
+        j_txt = re.sub(r'<[^>]+>|\b[a-zA-Z0-9_-]+="[^"]*"', ' ', j_txt)
+        for m in re.finditer(r'\b[A-Za-z]*[jJ][A-Za-z]*\b', j_txt):
+            w = m.group(0)
+            if not (re.fullmatch(r'[ivxlcdm]+j', w, re.I) or re.fullmatch(r'[A-Za-z]*ij[s]?', w)
+                    or w.lower() in ('justify', 'adjust', 'object')):
+                out.append(('W-modern-j', n, f'modern j/J word {w!r} near …{near(j_txt, m.start(), m.end())}'))
+
+        # orphaned trailing heading or short drop-initial tail (shifted page-break candidate)
+        end_clean = re.sub(r'\n?\{\{nop\}\}\s*$', '', body.rstrip())
+        paras_list = [pp.strip() for pp in end_clean.split('\n\n') if pp.strip()]
+        if len(paras_list) >= 2:
+            last_para = paras_list[-1]
+            if (re.fullmatch(r'(?:\{\{c\|\{\{(?:larger|x-larger|xx-larger|sc)\|[^\n]+\}\}\}\}\s*)+', last_para)
+                    and not re.search(r'\b(?:LAVS DEO|FINIS|AMEN)\b', last_para, re.I)):
+                out.append(('W-orphan', n, f'trailing heading at page foot: {last_para[:60]!r}'))
+            elif '{{dropinitial|' in last_para:
+                after_di = last_para.split('{{dropinitial|', 1)[1]
+                plain_di = re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', ' ', after_di)
+                if len(re.findall(r'[A-Za-z]+', plain_di)) < 10:
+                    out.append(('W-orphan', n, f'short drop-initial tail at page foot: {last_para[:60]!r}'))
     for n, body in bodies.items():
         nxt = bodies.get(n + 1)
         ends = body.rstrip()

@@ -176,6 +176,11 @@ def test_no_nested_sc(mark_pages):
     assert not [n for n, t in mark_pages.items() if '{{sc|{{sc|' in t]
 
 
+def test_sc_marks_collapses_nested():
+    from rhemes import generate
+    assert generate.sc_wiki(generate.sc_marks('the <sc><sc>HOLY CROSSE</sc></sc>:')) == 'the {{sc|Holy crosse}}:'
+
+
 def test_dropcap_rest_not_merged():
     from rhemes import generate
     generate.BOOK = 'matthew'

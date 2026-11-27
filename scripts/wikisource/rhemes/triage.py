@@ -269,7 +269,10 @@ def collapse_splits(rows, c, xv, jv):
         return jorder[i]
     rows = [r for r in rows if not (r[0] == c and r[2] in ('text', 'stray-letter', 'anchor-letter', 'w/vv', 'longs', 'macron', 'lig', 'spacing'))]
     rows.append((c, bad[0], 'verse-split', f'XML/JSON verse boundaries differ over {bad[0]}-{bad[-1]}', '', '', ''))
+    ch_labels = {str(l).lower() for v_ in xv.values() for _, _, l in v_[1]}
     for kind, a, b, off, jc_, xc_ in fs:
+        if kind == 'stray-letter' and anchor_letter(a, b) in ch_labels:
+            kind = 'anchor-letter'
         rows.append((c, verse_at(off), kind, a, b, jc_, xc_))
     return rows
 

@@ -1,11 +1,15 @@
-"""Every string in odr-original and odr is NFC (RULES §3.7) and writes the abbreviation stroke as a
-macron, never a tilde (RULES §3.5). Both crept in from OCR before; this keeps them out."""
+"""Every string in odr-original and odr is NFC (RULES §3.7), writes the abbreviation stroke as a
+macron rather than a tilde (RULES §3.5), and contains no nested <sc><sc>, double combining
+macrons, editorial half-brackets, or inline ASCII box-drawing artifacts."""
 import json
+import re
 import unicodedata
 
 import pytest
 
 from rhemes import paths
+
+_BAD_ARTIFACT = re.compile(r'<sc><sc>|[āēīōūĀĒĪŌŪ]\u0304|[˹˺│┘┐┌└├┤]')
 
 
 def _strings(o, path=()):
@@ -22,13 +26,19 @@ def _strings(o, path=()):
 def _problems(root):
     bad = []
     for f in sorted(root.rglob('*.json')):
+        if f.name.startswith('search-'):
+            continue
         for path, s in _strings(json.loads(f.read_text(encoding='utf-8'))):
             if unicodedata.normalize('NFC', s) != s:
                 bad.append(f'{f.relative_to(root)} {list(path)}: not NFC')
-            elif '̃' in unicodedata.normalize('NFD', s):
+            elif '\u0303' in unicodedata.normalize('NFD', s):
                 bad.append(f'{f.relative_to(root)} {list(path)}: tilde (write the macron U+0304)')
-            elif '�' in s:
+            elif '\ufffd' in s:
                 bad.append(f'{f.relative_to(root)} {list(path)}: U+FFFD replacement character')
+            else:
+                m = _BAD_ARTIFACT.search(s)
+                if m:
+                    bad.append(f'{f.relative_to(root)} {list(path)}: artifact {m.group(0)!r}')
     return bad
 
 

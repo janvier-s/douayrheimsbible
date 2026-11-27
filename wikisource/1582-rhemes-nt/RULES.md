@@ -50,7 +50,7 @@ Enforced by: books.json, generator
 
 Pages write long s as `{{ls}}`: `{{ls}}{{ls}}` for ſſ and `{{ls}}s` for ſs (`po{{ls}}sible`). It shows as ſ in the Page: namespace and as s when transcluded, so the text stays searchable. The data and `A16049.xml` keep the literal ſ (U+017F). Round `s` is counted for information, so that a shift ſ→s shows. The print never sets round s before long s (sſ), so a page or reading with `s{{ls}}` is a misread.
 
-Enforced by: `ls`, `s`, `E-shift`, ladder
+Enforced by: `ls`, `s`, `E-shift`, `E-longs`, ladder
 
 ### 3.2 Long s in small caps and abbreviations
 
@@ -62,7 +62,7 @@ Enforced by: generator, golden tests
 
 Keep the print's distribution: `vpō`, `vnto`, `euery`, `haue`, `Iesvs`. A modern `j` doesn't appear.
 
-Enforced by: `v_initial`, `u_initial`, `j`
+Enforced by: `v_initial`, `u_initial`, `j`, `W-modern-j`
 
 ### 3.4 vv and w
 
@@ -86,7 +86,7 @@ Enforced by: `ae`, `oe`, `etc`
 
 All text is Unicode NFC. MediaWiki saves NFC, so a non-NFC page never matches live (Greek oxia becomes tonos, combining marks recompose). Generators and tools normalise before writing, and the data tests (`tests/test_data_encoding.py`) check every string of `odr-original` and `odr`.
 
-Enforced by: `E-nfc`, data tests
+Enforced by: `E-nfc`, `E-artifact`, data tests
 
 ### 3.8 No double quotes
 
@@ -94,11 +94,11 @@ The print has no double quotes; quotations are in italics. The OCR reads the ann
 
 Enforced by: `dquote`, `W-quote`
 
-### 3.9 Greek
+### 3.9 Greek, Hebrew and Aramaic
 
-Polytonic Greek goes in `{{lang|grc|…}}` with its accents, breathings and iota subscripts as printed. In the XML it is `<foreign xml:lang="grc">`; a legible passage is never left as `<gap>`.
+Polytonic Greek goes in `{{lang|grc|…}}` with its accents, breathings and iota subscripts as printed; Hebrew and Aramaic go in `{{lang|he|…}}` / `{{lang|arc|…}}`. In the XML Greek is `<foreign xml:lang="grc">`; a legible passage is never left as `<gap>`.
 
-Enforced by: generator
+Enforced by: generator, `E-lang`
 
 ## 4. Typography
 
@@ -129,7 +129,7 @@ Small capitals are kept as `{{sc|…}}` (in the XML, `<hi rend="smallcaps">`):
 
 A chapter's opening word after its drop initial is the one exception: it is plain capitals, not small caps, even when it is a sacred name (owner 2026-11-26, §4.6). Later occurrences of the same word keep their small caps.
 
-Enforced by: `sc`
+Enforced by: `sc`, `W-spaced-caps`
 
 ### 4.5 Running heads
 
@@ -207,7 +207,7 @@ Enforced by: `W-catchword`
 
 When a paragraph ends at the foot of a page and the next page opens a new one, the page ends with `{{nop}}` on its own line (Help:Page breaks).
 
-Enforced by: `W-nop`
+Enforced by: `W-nop`, `W-orphan`
 
 ### 5.9 No single line breaks
 
@@ -317,9 +317,11 @@ Enforced by: wikipost
 | `ls`            | feature | §3.1  |
 | `s`             | feature | §3.1  |
 | `E-shift`       | lint    | §3.1  |
+| `E-longs`       | lint    | §3.1  |
 | `v_initial`     | feature | §3.3  |
 | `u_initial`     | feature | §3.3  |
 | `j`             | feature | §3.3  |
+| `W-modern-j`    | lint    | §3.3  |
 | `vv`            | feature | §3.4  |
 | `w`             | feature | §3.4  |
 | `macron`        | feature | §3.5  |
@@ -327,14 +329,17 @@ Enforced by: wikipost
 | `oe`            | feature | §3.6  |
 | `etc`           | feature | §3.6  |
 | `E-nfc`         | lint    | §3.7  |
+| `E-artifact`    | lint    | §3.7  |
 | `dquote`        | feature | §3.8  |
 | `W-quote`       | lint    | §3.8  |
+| `E-lang`        | lint    | §3.9  |
 | `italic`        | feature | §4.1  |
 | `E-ital`        | lint    | §4.1  |
 | `E-foot-ital`   | lint    | §4.1  |
 | `E-tpl-italic`  | lint    | §4.2  |
 | `E-bold`        | lint    | §4.3  |
 | `sc`            | feature | §4.4  |
+| `W-spaced-caps` | lint    | §4.4  |
 | `W-rh-caps`     | lint    | §4.5  |
 | `W-header`      | lint    | §4.5  |
 | `dropinitial`   | feature | §4.6  |
@@ -358,6 +363,7 @@ Enforced by: wikipost
 | `E-hw-title`    | lint    | §5.6  |
 | `W-catchword`   | lint    | §5.7  |
 | `W-nop`         | lint    | §5.8  |
+| `W-orphan`      | lint    | §5.8  |
 | `W-linebreak`   | lint    | §5.9  |
 | `W-space`       | lint    | §5.10 |
 | `E-darkmode`    | lint    | §5.12 |
