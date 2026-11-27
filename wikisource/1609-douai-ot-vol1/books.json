@@ -313,5 +313,20 @@
 			[582, 583, ["The tribe of", "Beniamin repaired"]],
 			[584, 584, ""]
 		]
+	},
+	"ruth": {
+		"first": 585,
+		"last": 591,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"title_lines": [["xx-larger", "THE BOOKE OF RVTH."]],
+		"running": ["RVTH.", "RVTH."],
+		"running_topics": [
+			[585, 585, ""],
+			[586, 586, "Elimelech. Noemi."],
+			[587, 591, "Booz."]
+		]
 	}
 }

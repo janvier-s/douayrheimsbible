@@ -315,7 +315,10 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('judges', 561): 'to the king os ammon',
                ('judges', 566): 'my name which is merveilovs',
                ('judges', 579): '@chap',
-               ('judges', 581): 'as once and twise they'}
+               ('judges', 581): 'as once and twise they',
+               # 1609 Douai OT Vol. 1 — Ruth (verified against A11777.xml <pb> & scans)
+               ('ruth', 589): 'sels downe and lie there',
+               ('ruth', 590): '@summary_cont'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -415,7 +418,8 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('josue', 521): 'CHAP.', ('josue', 531): 'CHAP.',
               ('judges', 536): 'THE', ('judges', 540): 'CHAP.', ('judges', 542): '',
               ('judges', 546): 'CHAP.', ('judges', 551): 'CHAP.', ('judges', 559): 'CHAP.',
-              ('judges', 578): 'CHAP.', ('judges', 584): 'THE'}
+              ('judges', 578): 'CHAP.', ('judges', 584): 'THE',
+              ('ruth', 589): "''{{ls}}onne,''", ('ruth', 591): 'Prieſthood'}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -457,7 +461,13 @@ MANUAL_PARAS = {('matthew', 1): [[2, 0]], ('matthew', 5): [[3, 0]], ('matthew', 
 # 22:16 (90, mid-line) are flush left; 26:2 (mid-line) and 26:3 (102) sit beside the drop cap.
 NO_PARAS = {('matthew', 13): [[45, 0]], ('matthew', 19): [[5, 0], [8, 0]], ('matthew', 22): [[16, 0]],
             ('matthew', 26): [[2, 0], [3, 0]], ('mark', 4): [[3, 0]], ('mark', 6): [[50, 7]],
-            ('mark', 7): [[26, 0], [27, 0]], ('mark', 9): [[3, 0]], ('mark', 13): [[33, 0]], ('mark', 15): [[36, 0]]}
+            ('mark', 7): [[26, 0], [27, 0]], ('mark', 9): [[3, 0]], ('mark', 13): [[33, 0]], ('mark', 15): [[36, 0]],
+            ('ruth', 4): [[22, 0]]}
+
+# Chapter summaries split across a page break in the print: (book, chapter) -> substring ending page N.
+SPLIT_SUMMARIES = {
+    ('ruth', 4): 'Hath by her a',
+}
 
 # Outer-margin notes split across a page break in the 1582 print (verified on scans 2026-11-27).
 # str value: split the matching {{outside L/R|…}} note immediately after that substring and
