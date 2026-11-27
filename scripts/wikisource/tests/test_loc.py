@@ -37,3 +37,17 @@ def test_resolve_rejects_unknown():
 def test_find_text_moved():
     import apply_wvv
     assert apply_wvv.find_text is loc.find_text
+
+
+def test_article_locs_round_trip():
+    store = loc.load_store(paths.DATA, 'genesis')
+    art_locs = [(rest, cont, key) for rest, cont, key in loc.iter_locs(store) if ':art' in rest]
+    assert len(art_locs) > 100
+    for rest, cont, key in art_locs:
+        c2, k2 = loc.resolve(store, rest)
+        assert c2 is cont and k2 == key, rest
+    # Explicit checks for title, body, unique marker, and positional fallback for repeated '◦'
+    assert loc.resolve(store, '8:art0:title')[1] == 'title'
+    assert loc.resolve(store, '8:art0')[1] == 'text'
+    assert loc.resolve(store, '8:art0/n10')[1] == 'text'
+    assert loc.resolve(store, '8:art0/n.9')[1] == 'text'

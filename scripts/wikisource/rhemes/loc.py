@@ -3,6 +3,7 @@
 A loc (without the book) is one of
     arg:N | arg:title | arg:N/nM                 an intro's text, the first intro's title, an intro note
     C:sum | C:sum/nM                             a chapter summary, a summary note (by marker)
+    C:artN | C:artN:title | C:artN/nM | C:artN/n.K  an inter-chapter article (0-indexed), its title, or a note
     C:VaN | C:VaN:title | C:VaN/mnM | C:VaN/mn.K annotation N of chapter C (counted in the chapter), its title,
                                                  a margin note by marker, or the K-th (where markers repeat)
     C:V | C:V/noteL | C:V/crN                    a verse, a verse note (by label), a cross reference
@@ -63,6 +64,16 @@ def find_text(book_json, anns, loc, check_verse=True):
         if m.group(2):
             return next(n for n in ch['summary_notes'] if str(n.get('marker')) == m.group(2)), 'text'
         return ch, 'summary'
+    m = re.fullmatch(r'(\d+):art(\d+)(:title|/n\.(\d+)|/n(.+))?', loc)
+    if m:
+        art = _chapter(book_json, int(m.group(1)))['articles'][int(m.group(2))]
+        if m.group(3) == ':title':
+            return art, 'title'
+        if m.group(4):
+            return art['notes'][int(m.group(4)) - 1], 'text'
+        if m.group(5):
+            return next(n for n in art['notes'] if str(n.get('marker')) == m.group(5)), 'text'
+        return art, 'text'
     m = re.fullmatch(r'(\d+):(\d+)a(\d+)(:title|/mn(.+))?', loc)
     if m:
         a = anns[int(m.group(1))]['annotations'][int(m.group(3)) - 1]
@@ -125,6 +136,16 @@ def iter_locs(store):
             yield f'{c}:sum', ch, 'summary'
         for n in _unique(ch.get('summary_notes') or [], 'marker'):
             yield f'{c}:sum/n{n.get("marker")}', n, 'text'
+        for ai, art in enumerate(ch.get('articles') or []):
+            here = f'{c}:art{ai}'
+            if isinstance(art.get('title'), str):
+                yield here + ':title', art, 'title'
+            if isinstance(art.get('text'), str):
+                yield here, art, 'text'
+            notes = art.get('notes') or []
+            uniq = [id(x) for x in _unique(notes, 'marker')]
+            for j, n in enumerate(notes, 1):
+                yield (f'{here}/n{n.get("marker")}' if id(n) in uniq else f'{here}/n.{j}'), n, 'text'
         for idx, v in enumerate(ch['verses'], 1):
             if v['verse'] != idx:
                 continue

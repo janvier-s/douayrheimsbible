@@ -221,7 +221,18 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('1-peter', 690): '@chap',
                ('1-john', 705): 'my litle children these things',
                ('1-john', 710): '@annhead',
-               ('1-john', 712): '@annhead'}
+               ('1-john', 712): '@annhead',
+               # 1609 Douai OT Vol. 1 — Genesis (verified against A11777.xml <pb>)
+               ('genesis', 39): '@annhead',
+               ('genesis', 56): '@chap',
+               ('genesis', 58): '@chap',
+               ('genesis', 74): '@chap',
+               ('genesis', 85): '@annhead',
+               ('genesis', 89): 'and the two angels',
+               ('genesis', 127): '@chap',
+               ('genesis', 132): '@annhead',
+               ('genesis', 138): '@annhead',
+               ('genesis', 154): '@annhead'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -384,4 +395,9 @@ SPLIT_NOTES = {
     ('1-john', 712): '{{ls}}pecial faith and',
     ('apocalypse', 740): 'multitude folovving',
     ('apocalypse', 767): 'is the time of',
+    # 1609 Douai OT Vol. 1 — Genesis (verified on scans)
+    ('genesis', 21): 'in who{{ls}}e lowe{{ls}}t',
+    ('genesis', 92): 'at the ioyful',
+    ('genesis', 135): 'happened to Iacob,',
+    ('genesis', 145): ('by Gods ', ('par', 'ticular', 'particular')),
 }

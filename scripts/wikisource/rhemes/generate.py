@@ -472,14 +472,27 @@ def build_stream(book, ann, run=None):
                     tt_intro[0]['block'] = True
                     S += tt_intro
         for art in (chap.get('articles', []) if (run is not None and run.vol.render_articles) else []):
-            art_head = '{{c|{{larger|' + art['title'] + '}}}}'
-            art_notes = iter(n['text'] for n in art.get('notes', []))
-            def _art_mark(m, _it=art_notes):
-                t = next(_it, '')
-                if not t:
-                    return ''
-                side = 'MINNER' if ITALIC_REF.match(t) else 'MOUTER'
-                return f'{{{{{side}|' + finish(t, run=run) + '}}'
+            art_head = '{{c|{{larger|' + finish(art['title'], run=run) + '}}}}'
+            # Group any unanchored '◦' margin notes with the immediately following numbered marker
+            # so they are emitted at their place without shifting later numbered <mn>[N]</mn> notes.
+            art_by_marker, pending_unanchored = {}, []
+            for n in art.get('notes', []):
+                mk = str(n.get('marker', ''))
+                if mk in ('', '◦'):
+                    pending_unanchored.append(n['text'])
+                else:
+                    art_by_marker[mk] = pending_unanchored + [n['text']]
+                    pending_unanchored = []
+            def _art_mark(m, _map=art_by_marker):
+                mk = m.group(1).strip('[]')
+                items = _map.get(mk, [])
+                out = []
+                for t in items:
+                    if not t:
+                        continue
+                    side = 'MINNER' if ITALIC_REF.match(t) else 'MOUTER'
+                    out.append(f'{{{{{side}|' + finish(t, run=run) + '}}')
+                return ''.join(out)
             art_paras = render_argument_paras(art, 1, _art_mark, run=run)
             if art_paras:
                 tt0 = tokens_of(art_head + '\n\n' + art_paras[0], ch=ch, kind='ann')
