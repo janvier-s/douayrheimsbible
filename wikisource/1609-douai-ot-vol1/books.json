@@ -524,5 +524,41 @@
 			[860, 860, "Genealogies."],
 			[861, 889, "Dauid."]
 		]
+	},
+	"2-paralipomenon": {
+		"first": 890,
+		"last": 953,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE SECOND BOOKE OF"],
+			["x-larger", "PARALIPOMENON."],
+			["larger", "IN HEBREW, DIBRE HAIAMIM."]
+		],
+		"running": ["SECOND BOOKE OF", "PARALIPOMENON."],
+		"running_topics": [
+			[890, 904, "Salomon."],
+			[905, 908, "Roboam."],
+			[909, 910, "Abias."],
+			[911, 913, "Aſa."],
+			[914, 914, "Aſa. Ioſaphat."],
+			[915, 921, "Ioſaphat."],
+			[922, 922, "Ioſaphat. Ioram."],
+			[923, 923, "Ioram."],
+			[924, 924, "Ochozias."],
+			[925, 928, "Ioas."],
+			[929, 930, "Amaſias."],
+			[931, 932, "Ozias."],
+			[933, 933, "Ioathan."],
+			[934, 935, "Achaz."],
+			[936, 944, "Ezechias."],
+			[945, 945, "Manaſſes."],
+			[946, 946, "Manaſſes. Amon."],
+			[947, 951, "Ioſias."],
+			[952, 952, ["Ioachaz. Ioakim.", "Ioachim. Sedecias."]],
+			[953, 953, "Captiuitie of Iuda."]
+		]
 	}
 }
