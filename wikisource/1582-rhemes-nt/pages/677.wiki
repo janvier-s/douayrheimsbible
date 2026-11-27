@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. IIII.}}|{{sc|of s. iames.}}|649}}</noinclude>vvhence are vvarres & contentions among you? Are they not hereof? of your concupi{{ls}}cences vvhich vvarre in your members?
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. IIII.}}|{{sc|of s. iames.}}|649}}</noinclude>{{verse|chapter=4|verse=1|align=float}}{{dropinitial|F}}ROM vvhence are vvarres & contentions among you? Are they not hereof? of your concupi{{ls}}cences vvhich vvarre in your members?
 
 {{verse|chapter=4|verse=2|align=float}}† You couet: and haue not. you kil, & enuie: and can not obtaine. you contend and vvarre: and you haue not, becau{{ls}}e you a{{ls}}ke not.
 
@@ -9,7 +9,5 @@
 Behold novv you that {{ls}}ay, To day or to morovv vve vvil goe into that citie, and there certes vvil {{ls}}pend a yere, and vvil traficke, and make our gaine({{verse|chapter=4|verse=14|align=float}}† vvho are ignorant vvhat {{ls}}hal be on the morovv. For vvhat is your life? It is a vapour appearing for a litle vvhile, and aftervvard it {{ls}}hal vani{{ls}}h avvay) {{verse|chapter=4|verse=15|align=float}}† for that you {{ls}}hould {{ls}}ay, {{sup|∷}} {{outside R|∷ All promi{{ls}}es and purpo{{ls}}es of our worldly affairs are to be made vnder condition of Gods good liking & plea{{ls}}ure:}} If our Lord vvil: and, If vve {{ls}}hal liue, vve vvil doe this or that. {{verse|chapter=4|verse=16|align=float}}† But novv you reioyce in your arrogancies. Al {{ls}}uch reioycing, is vvicked.
 
 {{verse|chapter=4|verse=17|align=float}}† To one therfore knovving to doe good, and not doing it: to him it is {{ls}}inne.
-
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. IIII.}}}}
-{{nop}}<noinclude>{{continues|8. ''Purifie''}}
+{{nop}}<noinclude>{{continues|ANNOT.}}
 {{sidenotes end}}</noinclude>

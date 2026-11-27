@@ -51,7 +51,7 @@ NOINC = re.compile(r'<noinclude>.*?</noinclude>', re.S)
 ITAL = re.compile(r"(?<!')''(?!')")
 BOLD = re.compile(r"(?<!')'''(?!')")
 VERSE = re.compile(r'\{\{verse\|chapter=(\d+)\|verse=(\d+)(?:\|align=float)?\}\}|\{\{verseline\|(\d+)\|(\d+)\}\}')
-TAGS = re.compile(r'</?(?:i|b|br|na|cr|alt|em|strong|span|div|p)\b[^>]*>', re.I)
+TAGS = re.compile(r'</?(?:i|b|br|na|cr|alt|sc|col-left|col-right|em|strong|span|div|p)\b[^>]*>', re.I)
 SENT = re.compile(r'[⟦⟧]|\{\{MINNER\||\{\{MOUTER\|')
 INNER = re.compile(r'\{\{[^{}]*\}\}')
 

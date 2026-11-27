@@ -359,3 +359,14 @@ def test_split_margin_note():
     updated_hw, rem_hw = generate.split_margin_note(body_hw, ('Peter beareth the ', ('per', 'ſon', 'perſon')))
     assert updated_hw == "text {{outside L|Peter beareth the {{hws|per|per{{ls}}on|title=person}}}} end"
     assert rem_hw == "{{hwe|{{ls}}on|per{{ls}}on|title=person}} of al."
+
+
+def test_render_two_cols():
+    from rhemes import generate
+    src = '<col-left>1 Left one. 2 Left two</col-left>. <col-right>1 Right one. 2 Right two</col-right>. After'
+    out = generate.render_two_cols(src)
+    assert '<col-left>' not in out and '<col-right>' not in out
+    assert "{| style='border-collapse: collapse; border: none; width: 100%;'" in out
+    assert '1 Left one.' in out and '2 Left two.' in out
+    assert '1 Right one.' in out and '2 Right two.' in out
+    assert out.endswith('|}\n\nAfter')

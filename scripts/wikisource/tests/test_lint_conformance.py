@@ -62,6 +62,11 @@ def test_e_foot_ital(tmp_path):
     assert 'E-foot-ital' not in codes(tmp_path, 'text', foot="{{continues|''dominion,''}}")
 
 
+def test_e_tag_forbids_leaked_data_tags(tmp_path):
+    assert 'E-tag' in codes(tmp_path, 'the <{{sc|sc}}>HOLY</sc> cross')
+    assert 'E-tag' in codes(tmp_path, '<col-left>1 Two</col-left>')
+
+
 def test_w_linebreak(tmp_path):
     assert 'W-linebreak' in codes(tmp_path, 'a line\nnext line')
     assert 'W-linebreak' not in codes(tmp_path, '{{c|A}}\n{{c|B}}')

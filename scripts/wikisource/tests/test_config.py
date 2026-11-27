@@ -57,6 +57,10 @@ def override_mismatches(ov, old):
             # John 257/270/276/292/302 had wrong '@chap' in BASE; corrected against 1582 scans (2026-11-27)
             fixed = {('john', 257), ('john', 270), ('john', 276), ('john', 292), ('john', 302)}
             ok = all(k in new and (new[k] == v or k in fixed) for k, v in was.items())
+        elif n == 'CATCHWORDS':
+            # Luke 172/196/200 and Romans 418 catchwords updated after moving ANNOTATIONS/CHAP. to N+1 (2026-11-27)
+            fixed = {('luke', 172), ('luke', 196), ('luke', 200), ('romans', 418)}
+            ok = all(k in new and (new[k] == v or k in fixed) for k, v in was.items())
         else:
             ok = all(k in new and new[k] == v for k, v in was.items())
         if not ok:

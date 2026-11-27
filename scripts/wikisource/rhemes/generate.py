@@ -968,6 +968,33 @@ def end_body(body, next_opens):
     return body + '\n{{nop}}' if next_opens else body
 
 
+def render_two_cols(page_body):
+    """Render <col-left>…</col-left><col-right>…</col-right> parallel comparisons (Romans 9 p. 434)
+    as a dark-mode-safe borderless 2-column wikitext table (RULES §5.12)."""
+    if '<col-left>' not in page_body:
+        return page_body
+
+    def _tbl(m):
+        left_raw, right_raw = m.group(1).strip(), m.group(2).strip()
+        if not left_raw.endswith('.'):
+            left_raw += '.'
+        if not right_raw.endswith('.'):
+            right_raw += '.'
+        l_items = [s.strip() for s in re.split(r'(?=(?:^|\s)[1-9]\s+)', left_raw) if s.strip()]
+        r_items = [s.strip() for s in re.split(r'(?=(?:^|\s)[1-9]\s+)', right_raw) if s.strip()]
+        if len(l_items) != len(r_items):
+            l_items, r_items = [left_raw], [right_raw]
+        rows = ["{| style='border-collapse: collapse; border: none; width: 100%;'"]
+        for li, ri in zip(l_items, r_items):
+            rows.append("|- style='vertical-align: top;'")
+            rows.append(f"| style='width: 50%; padding-right: 1em;' | {li}")
+            rows.append(f"| style='width: 50%; padding-left: 1em;' | {ri}")
+        rows.append('|}')
+        return '\n'.join(rows) + '\n\n'
+
+    return re.sub(r'<col-left>(.*?)</col-left>\.?\s*<col-right>(.*?)</col-right>\.?\s*', _tbl, page_body, flags=re.S)
+
+
 def split_margin_note(page_body, spec):
     """Split a margin note that overflows onto page N+1 in the 1582 print (SPLIT_NOTES).
     Returns (updated_page_body, carried_remainder)."""
@@ -1259,7 +1286,7 @@ def main(argv):
             ital_carry = True
         else:
             ital_carry = False
-        body = end_body(body, (b < len(S) and opens_para(S, b, paras)) or (BOOK == 'titus' and wiki == 627))
+        body = end_body(body, (b < len(S) and (opens_para(S, b, paras) or S[b]['text'].startswith('<col-left>'))) or (BOOK == 'titus' and wiki == 627))
         sidenotes = sidenotes_page(wiki)
         if sidenotes:
             body = sidenotes_body(body, side_inner, side_outer)
@@ -1280,7 +1307,7 @@ def main(argv):
         if sidenotes:
             header = '{{sidenotes begin}}' + header
             foot = (foot + '\n' if foot else '') + '{{sidenotes end}}'
-        page_body = text.unitalic_digits(to_ls(sc_wiki(body).replace('‖', '{{sup|‖}}').replace(SUP0, '{{sup|').replace(SUP1, '}}')))
+        page_body = render_two_cols(text.unitalic_digits(to_ls(sc_wiki(body).replace('‖', '{{sup|‖}}').replace(SUP0, '{{sup|').replace(SUP1, '}}'))))
         if carried_note:
             side_code = 'R' if side_outer == 'right' else 'L'
             cn_prefix = '1=' if '=' in re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', carried_note) else ''

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. IIII.}}|{{sc|to the corinthians.}}|431}}</noinclude>day, if by penance or other meanes in the Church, the {{ls}}aid venial {{ls}}innes be before hand clean{{ls}}ed, there {{ls}}hal neede no purgiug at al, but they {{ls}}hal {{ls}}traight receiue the reward due to them.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|to the corinthians.}}|431}}</noinclude>day, if by penance or other meanes in the Church, the {{ls}}aid venial {{ls}}innes be before hand clean{{ls}}ed, there {{ls}}hal neede no purgiug at al, but they {{ls}}hal {{ls}}traight receiue the reward due to them.
 
 13. ''Shal be manife{{ls}}t.''] {{outside R|Our vvorkes {{ls}}hal be manife{{ls}}ted by fire.}}Vvhether our life and workes be pure and neede no clean{{ls}}ing, novv in this vvorld is hard to iudge: but the day of our Lord, vvhich is at our death, vvil make it plaine in vvhat termes euery mans life is tovvards God. for then Purgatorie fire {{ls}}hal reueale and proue it. for, vvho{{ls}}oeuer hath any impure matter of venial {{ls}}innes or {{ls}}uch other dettes, to Gods iu{{ls}}tice paiable and purgable, mu{{ls}}t into that fire, and after due paiment and clean{{ls}}ing, be {{ls}}aued through the {{ls}}ame. Vvhere the vvorkes of the perfect men and {{ls}}uch as died vvith al dettes paied, clean{{ls}}ed, or forgiuen, are quitted from the fire, and neuer incurre damage, paine, or lo{{ls}}{{ls}}e thereby. The places of fathers expounding this for Purgatorie, be very many mo{{ls}}t euident, vvhich are cited in the la{{ls}}t Annotation folovving.
 
@@ -9,6 +9,5 @@
 {{c|{{larger|{{sc|Chap. IIII.}}}}}}
 
 {{c|''He requireth to be e{{ls}}teemed for his office, but regardeth not to be prai{{ls}}ed of man for his vertue: con{{ls}}idering that neither his ovvne con{{ls}}cience is a {{ls}}ufficient iudge thereof, but onely God who {{ls}}eeth al.'' 8 ''He toucheth them for contemning in their pride, the Apo{{ls}}tles them {{ls}}elues as mi{{ls}}erable:'' 18 ''threatening to come to tho{{ls}}e proude Fal{{ls}}eapo{{ls}}tles who were the authors of al the{{ls}}e {{ls}}chi{{ls}}mes.''}}
-
-{{verse|chapter=4|verse=1|align=float}}{{dropinitial|S}}O<noinclude>{{continues|let}}
+{{nop}}<noinclude>{{continues|SO}}
 {{sidenotes end}}</noinclude>
