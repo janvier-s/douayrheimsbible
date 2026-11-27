@@ -653,9 +653,9 @@ def build_stream(book, ann, run=None):
         S[-1]['text'] += trailer
     elif book_name == 'deuteronomy':
         S[-1]['text'] += "\n\n{{c|''The end of the fiue bookes of Moyſes,''}}\n{{c|''conteining the Law.''}}"
-    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'judges', 'ruth', '1-kings'):
-        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth', 'ruth': '1-kings', '1-kings': '2-kings'}[book_name]
-        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1, 'judges': 21, 'ruth': 4, '1-kings': 31}[book_name]
+    elif book_name in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'judges', 'ruth', '1-kings', '2-kings'):
+        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth', 'ruth': '1-kings', '1-kings': '2-kings', '2-kings': '3-kings'}[book_name]
+        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1, 'judges': 21, 'ruth': 4, '1-kings': 31, '2-kings': 24}[book_name]
         b2 = json.loads((data_dir / f'{next_book}.json').read_text())
         if book_name == 'titus':
             intro = {'text': b2['chapters'][0]['summary'], 'notes': []}
@@ -674,6 +674,9 @@ def build_stream(book, ann, run=None):
         elif book_name == '1-kings':
             intro = b2['intros'][0]
             lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND BOOKE OF KINGES.')]
+        elif book_name == '2-kings':
+            intro = b2['intros'][0]
+            lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'THIRD BOOKE OF KINGES.')]
         else:
             intro = b2['intros'][0]
             if book_name == '1-corinthians':
@@ -684,7 +687,7 @@ def build_stream(book, ann, run=None):
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE OF S. PAVL'), ('larger', 'TO TIMOTHEE.')]
             else:
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'EPISTLE OF S. PAVL'), ('larger', 'TO TITVS.')]
-        head = ('{{rule|80%}}\n\n' if book_name in ('judges', 'ruth', '1-kings') else '') + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in lines)
+        head = ('{{rule|80%}}\n\n' if book_name in ('judges', 'ruth', '1-kings', '2-kings') else '') + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in lines)
         notes = iter(n['text'] for n in intro.get('notes', []))
         def mark(m):
             t = next(notes)
@@ -692,7 +695,7 @@ def build_stream(book, ann, run=None):
                      and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t))))
             tag = '{{MINNER|' if is_in else '{{MOUTER|'
             return tag + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
-        arg_ital = (book_name in ('1-corinthians', 'judges', 'ruth', '1-kings'))  # 2 Cor, Ruth, Kings Gen. Arg & 2 Kings Arg set in italic
+        arg_ital = (book_name in ('1-corinthians', 'judges', 'ruth', '1-kings', '2-kings'))  # italic trailing Arguments
         paras = render_argument_paras(intro, 0 if arg_ital else 1, mark, run=run)
         p0 = head + '\n\n' + paras[0]
         tt0 = tokens_of(p0, ch=ch_num, kind='ann')

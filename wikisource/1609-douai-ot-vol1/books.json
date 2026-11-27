@@ -372,5 +372,23 @@
 			[655, 655, "Dauid. Saul"],
 			[656, 656, "Saul ſlaine."]
 		]
+	},
+	"2-kings": {
+		"first": 657,
+		"last": 706,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE SECOND BOOKE OF"],
+			["x-larger", "SAMVEL, WHICH WE CAL THE"],
+			["larger", "SECOND OF KINGES."]
+		],
+		"running": ["SECOND BOOKE", "OF KINGES."],
+		"running_topics": [
+			[657, 657, ""],
+			[658, 706, "Dauid."]
+		]
 	}
 }

@@ -335,7 +335,16 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('1-kings', 643): '@chap',
                ('1-kings', 649): 'set vpon to day david answered',
                ('1-kings', 652): 'is it had bene an illvsion',
-               ('1-kings', 656): 'vpon it which when his esqvier'}
+               ('1-kings', 656): 'vpon it which when his esqvier',
+               # 1609 Douai OT Vol. 1 — 2 Kings (verified against A11777.xml <pb> & scans)
+               ('2-kings', 659): 'thheresore aster these thinges david',
+               ('2-kings', 661): 'him in the sepvlchre os',
+               ('2-kings', 664): 'os the sonnes os beniamin',
+               ('2-kings', 676): 'os his cvppe and sleping',
+               ('2-kings', 678): '@chap',
+               ('2-kings', 683): 'in his hovse sayd why',
+               ('2-kings', 700): 'movntaynes were strycken and shaken',
+               ('2-kings', 701): 'and the poore people thov'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -439,7 +448,8 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('ruth', 589): "''{{ls}}onne,''", ('ruth', 591): 'Prieſthood',
               ('1-kings', 592): '', ('1-kings', 597): 'CHAP.', ('1-kings', 607): 'CHAP.',
               ('1-kings', 608): 'diatly', ('1-kings', 620): 'CHAP.', ('1-kings', 624): '',
-              ('1-kings', 642): 'CHAP.', ('1-kings', 656): ''}
+              ('1-kings', 642): 'CHAP.', ('1-kings', 656): '',
+              ('2-kings', 677): 'CHAP.', ('2-kings', 700): '† And', ('2-kings', 706): 'THE'}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -567,4 +577,13 @@ SPLIT_NOTES = {
     ('1-kings', 648): 'were al{{ls}}o of',
     ('1-kings', 653): 'Lord for me: {{ls}}o',
     ('1-kings', 655): 'wounded by',
+    # 1609 Douai OT Vol. 1 — 2 Kings (verified on scans)
+    ('2-kings', 657): ('ob{{ls}}erued with ', ('mour', 'ning', 'mourning')),
+    ('2-kings', 659): ('and great ', ('artil', 'lerie', 'artillerie')),
+    ('2-kings', 661): 'fal out among',
+    ('2-kings', 671): 'table with the',
+    ('2-kings', 686): 'fault therein,',
+    ('2-kings', 693): 'Iuda. So Semei',
+    ('2-kings', 699): ('enimies being ', ('ſubuer', 'ted,', 'ſubuerted,')),
+    ('2-kings', 701): ('yet the ful ', ('con', 'uerſion', 'conuerſion')),
 }
