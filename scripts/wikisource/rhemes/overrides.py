@@ -37,7 +37,9 @@ ARGUMENT_TITLES = {('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger',
                    ('jude', 0): [('x-larger', 'THE ARGVMENT OF THE'),
                                  ('larger', 'EPISTLE OF S. IVDE.')],
                    ('apocalypse', 0): [('x-larger', 'THE ARGVMENT OF THE'),
-                                       ('larger', 'APOCALYPSE OF S. IOHN.')]}
+                                       ('larger', 'APOCALYPSE OF S. IOHN.')],
+                   ('numbers', 0): [('x-larger', 'THE ARGVMENT OF THE'),
+                                    ('larger', 'BOOKE OF NVMERI.')]}
 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
@@ -246,7 +248,29 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('exodus', 270): '@chap',
                # 1609 Douai OT Vol. 1 — Leviticus (verified against A11777.xml <pb>)
                ('leviticus', 285): '@chap',
-               ('leviticus', 286): '@chap'}
+               ('leviticus', 286): '@chap',
+               # 1609 Douai OT Vol. 1 — Numbers (verified against A11777.xml <pb> & Vision OCR)
+               ('numbers', 344): '@chap',
+               ('numbers', 353): 'malediction and an example os',
+               ('numbers', 354): 'and ovr lord spake vnto',
+               ('numbers', 356): '@chap',
+               ('numbers', 359): 'day the prince os the',
+               ('numbers', 362): 'ægypt the sirst moneth saying',
+               ('numbers', 367): 'is the hand os the',
+               ('numbers', 369): 'and the people marched srom',
+               ('numbers', 370): 'caried a clvster and the',
+               ('numbers', 380): '@annhead',
+               ('numbers', 385): 'the rodde there came sorth',
+               ('numbers', 386): 'did as ovr lord had',
+               ('numbers', 388): 'devovred ar os the moabites',
+               ('numbers', 391): '@chap',
+               ('numbers', 392): 'retvrne to balac and thvs',
+               ('numbers', 399): '@chap',
+               ('numbers', 402): 'two everie lambe the tenth',
+               ('numbers', 403): 'os slowre tempered with oile',
+               ('numbers', 408): 'os the hoste were come',
+               ('numbers', 409): 'coastes which ovr lord gave',
+               ('numbers', 413): '@annhead'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -424,4 +448,13 @@ SPLIT_NOTES = {
     ('leviticus', 294): 'high Prie{{ls}}t at',
     ('leviticus', 320): 'diuers things;',
     ('leviticus', 334): 'wil nedes',
+    # 1609 Douai OT Vol. 1 — Numbers (verified on scans)
+    ('numbers', 351): 'God in{{ls}}tructeth in the',
+    ('numbers', 363): 'wi{{ls}}er {{ls}}orte',
+    ('numbers', 370): 'nece{{ls}}{{ls}}arie in euerie',
+    ('numbers', 376): 'Moy{{ls}}es proued before',
+    ('numbers', 377): ('in wordes fauour ', ('ſchiſma', 'tikes,', 'ſchiſmatikes,')),
+    ('numbers', 382): 'to the toppe',
+    ('numbers', 394): 'of the Iudges,',
+    ('numbers', 410): 'by what degrees',
 }
