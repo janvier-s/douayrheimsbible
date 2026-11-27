@@ -69,5 +69,47 @@
 			[270, 278, "Ceremonies."],
 			[279, 280, "The Tabernacle erected."]
 		]
+	},
+	"leviticus": {
+		"first": 281,
+		"last": 339,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 281,
+		"first_head_cha": true,
+		"title_lines": [
+			["xx-larger", "THE BOOKE LE-"],
+			["x-larger", "VITICVS, IN HEBREW"],
+			["larger", "VAICRA."]
+		],
+		"running": ["LEVITICVS.", "LEVITICVS."],
+		"running_topics": [
+			[282, 293, "Sacrifices."],
+			[294, 297, ["Conſecration", "of Prieſtes."]],
+			[298, 299, "Sacrifices."],
+			[300, 301, ["Tranſgreſſors", "puniſhed."]],
+			[302, 305, ["Cleane and", "vncleane."]],
+			[306, 307, "Leproſie."],
+			[308, 309, ["Legal clenſing", "vncleannes."]],
+			[310, 311, ["Cleanſing of", "Legal vncleannes."]],
+			[312, 312, "Legal vncleannes."],
+			[313, 316, "Ceremonies."],
+			[317, 317, "Degrees hindering Mariage."],
+			[318, 319, ["Moral and", "iudicial precepts."]],
+			[320, 321, ["Diuers", "precepts."]],
+			[322, 323, "Puniſhments."],
+			[324, 324, "Ceremonies."],
+			[325, 325, "Irregularities."],
+			[326, 326, "Ceremonies."],
+			[327, 327, "Feſtiual daies."],
+			[328, 329, ["Feſtiual", "dayes."]],
+			[330, 331, ["Ceremonial and", "Iudicial precepts."]],
+			[332, 333, ["Times of reſt", "and Iubilee."]],
+			[334, 334, "Iubilee."],
+			[335, 335, "Rewardes promiſed."],
+			[336, 337, ["Puniſhments", "threatned."]],
+			[338, 339, ["Vowes, and", "Tithes."]]
+		]
 	}
 }

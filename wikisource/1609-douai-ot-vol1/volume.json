@@ -7,7 +7,10 @@
 	"tk_dir": "~/facsimiles/transkribus-ot/pages",
 	"midpage_starts": {},
 	"midpage_resets": [],
-	"running_overrides": {},
+	"running_overrides": {
+		"282": "{{rh|261||Sacrifices.}}",
+		"283": "{{rh|Sacrifices.|{{sc|leviticvs.}}|262}}"
+	},
 	"nop_pages": [],
 	"unstarred_refs": true,
 	"render_articles": true

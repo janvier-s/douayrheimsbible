@@ -243,7 +243,10 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('exodus', 248): '@annhead',
                ('exodus', 263): 'and the people seeing',
                ('exodus', 266): '@chap',
-               ('exodus', 270): '@chap'}
+               ('exodus', 270): '@chap',
+               # 1609 Douai OT Vol. 1 — Leviticus (verified against A11777.xml <pb>)
+               ('leviticus', 285): '@chap',
+               ('leviticus', 286): '@chap'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -417,4 +420,8 @@ SPLIT_NOTES = {
     ('exodus', 256): ('The fir{{ls}}t ', ('pre', 'paration', 'preparation')),
     ('exodus', 263): 'Gods promi{{ls}}e,',
     ('exodus', 267): 'Bapti{{ls}}me be lo{{ls}}t,',
+    # 1609 Douai OT Vol. 1 — Leviticus (verified on scans)
+    ('leviticus', 294): 'high Prie{{ls}}t at',
+    ('leviticus', 320): 'diuers things;',
+    ('leviticus', 334): 'wil nedes',
 }

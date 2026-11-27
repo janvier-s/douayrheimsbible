@@ -226,25 +226,36 @@ def _order_ot_tsvs(book, bdir, tsvs):
     except (ValueError, OSError):
         return tsvs
     chunk = _read(xp)[s:e]
+    # Exclude the book's Argument div (handled by argument_page, not body alignment)
+    body_m = re.search(r'<div\b[^>]*\btype="body_of_book"[^>]*>', chunk)
+    if body_m:
+        chunk = chunk[body_m.start():]
     parts = re.split(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', chunk)
     if len(parts) < 3:
         return tsvs
-    xml_pages = {
-        int(parts[k]): set(re.findall(r'[a-z]{5,}', re.sub(r'<[^>]+>', ' ', parts[k + 1]).lower()))
+    # Index sequentially so duplicate misprinted page numbers (e.g. Leviticus 261, 261) don't collide
+    xml_pages = [
+        set(re.findall(r'[a-z]{5,}', re.sub(r'<[^>]+>', ' ', parts[k + 1]).lower()))
         for k in range(1, len(parts), 2)
-    }
+    ]
     if not xml_pages:
         return tsvs
-    scored = []
+    by_slot = {}
     for idx, tsv in enumerate(tsvs):
         stem = tsv.name[:-len('.tess.tsv')]
         vis = bdir / f'{stem}.vision.tsv'
         txt = tsv_text(vis) if vis.exists() else tsv_text(tsv)
         ws = set(re.findall(r'[a-z]{5,}', txt.lower()))
-        best_p, best_s = max(((pn, len(ws & xws)) for pn, xws in xml_pages.items()), key=lambda x: x[1])
-        scored.append((best_p if best_s >= 5 else idx + 1, idx, tsv))
-    scored.sort(key=lambda x: (x[0], x[1]))
-    return [tsv for _, _, tsv in scored]
+        best_slot, best_s = max(((slot, len(ws & xws)) for slot, xws in enumerate(xml_pages)), key=lambda x: x[1])
+        # Drop stray scans from other books (or Argument pages) that don't match any body page
+        if best_s < 8:
+            continue
+        prev = by_slot.get(best_slot)
+        if prev is None or best_s > prev[0]:
+            by_slot[best_slot] = (best_s, idx, tsv)
+    if len(by_slot) < len(xml_pages) // 2:
+        return tsvs
+    return [by_slot[slot][2] for slot in sorted(by_slot)]
 
 
 def transkribus_pages(book, tk_dir=None):
