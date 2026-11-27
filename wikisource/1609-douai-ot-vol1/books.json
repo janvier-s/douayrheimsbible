@@ -3,7 +3,7 @@
 		"first": 21,
 		"last": 173,
 		"ornaments": false,
-		"golden": false,
+		"golden": true,
 		"ocr": "transkribus",
 		"first_head_cha": true,
 		"title_lines": [
@@ -34,7 +34,7 @@
 		"first": 174,
 		"last": 280,
 		"ornaments": false,
-		"golden": false,
+		"golden": true,
 		"ocr": "transkribus",
 		"argument_page": 174,
 		"first_head_cha": true,
