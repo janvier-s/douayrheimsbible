@@ -5,11 +5,29 @@
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
+		"first_head_cha": true,
 		"title_lines": [
 			["xx-larger", "THE BOOKE OF"],
 			["x-larger", "GENESIS, IN HEBREW"],
 			["larger", "BERESITH."]
 		],
-		"running": ["GENESIS.", "GENESIS."]
+		"running": ["GENESIS.", "GENESIS."],
+		"running_topics": [
+			[21, 25, "Creation."],
+			[26, 37, "Adam."],
+			[38, 39, "Seth."],
+			[40, 48, "Noe."],
+			[49, 55, ""],
+			[56, 60, "Noe."],
+			[61, 66, "Sem."],
+			[67, 70, ""],
+			[71, 82, "Abram."],
+			[83, 104, "Abraham."],
+			[105, 114, "Iſaac."],
+			[115, 136, "Iacob."],
+			[137, 164, "Ioſeph."],
+			[165, 170, "Iacob."],
+			[171, 173, "Ioſeph."]
+		]
 	}
 }

@@ -404,3 +404,34 @@ def test_generate_in_process_twice_does_not_leak_markdiff(tmp_path):
     assert (out1 / 'markdiff.json').read_text() == (out2 / 'markdiff.json').read_text()
     assert (out1 / 'report.txt').read_text() == (out2 / 'report.txt').read_text()
     assert (out1 / '628.wiki').read_text() == (out2 / '628.wiki').read_text()
+
+
+def test_to_roman_ot_chapters():
+    from rhemes import generate
+    assert generate.to_roman(4) == 'IIII'
+    assert generate.to_roman(28) == 'XXVIII'
+    assert generate.to_roman(40) == 'XL'
+    assert generate.to_roman(50) == 'L'
+    assert generate.to_roman(66) == 'LXVI'
+    assert generate.to_roman(150) == 'CL'
+
+
+def test_ot_parenthesized_na_and_unstarred_refs():
+    from rhemes import generate, volume
+    run = generate.BookRun(book='genesis', vol=volume.Volume(unstarred_refs=True))
+    v = {
+        'verse': 22,
+        'text': '<cr>[1]</cr> God called <na>(b)</na> Heauen and <na>(c)[1]</na> built.',
+        'cross_refs': [{'text': 'Act. 14, 15.'}],
+        'notes': [
+            {'label': 'b', 'text': 'Likewiſe heauen', 'kind': 'gloss'},
+            {'label': 'c', 'text': 'As we ſay brick', 'kind': 'gloss'},
+            {'label': '1', 'text': 'Mat. 19, 5.', 'kind': 'gloss'},
+        ],
+    }
+    out = generate.render_verse(v, 2, run=run)
+    assert '<na>' not in out and generate.SUP0 not in out
+    assert "{{MINNER|''Act. 14, 15.''}}" in out and '* ' not in out
+    assert '{{MOUTER|∷ Likewiſe heauen}}∷ ' in out
+    assert '{{MOUTER|∷ As we ſay brick}}∷ ' in out
+    assert "{{MINNER|''Mat. 19, 5.''}}" in out

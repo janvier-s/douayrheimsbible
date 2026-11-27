@@ -23,6 +23,8 @@ class Volume:
     midpage_resets: frozenset[int] = field(default_factory=frozenset)
     running_overrides: dict[int, str] = field(default_factory=dict)
     nop_pages: frozenset[int] = field(default_factory=frozenset)
+    unstarred_refs: bool = False
+    render_articles: bool = False
 
     def render_running(self, wiki: int, *, printed: int, verso: str, recto: str, cha: str) -> str | None:
         """Return an overridden {{rh|…}} for `wiki` if configured in running_overrides, else None."""
@@ -51,6 +53,8 @@ def from_dict(d: dict) -> Volume:
         midpage_resets=frozenset(int(x) for x in d.get('midpage_resets', [])),
         running_overrides={int(k): str(v) for k, v in d.get('running_overrides', {}).items()},
         nop_pages=frozenset(int(x) for x in d.get('nop_pages', [])),
+        unstarred_refs=bool(d.get('unstarred_refs', False)),
+        render_articles=bool(d.get('render_articles', False)),
     )
 
 

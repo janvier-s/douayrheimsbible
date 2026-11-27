@@ -213,6 +213,40 @@ def _tk_dir(tk_dir=None):
     return Path(tk_dir) if tk_dir is not None else (volume.load().tk_dir or TK)
 
 
+def _order_ot_tsvs(book, bdir, tsvs):
+    """Order OT per-page TSVs by printed page number using the volume's TEI XML <pb n="..."/> spans.
+
+    Guards against mis-sorted local scan splits (e.g., genesis-026/027 holding printed pp. 34-35)."""
+    xp = xml_path()
+    if not xp.exists():
+        return tsvs
+    try:
+        from . import xmlspan
+        s, e = xmlspan.span(_read(xp), book)
+    except (ValueError, OSError):
+        return tsvs
+    chunk = _read(xp)[s:e]
+    parts = re.split(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', chunk)
+    if len(parts) < 3:
+        return tsvs
+    xml_pages = {
+        int(parts[k]): set(re.findall(r'[a-z]{5,}', re.sub(r'<[^>]+>', ' ', parts[k + 1]).lower()))
+        for k in range(1, len(parts), 2)
+    }
+    if not xml_pages:
+        return tsvs
+    scored = []
+    for idx, tsv in enumerate(tsvs):
+        stem = tsv.name[:-len('.tess.tsv')]
+        vis = bdir / f'{stem}.vision.tsv'
+        txt = tsv_text(vis) if vis.exists() else tsv_text(tsv)
+        ws = set(re.findall(r'[a-z]{5,}', txt.lower()))
+        best_p, best_s = max(((pn, len(ws & xws)) for pn, xws in xml_pages.items()), key=lambda x: x[1])
+        scored.append((best_p if best_s >= 5 else idx + 1, idx, tsv))
+    scored.sort(key=lambda x: (x[0], x[1]))
+    return [tsv for _, _, tsv in scored]
+
+
 def transkribus_pages(book, tk_dir=None):
     """Pages of one book from the Transkribus split, in strip order.
 
@@ -237,7 +271,8 @@ def transkribus_pages(book, tk_dir=None):
                               text=(bdir / f"{m['id']}.txt").read_text(errors='replace'),
                               catch=catchword(words, width)))
         return pages
-    for tsv in sorted(bdir.glob('*.tess.tsv')):
+    tsvs = _order_ot_tsvs(book, bdir, sorted(bdir.glob('*.tess.tsv')))
+    for tsv in tsvs:
         stem = tsv.name[:-len('.tess.tsv')]
         words = read_tsv(tsv)
         width = read_page_width(tsv) or max((w['left'] + w['width'] for w in words), default=1)

@@ -8,5 +8,7 @@
 	"midpage_starts": {},
 	"midpage_resets": [],
 	"running_overrides": {},
-	"nop_pages": []
+	"nop_pages": [],
+	"unstarred_refs": true,
+	"render_articles": true
 }

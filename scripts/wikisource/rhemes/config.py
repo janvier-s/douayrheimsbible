@@ -50,6 +50,7 @@ class Book(NamedTuple):
     first_head_cha: bool = False
     scripture_pages: int | None = None
     running: tuple | None = None
+    running_topics: tuple | None = None  # optional ((first_wiki, last_wiki, label), ...) for OT topical heads
     holy_week: tuple | None = None  # (first, last, frozenset of skipped pages)
     sidenotes: bool | tuple = True  # True (the whole book), False, or (first, last) wiki pages
 
@@ -69,6 +70,8 @@ def from_dict(name, d):
         d['sidenotes'] = tuple(d['sidenotes'])
     if 'running' in d:
         d['running'] = tuple(d['running'])
+    if 'running_topics' in d:
+        d['running_topics'] = tuple((int(a), int(b), str(lbl)) for a, b, lbl in d['running_topics'])
     if 'title_lines' in d:
         d['title_lines'] = tuple(tuple(pair) for pair in d['title_lines'])
     if 'holy_week' in d:

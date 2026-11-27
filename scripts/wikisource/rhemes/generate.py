@@ -375,7 +375,7 @@ def render_argument_paras(intro, roman, mark_fn, run=None):
         out = re.sub(r"(?<!')''''(?!')", '', ''.join(parts))
         out = re.sub(r"^''(\{\{dropinitial\|[^{}]*\}\})", r"\1''", finish(out, dropcap=(k == 0), run=run))
         out = re.sub(r'\s+([),.;:])', r'\1', re.sub(r'\(\s+', '(', out))
-        paras.append(re.sub(r'  +', ' ', out).strip())
+        paras.append(re.sub(r'[ \t]*\n[ \t]*|  +', ' ', out).strip())
     return paras
 
 
@@ -471,6 +471,24 @@ def build_stream(book, ann, run=None):
                     tt_intro = tokens_of(ptext, ch=ch, kind='intro')
                     tt_intro[0]['block'] = True
                     S += tt_intro
+        for art in (chap.get('articles', []) if (run is not None and run.vol.render_articles) else []):
+            art_head = '{{c|{{larger|' + art['title'] + '}}}}'
+            art_notes = iter(n['text'] for n in art.get('notes', []))
+            def _art_mark(m, _it=art_notes):
+                t = next(_it, '')
+                if not t:
+                    return ''
+                side = 'MINNER' if ITALIC_REF.match(t) else 'MOUTER'
+                return f'{{{{{side}|' + finish(t, run=run) + '}}'
+            art_paras = render_argument_paras(art, 1, _art_mark, run=run)
+            if art_paras:
+                tt0 = tokens_of(art_head + '\n\n' + art_paras[0], ch=ch, kind='ann')
+                tt0[0]['block'] = True
+                S += tt0
+                for ap in art_paras[1:]:
+                    ttp = tokens_of(ap, ch=ch, kind='ann')
+                    ttp[0]['block'] = True
+                    S += ttp
         if book_name != 'philemon' and not (book_name in ('2-peter', '2-john', '3-john', 'jude') and ch == 1):
             if (book_name == 'acts' or book_name == 'romans') and ch == 1:
                 side = (chap.get('summary_notes') or [{}, {}])[1].get('text', '') if book_name == 'acts' else ''
@@ -482,7 +500,7 @@ def build_stream(book, ann, run=None):
                 m = re.match(r'(\S+(?: [A-Z]{2,}\b)?)(.*)', finish(side, caps=False, run=run))  # the side head sets its own small caps (SIDE_SC)
                 head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((book_name, ch), lambda x: x)(m.group(2)) + '}}'
             S += tokens_of(head + '{{c|{{larger|{{sc|Chap. ' + to_roman(ch) + '.}}}}}}', block=True, ch=ch, kind='chap')
-            s = re.sub(r'<na>\[\d+\]</na>\s*', '', chap.get('summary', '')).strip()
+            s = re.sub(r'<na>(?:\[\d+\]|\([a-z]\)(?:\[\d+\])?)</na>\s*', '', chap.get('summary', '')).strip()
             for w in SUMMARY_STARS.get((book_name, ch), []):
                 s = s.replace(w, '* ' + w, 1)
             refs = [n['text'] for n in chap.get('summary_notes', []) if ITALIC_REF.match(n['text'])]
@@ -661,6 +679,7 @@ def build_stream(book, ann, run=None):
 
 def render_verse(v, ch, run=None):
     book_name = run.book if run is not None else BOOK
+    unstarred = run.vol.unstarred_refs if run is not None else False
     raw = v['text']
     for start in sorted({l[0] for l in v.get('lemmas', [])}, reverse=True):
         if 0 < start < len(raw) and raw[start - 1].isalpha() and raw[start].isalpha() and not os.environ.get('WS_OLD_LEMMAS'):
@@ -701,18 +720,18 @@ def render_verse(v, ch, run=None):
             raw = raw[:pos] + SUP0 + 'a' + SUP1 + raw[pos + 1:]
     parts = re.split(r'(<[^>]+>)', raw)
     for k in range(0, len(parts), 2):
-        # Use Unicode letter/combining boundaries so macron words (cōmaunded, hād, foūd) are never split.
-        parts[k] = re.sub(r'(?<![^\W\d_\u0300-\u036f' + SUP0 + r'])([b-d])(?![^\W\d_\u0300-\u036f.' + SUP1 + r'])',
+        # Use Unicode letter/combining boundaries so macron words (cōmaunded, hād, foūd) and OT <na>(b)</na> are never split.
+        parts[k] = re.sub(r'(?<!\()(?<![^\W\d_\u0300-\u036f' + SUP0 + r'])([b-d])(?!\))(?![^\W\d_\u0300-\u036f.' + SUP1 + r'])',
                           lambda m: SUP0 + m.group(1) + SUP1, parts[k])
     raw = ''.join(parts)
 
     def cr(m):
         i = int(m.group(1)) - 1
         # A blank citation is a bare * in the print with no margin note (Mark 12:38, 13:34): the star alone.
-        return f'⟦cr:{m.group(1)}⟧' + ('{{MINNER|' + f"''{refs[i]['text']}''" + '}}' if i < len(refs) and refs[i]['text'].strip() else '') + '* '
+        star = '' if unstarred else '* '
+        return f'⟦cr:{m.group(1)}⟧' + ('{{MINNER|' + f"''{refs[i]['text']}''" + '}}' if i < len(refs) and refs[i]['text'].strip() else '') + star
 
-    def na(m):
-        lbl = m.group(1)
+    def _one_na(lbl):
         n = notes.get(lbl)
         if not n:
             return ''
@@ -722,6 +741,9 @@ def render_verse(v, ch, run=None):
         # (checked on the scans: 14:3, 19:4, 23:25).
         if lbl in variants:
             return tag + '{{MINNER|' + n['text'] + '}}'
+        # OT compound <na>(c)[1]</na> often pairs an outer gloss (c) with a numeric Scripture citation ([1])
+        if unstarred and lbl.isdigit() and ITALIC_REF.match(n.get('text', '')):
+            return tag + '{{MINNER|' + f"''{n['text']}''" + '}}'
         side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
             return tag + '{{' + side + '|' + n['text'] + '}}'
@@ -730,6 +752,10 @@ def render_verse(v, ch, run=None):
         nt = n['text'] if n['text'].lstrip().startswith('∷') else '∷ ' + n['text']
         return tag + '{{' + side + '|' + nt + '}}∷ '
 
+    def na(m):
+        lbls = [g for g in m.groups() if g]
+        return ''.join(_one_na(l) for l in lbls)
+
     # Citations at the very end of the verse are printed in the margin with no * in the text
     # (Matt 15:4 has two).
     def crend(m):
@@ -737,7 +763,7 @@ def render_verse(v, ch, run=None):
                              for c in re.finditer(r'<cr>\[(\d+)\]</cr>', m.group(0)))
     raw = re.sub(r'(?:\s*<cr>\[\d+\]</cr>)+\s*$', crend, raw)
     raw = re.sub(r'<cr>\[(\d+)\]</cr>\s*', cr, raw)
-    raw = re.sub(r'<na>\[(\d+)\]</na>\s*', na, raw)
+    raw = re.sub(r'<na>(?:\[(\d+)\]|\(([a-z])\)(?:\[(\d+)\])?)</na>\s*', na, raw)
     lead = f'{{{{verse|chapter={ch}|verse={v["verse"]}}}}} '
     return lead + raw
 
@@ -1022,7 +1048,10 @@ def main(argv):
         printed = wiki - run.vol.page_offset
         side_inner, side_outer = ('left', 'right') if wiki % 2 else ('right', 'left')
         chs = [t['ch'] for t in S[a:b] if t['kind'] == 'verse'] or [S[a]['ch'] if a < len(S) else 0]
-        cha = f'CHA. {to_roman(max(chs))}.'
+        if run.cfg.running_topics is not None:
+            cha = next((lbl for a_, b_, lbl in run.cfg.running_topics if a_ <= wiki <= b_), '')
+        else:
+            cha = f'CHA. {to_roman(max(chs))}.'
         hw = run.cfg.holy_week
         num = printed
         if hw and hw[0] <= wiki <= hw[1] and wiki not in hw[2]:
@@ -1032,7 +1061,7 @@ def main(argv):
         if ov_head is not None:
             header = ov_head
         elif n == 0 and run.book not in ('2-peter', '2-john', '3-john', 'jude', 'apocalypse'):
-            fc = (cha if run.book == 'mark' else cha.replace('CHA.', 'CHAP.')) if run.cfg.first_head_cha else ''
+            fc = (cha if (run.book == 'mark' or run.cfg.running_topics is not None) else cha.replace('CHA.', 'CHAP.')) if run.cfg.first_head_cha else ''
             header = f'{{{{rh|{fc}||{printed}}}}}' if wiki % 2 else f'{{{{rh|{printed}||{fc}}}}}'
         body = ''
         for i in range(a, b):
