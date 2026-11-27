@@ -53,6 +53,10 @@ def override_mismatches(ov, old):
         elif n == 'ARGUMENT_TITLES':
             # ('acts', 0) corrected against pdf314 scan (2026-11-27: added ❧ and 3rd line APOSTLES.)
             ok = all(k in new and (new[k] == v or k == ('acts', 0)) for k, v in was.items())
+        elif n == 'PAGE_STARTS':
+            # John 257/270/276/292/302 had wrong '@chap' in BASE; corrected against 1582 scans (2026-11-27)
+            fixed = {('john', 257), ('john', 270), ('john', 276), ('john', 292), ('john', 302)}
+            ok = all(k in new and (new[k] == v or k in fixed) for k, v in was.items())
         else:
             ok = all(k in new and new[k] == v for k, v in was.items())
         if not ok:

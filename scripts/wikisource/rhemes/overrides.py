@@ -147,23 +147,64 @@ PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
                ('mark', 120): '@annhead', ('mark', 123): '@chap', ('mark', 131): 'he blessed and brake', ('mark', 141): '@chap', ('mark', 144): '@annhead', ('mark', 149): 'shal receiue larger iudgement', ('mark', 151): 'be and vnles the lord', ('mark', 156): '@annhead', ('mark', 159): 'the prophet saying the law',
                ('mark', 152): 'sorraine sovldiars so shal',
                ('john', 246): 'the lambe os god', ('john', 247): 'vs in a sort', ('john', 248): '@chap', ('john', 250): 'to worke miracles',
-               ('john', 253): '@chap', ('john', 257): '@chap',
-               ('john', 261): 'to him there is a boy', ('john', 264): '@annhead', ('john', 267): 'schismatikes heretikes or apostataes',
-               ('john', 270): '@chap', ('john', 273): '@chap', ('john', 276): '@chap', ('john', 277): 'os blinde men',
+               ('john', 253): '@chap', ('john', 255): 'have entred into their labovrs', ('john', 257): 'aster these things there was',
+               ('john', 261): 'to him there is a boy', ('john', 264): '@annhead', ('john', 266): 'is yov shal see', ('john', 267): 'schismatikes heretikes or apostataes',
+               ('john', 270): 'and iesvs went into the', ('john', 273): '@chap', ('john', 276): 'amen amen i say to', ('john', 277): 'os blinde men',
                ('john', 281): 'thersore walked no more', ('john', 286): 'to whom i shal reach',
                ('john', 287): 'directed by the holy ghost', ('john', 289): '@annhead', ('john', 290): 'i am the trve vine',
-               ('john', 292): '@chap', ('john', 296): '@chap', ('john', 300): 'tooke his garments',
-               ('john', 302): '@chap', ('john', 304): 'os the qvantitie space', ('john', 306): '@chap',
+               ('john', 292): 'these things have i spoken', ('john', 296): '@chap', ('john', 300): 'tooke his garments',
+               ('john', 302): 'and the sirst os the', ('john', 304): 'os the qvantitie space', ('john', 306): '@chap',
                ('john', 308): 'is he acknowledge',
                ('colossians', 566): '@annhead', ('colossians', 570): '@chap',
-               ('1-thessalonians', 577): '@chap', ('1-thessalonians', 579): '@chap',
+               ('1-thessalonians', 577): 'sor the which cavse sorbearing', ('1-thessalonians', 579): '@chap',
                ('1-timothy', 597): '@chap', ('1-timothy', 599): 'epiphanivs hæres',
                ('1-timothy', 611): 'doctrine which is according',
                # 185 ends "forgi-", 186 opens "uen thee" (norm folds f→s, u→v)
                ('luke', 186): 'sorgiven thee',
+               ('luke', 200): 'bright candel it shal lighten',
+               ('luke', 204): 'shal appoint his portion with',
+               ('luke', 216): 'and he said to his',
+               ('luke', 235): '@chap',
+               # Acts page breaks verified against 1582 scans (2026-11-27)
+               ('acts', 319): '@annhead',
+               ('acts', 321): '@chap',
+               ('acts', 329): '@chap',
+               ('acts', 333): 'also os the priests obeied',
                # 337 ends with the annotations at "Pariſ."; 338 opens with CHAP. VIII
                ('acts', 338): '@chap',
-               ('philemon', 630): 'his epistles to the'}
+               ('acts', 355): 'and there were in the',
+               ('acts', 356): 'and pavl rising vp and',
+               ('acts', 370): '@chap',
+               ('acts', 398): 'an angel s pavl had',
+               ('acts', 401): 'concerning this sect the heretikes',
+               ('romans', 419): '@chap',
+               ('romans', 434): 'collest two malesactors being',
+               ('romans', 447): '@chap',
+               ('1-corinthians', 465): 'and concerning the things whereos',
+               ('1-corinthians', 469): '@chap',
+               ('1-corinthians', 492): '@chap',
+               ('1-corinthians', 495): '@chap',
+               ('2-corinthians', 508): 'commend not ovr selves againe',
+               ('2-corinthians', 512): '@chap',
+               ('2-corinthians', 519): '@chap',
+               ('galatians', 528): 'it trve no more then',
+               ('ephesians', 545): '@chap',
+               ('ephesians', 549): 'be ye thersore solowers os',
+               ('philemon', 630): 'his epistles to the',
+               ('hebrews', 634): '@summary',
+               ('hebrews', 642): 'interpretation the king os ivstice',
+               ('hebrews', 645): 'lastly it soloweth os this',
+               ('hebrews', 647): 'bvt the svmme concerning those',
+               ('hebrews', 662): '@chap',
+               ('hebrews', 665): 'and benesicence avd commvnication do',
+               ('james', 671): 'is this to visite pvpilles',
+               ('james', 672): 'my brethren have not the',
+               ('james', 679): 'no that yov sall not',
+               ('1-peter', 685): '@summary',
+               ('1-peter', 686): 'as having the sreedom sor',
+               ('1-peter', 689): '@annhead',
+               ('1-peter', 690): '@chap',
+               ('1-john', 705): 'my litle children these things'}
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
@@ -249,7 +290,14 @@ CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the'
               ('apocalypse', 724): 'comming',
               ('apocalypse', 725): 'THE', ('apocalypse', 764): 'repre-', ('apocalypse', 770): 'chryſo-',
               # printed catchwords longer than the first word of the next page, read on the scan
-              ('matthew', 38): "''6. It is''", ('matthew', 44): "''13. Leade vs not:''", ('matthew', 91): "''11. A man''", ('matthew', 94): "''3. What''"}
+              ('matthew', 38): "''6. It is''", ('matthew', 44): "''13. Leade vs not:''", ('matthew', 91): "''11. A man''", ('matthew', 94): "''3. What''",
+              # clean catchwords at corrected page breaks (2026-11-27)
+              ('acts', 320): 'CHAP.', ('acts', 369): 'CHAP.',
+              ('romans', 433): 'Tvvo',
+              ('1-corinthians', 468): 'CHAP.',
+              ('2-corinthians', 507): 'mend', ('2-corinthians', 511): 'CHAP.',
+              ('hebrews', 633): "''By''", ('hebrews', 641): 'terpretation,',
+              ('1-peter', 684): "''Novv''", ('1-peter', 688): 'ANNOT.', ('1-peter', 689): 'CHAP.'}
 
 # Words the print hyphenates across a page break: wiki page -> (first part, rest, whole word).
 # Rendered {{hws|de|de{{ls}}ert.|title=desert.}} at the page end and {{hwe|{{ls}}ert.|de{{ls}}ert.}} at the next page's start.
@@ -269,7 +317,10 @@ SPLIT_WORDS = {('2-john', 717): ('excommuni', 'cated', 'excommunicated'),
                ('acts', 336): ('perſe', 'cute?', 'perſecute?'),
                # 185 ends "forgi-", 186 opens "uen"; 598 ends "Epipha-", 599 opens "nius"
                ('luke', 185): ('forgi', 'uen', 'forgiuen'),
-               ('1-timothy', 598): ('Epipha', 'nius', 'Epiphanius')}
+               ('1-timothy', 598): ('Epipha', 'nius', 'Epiphanius'),
+               # 507 ends "com-", 508 opens "mend"; 641 ends "in-", 642 opens "terpretation,"
+               ('2-corinthians', 507): ('com', 'mend', 'commend'),
+               ('hebrews', 641): ('in', 'terpretation,', 'interpretation,')}
 
 # Paragraph starts the OCR misses, each checked on the scan (wiki page in brackets):
 # beside a drop cap (31, 39, 56), on a page the OCR splits into two blocks (45), 10:40 (55),

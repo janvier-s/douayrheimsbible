@@ -481,9 +481,9 @@ def build_stream(book, ann):
             "{{c|{{smaller|Vvherevnto we ioyne for the readers behalfe, tvvo Tables of the tvvo cheefe Apoſtles, and a note of the reſt, as an abridgement of the ſaid booke, and a ſupply of ſome things not there mentioned.}}}}"
         )
         S[-1]['text'] += trailer
-    elif BOOK in ('1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon'):
-        next_book = {'1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews'}[BOOK]
-        ch_num = {'1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1}[BOOK]
+    elif BOOK in ('1-corinthians', '1-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon'):
+        next_book = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy', '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews'}[BOOK]
+        ch_num = {'1-corinthians': 16, '1-thessalonians': 5, '1-timothy': 6, '2-timothy': 4, 'titus': 3, 'philemon': 1}[BOOK]
         b2 = json.loads((DATA / f'{next_book}.json').read_text())
         if BOOK == 'titus':
             intro = {'text': b2['chapters'][0]['summary'], 'notes': []}
@@ -493,7 +493,9 @@ def build_stream(book, ann):
             lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'EPISTLE OF S. PAVL TO THE'), ('larger', 'HEBREVVES.')]
         else:
             intro = b2['intros'][0]
-            if BOOK == '1-thessalonians':
+            if BOOK == '1-corinthians':
+                lines = [('x-larger', '❧ THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE TO THE'), ('larger', 'CORINTHIANS.')]
+            elif BOOK == '1-thessalonians':
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE OF S. PAVL'), ('larger', 'TO THE THESSALONIANS.')]
             elif BOOK == '1-timothy':
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE OF S. PAVL'), ('larger', 'TO TIMOTHEE.')]
@@ -504,6 +506,7 @@ def build_stream(book, ann):
         def mark(m):
             t = next(notes)
             return '{{MOUTER|' + finish(t) + '}}' + ('* ' if t.startswith('*') else '')
+        arg_ital = (BOOK == '1-corinthians')  # 2 Corinthians Argument is set in italic on p. 496 (pdf496.jpg)
         paras = []
         for k, ptext in enumerate(re.split(r'\n\n|<br/?>', intro['text'])):
             ptext = re.sub(r'\s*<mn>([^<]*)</mn>\s*', lambda m: ' ⟦mn' + m.group(1) + '⟧', ptext.strip())
@@ -511,7 +514,7 @@ def build_stream(book, ann):
             for j, seg in enumerate(re.split(r'</?i>', ptext)):
                 lead, core, trail = re.match(r'^((?:\s|⟦[^⟧]*⟧)*)(.*?)((?:\s|⟦[^⟧]*⟧)*)$', seg, re.S).groups()
                 if core:
-                    core = core if (j % 2) != 1 else f"''{core}''"
+                    core = core if (j % 2) != (0 if arg_ital else 1) else f"''{core}''"
                 out += lead + core + trail
             parts = re.split(r'(⟦mn[^⟧]*⟧ ?)', out)
             for q in range(1, len(parts), 2):

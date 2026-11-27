@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. II.}}|{{sc|of s. iames.}}|643}}</noinclude>& to keepe him {{ls}}elf vn{{ls}}potted from this vvorld.⊣
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. I.}}|{{sc|of s. iames.}}|643}}</noinclude>is this, to vi{{ls}}ite pupilles and vvidovves in their tribulation: & to keepe him {{ls}}elf vn{{ls}}potted from this vvorld.⊣
 
 {{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. I.}}}}
 
@@ -19,6 +19,5 @@
 {{c|{{larger|{{sc|Chap. II.}}}}}}
 
 {{c|''Again{{ls}}t acception of per{{ls}}ons.'' 10 ''From al and euery {{ls}}inne vve mu{{ls}}t ab{{ls}}teine, hauing in al our wordes and deedes, the Iudgement before our eies: wherein vvorkes of mercie {{ls}}hal be required of vs,'' 14 ''and onely faith {{ls}}hal not auaile vs.'' 18 ''And that the Catholike by his workes {{ls}}heweth that he hath faith: whereas the Heretike hath no more faith then the Diuel, talke he of faith neuer {{ls}}o much, and of iu{{ls}}tification thereby onely, by the example of Abraham Ro.'' 4. ''For Abraham in deede vvas iu{{ls}}tified by workes al{{ls}}o,'' 25 ''and likewi{{ls}}e Rahab.''}}
-
-{{verse|chapter=2|verse=1|align=float}}{{outside L|''Lev.'' 19, 15. ''Deu.'' 1, 16. ''Pro.'' 24, 23. ''Eccl.'' 42, 1.}}{{dropinitial|M}}Y * brethren, Haue not the faith of our Lord {{sc|Iesvs}} Chri{{ls}}t of glorie {{sup|‖}} in acception of per{{ls}}ons. {{verse|chapter=2|verse=2|align=float}}† For if there {{ls}}hal enter into your a{{ls}}{{ls}}emblie a man hauing a golden ring in goodly appareil, and there {{ls}}hal enter in a poore man in homely attire, {{verse|chapter=2|verse=3|align=float}}† & you haue<noinclude>{{continues|re{{ls}}pect}}
+{{nop}}<noinclude>{{continues|MY}}
 {{sidenotes end}}</noinclude>
