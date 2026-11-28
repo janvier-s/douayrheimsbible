@@ -6,6 +6,7 @@ import difflib
 import json
 import os
 import re
+import unicodedata
 
 from . import text
 from .overrides import BARS, MANUAL_PARAS, NO_PARAS, PAGE_STARTS
@@ -272,3 +273,59 @@ def export_paragraphs(S, paras, out_dir, book_name=''):
         if (t.get('verse') == 1 and t.get('w') == 0) or manual or (i in paras and not t.get('nopara')):
             out.setdefault(str(t['ch']), []).append([t['verse'], t['w']])
     (out_dir / 'paragraphs.json').write_text(json.dumps(out))
+
+
+_TEMPLATE_NAME = re.compile(r'\{\{\s*[^|{}]*\|?|[a-z-]+=')
+
+
+def scan_words(s):
+    """The comparable words of a page (wiki body or OCR): 5+ letters, ſ/u-v/i-j/w-vv folded."""
+    s = _TEMPLATE_NAME.sub(' ', unicodedata.normalize('NFC', s)).lower()
+    s = s.replace('ſ', 's').replace('w', 'vv').replace('v', 'u').replace('j', 'i')
+    return set(re.findall(r'[a-z]{5,}', s))
+
+
+def page_shifts(bodies, scans, margin=0.15, min_words=30):
+    """Pages whose body matches a neighbouring scan better than its own: a dropped, doubled or
+    mis-sorted scan shifts every body after it (2 Paralipomenon 899-952, Nov 2026).
+
+    bodies, scans: parallel lists of page text. Returns [(index, own, neighbour_offset, neighbour)]."""
+    B = [scan_words(b) for b in bodies]
+    O = [scan_words(o) for o in scans]
+    bad = []
+    for n, bw in enumerate(B):
+        if len(bw) < min_words or len(O[n]) < min_words:
+            continue
+        own = len(bw & O[n]) / len(bw)
+        best = max(((d, len(bw & O[n + d]) / len(bw)) for d in (-1, 1) if 0 <= n + d < len(O) and len(O[n + d]) >= min_words),
+                   key=lambda x: x[1], default=None)
+        if best and best[1] > own + margin:
+            bad.append((n, own, best[0], best[1]))
+    return bad
+
+
+def page_number_shifts(scans, printed, run_len=2):
+    """Runs of pages whose scan's running head reads the printed number of a neighbouring page.
+
+    The OCR reads about two heads in three and misreads a lone one by ±1 rarely (4 in ~1100,
+    never twice running), so run_len consecutive reads off by the same d mean the scan list itself
+    is shifted against the page numbers (a dropped or doubled scan), which page_shifts cannot see.
+    scans: page OCR texts; printed: the printed page number each should carry.
+    Returns [(first index of the run, d, run length)]."""
+    reads = []
+    for n, (s, want) in enumerate(zip(scans, printed)):
+        head = ' '.join(s.splitlines()[:4])
+        nums = {int(x) for x in re.findall(r'(?<!\d)(\d{1,4})(?!\d)', head)}
+        if want in nums:
+            reads.append((n, 0))
+        elif {want - 1, want + 1} & nums and not {want - 1, want + 1} <= nums:
+            reads.append((n, 1 if want + 1 in nums else -1))
+    out, i = [], 0
+    while i < len(reads):
+        j = i
+        while j + 1 < len(reads) and reads[j + 1][1] == reads[i][1]:
+            j += 1
+        if reads[i][1] and j - i + 1 >= run_len:
+            out.append((reads[i][0], reads[i][1], j - i + 1))
+        i = j + 1
+    return out

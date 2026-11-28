@@ -136,6 +136,10 @@ BARS = {('mark', 1, 12): [(9, 8)], ('mark', 1, 35): [(11, 10)], ('mark', 6, 9): 
         ('matthew', 26, 27): [(None, 4)], ('matthew', 26, 75): [(24, 23)],
         ('matthew', 28, 20): [(15, 17)]}
 
+# Pages the page guard (generate.page_guard) may pass although their body matches a neighbouring
+# scan better than their own, each checked on the scan: (book, wiki page): reason.
+SHIFT_OK = {}
+
 # Page starts the alignment gets wrong, each checked on the scan: the page's
 # first words (normalised as in norm(), joined by spaces).
 # '@annhead' / '@chap': the page opens with the ANNOTATIONS or CHAP. heading.

@@ -271,6 +271,11 @@ def _order_ot_tsvs(book, bdir, tsvs):
     # A scan that lost its slot to a neighbour but sits between two kept scans is a real page whose
     # <pb> the XML merged or duplicated (2 Paralipomenon scan 011): keep it, in file order.
     keep_extra = {i for i in lost if i - 1 in kept and i + 1 in kept and 0 < i < len(tsvs) - 1}
+    dropped = sorted(set(lost) - keep_extra)
+    if dropped:  # the page guard in generate.py fails the run if this shifts the pages
+        import sys
+        sys.stderr.write(f'{book}: scan order dropped {", ".join(lost[i].name for i in dropped)} '
+                         '(its text best matches an XML page another scan holds)\n')
     if not keep_extra:
         return [by_slot[slot][2] for slot in sorted(by_slot)]
     return [t for i, t in enumerate(tsvs) if i in kept or i in keep_extra]

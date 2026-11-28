@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, SPLIT_SUMMARIES)
+                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -1155,6 +1155,31 @@ def write_argument_pages(body, wiki, run=None):
                                             '<noinclude>' + text.unitalic_digits(to_ls(foot)) + '</noinclude>\n'))
 
 
+def page_guard(run, pages, bodies, cfg_raw, maxp):
+    """Errors that mean a page's body is not that page's text: too few scans for the books.json range
+    (one was dropped: page 953 never generated), or bodies matching a neighbouring scan (all of
+    2 Paralipomenon 899-952 posted one page off, Nov 2026). Exempt pages: overrides.SHIFT_OK."""
+    errs = []
+    want = cfg_raw['last'] - run.first + 1 if 'last' in cfg_raw and maxp is None else None
+    if want is not None and not run.cfg.scripture_pages and len(pages) < want:
+        errs.append(f'books.json {run.book} runs {run.first}-{cfg_raw["last"]} ({want} pages) but the OCR has only '
+                    f'{len(pages)} scans: a scan is missing or was dropped by the ordering, and the bodies after it shift')
+    for n, own, d, other in alignmod.page_shifts(bodies, [p.get('text', '') for p in pages]):
+        wiki = run.first + n
+        if (run.book, wiki) in SHIFT_OK:
+            continue
+        errs.append(f'p.{wiki}: body matches scan {pages[n + d]["src"]} ({other:.0%}) better than its own '
+                    f'{pages[n]["src"]} ({own:.0%}): pages shifted by {d:+d}')
+    texts = [p.get('text', '') for p in pages]
+    for n, d, k in alignmod.page_number_shifts(texts, [run.first + i - run.vol.page_offset for i in range(len(pages))]):
+        wiki = run.first + n
+        if (run.book, wiki) in SHIFT_OK:
+            continue
+        errs.append(f'p.{wiki}: from scan {pages[n]["src"]}, {k} running heads in a row read the printed number '
+                    f'{d:+d} from the page they are placed on: the scan list is shifted (a scan dropped or doubled before it)')
+    return errs
+
+
 def main(argv):
     orn_flag = '--ornaments' in argv
     argv = [a for a in argv if a != '--ornaments']
@@ -1195,6 +1220,7 @@ def main(argv):
     run.out.mkdir(parents=True, exist_ok=True)
     report = []
     qa_warnings = []
+    shift_bodies = []
     verso_t, recto_t = run.cfg.running
     ital_carry = False
     carried_note = ''
@@ -1281,6 +1307,7 @@ def main(argv):
                                               # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
                                               '</noinclude>' + page_body + '<noinclude>' + page_foot + '</noinclude>\n'))
         report.append(f'{wiki} {p["src"]} ch{p["chapters"]} tokens {a}-{b} match {quality[n]:.0%}')
+        shift_bodies.append(page_body)
         # Structural QA checks for new books: flag shifted page breaks, missing Arguments, orphans, & split-note candidates
         ocr_w = len(re.findall(r'[A-Za-zſ]{2,}', p.get('text', '')))
         wiki_plain = re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', ' ', page_body)
@@ -1299,6 +1326,7 @@ def main(argv):
             for nm in re.finditer(r'\{\{outside (?:R?L|R)\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}', page_body):
                 if nm.start() >= len(page_body) * 0.82 and len(nm.group(1)) >= 140:
                     qa_warnings.append(f'  p.{wiki}: long foot margin note ({len(nm.group(1))} chars) — check SPLIT_NOTES')
+    guard = page_guard(run, pages, shift_bodies, cfg_raw, maxp)
     if qa_warnings:
         report.append('\nQA warnings (check before proofing):')
         report.extend(qa_warnings)
@@ -1309,9 +1337,15 @@ def main(argv):
     report.append('\nMacron candidates (page, OCR, ours):')
     for i, raw, ours in run.macron:
         report.append(f'  {run.first + i} ocr {raw!r}  ours …{ours!r}')
+    if guard:
+        report.append('\nPAGE GUARD ERRORS (bodies are not their own pages; fix the scan order or PAGE_STARTS):')
+        report.extend('  ' + e for e in guard)
     (run.out / 'report.txt').write_text('\n'.join(report) + '\n')
     print('\n'.join(report[:40]))
     if qa_warnings:
         print('\nQA warnings (check before proofing):')
         print('\n'.join(qa_warnings))
-
+    if guard:
+        sys.stderr.write('PAGE GUARD (bodies are not their own pages; do not post):\n' + '\n'.join('  ' + e for e in guard) + '\n')
+        if os.environ.get('RHEMES_GUARD') != 'warn':
+            sys.exit(2)
