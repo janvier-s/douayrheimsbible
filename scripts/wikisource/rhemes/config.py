@@ -15,7 +15,8 @@ Keys of a book in books.json (only `first` and `last` are required):
   argument_intros   intros printed as the Argument, in print order (default [0]; Romans: [1, 0],
                     the General Argument of the Epistles, then its own)
   argument_roman    the Argument is set in roman with italic quotations (the data's <i> is italic);
-                    Mark's, Luke's and John's are italic
+                    Mark's, Luke's and John's are italic. A list names the intros set in roman
+                    (1 Esdras [1]: the fifth-age Continuance essay is roman, its Argument italic)
   first_head_cha    the first page's head prints the chapter beside the page number
                     (mark 115: "CHA. I." … "87")
   scripture_pages   number of scripture pages (excluding end-matter tables/creed) for book alignment
@@ -46,7 +47,7 @@ class Book(NamedTuple):
     title_lines: tuple | None = None  # optional ((size, text), ...) overriding hardcoded NT title patterns
     argument_page: int | None = None
     argument_intros: tuple = (0,)
-    argument_roman: bool = False
+    argument_roman: bool | tuple = False  # True, False, or the intro indexes set in roman
     first_head_cha: bool = False
     scripture_pages: int | None = None
     running: tuple | None = None
@@ -66,6 +67,8 @@ def from_dict(name, d):
     d = dict(d)
     if 'argument_intros' in d:
         d['argument_intros'] = tuple(d['argument_intros'])
+    if isinstance(d.get('argument_roman'), list):
+        d['argument_roman'] = tuple(d['argument_roman'])
     if isinstance(d.get('sidenotes'), list):
         d['sidenotes'] = tuple(d['sidenotes'])
     if 'running' in d:

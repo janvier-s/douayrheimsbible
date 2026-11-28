@@ -2,7 +2,10 @@
 Plain per-book values are in books.json (config.py). Moved verbatim from generate.py."""
 
 # The title lines as printed, where the title does not split at its last ' OF'.
-ARGUMENT_TITLES = {('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger', 'THE ACTES OF THE'), ('larger', 'APOSTLES.')],
+ARGUMENT_TITLES = {('1-esdras', 1): [('x-larger', 'THE CONTINVANCE OF THE CHVRCH'), ('larger', 'AND RELIGION, IN THE FIFTH AGE.'),
+                                   ('', 'From the fundation of the Temple, to the captiuitie in Babylon. The ſpace of 430. yeares.')],
+                   ('1-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKES OF ESDRAS.')],
+                   ('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger', 'THE ACTES OF THE'), ('larger', 'APOSTLES.')],
                    ('romans', 1): [('x-larger', '❧ THE ARGVMENT OF THE'), ('larger', 'EPISTLES IN GENERAL.')],
                    ('romans', 0): [('larger', 'THE TIME VVHEN THE EPISTLE'), ('larger', 'TO THE ROMANES VVAS VVRITTEN,'),
                                    ('larger', "''and the Argument thereof.''")],
@@ -53,7 +56,13 @@ ARGUMENT_TITLES = {('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger',
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
                    'romans': ['beleeued him to be', 'any Catholike of this time.', 'Gal. 4. ſaying', 'may, and geuing no offence'],
-                   'apocalypse': ['comming of Antichriſt: After al']}
+                   'apocalypse': ['comming of Antichriſt: After al'],
+                   # pp. 954-963: the fifth-age Continuance essay, then the Argument of Esdras (print pb 935-943).
+                   # (snippet, word, n): the page breaks inside that word of the snippet, after its first n letters.
+                   '1-esdras': ["Temple. 3. ''Reg.", "3. ''Reg.'' 15. 4. ''Reg.'' 23.",
+                                ('obſerue his commandmentes:', 'commandmentes', 7), 'twentie yeares, his ſonne',
+                                "''Contrariwiſe''", 'heauen, that it rayned', "altars, ''and'' imaginarie",
+                                ('he anſwered,', 'anſwered', 5), "''admonished Prieſtes"]}
 
 # John's Argument is two scan pages (pdf242-243), the word Pas-sion broken at the page end:
 # (letters before the break, the word that follows the broken one); the whole word is read from the data.
@@ -394,7 +403,9 @@ PAGE_STARTS = {('2-paralipomenon', 939): 'phase to ovr lord the god os israel co
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
-CATCHWORDS = {('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the', ('john', 247): 'CHAP. II.', ('john', 249): 'to',
+CATCHWORDS = {('1-esdras', 956): 'mentes:', ('1-esdras', 958): 'Contrari-', ('1-esdras', 959): 'heauen', ('1-esdras', 961): 'red,',
+              ('1-esdras', 962): 'admonished',
+              ('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the', ('john', 247): 'CHAP. II.', ('john', 249): 'to',
               ('john', 251): 'led.', ('john', 252): 'CHAP.', ('john', 253): 'band.', ('john', 254): 'haue', ('john', 256): 'AFTER', ('john', 259): 'that', ('john', 260): 'to',
               ('john', 263): 'ANNOT.', ('john', 264): 'nedly', ('john', 265): "''62. If''", ('john', 266): 'Schiſma-', ('john', 267): 'ueiled.', ('john', 269): 'AND', ('john', 270): '† Againe', ('john', 271): 'God',
               ('john', 272): 'CHAP.', ('john', 275): 'Amen,', ('john', 276): 'of', ('john', 277): "''1. Climeth''", ('john', 280): 'therfore',

@@ -1080,7 +1080,8 @@ def write_argument(book, wiki, run=None):
         body = '\n\n'.join(cont_paras) + '\n\n{{rule|80%}}\n\n' + argument_body(book['intros'][0], 0, roman, run=run)
     else:
         for ii in cfg.argument_intros:
-            body += ('\n\n' if body else '') + argument_body(book['intros'][ii], ii, roman, run=run)
+            r = (ii in roman) if isinstance(roman, tuple) else roman
+            body += ('\n\n' if body else '') + argument_body(book['intros'][ii], ii, r, run=run)
     write_argument_pages(body, wiki, run=run)
 
 
@@ -1102,7 +1103,8 @@ def argument_body(intro, ii, roman, run=None):
     if not lines:
         t1, t2 = re.match(r'(.* OF) (.*)', intro['title']).groups()
         lines = [('x-larger', t1), ('larger', t2)]
-    head = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in lines)
+    # a line with no size is set at the text size (1 Esdras 954: the essay's subtitle)
+    head = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' if size else f'{{{{c|{line}}}}}' for size, line in lines)
     return re.sub(r'<sup>([^<]*)</sup>', r'{{sup|\1}}', head + '\n\n' + '\n\n'.join(paras))
 
 
@@ -1121,9 +1123,16 @@ def write_argument_pages(body, wiki, run=None):
         pages = [body[:i] + '{{hws|' + to_ls(first) + '|' + to_ls(full) + '|title=' + clean_title + '}}',
                  '{{hwe|' + to_ls(cont) + '|' + to_ls(full) + '|title=' + clean_title + '}}' + body[i + len(full):]]
     for snippet in ARGUMENT_BREAKS.get(book_name, []):
-        i = pages[-1].index(snippet)
-        left_page = pages[-1][:i].rstrip(' ')
-        right_page = pages[-1][i:]
+        if isinstance(snippet, tuple):  # the break falls inside a word (1 Esdras command-/mentes)
+            snip, word, cut = snippet
+            i = pages[-1].index(snip) + snip.index(word)
+            clean_title = word.replace('ſ', 's')
+            left_page = pages[-1][:i] + '{{hws|' + to_ls(word[:cut]) + '|' + to_ls(word) + '|title=' + clean_title + '}}'
+            right_page = '{{hwe|' + to_ls(word[cut:]) + '|' + to_ls(word) + '|title=' + clean_title + '}}' + pages[-1][i + len(word):]
+        else:
+            i = pages[-1].index(snippet)
+            left_page = pages[-1][:i].rstrip(' ')
+            right_page = pages[-1][i:]
         if left_page.count("''") % 2 != 0:
             left_page += "''"
             right_page = "''" + right_page
@@ -1147,6 +1156,9 @@ def write_argument_pages(body, wiki, run=None):
             arg_text += '\n{{nop}}'  # the next page opens a book
         left = pg % 2 == 0 or (k == 0 and book_name in ('mark', 'luke'))  # Mark's and Luke's published first page
         head = f'{{{{rh|{pg - page_offset}||}}}}' if left else f'{{{{rh|||{pg - page_offset}}}}}'
+        ov = run.vol.render_running(pg, printed=pg - page_offset, verso='', recto='', cha='') if run is not None else None
+        if ov is not None:  # the Argument pages' own running heads (1 Esdras 955-963: "Continuance of the")
+            head = ov
         arg_text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', arg_text)  # John: the print's centred heading
         arg_body = text.unitalic_digits(to_ls(sc_wiki(arg_text)))
         title_cap = run.vol.rh_title_cap if run is not None else False

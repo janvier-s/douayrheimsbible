@@ -560,5 +560,36 @@
 			[952, 952, ["Ioachaz. Ioakim.", "Ioachim. Sedecias."]],
 			[953, 953, "Captiuitie of Iuda."]
 		]
+	},
+	"1-esdras": {
+		"first": 954,
+		"last": 982,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 954,
+		"argument_intros": [1, 0],
+		"argument_roman": [1],
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE FIRST BOOKE"],
+			["x-larger", "OF ESDRAS."]
+		],
+		"running": ["FIRST BOOKE", "OF ESDRAS."],
+		"running_topics": [
+			[964, 964, ""],
+			[965, 965, "Cyrus."],
+			[966, 966, "Cyrus. Zorobabel."],
+			[967, 968, "Cyrus. Iosue."],
+			[969, 969, "Cyrus. Zorobabel."],
+			[970, 970, "Artaxerxes."],
+			[971, 973, "Darius"],
+			[974, 975, "Artaxerxes."],
+			[976, 977, "Artaxerxes"],
+			[978, 979, "Artaxerxes."],
+			[980, 980, "Artaxerxes"],
+			[981, 981, ""],
+			[982, 982, "Artaxerxes"]
+		]
 	}
 }
