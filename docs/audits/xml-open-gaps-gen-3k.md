@@ -13,26 +13,20 @@ XML file: `original-douay-rheims-ot/A11777.xml`. "pb" is the printed page; add 2
 | Note aligned with its own JSON note (`notealign.py`): diff of the token lists, ties settled by the neighbouring notes or the note length; 11 of these replace misread XML letters around the gap (`wordfix-edits-4-notealign.tsv`) | 37 | fb244a5 |
 | Short notes placed by the body words before the note mark (`notealign.py --by-anchor`); the JSON note or cross reference of that verse gives the reading (`wordfix-edits-5-anchor.tsv`) | 13 | ac1fe5b |
 | Last scan pass: crops anchored at the note's place in the body; two lone marks were the note's :: (n="::" now) | 17 | 6af4a49 |
+| Owner's decision: Greek (foreign) gap filled from the JSON, Exodus p. 167 note replaced with the print text, two empty notes (Genesis p. 4, 1 Kings p. 632) removed; Job p. 1081's Greek done too | 4 (+2 in Job) | 60f59b0 |
 
-That leaves **4 gap elements of the original 1,059**. The JSON-based passes (75a667e, fb244a5 and ac1fe5b) were not read on the scan: the odr-original JSON, which is a separate transcription of the print, is the evidence. The gap count outside Genesis to 3 Kings is unchanged (2,361).
+**Genesis to 3 Kings has no gaps left.** The JSON-based passes (75a667e, fb244a5 and ac1fe5b) were not read on the scan: the odr-original JSON, which is a separate transcription of the print, is the evidence. Outside Genesis to 3 Kings, 2,359 gaps remain. That is 2,361 less the two in the Job p. 1081 note, and those two were the file's only foreign gaps.
 
 c0920bd also corrects a misreading in ac5504c. In 1 Kings p. 594, the margin reads "gouer-|noures. S. Greg.", not "yeares.".
 
-## XML note text that differs from the print
+## XML note text that differed from the print
 
-These notes are more than a gap: the XML transcribed a different text. They are left as they are.
-
-- **Exodus p. 167.** The XML has "Ioſeph died firſt of the twelue bre-theren … Chronolog. ⁂." The print reads "The yeares of Ioſeph dying firſt of Iacobs ſonnes, Gen. 50. and of Leui liuing longeſt … Chronol. Hebr.", and the JSON has the print text.
-- **Exodus p. 174.** "E●o. 4● ▪" is printed "Exo. 4. 8.". Only "Exo." is filled.
+- **Exodus p. 167.** The XML had a different text ("Ioſeph died firſt of the twelue bretheren … Chronolog. ⁂."). It was replaced with the print's text in 60f59b0.
+- **Exodus p. 174.** "E●o. 4● ▪" is now the print's "Exo. 4. 8." (6af4a49).
 
 ## Still open
 
-| Book | pb | Gap | Why it is left |
-|---|---|---|---|
-| genesis | 19 | `<gap reason="foreign">` before ". Eccli. 44 Heb. 11." | EEBO did not transcribe the Greek. The JSON has it (5:24a3 mn6: Καὶ ὀυχ ἑυρίσκετο …). Filling foreign gaps is a separate decision for the whole file. |
-| exodus | 167 | "Chronolog. ⁂." | The XML note is a different text from the print (see above). |
-| genesis | 4 | a note that is only "●" | Nothing is printed in either margin at that place on the scan. It may be a stray mark. |
-| 1-kings | 632 | a note that is only "●" | Same: the margin there holds only "to. 2. pag. 210." and "loco citato.". |
+Nothing in Genesis to 3 Kings.
 
 ## JSON differs from the print
 
