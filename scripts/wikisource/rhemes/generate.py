@@ -15,7 +15,7 @@ from pathlib import Path
 from .sources import book_pages
 from . import align as alignmod, config, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
-                        SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
+                        SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
@@ -877,6 +877,8 @@ def render_verse(v, ch, run=None):
         # OT compound <na>(c)[1]</na> often pairs an outer gloss (c) with a numeric Scripture citation ([1])
         if unstarred and lbl.isdigit() and ITALIC_REF.match(n.get('text', '')):
             return tag + '{{MINNER|' + f"''{n['text']}''" + '}}'
+        if (book_name, ch, v['verse'], lbl) in STAR_NOTES:
+            return tag + '{{MINNER|' + n['text'] + '}}* '
         side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
             return tag + '{{' + side + '|' + n['text'] + '}}'

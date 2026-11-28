@@ -1,3 +1,1 @@
 # Gaps left in a book's XML span on purpose: book<TAB>pb<TAB>token (as rh.py xml-gaps shows it)<TAB>reason. Read by rh.py xml-gaps status and rh.py status.
-2-esdras	989	no●	p. 989 (Annotations concerning the bookes of Tobias … Machabees, printed after 2 Esdras) has no scan or OCR in ~/facsimiles, and the tobias JSON argument is in modern spelling; read it when Tobias is prepared
-2-esdras	989	●acobus.	same page as no● (p. 989); probably Iacobus

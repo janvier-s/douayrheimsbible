@@ -33,3 +33,9 @@ Applied as ledger entries in `wikisource/1609-douai-ot-vol1/fixes/2-paralipomeno
 
 - **p. 930 margin.** The XML reads "fanious"; the print has "famous". This is an XML misread away from any gap.
 - **Page 925.** The print marks the "vvekelie vvatch" note with `*` in the left margin. The page renders it as `∷` on the right.
+
+## Follow-up (2026-11-28): the open items closed
+
+- **2 Esdras p. 989.** Printed p. 989 lies past the vol. 1 PDF (wiki 1008 = printed 988), so there is still no scan. Filled from the Peters reprint (`~/facsimiles/ocr-2026-11-12/peters-columns/v1/p-980.txt`), checked for letter identity only: "no●" → "nor" (Peters "nor"; the same Annotations, earlier, read "lewes Canon, nor at firſt"), and the margin "●acobus." → "Iacobus." (Peters "Jacobus."; the print sets J as I). Rows in `~/facsimiles/xml-gaps-ot/1-paralipomenon-2-esdras/e-peters.tsv`. Volume 1 now has no open gaps except the two EEBO duplicate pages.
+- **p. 930 (printed).** XML "fa-|nious" → "fa-|mous"; Transkribus and Vision both read "mous,".
+- **Page 925.** New override `STAR_NOTES` (overrides.py): a verse gloss the print marks with `*` and sets in the inner margin renders like a starred citation. 2 Par 23:5 now reads `* {{outside L|''the vvekelie vvatch''.}}`; checked on scan 2-paralipomenon-036. Lint needs `--allow-loss quad:925` (two ∷ fewer, decided). Page 925 needs a repost (it already did, for the round-2 text fix).
