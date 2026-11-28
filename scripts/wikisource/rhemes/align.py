@@ -244,6 +244,13 @@ def apply_page_starts(S, starts, book_name='', first=0):
                 continue
             print(f'warning: page start override for {first + n} not found near the estimate')
             continue
+        if want.startswith('~'):  # a token whose wikitext contains this text (a heading set as one token)
+            hits = [i for i in range(lo, hi) if want[1:] in S[i]['text']]
+            if hits:
+                starts[n] = min(hits, key=lambda i: abs(i - starts[n]))
+            else:
+                print(f'warning: page start override for {first + n} not found near the estimate')
+            continue
         want = want.split()
         cands = [i for i in range(lo, hi) if S[i]['norm'] == want[0]]
         for i in sorted(cands, key=lambda i: abs(i - starts[n])):

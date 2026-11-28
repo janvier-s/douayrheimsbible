@@ -15,6 +15,7 @@ COMMANDS = {
     'triage': ('triage', []),            # [BOOK…] [--detail KIND] [--accept BOOK KIND] …
     'diff xml': ('xmldiff', []),         # BOOK [out.tsv]
     'diff ocr': ('ocrdiff', []),         # BOOK OUT_DIR
+    'page-breaks': ('pagebreaks', []),   # [BOOK…] [--pages DIR] [--sheet DIR]: breaks vs the print's catchwords
     'reconcile': ('reconcile', []),      # diff|ladder|adopt|write|verify BOOK …
     'status': ('reconcile', ['status']), # [--write]
     'fetch': ('wikifetch', []),          # FIRST-LAST OUT_DIR [--index …]

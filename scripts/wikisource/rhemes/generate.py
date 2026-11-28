@@ -13,7 +13,7 @@ import json, os, re, sys
 from pathlib import Path
 
 from .sources import book_pages
-from . import align as alignmod, config, paths, sources, text, volume
+from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK)
@@ -578,6 +578,7 @@ def build_stream(book, ann, run=None):
                     is_in = bool(ITALIC_REF.match(t)) or (
                         run is not None and run.vol.unstarred_refs
                         and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t)))
+                        and not re.fullmatch(r'\d+\.?', t.strip())  # a bare item number ('1.') sits outside (1 Par 2)
                     )
                     side = 'MINNER' if is_in else 'MOUTER'
                     out.append(f'{{{{{side}|' + finish(t, run=run) + '}}')
@@ -609,7 +610,15 @@ def build_stream(book, ann, run=None):
             pre = ''.join('{{MINNER|' + f"''{finish(r, run=run)}''" + '}}' for r in refs)
             if s:
                 sp = SPLIT_SUMMARIES.get((book_name, ch))
-                if sp and sp in s:
+                if isinstance(sp, tuple):  # (text before the word, (first part, rest, whole word)): split inside a word
+                    before, (pfx, sfx, full) = sp
+                    k = s.index(before + full) + len(before)
+                    title = full.replace('ſ', 's')
+                    S += tokens_of(pre + "{{c|''" + finish(s[:k].rstrip(), run=run) + ' {{hws|' + to_ls(pfx) + '|' + to_ls(full)
+                                   + '|title=' + title + "}}''}}", block=True, ch=ch, kind='summary')
+                    S += tokens_of("{{c|''{{hwe|" + to_ls(sfx) + '|' + to_ls(full) + '|title=' + title + '}}'
+                                   + finish(s[k + len(full):], run=run) + "''}}", block=True, ch=ch, kind='summary_cont')
+                elif sp and sp in s:
                     k = s.index(sp) + len(sp)
                     S += tokens_of(pre + "{{c|''" + finish(s[:k].rstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary')
                     S += tokens_of("{{c|''" + finish(s[k:].lstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary_cont')
@@ -1046,6 +1055,15 @@ def split_margin_note(page_body, spec):
 
 
 
+def _auto_split(sp, S, k):
+    """A split pagebreaks.refine() found, while the page it names still opens with that word
+    (an override may have moved the start): (first part, rest, whole word) or None."""
+    if not sp or k >= len(S):
+        return None
+    plain = re.sub(r"\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|''|[‖∷*†]", '', S[k]['text'].replace('{{ls}}', 'ſ')).strip()
+    return sp if plain.startswith(sp[2]) else None
+
+
 def apply_page_starts(S, starts, run=None):
     return alignmod.apply_page_starts(S, starts, book_name=run.book if run is not None else BOOK,
                                       first=run.first if run is not None else FIRST)
@@ -1224,6 +1242,12 @@ def main(argv):
     pages = book_pages(run.book, os.environ.get('WS_OCR') or run.cfg.ocr)[:max_p]
     run.out.mkdir(parents=True, exist_ok=True)
     starts, paras, quality = align(pages, S, run=run)
+    auto_split, break_log, vis_edges = {}, [], []
+    if run.vol.vision_breaks and not (sources._tk_dir() / run.book / 'manifest.json').exists():
+        # the printed catchword fixes each break (PAGE_STARTS / SPLIT_WORDS / CATCHWORDS still win)
+        starts, auto = pagebreaks.refine(S, starts, pages, sources._tk_dir(), log=break_log, first=run.first)
+        vis_edges = [pagebreaks.edges(pagebreaks.vision_tsv(p['src'], sources._tk_dir())) for p in pages]
+        auto_split = {run.first + k: v for k, v in auto.items()}
     apply_page_starts(S, starts, run=run)
     (run.out / 'tokens.json').write_text(json.dumps(
         [dict(ch=t.get('ch'), verse=t.get('verse'), w=t.get('w'), ann=t.get('ann'), kind=t['kind'], text=SENT.sub('', t['text']),
@@ -1268,16 +1292,20 @@ def main(argv):
                 sep = '\n'
             body += sep + t['text']
         body = tidy_space(SENT.sub('', body))
-        sp = SPLIT_WORDS.get((run.book, wiki))
+        sp = SPLIT_WORDS.get((run.book, wiki)) or _auto_split(auto_split.get(wiki), S, b)
         if sp:
             clean_title = sp[2].replace('ſ', 's')
-            body += ' {{hws|' + to_ls(sp[0].rstrip('-')) + '|' + to_ls(sp[2]) + '|title=' + clean_title + '}}'
-        sp = SPLIT_WORDS.get((run.book, wiki - 1))
+            hws = '{{hws|' + to_ls(sp[0].rstrip('-')) + '|' + to_ls(sp[2]) + '|title=' + clean_title + '}}'
+            if b < len(S) and ("''" + sp[2] in S[b]['text'] or "''" + to_ls(sp[2]) in S[b]['text']):
+                hws = "''" + hws + "''"  # an italic word stays italic on both pages
+            body += ' ' + hws
+        sp = SPLIT_WORDS.get((run.book, wiki - 1)) or _auto_split(auto_split.get(wiki - 1), S, a)
         if sp:
-            m = re.match(r'^((?:\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[*∷†‖] ?)*)' + re.escape(sp[2]), body)
+            m = re.match(r"^((?:\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[*∷†‖] ?|''|\s)*)" + re.escape(to_ls(sp[2])), body) \
+                or re.match(r"^((?:\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[*∷†‖] ?|''|\s)*)" + re.escape(sp[2]), body)
             assert m, (wiki, body[:80])
             clean_title = sp[2].replace('ſ', 's')
-            body = body[:m.end() - len(sp[2])] + '{{hwe|' + to_ls(sp[1]) + '|' + to_ls(sp[2]) + '|title=' + clean_title + '}}' + body[m.end():]
+            body = body[:m.start() + len(m.group(1))] + '{{hwe|' + to_ls(sp[1]) + '|' + to_ls(sp[2]) + '|title=' + clean_title + '}}' + body[m.end():]
         # italics are balanced per page (an unclosed '' breaks the page view): close at the page end, reopen on the next
         if ital_carry:
             body = "''" + body
@@ -1302,6 +1330,11 @@ def main(argv):
             # the next page opens with a heading: take the print's catchword ("Annot-", "Chap.") from the OCR
             tail = [l for l in p['text'].splitlines() if l.strip()]
             catch = CATCHWORDS.get((run.book, wiki)) or (tail[-1].split()[-1] if tail else '')
+        if run.vol.vision_breaks and b < len(S) and n < len(vis_edges) and vis_edges[n]:
+            catch = pagebreaks.print_catch(vis_edges[n]['catch'], S, bc, _catch, catch,
+                                           heading=S[b]['kind'] in ('annhead', 'chap', 'title'))
+        if (run.book, wiki) not in SPLIT_WORDS and _auto_split(auto_split.get(wiki), S, b):
+            catch = to_ls(auto_split[wiki][1])  # the print's catchword is the rest of the split word
         catch = CATCHWORDS.get((run.book, wiki), catch)
         foot = footer(catch, ital_carry=ital_carry)
         if sidenotes:
@@ -1351,6 +1384,10 @@ def main(argv):
     report.append('\nMacron candidates (page, OCR, ours):')
     for i, raw, ours in run.macron:
         report.append(f'  {run.first + i} ocr {raw!r}  ours …{ours!r}')
+    if break_log:
+        report.append('\nPAGE BREAKS moved to the printed catchword (pagebreaks.refine; check with rh.py page-breaks --sheet):')
+        report += break_log
+        report.append('  split words: ' + ', '.join(f"{n}: {v[0]}-|{v[1]}" for n, v in sorted(auto_split.items())) if auto_split else '  split words: none')
     if guard:
         report.append('\nPAGE GUARD ERRORS (bodies are not their own pages; fix the scan order or PAGE_STARTS):')
         report.extend('  ' + e for e in guard)
