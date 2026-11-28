@@ -2,7 +2,8 @@
 Plain per-book values are in books.json (config.py). Moved verbatim from generate.py."""
 
 # The title lines as printed, where the title does not split at its last ' OF'.
-ARGUMENT_TITLES = {('1-esdras', 1): [('x-larger', 'THE CONTINVANCE OF THE CHVRCH'), ('larger', 'AND RELIGION, IN THE FIFTH AGE.'),
+ARGUMENT_TITLES = {('2-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE BOOKE'), ('larger', 'OF NEHEMIAS.')],
+                   ('1-esdras', 1): [('x-larger', 'THE CONTINVANCE OF THE CHVRCH'), ('larger', 'AND RELIGION, IN THE FIFTH AGE.'),
                                    ('', 'From the fundation of the Temple, to the captiuitie in Babylon. The ſpace of 430. yeares.')],
                    ('1-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKES OF ESDRAS.')],
                    ('acts', 0): [('x-larger', '❧ THE ARGVMENT OF'), ('larger', 'THE ACTES OF THE'), ('larger', 'APOSTLES.')],
@@ -152,7 +153,8 @@ SHIFT_OK = {}
 # Page starts the alignment gets wrong, each checked on the scan: the page's
 # first words (normalised as in norm(), joined by spaces).
 # '@annhead' / '@chap': the page opens with the ANNOTATIONS or CHAP. heading.
-PAGE_STARTS = {('2-paralipomenon', 939): 'phase to ovr lord the god os israel covnsel',
+PAGE_STARTS = {('2-esdras', 991): '@chap', ('2-esdras', 997): '@chap', ('2-esdras', 1002): 'and the princes',
+               ('2-paralipomenon', 939): 'phase to ovr lord the god os israel covnsel',
                ('2-paralipomenon', 940): 'ossered holocavstes in the hovse os ovr lord',
                ('jude', 722): 'sor the body os moyses',
                ('jude', 723): '@annhead',
@@ -403,7 +405,7 @@ PAGE_STARTS = {('2-paralipomenon', 939): 'phase to ovr lord the god os israel co
 
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
-CATCHWORDS = {('1-esdras', 956): 'mentes:', ('1-esdras', 958): 'Contrari-', ('1-esdras', 959): 'heauen', ('1-esdras', 961): 'red,',
+CATCHWORDS = {('2-esdras', 996): 'CHAP.', ('2-esdras', 982): 'THE', ('1-esdras', 956): 'mentes:', ('1-esdras', 958): 'Contrari-', ('1-esdras', 959): 'heauen', ('1-esdras', 961): 'red,',
               ('1-esdras', 962): 'admonished',
               ('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the', ('john', 247): 'CHAP. II.', ('john', 249): 'to',
               ('john', 251): 'led.', ('john', 252): 'CHAP.', ('john', 253): 'band.', ('john', 254): 'haue', ('john', 256): 'AFTER', ('john', 259): 'that', ('john', 260): 'to',
@@ -583,6 +585,7 @@ SPLIT_SUMMARIES = {
 # tuple value: (prefix_before_word, (hws_prefix, hwe_suffix, full_word)) for a hyphenated word
 #              broken across the page boundary inside a margin note.
 SPLIT_NOTES = {
+    ('2-esdras', 1003): ('E{{ls}}dras went againe to babylon, and obtayning a ', ('fa', 'uorable', 'fauorable')),
     ('matthew', 67): 'that gouerne',
     ('matthew', 82): 'of S. Paul Ian.',
     ('mark', 145): 'enemies frō his',

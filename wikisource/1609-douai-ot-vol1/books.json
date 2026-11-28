@@ -591,5 +591,23 @@
 			[981, 981, ""],
 			[982, 982, "Artaxerxes"]
 		]
+	},
+	"2-esdras": {
+		"first": 983,
+		"last": 1008,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"title_lines": [
+			["xx-larger", "THE BOOKE OF NEHEMIAS."],
+			["larger", "which also is called:"],
+			["x-larger", "THE SECOND OF ESDRAS."]
+		],
+		"running": ["SECOND BOOKE", "OF ESDRAS."],
+		"running_topics": [
+			[983, 983, ""],
+			[984, 1008, "Nehemias."]
+		]
 	}
 }
