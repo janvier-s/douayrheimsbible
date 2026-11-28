@@ -1,15 +1,23 @@
 """Fill each XML gap from the JSON word that fits it; vote the fill against Transkribus and Vision OCR.
 
-usage: fill.py gaps.json out.json
+vote(rows) sets, on each gap row from gaps.extract: cand (list of distinct fills at the top score), score,
+letters (per gap element), src, votes {tk, vision, tess: True/False/'case'/None per candidate}, verdict.
+Only verdict 'fill' is safe to apply without a scan. rows_for(rows) turns those into wordfix rows.
 Each row gains: cand (list of distinct fills at the top score), score, fill (chosen window text),
 letters (per gap element), src, ocr {tk, vision, tess: True/False/None}, verdict.
 """
-import sys, os, re, json, glob, csv, unicodedata
-from collections import defaultdict
+import csv
+import difflib
+import glob
+import json
+import os
+import re
+import unicodedata
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from paths import REPO, DATA, HERE, OCR, TK, BOOKS_JSON, PAGEMAPS
-BOOKS = json.load(open(BOOKS_JSON))
+from .paths import BOOKS_JSON, DATA, OCR, PAGE_OFFSET, PAGEMAPS, TK
+
+with open(BOOKS_JSON, encoding='utf-8') as _f:
+    BOOKS = json.load(_f)
 MK = '●⁂'
 
 
@@ -173,7 +181,7 @@ def fileno(book, pdf):
 
 
 def files(book, pb, eng):
-    n = fileno(book, pb + 20)
+    n = fileno(book, pb + PAGE_OFFSET)
     out = []
     for k in (0, -1, 1, -2, 2):
         m = n + k
@@ -233,7 +241,6 @@ def ocr_agrees(book, pb, cand, eng):
     nl, nr = onorm(lw), onorm(rw)
     nw = len(win.split())
     short = len(fs) <= 3
-    import difflib
     for p in files(book, pb, eng)[:3]:
         S = stream_of(p)
         ws = [onorm(r[11]) if r2 is None else onorm(r[11][:-1] + r2[11]) for _, r, r2 in S]
@@ -279,8 +286,8 @@ def own_spans(tok, spans, vt):
     return list(spans[-n:]) if vt == 'L' else list(spans[:n])
 
 
-def main():
-    gaps = json.load(open(sys.argv[1]))
+def vote(gaps):
+    """Set cand/votes/verdict on each gap row (in place) and return the rows."""
     corp = {}
     for g in gaps:
         b = g['book']
@@ -331,11 +338,42 @@ def main():
             g['verdict'] = 'scan-json'
         else:
             g['verdict'] = 'scan-weak'
-    json.dump(gaps, open(sys.argv[2], 'w'), ensure_ascii=False, indent=0)
-    from collections import Counter
-    print(Counter(g['verdict'] for g in gaps))
-    print('tess-only agree among scan-json:', sum(1 for g in gaps if g['verdict'] == 'scan-json' and g['ocr'].get('tess')))
+    return gaps
 
 
-if __name__ == '__main__':
-    main()
+def filled(tok, letters):
+    """tok with each ● and each ⁂ run replaced by its group's letters, NFC."""
+    out, gi, i = [], 0, 0
+    while i < len(tok):
+        c = tok[i]
+        if c == '●':
+            out.append(letters[gi]); gi += 1
+        elif c == '⁂':
+            while i + 1 < len(tok) and tok[i + 1] == '⁂':
+                i += 1
+            out.append(letters[gi]); gi += 1
+        else:
+            out.append(c)
+        i += 1
+    return unicodedata.normalize('NFC', ''.join(out))
+
+
+def widen(g, old, new):
+    """Add the gap-free neighbour tokens on each side so `old` is unique on its page."""
+    lft = g['L'][-1] if g['L'] and not any(m in g['L'][-1] for m in MK) else ''
+    rgt = g['R'][0] if g['R'] and not any(m in g['R'][0] for m in MK) else ''
+    j = lambda *xs: ' '.join(x for x in xs if x)
+    return j(lft, old, rgt), j(lft, new, rgt)
+
+
+def rows_for(gaps, verdicts=('fill',)):
+    """wordfix rows for the voted rows with one of `verdicts`."""
+    out = []
+    for g in gaps:
+        if g.get('verdict') not in verdicts or 'pick' not in g:
+            continue
+        c = g['cand'][g['pick']]
+        o, n = widen(g, g['tok'], filled(g['tok'], c[1]))
+        eng = '+'.join(k for k in ('tk', 'vision') if g['votes'][g['pick']].get(k) is True)
+        out.append((g['book'], g['pb'], o, n, f'vote: JSON {c[2]} + {eng}'))
+    return out

@@ -175,6 +175,9 @@ def cmd_status(write=False):
         print('changed pages:', sum(e.get('status') == 'changed' for e in manifest.values()))
         if write:
             write_like(MANIFEST, manifest)
+    from .xmlgaps.status import warnings as xml_gap_warnings
+    for line in xml_gap_warnings(MANIFEST.parent):
+        print(line)
 
 
 def verify_decisions(decisions, pages):

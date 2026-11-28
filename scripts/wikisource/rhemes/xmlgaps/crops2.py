@@ -1,8 +1,7 @@
-"""Line-window crops for rows the word locator missed. usage: crops2.py fill.json ids.json outdir"""
-import sys, os, re, json, difflib
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import fill as F, crops as C
-from PIL import Image, ImageDraw, ImageFont
+"""Line-window location for gap rows the word locator (crops.locate) missed: locate2(row, part)."""
+import difflib
+from . import crops as C
+from . import fill as F
 
 
 def lines_of(p, part):
@@ -45,29 +44,3 @@ def locate2(g, part):
                 if sc > best[0]:
                     best = (sc, (p, [r for rs in win for r in rs]))
     return best if best[0] >= 2 else (best[0], None)
-
-
-def main():
-    G = {g['id']: g for g in json.load(open(sys.argv[1]))}
-    ids = json.load(open(sys.argv[2]))
-    outdir = sys.argv[3]; os.makedirs(outdir, exist_ok=True)
-    tiles, key, unl = [], [], []
-    for gid in ids:
-        g = G[gid]
-        sc, loc = locate2(g, 'margin' if g['where'] == 'note' else 'body')
-        if not loc:
-            sc, loc = locate2(g, 'all')
-        if not loc:
-            unl.append(gid); continue
-        k = len(tiles) + 1
-        tiles.append(C.tile(loc[0], loc[1], k))
-        cands = ' / '.join(c[0] for c in g['cand'][:3])
-        key.append(f"{k}\t{gid}\t{g['verdict']}\t{g['book']} {g['pb']} {g['where']}\t{' '.join(g['L'][-3:])} [{g['tok']}] {' '.join(g['R'][:3])}\t{cands}")
-    n = C.pack(tiles, outdir)
-    open(f'{outdir}/key.tsv', 'w').write('\n'.join(key) + '\n')
-    json.dump(unl, open(f'{outdir}/unlocated.json', 'w'))
-    print(len(tiles), 'tiles in', n, 'sheets;', len(unl), 'unlocated')
-
-
-if __name__ == '__main__':
-    main()

@@ -1,17 +1,16 @@
-"""Extract every <gap> in A11777.xml (Genesis..3 Kings) as a token pattern with context.
+"""Extract every <gap> in the XML span of the chosen books as a token pattern with context.
 
-Output: gaps.json, list of dicts:
+extract(raw, spans) -> list of dicts:
   id, book, pb, where (body|note|ann|arg|tract|head), tok (with ● per lost letter, ⁂ for word/span),
-  L (up to 4 tokens before), R (up to 4 after), gaps [[start,end,extent]...] raw offsets.
+  L (up to 4 tokens before), R (up to 4 after), gaps [[start,end,extent,reason]...] raw offsets,
+  reason (the gaps' reason attributes), foreign (reason="foreign": Greek or Hebrew, filled from the JSON as plain text).
+Ids are raw offsets, so they shift after every write: extract again before each stage.
 """
-import os, re, json, sys, unicodedata
+import re
+import sys
+import unicodedata
+from collections import Counter
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from paths import XML
-BOOKS = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'), ('Numbers', 'numbers'),
-         ('Deuteronomy', 'deuteronomy'), ('Joshua', 'josue'), ('Judges', 'judges'), ('Ruth', 'ruth'),
-         ('1 Kings (1 Samuel)', '1-kings'), ('2 Kings (2 Samuel)', '2-kings'), ('3 Kings (1 Kings)', '3-kings'),
-         ('4 Kings (2 Kings)', '4-kings')]
 BLOCK = {'p', 'div', 'head', 'item', 'list', 'cell', 'row', 'table', 'argument', 'closer', 'trailer', 'signed',
          'milestone', 'pb', 'note', 'label', 'q', 'seg', 'dateline', 'date'}
 TAG = re.compile(r'<(/?)([a-zA-Z]+)([^>]*?)(/?)>')
@@ -19,7 +18,8 @@ LET = {'1 letter': 1, '2 letters': 2, '3 letters': 3, '4 letters': 4, '5 letters
 
 
 def streams(raw, a, b):
-    """yield (stream_kind, chars, meta) where chars = list of (ch, gapidx|None, pb, raw_start, raw_end)."""
+    """(streams, gaps): each stream is {kind, chars, div} with chars (ch, gapidx|None, pb, raw_start, raw_end);
+    gaps are (start, end, extent, reason)."""
     out = []
     stack = []  # open streams: dict(kind, chars)
     divs = []
@@ -28,7 +28,6 @@ def streams(raw, a, b):
     pb = int(pbs[-1]) if pbs else None
     gaps = []
     i = a
-    g_mode = None
     while i < b:
         if raw[i] == '<':
             m = TAG.match(raw, i)
@@ -38,7 +37,8 @@ def streams(raw, a, b):
                 k = raw.index('</gap>', j) + 6 if not selfc else j
                 ext = (re.search(r"extent=\"([^\"]*)\"", attrs) or re.search("(x)?", "")).group(1) or "?"
                 gi = len(gaps)
-                gaps.append((i, k, ext))
+                reason = re.search(r'reason="([^"]*)"', attrs)
+                gaps.append((i, k, ext, reason.group(1) if reason else ''))
                 n = LET.get(ext)
                 for _ in range(n or 1):
                     cur['chars'].append(('●' if n else '⁂', gi, pb, i, k))
@@ -113,14 +113,10 @@ def tokens(chars):
     return toks
 
 
-def main():
-    raw = open(XML, encoding='utf-8').read()
-    starts = []
-    for name, slug in BOOKS:
-        starts.append((raw.index(f'<div n="{name}" type="book">'), slug))
+def extract(raw, spans):
+    """Gap tokens of every book in `spans` (slug -> (start, end, name)), in file order."""
     res = []
-    for bi, (a, slug) in enumerate(starts[:-1]):
-        b = starts[bi + 1][0]
+    for slug, (a, b, _) in spans.items():
         sts, gaps = streams(raw, a, b)
         seen = set()
         for st in sts:
@@ -142,6 +138,8 @@ def main():
                 res.append({'id': f'{slug}-{gaps[gis[0]][0]}', 'book': slug, 'pb': pb, 'where': where,
                             'tok': unicodedata.normalize('NFC', s), 'L': L, 'R': R,
                             'gaps': [list(gaps[g]) for g in gis],
+                            'reason': sorted({gaps[g][3] for g in gis}),
+                            'foreign': any(gaps[g][3] == 'foreign' for g in gis),
                             'gm': [gis.index(c[1]) for c in t if c[1] is not None],
                             'span': [t[0][3], t[-1][4]],
                             'Ls': [[x[0][3], x[-1][4]] for x in toks[max(0, ti - 4):ti]],
@@ -150,12 +148,9 @@ def main():
         miss = set(range(len(gaps))) - seen
         if miss:
             print(slug, 'unplaced gaps', len(miss), file=sys.stderr)
-    json.dump(res, open(sys.argv[1], 'w'), ensure_ascii=False, indent=0)
-    from collections import Counter
-    print(len(res), 'gap tokens;', sum(len(r['gaps']) for r in res), 'gap elements')
-    print(Counter(r['book'] for r in res))
-    print(Counter(r['where'] for r in res))
+    return res
 
 
-if __name__ == '__main__':
-    main()
+def summary(rows):
+    return (f"{len(rows)} gap tokens; {sum(len(r['gaps']) for r in rows)} gap elements; "
+            f"{dict(Counter(r['book'] for r in rows))}; {dict(Counter(r['where'] for r in rows))}")

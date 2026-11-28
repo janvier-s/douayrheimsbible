@@ -1,16 +1,16 @@
-"""Crops of whole margin notes for gaps the word locator cannot place.
+"""Crops of margin notes for `rh.py xml-gaps crops`: band() and band_tile() give a full-width band around the
+body words just before the note mark; note_tile() a whole-note margin tile found from the note's legible words
+(Vision, then Transkribus OCR), else from its body anchor, else (columns=True) the whole margin column."""
+import difflib
+import json
+import os
+import re
 
-usage: notecrops.py gaps.json outdir [--ids ids.json]
-Groups the gap rows by the XML <note> that holds them. For each note, the note's legible words are found in the
-margin column of the Vision (then Transkribus) OCR page. The densest cluster gives the crop. If nothing
-matches, the whole margin column of the page is cropped and the tile is flagged `[column]`.
-Writes outdir/sheet-NN.jpg, outdir/key.tsv (tile -> note text with gaps, gap ids) and outdir/notes.json.
-"""
-import os, sys, re, json, difflib, html
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import fill as F, crops as C
-from paths import XML
 from PIL import Image, ImageDraw
+
+from . import crops as C
+from . import fill as F
+from .notes import note_text, notes_of, words_before  # noqa: F401  (re-exported for older callers)
 
 TILE_W = 520      # tile width: a margin column at a readable size
 SHEET_H = 1800
@@ -39,38 +39,6 @@ def page_cols(p):
         x1 = sorted(x + w for x, w in rs)[len(rs) * 9 // 10]
         out.append((x0, x1))
     return out[0], out[1], bl, br
-
-
-def note_text(raw, s, e):
-    t = re.sub(r'<gap [^>]*extent="(\d+) letters?"[^>]*>.*?</gap>', lambda m: '●' * int(m.group(1)), raw[s:e], flags=re.S)
-    t = re.sub(r'<gap .*?</gap>', '⁂', t, flags=re.S)
-    t = t.replace('<g ref="char:cmbAbbrStroke">̄</g>', '̄')
-    t = re.sub(r'<g ref="char:EOLhyphen"/>', '-|', t)
-    t = re.sub(r'<g ref="char:EOLunhyphen"/>', '|', t)
-    t = re.sub(r'<[^>]+>', ' ', t)
-    return html.unescape(re.sub(r'\s+', ' ', t).strip())
-
-
-def notes_of(G, raw):
-    by = {}
-    for g in G:
-        s = raw.rfind('<note', 0, g['span'][0])
-        e = raw.find('</note>', g['span'][1])
-        if g['where'] != 'note' or s < 0 or raw.find('</note>', s) != e:
-            s, e = g['Ls'][0][0] if g['Ls'] else g['span'][0], g['Rs'][-1][1] if g['Rs'] else g['span'][1]
-        by.setdefault((s, e), []).append(g)
-    out = []
-    for (s, e), gs in sorted(by.items()):
-        out.append({'book': gs[0]['book'], 'pb': gs[0]['pb'], 'ids': [g['id'] for g in gs], 'at': s,
-                    'before': words_before(raw, s),
-                    'toks': [g['tok'] for g in gs], 'text': note_text(raw, s, e)})
-    return out
-
-
-def words_before(raw, s, n=5):
-    t = re.sub(r'<note.*?</note>', ' ', raw[max(0, s - 1500):s], flags=re.S)
-    t = re.sub(r'<[^>]+>', '', re.sub(r'<g ref="char:EOL\w*"/>\s*', '', t))
-    return [F.onorm(w) for w in t.split() if F.onorm(w)][-n:]
 
 
 def body_anchor(n):
@@ -162,65 +130,54 @@ def column(n):
     return None
 
 
-def main():
-    G = json.load(open(sys.argv[1]))
-    outdir = sys.argv[2]
-    os.makedirs(outdir, exist_ok=True)
-    if '--ids' in sys.argv:
-        keep = set(json.load(open(sys.argv[sys.argv.index('--ids') + 1])))
-        G = [g for g in G if g['id'] in keep]
-    raw = open(XML, encoding='utf-8').read()
-    N = notes_of(G, raw)
-    tiles, key = [], []
-    for k, n in enumerate(N, 1):
-        loc = find_note(n)
-        flag = ''
-        if not loc:
-            loc = anchored(n); flag = ' [anchor]'
-        if not loc and '--columns' in sys.argv:
-            loc = column(n); flag = ' [column]'
-        if not loc:
-            n['crop'] = None; continue
-        p, boxes, lh = loc
-        im = Image.open(C.img_of(p)).convert('RGB')
-        sc = LINE_PX / max(lh, 8)
-        parts = []
-        for (x0, y0, x1, y1) in boxes:
-            c = im.crop((max(0, x0), max(0, y0), min(im.width, x1), min(im.height, y1)))
-            parts.append(c.resize((max(1, int(c.width * sc)), max(1, int(c.height * sc)))))
-        w = min(TILE_W, sum(c.width for c in parts) + 6 * (len(parts) - 1))
-        h = min(SHEET_H - 30, max(c.height for c in parts))
-        t = Image.new('RGB', (TILE_W, h + 24), 'white')
-        x = 0
-        for c in parts:
-            t.paste(c.crop((0, 0, min(c.width, TILE_W - x), h)), (x, 24)); x += c.width + 6
-            if x >= TILE_W: break
-        ImageDraw.Draw(t).text((4, 5), f'#{k} {n["book"]} {n["pb"]}{flag}', fill=(200, 0, 0))
-        tiles.append(t)
-        x0, y0, x1, y1 = boxes[0]
-        n['tile'] = k; n['crop'] = [os.path.basename(p), boxes]
-        key.append(f'{k}\t{n["book"]} {n["pb"]}{flag}\t{n["text"]}\t{" | ".join(n["toks"])}')
-    # pack tiles into columns, columns into sheets of 3
-    sheets, cols, col, h = [], [], [], 0
-    for t in tiles:
-        if h + t.height > SHEET_H and col:
-            cols.append(col); col, h = [], 0
-        col.append(t); h += t.height + 8
-    if col:
-        cols.append(col)
-    for si in range(0, len(cols), 3):
-        group = cols[si:si + 3]
-        sh = Image.new('RGB', (len(group) * (TILE_W + 10), SHEET_H), (225, 225, 225))
-        for ci, cl in enumerate(group):
-            y = 0
-            for t in cl:
-                sh.paste(t, (ci * (TILE_W + 10), y)); y += t.height + 8
-        sh.save(f'{outdir}/sheet-{si // 3:02d}.jpg', quality=80)
-    open(f'{outdir}/key.tsv', 'w').write('\n'.join(key) + '\n')
-    json.dump(N, open(f'{outdir}/notes.json', 'w'), ensure_ascii=False, indent=0)
-    print(len(N), 'notes,', len(tiles), 'tiles,', sum(1 for l in key if '[column]' in l), 'column fallbacks,',
-          (len(cols) + 2) // 3, 'sheets')
+def band(n):
+    """(page, box, line height): the full width of the page around the body words just before the note mark."""
+    a = body_anchor(n)
+    if not a:
+        return None
+    p, y, lh, _ = a
+    S = F.stream_of(p)
+    x0 = min(int(e[1][6]) for e in S)
+    x1 = max(int(e[1][6]) + int(e[1][8]) for e in S)
+    lines = max(2, len(n['text']) // 16 + 1)
+    return p, (x0 - lh, y - 4 * lh, x1 + lh, y + (lines + 4) * lh), lh
 
 
-if __name__ == '__main__':
-    main()
+def band_tile(p, box, lh, label, maxw=1500):
+    im = Image.open(C.img_of(p)).convert('RGB')
+    x0, y0, x1, y1 = box
+    c = im.crop((max(0, x0), max(0, y0), min(im.width, x1), min(im.height, y1)))
+    sc = min(LINE_PX * 1.4 / max(lh, 8), maxw / max(1, c.width))
+    c = c.resize((max(1, int(c.width * sc)), max(1, int(c.height * sc))))
+    t = Image.new('RGB', (c.width, c.height + 24), 'white')
+    t.paste(c, (0, 24))
+    ImageDraw.Draw(t).text((4, 5), label, fill=(200, 0, 0))
+    return t
+
+
+def note_tile(n, k, columns=False):
+    """A whole-note tile (margin column) found from the note's legible words, else from its body anchor."""
+    loc, flag = find_note(n), ''
+    if not loc:
+        loc, flag = anchored(n), ' [anchor]'
+    if not loc and columns:
+        loc, flag = column(n), ' [column]'
+    if not loc:
+        return None, flag
+    p, boxes, lh = loc
+    im = Image.open(C.img_of(p)).convert('RGB')
+    sc = LINE_PX / max(lh, 8)
+    parts = []
+    for (x0, y0, x1, y1) in boxes:
+        c = im.crop((max(0, x0), max(0, y0), min(im.width, x1), min(im.height, y1)))
+        parts.append(c.resize((max(1, int(c.width * sc)), max(1, int(c.height * sc)))))
+    h = min(SHEET_H - 30, max(c.height for c in parts))
+    t = Image.new('RGB', (TILE_W, h + 24), 'white')
+    x = 0
+    for c in parts:
+        t.paste(c.crop((0, 0, min(c.width, TILE_W - x), h)), (x, 24)); x += c.width + 6
+        if x >= TILE_W:
+            break
+    ImageDraw.Draw(t).text((4, 5), f'#{k} {n["book"]} {n["pb"]}{flag}', fill=(200, 0, 0))
+    n['crop'] = [os.path.basename(p), boxes]
+    return t, flag

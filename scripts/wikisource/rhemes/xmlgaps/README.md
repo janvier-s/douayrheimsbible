@@ -1,35 +1,45 @@
 # xmlgaps: fill the `<gap>`s in the 1609 OT XML
 
-These scripts fill the `<gap>` elements in `original-douay-rheims-ot/A11777.xml` (EEBO-TCP, 1609 OT vol. 1). Each fill comes from the `odr-original` JSON and is confirmed by OCR or read on the scan. The first round covered Genesis to 3 Kings (2026-11-28). Its log is `docs/audits/xml-open-gaps-gen-3k.md`.
+`rh.py xml-gaps` fills the `<gap>` elements in `original-douay-rheims-ot/A11777.xml` (EEBO-TCP), one book or range of books at a time. It reads the cheapest evidence first. Every fill comes from the `odr-original` JSON, confirmed by alignment, by OCR or by the scan. Round 1 covered Genesis to 3 Kings by hand with the earlier scripts (log: `docs/audits/xml-open-gaps-gen-3k.md`). Round 2, 1 Paralipomenon to 2 Esdras, used this command (log: `docs/audits/xml-open-gaps-1par-2esd.md`).
 
-Paths are set in `paths.py` and can be overridden with environment variables:
+```
+RHEMES_VOLUME=wikisource/1609-douai-ot-vol1 python3 -I scripts/wikisource/rh.py xml-gaps STAGE --books FIRST..LAST
+```
 
-- `ODR_OT_XML`: the XML file.
-- `ODR_TK_SPLIT`: the per-page Transkribus split. The default is `~/facsimiles/transkribus-ot/split`.
-- `ODR_OT_OCR`: the per-page Vision/Tesseract OCR. The default is `~/facsimiles/transkribus-ot/pages`.
+The book order and the range come from the volume's `books.json`. The XML comes from `xml_path` in its `volume.json`, and each book's span is its own `<div n="…" type="book">` (named in `rhemes/xmlspan.py`), so a new book needs no code. `--books A..B`, `A,B` and `A` all work. Working files go to `~/facsimiles/xml-gaps-ot/FIRST-LAST/` (`--work DIR` overrides this). The environment variables `ODR_OT_XML`, `ODR_TK_SPLIT` (Transkribus split, made by `rh.py ocr-split`) and `ODR_OT_OCR` (Vision/Tesseract pages) override the paths in `paths.py`.
 
-Run every script as `python3 -I`.
+## Stages, cheapest first
 
-## Steps
+Each stage extracts the gaps afresh, so it sees only the gaps that are still open. Apply a stage's rows before you run the next stage.
 
-1. **Transkribus split** (once per volume part). This uses the existing splitter:
-   ```
-   T=~/facsimiles/transkribus-ot; S=$T/split
-   mkdir -p /tmp/pent && ln -sf $T/pentateuch/Front_+_Pentateuch_*/page/*.xml /tmp/pent/
-   python3 -I scripts/wikisource/rh.py ocr-split $T/pentateuch /tmp/pent $S --no-vision
-   python3 -I scripts/wikisource/rh.py ocr-split $T/historical $T/historical/Historical/page $S --no-vision
-   ```
-2. **`gaps.py out/gaps.json`** lists every gap token. Each token is written with `●` for each lost letter and `⁂` for a lost word or span, and has 4 words of context on each side. The book range is the `BOOKS` list at the top of the script. The last entry only marks where the range ends.
-3. **`fill.py out/gaps.json out/fill.json`** finds the JSON words that fit each gap and votes them against the Transkribus and Vision OCR. It sets a `verdict` on each row. Only `fill` rows are safe to apply without a scan. The OCR checks are:
-   - exact match, or one letter off away from the gap;
-   - a JSON neighbour read right beside the word;
-   - Tesseract alone never confirms a fill;
-   - rows decided by an OCR tie between JSON candidates go to the scans.
-4. **`crops.py out/fill.json out/sc --only <verdicts>`** draws word-targeted collages (`sheet-NN.jpg`) of about 60 numbered tiles each, with a `key.tsv`. **`crops2.py`** draws line-window crops for the rows the word locator missed. **`ctx.py`** draws a wider crop for a few ids.
-5. Write the scan readings as `dec.tsv`, one line per tile: `tile<TAB>reading`. Use `?` to defer a tile, and `!note` when the XML around the gap is wrong and the gap cannot be filled letter for letter. **`decide.py fill.json key.tsv dec.tsv dec.json`** turns the readings into `fills` (letters for each gap element), `manual` and `defer` lists.
-6. **`applyxml.py rows.json [--write]`** replaces each gap element with its letters. Macrons are written as the letter plus `<g ref="char:cmbAbbrStroke">̄</g>`, which is the file's own convention. The script refuses a row whose marker groups do not map one-to-one onto its gap elements, or whose offsets no longer hold a `<gap>`. Run `gaps.py` again after every write, because ids are raw offsets and they shift.
-7. **`wordfix.py edits.tsv [--write]`** is for the `manual` rows: it replaces whole XML words (gap included) with the print reading.
+| Stage                           | What it does                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Output                                 |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| `extract`                       | Lists the open gaps. A gap token shows `●` for each lost letter and `⁂` for a lost word or span, with 4 words of context on each side.                                                                                                                                                                                                                                                                                                                                                                                                                                             | `gaps.json`                            |
+| `align` (a)                     | `notealign.align`: each XML note (or paragraph window) is diffed as a whole against its own JSON note. A tie is settled by the nearest uniquely matched notes, by chapter:verse, then by note length, then by identical text. `by_anchor` handles the short citation notes it refused, placing them by the body words before the mark. The Genesis/Exodus article and intro JSON is skipped (modern spelling). The next book's `arg:` texts are searched too, because the XML puts a section printed before a book (the Continuance essays) at the end of the previous book's div. | `a-align.tsv`, `a-align-whole.tsv`     |
+| `vote` (b)                      | `fill.vote`: the JSON word that fits the gap, confirmed by Transkribus or Vision. It needs an exact match, or one non-gap letter off, with a JSON neighbour adjacent. Tesseract alone never confirms, and an OCR tie between JSON candidates is never accepted.                                                                                                                                                                                                                                                                                                                    | `b-vote.tsv`, `vote.json`              |
+| `infer` (c)                     | `infer.py`: the only word in the whole odr-original corpus that fits the pattern, where the JSON has exactly that reading. Letter gaps only, at most 2, at least 3 legible characters. Citation numbers are never inferred.                                                                                                                                                                                                                                                                                                                                                        | `c-infer.tsv`                          |
+| `crops` (d)                     | Scan crops, the last resort. A note gets a full-width band anchored by the body words before its mark, or else a whole-note margin tile (`--columns` falls back to the whole margin column). A body gap gets a word tile. Read the sheets, and write the print reading in column 4 of `todo.tsv` (rows left blank are skipped). Prefer whole-note crops to single words: one word on a crop can be misread (1 Kings p. 594 "yeares" was really "gouer-\|noures").                                                                                                                  | `crops/sheet-NN.jpg`, `crops/todo.tsv` |
+| `apply FILE [--show] [--write]` | Checks and applies the rows of any stage.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | the XML                                |
+| `status`                        | Lists the open gaps per book, each with its explanation. Exits 1 while any gap is unexplained.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                        |
 
-After a write, check that the XML still parses, that it is NFC, and that the gap count outside the target books has not changed.
+## Edit rows (`wordfix.py`)
 
-Working files from round 1 (gaps, fills, scan decisions, collages) are in `~/facsimiles/xml-gaps-ot/round1-gen-3k/`. `pagemaps/` maps PDF page to split file number for books where the plain offset from `books.json` drifts.
+Every stage writes `book <TAB> pb <TAB> old <TAB> new <TAB> comment`. `old` is the XML text as `extract` shows it, and must occur exactly once on that printed page. In `new`, `|` is a hyphenated line end, `¦` an unhyphenated one, and `▪` is `<g ref="char:punc">`. A macron may be precomposed; it is written as the letter plus `<g ref="char:cmbAbbrStroke">̄</g>`. The kinds of edit:
+
+- **gap-only**: `new` is `old` with its gaps filled in. Only the `<gap>` elements change; every tag around them stays.
+- **whole-word**: the XML misread the letters around the gap (EEBO gap extents are estimates). Words the two sides share at either end are left alone. Line-end markers the reading leaves out are put back where the letters align. Such an edit is refused if it crosses a tag other than `gap`/`desc`/`g`, crosses a block boundary, or drops a `▪`. Stage a writes these to a separate file (`a-align-whole.tsv`, only when the note aligns at ≥ 0.85), and `apply` lists them separately.
+- **`{::}rest`**: the gap is the note's lone mark (`●` or `●●` opening it). The gap is removed and the note gets `n="::"` (a note that already has it keeps it).
+- **`{del-note}`**: nothing is printed in the margin there (owner's decision), so the note is removed. The note may hold nothing but gaps.
+- A **`reason="foreign"`** gap (Greek, Hebrew) is filled from the JSON as plain text (owner's decision).
+
+`apply --write` writes nothing if any row is refused. It also refuses when the result is not NFC, does not parse, or changes the number of gaps outside the run's books.
+
+## When a pass finds the JSON differing from the print
+
+Ledger each difference in `wikisource/1609-douai-ot-vol1/fixes/<book>.jsonl`, then run `RHEMES_VOLUME=wikisource/1609-douai-ot-vol1 rh.py fix apply BOOK --fixes wikisource/1609-douai-ot-vol1/fixes --write`. Regenerate the book (`rh.py generate . BOOK FIRST OUTDIR`) and copy only the pages that changed. Pages already posted need a repost: list them, and don't post.
+
+## Gaps left on purpose
+
+A `reason="duplicate"` gap (one of EEBO's duplicated page images) explains itself. Explain any other gap you leave in `wikisource/1609-douai-ot-vol1/xml-gaps-explained.tsv` (`book <TAB> pb <TAB> token <TAB> reason`). `rh.py status` warns about every book of the volume with an unexplained gap in its XML span.
+
+`pagemaps/` maps a PDF page to its split-file number for the books where the plain offset from `books.json` drifts.

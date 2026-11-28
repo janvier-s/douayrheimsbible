@@ -1,13 +1,14 @@
-"""Word-targeted crop collages for gap rows.
-
-usage: crops.py fill.json outdir [--qa N] [--only verdict,...]
-Writes outdir/sheet-NN.jpg (numbered tiles) and outdir/key.tsv (tile -> id, context, candidates),
-outdir/unlocated.json for rows whose place on the scan could not be found from the OCR.
+"""Word-targeted crop tiles for voted gap rows (word_tile), and pack() to lay tiles out on sheets.
+The tile is placed from the OCR box a vote found, else the word locator (locate), else crops2's line windows.
 """
-import sys, os, re, json, random, difflib
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import fill as F
+import difflib
+import json
+import os
+import re
+
 from PIL import Image, ImageDraw, ImageFont
+
+from . import fill as F
 
 LINE_H = 64      # target pixel height of a text line in the tile
 MAXW = 1500      # collage width
@@ -149,42 +150,24 @@ def pack(tiles, outdir):
     return len(sheets)
 
 
-def main():
-    G = json.load(open(sys.argv[1]))
-    outdir = sys.argv[2]
-    os.makedirs(outdir, exist_ok=True)
-    qa = int(sys.argv[sys.argv.index('--qa') + 1]) if '--qa' in sys.argv else 0
-    only = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else None
-    rows = [g for g in G if g['verdict'] != 'fill' and (not only or g['verdict'] in only)]
-    random.seed(11)
-    fills = [g for g in G if g['verdict'] == 'fill']
-    rows += random.sample(fills, min(qa, len(fills)))
-    rows.sort(key=lambda g: (g['book'], g['pb'], g['id']))
-    tiles, key, unl = [], [], []
-    for g in rows:
-        loc = None
-        if g.get('boxes'):
-            b = g['boxes'].get(str(g.get('pick', 0))) or next(iter(g['boxes'].values()))
-            if b:
-                p = b[0]
-                S = F.stream_of(p)
-                want = [tuple(x) for x in b[1]]
-                rr = [r for _, r, r2 in S for r in ([r] + ([r2] if r2 else [])) if tuple(int(v) for v in r[6:10]) in want]
-                if rr:
-                    loc = (p, rr, None)
-        if not loc:
-            loc = locate(g)
-        if not loc:
-            unl.append(g); continue
-        k = len(tiles) + 1
-        tiles.append(tile(loc[0], loc[1], k))
-        cands = ' / '.join(c[0] for c in g['cand'][:4])
-        key.append(f"{k}\t{g['id']}\t{g['verdict']}\t{g['book']} {g['pb']} {g['where']}\t{' '.join(g['L'][-3:])} [{g['tok']}] {' '.join(g['R'][:3])}\t{cands}")
-    n = pack(tiles, outdir)
-    open(f'{outdir}/key.tsv', 'w').write('\n'.join(key) + '\n')
-    json.dump(unl, open(f'{outdir}/unlocated.json', 'w'), ensure_ascii=False)
-    print(len(tiles), 'tiles in', n, 'sheets;', len(unl), 'unlocated')
-
-
-if __name__ == '__main__':
-    main()
+def word_tile(g, k):
+    """A word-targeted tile for a voted gap row: the OCR box a vote found, else the word locator, else a line window."""
+    from . import crops2
+    loc = None
+    if g.get('boxes'):
+        b = g['boxes'].get(str(g.get('pick', 0))) or g['boxes'].get(g.get('pick', 0)) or next(iter(g['boxes'].values()))
+        if b:
+            p = b[0]
+            want = [tuple(x) for x in b[1]]
+            rr = [r for _, r, r2 in F.stream_of(p) for r in ([r] + ([r2] if r2 else []))
+                  if tuple(int(v) for v in r[6:10]) in want]
+            if rr:
+                loc = (p, rr)
+    if not loc:
+        x = locate(g)
+        loc = (x[0], x[1]) if x else None
+    if not loc:
+        _, loc = crops2.locate2(g, 'margin' if g['where'] == 'note' else 'body')
+    if not loc:
+        _, loc = crops2.locate2(g, 'all')
+    return tile(loc[0], loc[1], k) if loc else None
