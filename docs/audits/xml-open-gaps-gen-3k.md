@@ -12,8 +12,9 @@ XML file: `original-douay-rheims-ot/A11777.xml`. "pb" is the printed page; add 2
 | Inferred: only one reading fits the gap and its context, and the JSON agrees where it has the word; not read on the scan (`wordfix-edits-3-inferred.tsv`) | 28 | 75a667e |
 | Note aligned with its own JSON note (`notealign.py`): diff of the token lists, ties settled by the neighbouring notes or the note length; 11 of these replace misread XML letters around the gap (`wordfix-edits-4-notealign.tsv`) | 37 | fb244a5 |
 | Short notes placed by the body words before the note mark (`notealign.py --by-anchor`); the JSON note or cross reference of that verse gives the reading (`wordfix-edits-5-anchor.tsv`) | 13 | ac1fe5b |
+| Last scan pass: crops anchored at the note's place in the body; two lone marks were the note's :: (n="::" now) | 17 | 6af4a49 |
 
-That leaves **21 gap elements of the original 1,059**. The JSON-based passes (75a667e, fb244a5 and ac1fe5b) were not read on the scan: the odr-original JSON, which is a separate transcription of the print, is the evidence. The gap count outside Genesis to 3 Kings is unchanged (2,361).
+That leaves **4 gap elements of the original 1,059**. The JSON-based passes (75a667e, fb244a5 and ac1fe5b) were not read on the scan: the odr-original JSON, which is a separate transcription of the print, is the evidence. The gap count outside Genesis to 3 Kings is unchanged (2,361).
 
 c0920bd also corrects a misreading in ac5504c. In 1 Kings p. 594, the margin reads "gouer-|noures. S. Greg.", not "yeares.".
 
@@ -26,30 +27,12 @@ These notes are more than a gap: the XML transcribed a different text. They are 
 
 ## Still open
 
-What is left falls into four groups: note marks the JSON leaves out (a lone "●", or "●●" before a note); notes the JSON does not have; ties the JSON cannot break ("2. Reg. 8." or "10."); and readings where the JSON and the XML letters disagree ("glue" vs `⁂l●vv`, "ſteps" vs `fle●pes`). All of these need the scan.
-
-| Book | pb | Token | Context |
+| Book | pb | Gap | Why it is left |
 |---|---|---|---|
-| genesis | 3 | `●` |  …  |
-| genesis | 4 | `●` |  …  |
-| genesis | 19 | `⁂.` |  … Eccli. 44 Heb. |
-| genesis | 30 | `●.` | Gen. …  |
-| genesis | 34 | `11●.` | Pſal. …  |
-| genesis | 101 | `Ter⁂` |  …  |
-| exodus | 157 | `⁂l●vv,` | kind of … ſo called. |
-| exodus | 167 | `⁂.` | the reſt▪ Chronolog. …  |
-| exodus | 174 | `4●` | Exo. … ▪ |
-| exodus | 184 | `●●` |  … As before c |
-| exodus | 189 | `fle●pes,` | muſt strengthen their … to flie from |
-| exodus | 190 | `●` |  … The firſt leſſon |
-| exodus | 200 | `1●.` | Heb. …  |
-| numbers | 320 | `●.` |  … 4. 18. 2. |
-| numbers | 320 | `1●.` | 4. 18. 2. …  |
-| numbers | 397 | `●●●.` |  … ●. ●. ⁂. |
-| numbers | 397 | `●.` | ●●●. … ●. ⁂. |
-| numbers | 397 | `●.` | ●●●. ●. … ⁂. |
-| numbers | 397 | `⁂.` | ●●●. ●. ●. …  |
-| 1-kings | 632 | `●` |  …  |
+| genesis | 19 | \`<gap reason="foreign">\` before ". Eccli. 44 Heb. 11." | EEBO did not transcribe the Greek. The JSON has it (5:24a3 mn6: Καὶ ὀυχ ἑυρίσκετο …). Filling foreign gaps is a separate decision for the whole file. |
+| exodus | 167 | "Chronolog. ⁂." | The XML note is a different text from the print (see above). |
+| genesis | 4 | a note that is only "●" | Nothing is printed in either margin at that place on the scan. It may be a stray mark. |
+| 1-kings | 632 | a note that is only "●" | Same: the margin there holds only "to. 2. pag. 210." and "loco citato.". |
 
 ## JSON differs from the print
 
@@ -71,6 +54,8 @@ Checked and closed without a change:
 - **1 Kings "long" (p. 585), Exodus "ult." (p. 208), Genesis "(qq. 72." (p. 84) and Numbers "D. Tim." (p. 374).** None of these strings is in the JSON any more.
 
 Still to check on the scan:
+
+- **Exodus p. 189, annotation 12:3 [1].** The print reads "ſteppes" (scan crop 2026-11-28), but the JSON has "ſteps". Not yet ledgered.
 
 - **Exodus p. 208, 16:22 note c.** Print "wōdering"? The JSON has "wondering".
 - **Exodus p. 229, 25:18 note b.** Print "co. Nic."? The JSON has "com. Nic.".
