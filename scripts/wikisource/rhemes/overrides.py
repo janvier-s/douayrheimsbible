@@ -139,7 +139,9 @@ BARS = {('mark', 1, 12): [(9, 8)], ('mark', 1, 35): [(11, 10)], ('mark', 6, 9): 
 # Page starts the alignment gets wrong, each checked on the scan: the page's
 # first words (normalised as in norm(), joined by spaces).
 # '@annhead' / '@chap': the page opens with the ANNOTATIONS or CHAP. heading.
-PAGE_STARTS = {('jude', 722): 'sor the body os moyses',
+PAGE_STARTS = {('2-paralipomenon', 939): 'phase to ovr lord the god os israel covnsel',
+               ('2-paralipomenon', 940): 'ossered holocavstes in the hovse os ovr lord',
+               ('jude', 722): 'sor the body os moyses',
                ('jude', 723): '@annhead',
                ('2-peter', 696): '@annhead',
                ('2-peter', 699): '@chap',

@@ -248,7 +248,7 @@ def _order_ot_tsvs(book, bdir, tsvs):
     ]
     if not xml_pages:
         return tsvs
-    by_slot = {}
+    by_slot, lost = {}, {}
     for idx, tsv in enumerate(tsvs):
         stem = tsv.name[:-len('.tess.tsv')]
         vis = bdir / f'{stem}.vision.tsv'
@@ -260,10 +260,20 @@ def _order_ot_tsvs(book, bdir, tsvs):
             continue
         prev = by_slot.get(best_slot)
         if prev is None or best_s > prev[0]:
+            if prev is not None:
+                lost[prev[1]] = prev[2]
             by_slot[best_slot] = (best_s, idx, tsv)
+        else:
+            lost[idx] = tsv
     if len(by_slot) < len(xml_pages) // 2:
         return tsvs
-    return [by_slot[slot][2] for slot in sorted(by_slot)]
+    kept = {v[1] for v in by_slot.values()}
+    # A scan that lost its slot to a neighbour but sits between two kept scans is a real page whose
+    # <pb> the XML merged or duplicated (2 Paralipomenon scan 011): keep it, in file order.
+    keep_extra = {i for i in lost if i - 1 in kept and i + 1 in kept and 0 < i < len(tsvs) - 1}
+    if not keep_extra:
+        return [by_slot[slot][2] for slot in sorted(by_slot)]
+    return [t for i, t in enumerate(tsvs) if i in kept or i in keep_extra]
 
 
 def transkribus_pages(book, tk_dir=None):

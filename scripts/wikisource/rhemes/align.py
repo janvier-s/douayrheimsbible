@@ -235,7 +235,7 @@ def apply_page_starts(S, starts, book_name='', first=0):
         want = PAGE_STARTS.get((book_name, first + n))
         if not want:
             continue
-        lo, hi = max(0, starts[n] - 250), min(len(S), starts[n] + 250)
+        lo, hi = max(0, starts[n] - 900), min(len(S), starts[n] + 900)
         if want.startswith('@'):  # the page opens with a heading block: '@annhead' or '@chap'
             heads = [i for i in range(lo, hi) if S[i]['kind'] == want[1:] and S[i - 1]['kind'] != want[1:]]
             if heads:
