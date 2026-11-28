@@ -10,8 +10,10 @@ XML file: `original-douay-rheims-ot/A11777.xml`. "pb" is the printed page; add 2
 | Word-level edits where the XML around the gap was misread (75 edits; `wordfix-edits.tsv`) | 93 | ac5504c |
 | Whole-note margin crops (`notecrops.py`; `wordfix-edits-2.tsv`) | 110 | c0920bd |
 | Inferred: only one reading fits the gap and its context, and the JSON agrees where it has the word; not read on the scan (`wordfix-edits-3-inferred.tsv`) | 28 | 75a667e |
+| Note aligned with its own JSON note (`notealign.py`): diff of the token lists, ties settled by the neighbouring notes or the note length; 11 of these replace misread XML letters around the gap (`wordfix-edits-4-notealign.tsv`) | 37 | fb244a5 |
+| Short notes placed by the body words before the note mark (`notealign.py --by-anchor`); the JSON note or cross reference of that verse gives the reading (`wordfix-edits-5-anchor.tsv`) | 13 | ac1fe5b |
 
-That leaves **71 gap elements of the original 1,059**. The gap count outside Genesis to 3 Kings is unchanged (2,361).
+That leaves **21 gap elements of the original 1,059**. The JSON-based passes (75a667e, fb244a5 and ac1fe5b) were not read on the scan: the odr-original JSON, which is a separate transcription of the print, is the evidence. The gap count outside Genesis to 3 Kings is unchanged (2,361).
 
 c0920bd also corrects a misreading in ac5504c. In 1 Kings p. 594, the margin reads "gouer-|noures. S. Greg.", not "yeares.".
 
@@ -24,78 +26,30 @@ These notes are more than a gap: the XML transcribed a different text. They are 
 
 ## Still open
 
-Most of these are margin notes where the crop showed a neighbouring note, or where both OCR engines missed the note. Notes that are a lone "●" or "⁂" have no words to search for. A wider crop of the margin, or a reading of the whole page, is the next step. The JSON candidates fit the gap pattern but are not confirmed.
+What is left falls into four groups: note marks the JSON leaves out (a lone "●", or "●●" before a note); notes the JSON does not have; ties the JSON cannot break ("2. Reg. 8." or "10."); and readings where the JSON and the XML letters disagree ("glue" vs `⁂l●vv`, "ſteps" vs `fle●pes`). All of these need the scan.
 
-| Book | pb | Token | Context | JSON candidates |
-|---|---|---|---|---|
-| genesis | 3 | `●` |  …  | 1, 2, 3, 4, 5 |
-| genesis | 4 | `●` |  …  | 1, 2, 3, 4, 5 |
-| genesis | 19 | `⁂.` |  … Eccli. 44 | Deut. 34. |
-| genesis | 30 | `●.` | Gen. …  | 1., 3., 4., 5., 6., 9. |
-| genesis | 34 | `11●.` | Pſal. …  | 115. |
-| genesis | 40 | `●.` | li: 32. … 13. | c. |
-| genesis | 40 | `l●` | q. 57. … Geu. | l., li |
-| genesis | 101 | `Ter⁂` |  …  | - |
-| genesis | 103 | `⁂.` |  … 3. | 1. Io., 1. Pet., Col., Gal., Gen., Tomo. |
-| genesis | 149 | `●.` | Iudith. …  | 8., 9. |
-| exodus | 154 | `●.` | 2. Num. …  | 1. |
-| exodus | 157 | `⁂l●vv,` | kind of … ſo called. | - |
-| exodus | 167 | `⁂.` | reſt▪ Chronolog. …  | - |
-| exodus | 168 | `latin●` | patrua, quae … non dicitur. | - |
-| exodus | 174 | `4●` | Exo. … ▪ | 4. |
-| exodus | 184 | `●●` |  … As before | 3., 5., 7., He, In, To |
-| exodus | 189 | `fle●pes,` | strengthen their … to flie | - |
-| exodus | 190 | `●` |  … The firſt | &, *, 1, A, I, · |
-| exodus | 190 | `l●p.` | S Hierom▪ … ad Dardanum. | - |
-| exodus | 200 | `1●.` | Heb. …  | 11., 12., 13. |
-| exodus | 205 | `⁂.` | Gen. 13. … 17. &. | 15. |
-| exodus | 209 | `●●` | Chriſts fleſh … 6 yea | Io. |
-| exodus | 217 | `comm●●●` | (in locis … ) poſtilling | command, commend, commeth |
-| leviticus | 264 | `5●.` | Pſal. …  | 50. |
-| leviticus | 268 | `Le●●` | 1. in … verſus finem. | Leo., Leui |
-| numbers | 320 | `●.` |  … 4. 18. | 3. |
-| numbers | 320 | `1●.` | 18. 2. …  | 10. |
-| numbers | 397 | `●●●.` |  … ●. ●. | Luc. |
-| numbers | 397 | `●.` | ●●●. … ●. ⁂. | v. |
-| numbers | 397 | `●.` | ●●●. ●. … ⁂. | v. |
-| numbers | 397 | `⁂.` | ●. ●. …  | 36. |
-| deuteronomy | 428 | `●.` | q. 102. … 6. ad | a. |
-| josue | 511 | `●.` | Leo. Ser. … de Paſsione. | 8. |
-| josue | 515 | `5●.` | Gen. … Exo. 13. | 50. |
-| judges | 557 | `●.` | called. v. … ● 9.) | 1., 5. |
-| judges | 557 | `●` | v. ●. … 9.) et | & |
-| 1-kings | 632 | `●` |  …  | 2, 3, 4, 5 |
-| 1-kings | 632 | `●.` | to. … pag. 210. | 2. |
-| 2-kings | 639 | `ar●●` | and great … lane, that | aray, arke |
-| 2-kings | 647 | `⁂` |  … there ⁂ | Scrip. apud |
-| 2-kings | 647 | `⁂` | ⁂ there … & ⁂ | Scrip. apud |
-| 2-kings | 647 | `⁂` | ⁂ & … that ⁂, | Scrip. apud |
-| 2-kings | 647 | `⁂,` | ⁂ that … as he | thou mayſt be |
-| 2-kings | 647 | `⁂.` | ought to … S. ⁂ | Aug. tom. 3., Auguſtin. ibidem., Epiphanius. Hereſi. 29. |
-| 2-kings | 647 | `⁂` | ⁂. S. … S. ⁂. | Scrip. apud |
-| 2-kings | 647 | `⁂.` | ⁂ S. …  | Aug. tom. 3., Auguſtin. ibidem., Epiphanius. Hereſi. 29. |
-| 2-kings | 651 | `●h●ll.` | guard. Pharaphraſis …  | - |
-| 2-kings | 677 | `●.` | Ioſue. …  | 9. |
-| 2-kings | 679 | `●●ſecut●●●●●,` | a. man … and therfore | - |
-| 3-kings | 604 | `●or` | of Gods … knovvledge anſwered. | (or, For, for, nor |
-| 3-kings | 604 | `●.` | 2. Cor. …  | 3. |
-| 3-kings | 692 | `co●●e` | In al … ⁂ ſuires●● | corde, corſe |
-| 3-kings | 692 | `⁂` | al co●●e … ſuires●● ⁂ | ioyning |
-| 3-kings | 692 | `ſuires●●` | co●●e ⁂ … ⁂ the | - |
-| 3-kings | 692 | `⁂` | ⁂ ſuires●● … the ſonne | ioyning |
-| 3-kings | 699 | `⁂` |  …  | - |
-| 3-kings | 705 | `●●●` |  … ſinne. | For |
-| 3-kings | 709 | `ſo●●●` | Three … of Chri⁂ | ſonne, ſoule, ſound |
-| 3-kings | 709 | `Chri⁂` | ſo●●● of … prefigured. | Christ, were alſo, Chriſtians |
-| 3-kings | 710 | `⁂.` | S. Beda … 4. S. | to. |
-| 3-kings | 715 | `●.` | Eph. 4. … Tim. 3. | 1. |
-| 3-kings | 725 | `●.` | Enchirid. c. …  | 3. |
-| 3-kings | 728 | `pa●●ten.` | Pſal 7. … to 2. | - |
-| 3-kings | 730 | `●.` | 2. Reg. …  | 8. |
-| 3-kings | 731 | `●●.` |  … Reg. 10. | (1. |
-| 3-kings | 735 | `2●.` | 4. Reg. …  | 22. |
-| 3-kings | 743 | `●.` | of Aſa. … 15. & | v. |
-| 3-kings | 756 | `⁂.` | S. Greg. … 10. in | ho. |
+| Book | pb | Token | Context |
+|---|---|---|---|
+| genesis | 3 | `●` |  …  |
+| genesis | 4 | `●` |  …  |
+| genesis | 19 | `⁂.` |  … Eccli. 44 Heb. |
+| genesis | 30 | `●.` | Gen. …  |
+| genesis | 34 | `11●.` | Pſal. …  |
+| genesis | 101 | `Ter⁂` |  …  |
+| exodus | 157 | `⁂l●vv,` | kind of … ſo called. |
+| exodus | 167 | `⁂.` | the reſt▪ Chronolog. …  |
+| exodus | 174 | `4●` | Exo. … ▪ |
+| exodus | 184 | `●●` |  … As before c |
+| exodus | 189 | `fle●pes,` | muſt strengthen their … to flie from |
+| exodus | 190 | `●` |  … The firſt leſſon |
+| exodus | 200 | `1●.` | Heb. …  |
+| numbers | 320 | `●.` |  … 4. 18. 2. |
+| numbers | 320 | `1●.` | 4. 18. 2. …  |
+| numbers | 397 | `●●●.` |  … ●. ●. ⁂. |
+| numbers | 397 | `●.` | ●●●. … ●. ⁂. |
+| numbers | 397 | `●.` | ●●●. ●. … ⁂. |
+| numbers | 397 | `⁂.` | ●●●. ●. ●. …  |
+| 1-kings | 632 | `●` |  …  |
 
 ## JSON differs from the print
 
