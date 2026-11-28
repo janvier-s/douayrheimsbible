@@ -154,7 +154,8 @@ describe('the corpus markup', () => {
 		// 1620 before the Ps 141 'prophetical sense' article was split out of gloss q.
 		// 1,621 before the split Deut 30 annotation (verses 15 and 19) was merged back (-2 titles).
 		// 1,619 before John 15:2 lost its two invented annotation parts (-2 titles; the print has only margin notes there).
-		expect(titles).toHaveLength(1617);
+		// 1,617 before the 1 Paralipomenon 1 ANNOTATIONS essay (an article) was added (2026-11-28).
+		expect(titles).toHaveLength(1618);
 		// 1,989 before b2e0381c added 220 Sancta cross_refs (source: sancta).
 		// 2,209 before the duplicate 3-esdras 2:1 entry (and its one cross_ref) was removed.
 		// 2,208 before the Sancta margin-citation pass: Ps 121:6, +54 missing 1609
@@ -188,7 +189,8 @@ describe('the corpus markup', () => {
 		// 43,946 before Matt 4:12's two cross_refs became one, as printed (-1 block; 2026-11-17).
 		// 43,945 before Mark 14:25's cross_ref became a gloss note (-1 block; 2026-11-18).
 		// 43,944 before 1 Cor–Apocalypse 1582 scan audit restored 4 missing cross_refs + 1 block (+5 blocks; 2026-11-24).
-		expect(blocks).toHaveLength(43949);
+		// 43,949 before the 1 Paralipomenon 1 ANNOTATIONS essay was added (+1 title, +1 text; 2026-11-28).
+		expect(blocks).toHaveLength(43951);
 	});
 
 	it('names exactly one block per ref', () => {
@@ -279,7 +281,7 @@ describe('the corpus markup', () => {
 		expect([...declared].sort()).toEqual([...found].sort());
 	});
 
-	it('binds 13,763 of 13,779 markers', () => {
+	it('binds 13,779 of 13,795 markers', () => {
 		let bound = 0;
 		let unbound = 0;
 		for (const b of blocks) {
@@ -305,11 +307,13 @@ describe('the corpus markup', () => {
 		// 13,759 before Mark 14:25's former cross_ref became a bound gloss note (2026-11-18).
 		// 13,760 before the later-edition Mark 16:18 gloss (not in the 1582 print) was removed (2026-11-18).
 		// 13,759 before 1 Cor–Apocalypse audit & John 21:25 <na>[2] bound 4 more markers (2026-11-24).
-		expect(bound).toBe(13763);
+		// 13,763 before the 1 Paralipomenon 1 ANNOTATIONS essay added 16 bound margin notes (2026-11-28).
+		expect(bound).toBe(13779);
 		// 15 more unbound: the (†) editorial markers added for print corrections (2 Cor 5 summary resolved).
 		expect(unbound).toBe(16);
 		// 13,776 before 1 Cor–Apocalypse audit & John 21:25 <na>[2] (+4 bound, -1 unbound; 2026-11-24).
-		expect(bound + unbound).toBe(13779);
+		// 13,779 before the 1 Paralipomenon 1 ANNOTATIONS essay (+16 bound; 2026-11-28).
+		expect(bound + unbound).toBe(13795);
 	});
 
 	// BindResult cannot report a double-bind on its own: two markers claiming

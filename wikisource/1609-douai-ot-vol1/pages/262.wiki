@@ -2,6 +2,6 @@
 
 {{c|{{larger|{{sc|Chap. XXXII.}}}}}}
 
-{{c|''The people (Aaron con{{ls}}enting) make & adore the image of a calfe.'' 7. ''Which God reueiling to Moy{{ls}}es,'' 11. ''he praieth our Lord, for Abraham, I{{ls}}aac, and Iacobs {{ls}}ake to {{ls}}pare the people, and performe his promi{{ls}}e.'' 14. ''Wherwith God is pacified.'' 15. ''Yet Moy{{ls}}es coming from the Mount, and {{ls}}eeing the calfe, and idolatrie, throweth downe the tables and breaketh them,'' 20. ''de{{ls}}troyeth the idol,'' 21. ''blameth Aaron,'' 27. ''cau{{ls}}eth manie Idolaters to be {{ls}}laine,'' 31. ''and againe prayeth for the people.''}}
-{{nop}}<noinclude>{{continues|AND}}
+{{c|''The people (Aaron con{{ls}}enting) make & adore the image of a calfe.'' 7. ''Which God reueiling to Moy{{ls}}es,'' 11. ''he praieth our Lord, for Abraham, I{{ls}}aac, and Iacobs {{ls}}ake to {{ls}}pare the people, and performe his promi{{ls}}e.''}}
+{{nop}}<noinclude>{{continues|14. ''VVher-''}}
 {{sidenotes end}}</noinclude>

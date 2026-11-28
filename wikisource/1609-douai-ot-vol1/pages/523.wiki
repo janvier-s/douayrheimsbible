@@ -2,6 +2,6 @@
 
 {{c|{{larger|{{sc|Chap. XIX.}}}}}}
 
-{{c|''The {{ls}}econd lotte falleth to the tribe of Simeon, the {{ls}}ituation of who{{ls}}e inheritance is de{{ls}}cribed, with the names of their principal cities.'' 10. ''The third in like {{ls}}orte, to Zabulon.'' 17. ''The fourth to I{{ls}}{{ls}}achar.'' 24. ''The fifth to A{{ls}}er.'' 32. ''The {{ls}}ixt to Nepthali.'' 40. ''And the {{ls}}euenth to Dan.'' 49. ''Al the Land being di{{ls}}tributed among the tribes, with common con{{ls}}ent they geue a {{ls}}pecial citie to Io{{ls}}ue, in the middes of them.''}}
-{{nop}}<noinclude>{{continues|AND}}
+{{c|''The {{ls}}econd lotte falleth to the tribe of Simeon, the {{ls}}ituation of who{{ls}}e inheritance is de{{ls}}cribed, with the names of their principal cities.'' 10. ''The third''}}
+{{nop}}<noinclude>{{continues|''in like''}}
 {{sidenotes end}}</noinclude>

@@ -2,7 +2,6 @@
 
 {{c|{{larger|{{sc|Chap. VIII.}}}}}}
 
-{{c|''Salomon buildeth diuers cities,'' 7. ''maketh the re{{ls}}idue of the Chananites tributarie.'' 12. ''offereth the ordinarie ho{{ls}}tes of {{ls}}acrifices in the {{ls}}olemne fea{{ls}}tes.'' 14. ''di{{ls}}po{{ls}}eth the Prie{{ls}}tes and Leuites in their offices, as Dauid had ordained:'' 17. ''and {{ls}}endeth shippes to fetch gold from Ophir.''}}
-
-{{verse|chapter=8|verse=1|align=float}}{{dropinitial|A}}ND<noinclude>{{continues|twentie}}
+{{c|''Salomon buildeth diuers cities,'' 7. ''maketh the re{{ls}}idue of the Chananites tributarie.'' 12. ''offereth the ordinarie ho{{ls}}tes of {{ls}}acrifices in the {{ls}}olemne fea{{ls}}tes.''}}
+{{nop}}<noinclude>{{continues|14. ''Di{{ls}}-''}}
 {{sidenotes end}}</noinclude>

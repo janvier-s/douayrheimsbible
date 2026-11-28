@@ -3,6 +3,5 @@
 {{c|{{larger|{{sc|Chap. XXII.}}}}}}
 
 {{c|''Ochozias reigning one yeare,'' 13. ''is {{ls}}laine together with Ioram king of I{{ls}}rael, by king Iehu.'' 10. ''Athalia killeth the kinges children (onlie Ioas being {{ls}}aued by his aunt) and v{{ls}}urpeth the kirgdom {{ls}}ix yeares.''}}
-
-{{verse|chapter=22|verse=1|align=float}}{{outside L|4. ''Reg.'' 8. ''v.'' 25. ''c.'' 9.}}{{dropinitial|A}}ND the inhabitantes of Ieru{{ls}}alem made Ochozias his lea{{ls}}t {{ls}}onne, king for him: for al the elders, that had bene<noinclude>{{continues|before}}
+{{nop}}<noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

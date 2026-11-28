@@ -3,6 +3,5 @@
 {{c|{{larger|{{sc|Chap. V.}}}}}}
 
 {{c|''By the exhortation of Aggæus, and Zacharias, the people procede in building the Temple.'' 3. ''VVhich their enimies {{ls}}triuing to hinder,'' 5. ''for deci{{ls}}ion of the cau{{ls}}e, both parties write to king Darius.''}}
-
-{{verse|chapter=5|verse=1|align=float}}{{dropinitial|A}}ND there prophecied Aggeus the Prophete, & Zacharias<noinclude>{{continues|the}}
+{{nop}}<noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

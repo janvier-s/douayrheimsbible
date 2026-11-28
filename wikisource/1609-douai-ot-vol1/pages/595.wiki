@@ -16,5 +16,5 @@
 
 {{verse|chapter=2|verse=7|align=float}}† Our Lord maketh poore and enricheth, humbleth and lifteth vp. {{verse|chapter=2|verse=8|align=float}}† He ray{{ls}}eth the needie man from the du{{ls}}t, and from the dung he lifteth vp the poore: that he may {{ls}}itte with princes, and hold the throne of glorie. For the poles of the earth are our Lords, and vpon them he hath {{ls}}ette the world.
 
-{{verse|chapter=2|verse=9|align=float}}† The feete of his Saintes he wil keepe, and the impious shal be {{ls}}ilent in darknes: becau{{ls}}e in his owne force man shal<noinclude>{{continues|not}}
+{{verse|chapter=2|verse=9|align=float}}† The feete of his Saintes he wil keepe, and the impious shal be {{ls}}ilent in darknes: becau{{ls}}e in his owne force man shal<noinclude>{{continues|not be}}
 {{sidenotes end}}</noinclude>

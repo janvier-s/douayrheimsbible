@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|A{{ls}}a.|{{sc|Paralipomenon.}}|891}}</noinclude>died. {{verse|chapter=13|verse=21|align=float}}† Therfore Abias, his empite being {{ls}}trengthened, tooke fourtene wiues: and he begat two and twentie {{ls}}onnes, and {{ls}}ixtene daughters. {{verse|chapter=13|verse=22|align=float}}† But the re{{ls}}t of the wordes of Abias, and of his waies and wordes, are writen diligently in the Booke of Addo the Prophete.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|A{{ls}}a.|{{sc|Paralipomenon.}}|891}}</noinclude>{{verse|chapter=13|verse=21|align=float}}† Therfore Abias, his empite being {{ls}}trengthened, tooke fourtene wiues: and he begat two and twentie {{ls}}onnes, and {{ls}}ixtene daughters. {{verse|chapter=13|verse=22|align=float}}† But the re{{ls}}t of the wordes of Abias, and of his waies and wordes, are writen diligently in the Booke of Addo the Prophete.
 
 {{c|{{larger|{{sc|Chap. XIIII.}}}}}}
 

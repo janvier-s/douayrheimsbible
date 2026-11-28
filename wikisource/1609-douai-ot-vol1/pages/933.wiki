@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ioathan.|{{sc|Paralipomenon.}}|913}}</noinclude>Moreouer Ioathan his {{ls}}onne gouerned the kinges hou{{ls}}e, and iudged the people of the land. {{verse|chapter=26|verse=22|align=float}}† But the re{{ls}}t of the wordes of Ozias the fir{{ls}}t and the la{{ls}}t wrote I{{ls}}aias the {{ls}}onne of Amos, the prophet. {{verse|chapter=26|verse=23|align=float}}† And Ozias {{ls}}lept with his fathers, and they buried him in the {{sup|∷}} {{outside R|∷ Neither could he be buried in the proper {{ls}}epulchres of the kinges.}} kings {{ls}}epulchres field, becau{{ls}}e he was a leper: and Ioathan his {{ls}}onne reigned for him.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ioathan.|{{sc|Paralipomenon.}}|913}}</noinclude>{{outside R|other men, & forced to dwel in a {{ls}}eparet hou{{ls}}e without the citie according to the law. Leuit. 13. v. 46.}}Moreouer Ioathan his {{ls}}onne gouerned the kinges hou{{ls}}e, and iudged the people of the land. {{verse|chapter=26|verse=22|align=float}}† But the re{{ls}}t of the wordes of Ozias the fir{{ls}}t and the la{{ls}}t wrote I{{ls}}aias the {{ls}}onne of Amos, the prophet. {{verse|chapter=26|verse=23|align=float}}† And Ozias {{ls}}lept with his fathers, and they buried him in the {{sup|∷}} {{outside R|∷ Neither could he be buried in the proper {{ls}}epulchres of the kinges.}} kings {{ls}}epulchres field, becau{{ls}}e he was a leper: and Ioathan his {{ls}}onne reigned for him.
 
 {{c|{{larger|{{sc|Chap. XXVII.}}}}}}
 
@@ -9,6 +9,5 @@
 {{c|{{larger|{{sc|Chap. XXVIII.}}}}}}
 
 {{c|''For his great wickednes Achaz is taken in battel, his countrie {{ls}}poyled, and manie {{ls}}layne by the kinges of Syria, and I{{ls}}rael.'' 9. ''yet God {{ls}}uffereth not the kingdom to be {{ls}}ubdued.'' 16. ''Then requiring helpe of the A{{ls}}syrians,'' 17. ''is {{ls}}poyled by the Idumeans, Phili{{ls}}thians, and A{{ls}}{{ls}}yrians.'' 22. ''After al which plagues he committeth more idolatrie.'' 26. ''dieth, and his {{ls}}onne Ezechias reigneth.''}}
-
-{{verse|chapter=28|verse=1|align=float}}{{outside L|4. ''Reg.'' 16.}}{{dropinitial|T}}WENTIE yeares old was Achaz when he began to reigne,<noinclude>{{continues|& he}}
+{{nop}}<noinclude>{{continues|TWENTIE}}
 {{sidenotes end}}</noinclude>

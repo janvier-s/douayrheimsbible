@@ -8,5 +8,5 @@
 
 {{verse|chapter=30|verse=1|align=float}}{{dropinitial|T}}HOV shalt make al{{ls}}o an Altar to burne incen{{ls}}e, of the wood {{ls}}etim,
 
-{{verse|chapter=30|verse=2|align=float}}† hauing a cubite of length, and an other of bredth, that is, foure {{ls}}quare, and two cubites in height. The hornes shal procede out of the {{ls}}ame. {{verse|chapter=30|verse=3|align=float}}† And thou shalt plate it with the pure{{ls}}t gold, as wel the grate therof, as the walles round about, and the hornes. And thou shalt make to it a crowne of gold round about, {{verse|chapter=30|verse=4|align=float}}† and two golden ringes vnder the crowne on either {{ls}}ide, that the barres may be<noinclude>{{continues|put}}
+{{verse|chapter=30|verse=2|align=float}}† hauing a cubite of length, and an other of bredth, that is, foure {{ls}}quare, and two cubites in height. The hornes shal procede out of the {{ls}}ame. {{verse|chapter=30|verse=3|align=float}}† And thou shalt plate it with the pure{{ls}}t gold, as wel the grate therof, as the walles round about, and the hornes. And thou shalt make to it a crowne of gold round about, {{verse|chapter=30|verse=4|align=float}}† and two golden ringes vnder the crowne on either {{ls}}ide, that the barres may<noinclude>{{continues|be put}}
 {{sidenotes end}}</noinclude>
