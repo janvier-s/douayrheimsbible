@@ -29,7 +29,7 @@ These notes are more than a gap: the XML transcribed a different text. They are 
 
 | Book | pb | Gap | Why it is left |
 |---|---|---|---|
-| genesis | 19 | \`<gap reason="foreign">\` before ". Eccli. 44 Heb. 11." | EEBO did not transcribe the Greek. The JSON has it (5:24a3 mn6: Καὶ ὀυχ ἑυρίσκετο …). Filling foreign gaps is a separate decision for the whole file. |
+| genesis | 19 | `<gap reason="foreign">` before ". Eccli. 44 Heb. 11." | EEBO did not transcribe the Greek. The JSON has it (5:24a3 mn6: Καὶ ὀυχ ἑυρίσκετο …). Filling foreign gaps is a separate decision for the whole file. |
 | exodus | 167 | "Chronolog. ⁂." | The XML note is a different text from the print (see above). |
 | genesis | 4 | a note that is only "●" | Nothing is printed in either margin at that place on the scan. It may be a stray mark. |
 | 1-kings | 632 | a note that is only "●" | Same: the margin there holds only "to. 2. pag. 210." and "loco citato.". |
