@@ -4,7 +4,7 @@
 
 {{c|''The'' 42. ''man{{ls}}ions of The children of I{{ls}}rael betwen Ægypt and the Land of promi{{ls}}e are recited.'' 50. ''they are commanded to kil al the inhabitents, to purge the land of idolatrie, and diuide it among them.''}}
 
-{{verse|chapter=33|verse=1|align=float}}{{outside L|∷ The{{ls}}e remouings, and camping places {{ls}}ignifie by what degrees}}{{dropinitial|T}}HESE are {{sup|∷}} the man{{ls}}ions of the children of I{{ls}}rael, that went out of Ægypt by their troupes in the hand of {{sup|‖}} Moy{{ls}}es and Aaron,
+{{verse|chapter=33|verse=1|align=float}}{{outside L|∷ The{{ls}}e remonings, and camping places {{ls}}ignifie by what degrees}}{{dropinitial|T}}HESE are {{sup|∷}} the man{{ls}}ions of the children of I{{ls}}rael, that went out of Ægypt by their troupes in the hand of {{sup|‖}} Moy{{ls}}es and Aaron,
 
 {{verse|chapter=33|verse=2|align=float}}† which Moy{{ls}}es de{{ls}}cribed according to the places of the campe, which by our Lords commandement they changed. {{verse|chapter=33|verse=3|align=float}}† The children of I{{ls}}rael therfore departing<noinclude>{{continues|from}}
 {{sidenotes end}}</noinclude>

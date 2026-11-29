@@ -123,7 +123,8 @@ INNER_NOTES = {('matthew', 1, 16, '1'), ('1-corinthians', 16, 22, '2'),
 # citations: (book, chapter, verse, note label), checked on the scans. Rendered like a
 # starred citation: the note in the inner margin, * in the text. 2 Par 23:5 "the vvekelie
 # vvatch." (p. 925, scan 2-paralipomenon-036).
-STAR_NOTES = {('2-paralipomenon', 23, 5, '1')}
+STAR_NOTES = {('2-paralipomenon', 23, 5, '1'),
+              ('exodus', 2, 3, '1')}  # 1609 p. 177: '* bitume', note 'a kind of glevv' in the inner margin (its 'a' is not a margin letter)
 
 OUTER_NOTES = {('matthew', 26, 5, 3), ('matthew', 26, 8, 0), ('john', 2, 3, 1), ('john', 2, 5, 0),
                ('john', 3, 0, 1), ('john', 3, 1, 0), ('john', 3, 1, 2), ('john', 4, 0, 1), ('john', 4, 0, 3),
@@ -854,7 +855,7 @@ SPLIT_NOTES = {
     # 1609 Douai OT Vol. 1 — Genesis (verified on scans)
     ('genesis', 21): 'in who{{ls}}e lowe{{ls}}t',
     ('genesis', 92): 'at the ioyful',
-    ('genesis', 135): 'happened to Iacob,',
+    ('genesis', 135): 'hapned to Iacob,',
     ('genesis', 145): ('by Gods ', ('par', 'ticular', 'particular')),
     # 1609 Douai OT Vol. 1 — Exodus (verified on scans)
     ('exodus', 198): 'bea{{ls}}ts thought',
