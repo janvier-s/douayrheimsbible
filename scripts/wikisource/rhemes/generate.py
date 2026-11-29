@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK)
+                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -97,13 +97,17 @@ def _positional(tpl_open, body, i):
     return text.template_has_top_eq(body, i + len(tpl_open))
 
 
-def sidenotes_body(body, side_inner, side_outer):
-    """The page body in the sidenotes format (see above); the MINNER/MOUTER sentinels resolved."""
+def sidenotes_body(body, side_inner, side_outer, book=None):
+    """The page body in the sidenotes format (see above); the MINNER/MOUTER sentinels resolved.
+    A verse in UNMARKED_VERSES keeps its anchor but gets no †, as the print has none."""
     # the anchor (* or ∷) goes before its note, as the 1610 pages set it; ∷ is raised like ‖
     body = re.sub(rf'((?:{_NOTE_SENT} ?)+)([*∷]) ?',
                   lambda m: ('{{sup|∷}}' if m.group(2) == '∷' else m.group(2)) + ' ' + m.group(1).rstrip() + ' ', body)
     # the print's verse-start †; a chapter's first verse sits in its drop initial's fl= and has none
-    body = re.sub(r'\{\{verse\|(chapter=\d+\|verse=\d+)\}\}(?!\}) ?', r'{{verse|\1|align=float}}† ', body)
+    def _dagger(m):
+        c, v = (int(x) for x in re.findall(r'\d+', m.group(1)))
+        return '{{verse|' + m.group(1) + '|align=float}}' + ('' if (book, c, v) in UNMARKED_VERSES else '† ')
+    body = re.sub(r'\{\{verse\|(chapter=\d+\|verse=\d+)\}\}(?!\}) ?', _dagger, body)
     tpl = {'left': '{{outside L|', 'right': '{{' + RIGHT_NOTE + '|'}
     body = body.replace('{{MINNER|', tpl[side_inner]).replace('{{MOUTER|', tpl[side_outer])
     for t in ('{{outside L|', '{{' + RIGHT_NOTE + '|'):
@@ -443,6 +447,42 @@ def render_argument_paras(intro, roman, mark_fn, run=None):
     return paras
 
 
+def trailing_argument(prev_book, data_dir, run=None):
+    """The two halves of a TRAILING_ARGUMENTS Argument: (head, intro before the cut, intro after the cut,
+    the carried end of the split margin note or '')."""
+    ta = TRAILING_ARGUMENTS[prev_book]
+    b2 = json.loads((data_dir / f"{ta['next']}.json").read_text())
+    src = b2['intros'][0]
+    cut = src['text'].index(ta['cut'])
+    notes = src.get('notes', [])
+    head_txt, tail_txt = src['text'][:cut].rstrip(), src['text'][cut:]
+    if head_txt.count('<i>') > head_txt.count('</i>'):  # the cut falls inside an italic run: close and reopen it
+        head_txt, tail_txt = head_txt + '</i>', '<i>' + tail_txt
+    first = {'text': head_txt, 'notes': notes[:ta['notes']]}
+    rest = {'text': tail_txt, 'notes': notes[ta['notes']:]}
+    carried = ''
+    if ta.get('split_note'):
+        before, (pfx, sfx, full) = ta['split_note']
+        nt = notes[ta['notes'] - 1]['text']
+        i = nt.index(before + full) + len(before) + len(full)
+        clean = full.replace('ſ', 's')
+        carried = f'{{{{hwe|{to_ls(sfx)}|{to_ls(full)}|title={clean}}}}}' + nt[i:]
+    head = '{{rule|80%}}\n\n' + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in ta['lines'])
+    return head, first, rest, carried
+
+
+def argument_mark(notes, run=None):
+    """mark_fn for render_argument_paras: a citation note (italic or numbered) stands inside when the
+    volume sets unstarred references there, else outside."""
+    it = iter(n['text'] for n in notes)
+    def mark(m):
+        t = next(it)
+        is_in = (run is not None and run.vol.unstarred_refs
+                 and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t))))
+        return ('{{MINNER|' if is_in else '{{MOUTER|') + finish(t, run=run) + '}}'
+    return mark
+
+
 def build_stream(book, ann, run=None):
     book_name = run.book if run is not None else BOOK
     ornaments = run.ornaments if run is not None else ORNAMENTS
@@ -502,6 +542,17 @@ def build_stream(book, ann, run=None):
             else:
                 title_wiki = '{{c|{{xx-larger|THE HOLY GOSPEL}}}}\n{{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
             if title_wiki:
+                prev = next((k for k, v in TRAILING_ARGUMENTS.items() if v['next'] == book_name), None)
+                if prev:  # the rest of an Argument begun on the previous book's last page
+                    _, _, rest, carried = trailing_argument(prev, data_dir, run=run)
+                    paras = render_argument_paras(rest, 1, argument_mark(rest['notes'], run=run), run=run)
+                    paras[0] = re.sub(r"^\{\{dropinitial\|([^}]*)\}\}('')?", r"\2\1", paras[0])  # no drop initial mid-Argument
+                    if carried:
+                        paras[0] = '{{MOUTER|' + finish(carried, run=run) + '}}' + paras[0]
+                    for p_ in paras:
+                        tt_p = tokens_of(p_, ch=ch, kind='intro')
+                        tt_p[0]['block'] = True
+                        S += tt_p
                 if book_name == '4-kings' and book.get('intros'):
                     intro4 = book['intros'][0]
                     head4 = "{{c|{{x-larger|THE ARGVMENT OF THE}}}}\n{{c|{{larger|FOVRTH BOOKE OF KINGES.}}}}"
@@ -743,6 +794,14 @@ def build_stream(book, ann, run=None):
         S += tt0
         for p in paras[1:]:
             tt_p = tokens_of(p, ch=ch_num, kind='ann')
+            tt_p[0]['block'] = True
+            S += tt_p
+    elif book_name in TRAILING_ARGUMENTS:
+        head, first, _, _ = trailing_argument(book_name, data_dir, run=run)
+        ch_num = book['chapters'][-1]['chapter']
+        paras = render_argument_paras(first, 1, argument_mark(first['notes'], run=run), run=run)
+        for k, p_ in enumerate(paras):
+            tt_p = tokens_of((head + '\n\n' if k == 0 else '') + p_, ch=ch_num, kind='ann')
             tt_p[0]['block'] = True
             S += tt_p
     elif book_name == '1-peter':
@@ -1320,7 +1379,7 @@ def main(argv):
         body = end_body(body, (b < len(S) and (opens_para(S, b, paras) or S[b]['text'].startswith('<col-left>'))) or (wiki in run.vol.nop_pages))
         sidenotes = sidenotes_page(wiki, run=run)
         if sidenotes:
-            body = sidenotes_body(body, side_inner, side_outer)
+            body = sidenotes_body(body, side_inner, side_outer, book=run.book)
         body = body.replace('{{MINNER|', '{{MarginNote|margin=' + side_inner + '|margin-width=65|text=')
         body = body.replace('{{MOUTER|', '{{MarginNote|margin=' + side_outer + '|margin-width=65|text=')
         def _catch(k):

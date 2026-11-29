@@ -623,5 +623,16 @@
 		"title_lines": [["xx-larger", "THE BOOKE OF TOBIAS."]],
 		"running": ["THE BOOKE", "OF TOBIAS."],
 		"running_topics": [[1011, 1030, ""]]
+	},
+	"judith": {
+		"first": 1031,
+		"last": 1055,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"title_lines": [["xx-larger", "THE BOOKE OF IVDITH."]],
+		"running": ["IVDITH.", "IVDITH."],
+		"running_topics": [[1031, 1055, ""]]
 	}
 }

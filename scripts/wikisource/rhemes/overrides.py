@@ -288,6 +288,8 @@ PAGE_STARTS = {
     ('2-esdras', 991): '@chap', ('2-esdras', 997): '@chap', ('2-esdras', 1002): 'and the princes',
     # Tobias: checked on the page-foot crops (rh.py page-breaks, 2026-11-29)
     ('tobias', 1028): 'li de gloria martyrvm',
+    # Judith: checked on the page-foot crops (rh.py page-breaks, 2026-11-29)
+    ('judith', 1038): 'and it came to passe when', ('judith', 1043): 'os ovr lord and vttered their', ('judith', 1052): '@chap',
                # 2 Paralipomenon and 1 Esdras: first body line of each page on the Vision OCR of the
                # page image, the foot lines and catchwords on the scan (2026-11-28)
                ('2-paralipomenon', 924): 'and the inhabitantes os iervsalem',
@@ -563,6 +565,8 @@ CATCHWORDS = {
     ('1-paralipomenon', 840): 'ſume',
     ('tobias', 1027): "''li. de''",
     ('tobias', 1009): '',  # p. 989 has no catchword, only the signature Dddddd 3
+    ('tobias', 1030): "''diuers''",
+    ('judith', 1037): 'AND', ('judith', 1042): 'of our', ('judith', 1051): 'CHAP.', ('judith', 1052): 'culiar', ('judith', 1054): 'ding',
     ('genesis', 38): 'ANNO', ('genesis', 110): 'ANNO-', ('leviticus', 300): 'breſt,', ('exodus', 178): 'ANNO-', ('3-kings', 734): "''ces prouided''",
     ('genesis', 30): 'manded',
     ('genesis', 34): 'iection',
@@ -732,6 +736,7 @@ SPLIT_WORDS = {
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     ('1-paralipomenon', 840): ('pre', 'ſume', 'preſume'),
+    ('judith', 1052): ('pe', 'culiar', 'peculiar'), ('judith', 1054): ('proui', 'ding', 'prouiding'),
     ('3-kings', 734): ('Ordinan', 'ces', 'Ordinances'),
     ('genesis', 30): ('cō', 'manded', 'cōmanded'),
     ('genesis', 34): ('ſub', 'iection', 'ſubiection'),
@@ -838,8 +843,27 @@ SPLIT_SUMMARIES = {
 #            carry the remainder to the outer margin at the top of page N+1.
 # tuple value: (prefix_before_word, (hws_prefix, hwe_suffix, full_word)) for a hyphenated word
 #              broken across the page boundary inside a margin note.
+# An Argument that starts at the foot of a book's last page and runs onto the next book's first page
+# (1609 OT): the previous book prints its head and text up to `cut`, with the first `notes` margin notes;
+# the next book opens with the rest above its title. `split_note`: a margin note that runs across the
+# page break, as in SPLIT_NOTES (the previous book's last page also needs that SPLIT_NOTES entry).
+TRAILING_ARGUMENTS = {
+    # pp. 1010-1011: Tobias ends, the Argument of Judith begins under a double rule
+    'tobias': dict(next='judith', cut='diuers whom', notes=3,
+                   lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF IVDITH.')],
+                   split_note=('Others Doctors both ', ('be', 'fore', 'before'))),
+}
+
+# Verses the print begins without a † or a margin number (the data divides them as the Vulgate does):
+# (book, chapter, verse). The page keeps the verse anchor, without the †.
+UNMARKED_VERSES = {('judith', 4, 6)}  # p. 1014 (wiki 1034): no † or 6 before 'that they should take'; the margin goes 5, 7
+
 SPLIT_NOTES = {
     ('2-paralipomenon', 932): 'common conuer{{ls}}ation with',
+    ('tobias', 1030): ('Others Doctors both ', ('be', 'fore', 'before')),  # TRAILING_ARGUMENTS
+    # Judith: margin notes that run onto the next page, read on the margin crops (2026-11-29)
+    ('judith', 1034): ('managed al{{ls}}o the temporal ', ('af', 'fayres', 'affayres')), ('judith', 1035): 'could not be',
+    ('judith', 1039): 'before they', ('judith', 1043): 'commendable, but',
     ('2-esdras', 1003): ('E{{ls}}dras went againe to babylon, and obtayning a ', ('fa', 'uorable', 'fauorable')),
     ('matthew', 67): 'that gouerne',
     ('matthew', 82): 'of S. Paul Ian.',

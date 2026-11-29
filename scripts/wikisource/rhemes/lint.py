@@ -56,6 +56,17 @@ from pathlib import Path
 
 from . import fidelity, text, volume
 
+
+def _unmarked_pages():
+    """(wiki page, chapter, verse) that may lack the † (overrides.UNMARKED_VERSES), over each book's page range."""
+    from .overrides import UNMARKED_VERSES
+    from .sources import load_books
+    if not UNMARKED_VERSES:
+        return set()
+    books = load_books()
+    return {(n, c, v) for b, c, v in UNMARKED_VERSES if b in books
+            for n in range(books[b]['first'], books[b]['last'] + 1)}
+
 NOINC = re.compile(r'<noinclude>.*?</noinclude>', re.S)
 ITAL = re.compile(r"(?<!')''(?!')")
 BOLD = re.compile(r"(?<!')'''(?!')")
@@ -335,6 +346,9 @@ def _check_tables(n, body, out):
             out.append(('E-darkmode', n, "table header '!' (th) creates default browser/skin borders and shading; use standard '|' (td) with bold text instead"))
 
 
+_UNMARKED = _unmarked_pages()
+
+
 def _check_verses(n, t, body, last_ch, last_v, midpage_resets, out):
     for m in VERSE.finditer(body):
         ch, v = int(m.group(1) or m.group(3)), int(m.group(2) or m.group(4))
@@ -349,7 +363,8 @@ def _check_verses(n, t, body, last_ch, last_v, midpage_resets, out):
         # the print sets † at every verse start but a chapter's first, under its drop initial (§2.1)
         # {{dropinitial|T|fl={{verse|…}}}}, or a chapter's first verse set before its initial: no †
         in_drop = body.startswith('}}', m.end()) or v == 1
-        if (m.group(3) or '{{sidenotes begin}}' in t) and not in_drop and not body.startswith(('†', '{{di|'), m.end()):
+        if (m.group(3) or '{{sidenotes begin}}' in t) and not in_drop and not body.startswith(('†', '{{di|'), m.end()) \
+                and (n, ch, v) not in _UNMARKED:
             out.append(('W-mark', n, f'{ch}:{v} lacks the print\'s † after the verse number'))
     return last_ch, last_v
 

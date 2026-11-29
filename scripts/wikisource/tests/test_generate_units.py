@@ -294,6 +294,16 @@ def test_sidenotes_body():
                  "{{verse|chapter=1|verse=2|align=float}}† name {{sup|∷}} {{outside R|1=∷ a=b}} {{sc|Iesvs}}.\n\n<nowiki/>* {{outside L|''Gen. 1.''}} And")
 
 
+def test_sidenotes_body_unmarked_verse():
+    from rhemes import generate
+    mid = "that they should take the aſcentes of the mountaynes, by which there might be way to Ieruſalem, and should keepe watch. "
+    body = "way, {{verse|chapter=4|verse=6}} " + mid + "{{verse|chapter=4|verse=7}} And the"
+    # Judith 4:6 has no † in the print (overrides.UNMARKED_VERSES); 4:7 has one; another book keeps both
+    assert generate.sidenotes_body(body, 'left', 'right', book='judith') == (
+        "way, {{verse|chapter=4|verse=6|align=float}}" + mid + "{{verse|chapter=4|verse=7|align=float}}† And the")
+    assert generate.sidenotes_body(body, 'left', 'right', book='tobias').count('†') == 2
+
+
 def test_merge_close_verses():
     from rhemes import generate
     # Short verse 1 beside drop cap merges 1 and 2 ("1, 2 OVR")
