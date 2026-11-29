@@ -4,5 +4,5 @@
 
 {{c|''King Dauid di{{ls}}po{{ls}}eth his armie in three partes, geuing {{ls}}pecial charge to {{ls}}aue Ab{{ls}}alom aliue.'' 9. ''VVhom neuertheles (hanging by the heares of his head in an oke) Ioab killeth:'' 16. ''and {{ls}}aueth the common people.'' 19. ''VVhich Dauid vnder{{ls}}tanding greatly bewayleth Ab{{ls}}alom.''}}
 
-{{verse|chapter=18|verse=1|align=float}}{{dropinitial|D}}AVID therfore hauing viewed his people, appointed ouer them tribunes & centurions, {{verse|chapter=18|verse=2|align=float}}† and gaue the third part of the people vnder the hand of Ioab, and the third part<noinclude>{{continues|vnder}}
+{{verse|chapter=18|verse=1|align=float}}{{dropinitial|D}}A{{sc|vid}} therfore hauing viewed his people, appointed ouer them tribunes & centurions, {{verse|chapter=18|verse=2|align=float}}† and gaue the third part of the people vnder the hand of Ioab, and the third part<noinclude>{{continues|vnder}}
 {{sidenotes end}}</noinclude>

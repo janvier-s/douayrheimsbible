@@ -49,6 +49,6 @@ def test_1_esdras_essay_pages(tmp_path):
     assert page(957).split('</noinclude>', 1)[1].startswith('{{hwe|mentes|commandmentes')
     assert '{{c|{{x-larger|THE ARGVMENT OF THE}}}}' in page(963)
     # the essay is roman with italic quotations; the Argument italic with roman names
-    assert "{{dropinitial|A}}LBEIT ''there were" in page(954)
+    assert "{{dropinitial|A}}L{{sc|beit}} ''there were" in page(954)
     for n in range(954, 983):
         assert (tmp_path / f'{n}.wiki').exists(), n

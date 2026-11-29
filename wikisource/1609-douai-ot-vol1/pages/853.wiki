@@ -8,7 +8,7 @@
 
 {{c|''The progenie of Beniamin is further recited vnto Saul:'' 33. ''and his I{{ls}}{{ls}}ue.''}}
 
-{{verse|chapter=8|verse=1|align=float}}{{dropinitial|A}}ND Beniamin begat Bale his fir{{ls}}t begotten, Asbel the {{ls}}econd, Ahara the third, {{verse|chapter=8|verse=2|align=float|notext=2, 3}}† Nohaa the fourth, and Rapha the fifth. {{verse|chapter=8|verse=3|align=float|notext=}}† And the {{ls}}onnes of Bale were: Addar, and Gera, and Abiud, {{verse|chapter=8|verse=4|align=float|notext=4, 5}}† Abi{{ls}}ue al{{ls}}o, and Naaman, and Ahoe; {{verse|chapter=8|verse=5|align=float|notext=}}† and al{{ls}}o Gera, and Sephuphan, and Huram.
+{{verse|chapter=8|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} Beniamin begat Bale his fir{{ls}}t begotten, Asbel the {{ls}}econd, Ahara the third, {{verse|chapter=8|verse=2|align=float|notext=2, 3}}† Nohaa the fourth, and Rapha the fifth. {{verse|chapter=8|verse=3|align=float|notext=}}† And the {{ls}}onnes of Bale were: Addar, and Gera, and Abiud, {{verse|chapter=8|verse=4|align=float|notext=4, 5}}† Abi{{ls}}ue al{{ls}}o, and Naaman, and Ahoe; {{verse|chapter=8|verse=5|align=float|notext=}}† and al{{ls}}o Gera, and Sephuphan, and Huram.
 
 {{verse|chapter=8|verse=6|align=float}}† The{{ls}}e are the {{ls}}onnes of Ahod, princes of their kinredes that dwelt in Gabaa, which were tran{{ls}}ported into Manahath.
 

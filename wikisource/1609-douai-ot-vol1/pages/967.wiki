@@ -4,7 +4,7 @@
 
 {{c|''An Altar is built for {{ls}}acrifice,'' 4 ''The fea{{ls}}t of Tabernacles {{ls}}olemnly celebrated'' 8. ''And in the {{ls}}econd yeare (after their returne) the Temple is founded with great ioy of the people, and mourning of {{ls}}ome.''}}
 
-{{verse|chapter=3|verse=1|align=float}}{{dropinitial|A}}ND now the {{ls}}euenth moneth was come, and the children of I{{ls}}rael were in their cities: the people therfore was gathered together as it were one man into Ieru{{ls}}alem. {{verse|chapter=3|verse=2|align=float}}† And Io{{ls}}ue the {{ls}}onne of Io{{ls}}edec ro{{ls}}e vp, and his brethren the Prie{{ls}}tes, and Zorobabel the {{ls}}onne of Salathiel, and his brethren, and they built the altar of the God of I{{ls}}rael, that they might offer on it holocau{{ls}}tes, as it is writen in the law of Moy{{ls}}es the man of God.
+{{verse|chapter=3|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} now the {{ls}}euenth moneth was come, and the children of I{{ls}}rael were in their cities: the people therfore was gathered together as it were one man into Ieru{{ls}}alem. {{verse|chapter=3|verse=2|align=float}}† And Io{{ls}}ue the {{ls}}onne of Io{{ls}}edec ro{{ls}}e vp, and his brethren the Prie{{ls}}tes, and Zorobabel the {{ls}}onne of Salathiel, and his brethren, and they built the altar of the God of I{{ls}}rael, that they might offer on it holocau{{ls}}tes, as it is writen in the law of Moy{{ls}}es the man of God.
 
 {{verse|chapter=3|verse=3|align=float}}† And they placed the altar of God vpon his feete, the people of the lands round about putting<noinclude>{{continues|them}}
 {{sidenotes end}}</noinclude>

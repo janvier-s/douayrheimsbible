@@ -10,5 +10,5 @@
 
 {{c|''Abram & Lot returne from Ægypt into Chanaan,'' 6. ''and being rich {{ls}}eparate them{{ls}}elues,'' 10, ''Lot choo{{ls}}ing the countrie about Iordain, Abram dwelleth in Chanaan.'' 14. ''where againe God promi{{ls}}eth him that land, and multiplication of his {{ls}}eede.'' 18. ''And he erected an other Altar to God.''}}
 
-{{verse|chapter=13|verse=1|align=float}}{{dropinitial|A}}BRAM therfore a{{ls}}cended out of Ægypt, he and his wife, and al that he had, and Lot with him to the {{ls}}outh<noinclude>{{continues|coa{{ls}}t.}}
+{{verse|chapter=13|verse=1|align=float}}{{dropinitial|A}}B{{sc|ram}} therfore a{{ls}}cended out of Ægypt, he and his wife, and al that he had, and Lot with him to the {{ls}}outh<noinclude>{{continues|coa{{ls}}t.}}
 {{sidenotes end}}</noinclude>

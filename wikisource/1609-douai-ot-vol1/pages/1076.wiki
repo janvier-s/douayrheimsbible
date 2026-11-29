@@ -6,7 +6,7 @@
 
 ''This al{{ls}}o I found added in the common edition.''
 
-{{verse|chapter=15|verse=1|align=float}}{{outside L|∷ G}}{{dropinitial|A}}ND {{sup|∷}} he commanded her ''(no doubt but Mardocheus commanded E{{ls}}ther'') that she {{ls}}hould goe vnto the king, and make petition for her people and for her countrie. {{verse|chapter=15|verse=2|align=float}}† Remember (quoth he) the daies of thy humilitie, how thou wa{{ls}}t brought vp in my hand, becau{{ls}}e Aman the {{ls}}econd after the king hath spoken again{{ls}}t vs vnto death: {{verse|chapter=15|verse=3|align=float}}† and doe thou inuocate our Lord, and speake to the king for vs, & deliuer vs from death.{{sup|∷}} {{outside L|∷ * H ''ch.'' 13. ''v.'' 8.}}
+{{verse|chapter=15|verse=1|align=float}}{{outside L|∷ G}}{{dropinitial|A}}N{{sc|d}} {{sup|∷}} he commanded her ''(no doubt but Mardocheus commanded E{{ls}}ther'') that she {{ls}}hould goe vnto the king, and make petition for her people and for her countrie. {{verse|chapter=15|verse=2|align=float}}† Remember (quoth he) the daies of thy humilitie, how thou wa{{ls}}t brought vp in my hand, becau{{ls}}e Aman the {{ls}}econd after the king hath spoken again{{ls}}t vs vnto death: {{verse|chapter=15|verse=3|align=float}}† and doe thou inuocate our Lord, and speake to the king for vs, & deliuer vs from death.{{sup|∷}} {{outside L|∷ * H ''ch.'' 13. ''v.'' 8.}}
 
 ''Moreouer this al{{ls}}o which foloweth I found in the common''<noinclude>{{continues|''Greke.''}}
 {{sidenotes end}}</noinclude>

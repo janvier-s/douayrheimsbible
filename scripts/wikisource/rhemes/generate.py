@@ -198,7 +198,10 @@ def _drop_opening(body):
         para = rest if end < 0 else rest[:end]
         notes = []
         for n in _LEFT_NOTE.finditer(para):
-            if len(' '.join(text.wiki_to_plain(para[:n.start()]).split())) > DROP_SPAN:
+            # the drop word's N{{sc|d}} (drop_word_sc) is measured as one word, not 'N d'
+            head = re.sub('^([A-ZÆŒ])(?:\\{\\{sc\\|([^{}]*)\\}\\}|' + SC0 + '([^' + SC1 + ']*)' + SC1 + ')',
+                          lambda mm: mm.group(1) + (mm.group(2) or mm.group(3) or ''), para[:n.start()])
+            if len(' '.join(text.wiki_to_plain(head).split())) > DROP_SPAN:
                 break
             notes.append(n)
         kept = ''.join(n.group(0).rstrip() for n in notes)
@@ -330,7 +333,25 @@ def drop_initial(s, ch=None, run=None):
                 img = f"|image={orn['file']}|imgsize={orn['imgsize']}"
             parts[k] = parts[k][:m.start()] + '{{dropinitial|' + m.group(0) + img + fl + '}}' + parts[k][m.end():]
             break
-    return ''.join(parts)
+    out = ''.join(parts)
+    if run is not None and run.vol.drop_word_sc:
+        out = drop_word_sc(out)
+    return out
+
+
+_DROP_WORD = re.compile(r'(\{\{dropinitial\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\})'
+                        r'(?:([A-ZÆŒ])([A-ZÆŒ]+)|( ?)' + SC0 + r'([A-ZÆŒ])([^' + SC1 + r']+)' + SC1 + ')')
+
+
+def drop_word_sc(s):
+    """The opening word after a drop initial: its next letter a capital, the rest small caps, as the
+    1609 print sets it (owner 2026-11-29): {{dropinitial|A}}N{{sc|d}}, {{dropinitial|A}}L{{sc|beit}}. When
+    the initial is a word of its own ('I HAVE'), the next word takes that form: {{dropinitial|I}} H{{sc|ave}}."""
+    def one(m):
+        if m.group(2):
+            return m.group(1) + m.group(2) + SC0 + m.group(3).lower() + SC1
+        return m.group(1) + m.group(4) + m.group(5) + SC0 + m.group(6).lower() + SC1
+    return _DROP_WORD.sub(one, s, count=1)
 
 
 to_ls = text.ls_to_wiki
@@ -1469,7 +1490,10 @@ def main(argv):
         body = body.replace('{{MINNER|', '{{MarginNote|margin=' + side_inner + '|margin-width=65|text=')
         body = body.replace('{{MOUTER|', '{{MarginNote|margin=' + side_outer + '|margin-width=65|text=')
         def _catch(k):
-            return re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[‖∷*†' + SUP0 + SUP1 + ']', '', DROPI.sub(r'\1', SENT.sub('', S[k]['text']))).strip()
+            t = DROPI.sub(r'\1', SENT.sub('', S[k]['text']))
+            # a chapter's opening word (A + N{{sc|d}}): the print's catchword is plain capitals, AND
+            t = re.sub('([A-ZÆŒ])' + SC0 + '([^' + SC1 + ']+)' + SC1, lambda m: m.group(1) + m.group(2).upper(), t)
+            return re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[‖∷*†' + SUP0 + SUP1 + ']', '', t).strip()
         bc = b
         while bc + 1 < len(S) and re.fullmatch(r'[a-d]', _catch(bc)):
             bc += 1  # a margin letter before the first word is not the printer's catchword

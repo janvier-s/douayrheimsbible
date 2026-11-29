@@ -37,5 +37,6 @@
 	"unstarred_refs": true,
 	"render_articles": true,
 	"rh_title_cap": true,
-	"vision_breaks": true
+	"vision_breaks": true,
+	"drop_word_sc": true
 }

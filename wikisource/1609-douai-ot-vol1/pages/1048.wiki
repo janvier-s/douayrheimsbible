@@ -4,5 +4,5 @@
 
 {{c|''Holofernes lying in a druncken {{ls}}leepe, Iudith cutteth of his head,'' 12. ''{{ls}}o returneth with her maide through the gard, as it were to pray, cometh to Bethulia,'' 16. ''exhorteth al to thanke God, and sheweth them the head.'' 22. ''She is ble{{ls}}{{ls}}ed of al.'' 27. ''Achior al{{ls}}o prai{{ls}}eth God and Iudith.''}}
 
-{{verse|chapter=13|verse=1|align=float}}{{dropinitial|A}}ND when it was waxen late, his {{ls}}eruantes made ha{{ls}}t to their lodgings, and Vagao shut the chamber doores, and went his way. {{verse|chapter=13|verse=2|align=float}}† And they were al ouerladen with wine.<noinclude>{{continues|And}}
+{{verse|chapter=13|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} when it was waxen late, his {{ls}}eruantes made ha{{ls}}t to their lodgings, and Vagao shut the chamber doores, and went his way. {{verse|chapter=13|verse=2|align=float}}† And they were al ouerladen with wine.<noinclude>{{continues|And}}
 {{sidenotes end}}</noinclude>

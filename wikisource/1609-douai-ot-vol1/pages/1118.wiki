@@ -4,5 +4,5 @@
 
 {{c|''Againe Eliu chargeth Iob with bla{{ls}}phemie, and other crimes,'' 10. ''sheweth the equitie of Gods iudgement:'' 20. ''and that al thinges are {{ls}}ubiect to Gods powre and knowlege.''}}
 
-{{verse|chapter=34|verse=1|align=float}}{{dropinitial|E}}LIV therfore pronouncing, {{ls}}pake the{{ls}}e wordes al{{ls}}o. {{verse|chapter=34|verse=2|align=float}}† Heare ye wi{{ls}}e men my wordes, and ye learned harken<noinclude>{{continues|to me:}}
+{{verse|chapter=34|verse=1|align=float}}{{dropinitial|E}}L{{sc|iv}} therfore pronouncing, {{ls}}pake the{{ls}}e wordes al{{ls}}o. {{verse|chapter=34|verse=2|align=float}}† Heare ye wi{{ls}}e men my wordes, and ye learned harken<noinclude>{{continues|to me:}}
 {{sidenotes end}}</noinclude>

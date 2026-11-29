@@ -4,5 +4,5 @@
 
 {{c|''Be{{ls}}eleel and Ooliab are deputed by our Lord to make the Tabernacle, and the things belonging thereto.'' 12. ''The ob{{ls}}eruation of the {{ls}}abbath day is againe commanded.'' 18. ''And our Lord deliuereth to Moy{{ls}}es two tables written with the finger of God.''}}
 
-{{verse|chapter=31|verse=1|align=float|notext=1, 2}}{{dropinitial|A}}ND our Lord {{ls}}pake to Moy{{ls}}es, {{ls}}aying: {{verse|chapter=31|verse=2|align=float|notext=}}† Behold, I haue called by name Be{{ls}}eleel the {{ls}}onne of Vri the<noinclude>{{continues|{{ls}}onne}}
+{{verse|chapter=31|verse=1|align=float|notext=1, 2}}{{dropinitial|A}}N{{sc|d}} our Lord {{ls}}pake to Moy{{ls}}es, {{ls}}aying: {{verse|chapter=31|verse=2|align=float|notext=}}† Behold, I haue called by name Be{{ls}}eleel the {{ls}}onne of Vri the<noinclude>{{continues|{{ls}}onne}}
 {{sidenotes end}}</noinclude>

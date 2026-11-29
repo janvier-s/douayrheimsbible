@@ -4,5 +4,5 @@
 
 {{c|''Old Tobias and his {{ls}}onne offer the half of al the goodes which they had newly receiued to Raphael, for his wages.'' 6. ''VVho then declareth to them that he was {{ls}}ent from God to helpe them,'' 15. ''and that he is an Angel,'' 20. ''He parteth away, and they render thankes to God.''}}
 
-{{verse|chapter=12|verse=1|align=float}}{{dropinitial|T}}HEN Tobias called to him his {{ls}}onne, and {{ls}}ayd to him: What may we geue to this holie man, that is come with thee. {{verse|chapter=12|verse=2|align=float}}† Tobias an{{ls}}wering, {{ls}}ayd to his father: Father what reward shal we geue him? or what can be worthie of his {{hws|be|benefittes?|title=benefittes?}}<noinclude>{{continues|nefittes?}}
+{{verse|chapter=12|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} Tobias called to him his {{ls}}onne, and {{ls}}ayd to him: What may we geue to this holie man, that is come with thee. {{verse|chapter=12|verse=2|align=float}}† Tobias an{{ls}}wering, {{ls}}ayd to his father: Father what reward shal we geue him? or what can be worthie of his {{hws|be|benefittes?|title=benefittes?}}<noinclude>{{continues|nefittes?}}
 {{sidenotes end}}</noinclude>

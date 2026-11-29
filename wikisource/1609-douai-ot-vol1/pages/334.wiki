@@ -4,5 +4,5 @@
 
 {{c|''With new prohibition of Idolatrie, and commandment to kepe the Sabbath'' 3. ''rewardes are promi{{ls}}ed to al that ob{{ls}}erue Gods precepts.'' 14. ''And manie mi{{ls}}erable punishments are threatned to al tran{{ls}}gre{{ls}}{{ls}}ors.''}}
 
-{{verse|chapter=26|verse=1|align=float}}{{outside L|∷ Heretikes holding their corrupt cour{{ls}}e, wil nedes}}{{dropinitial|I}} {{sc|The}} Lord your God: you shal not make to your {{ls}}elues an idol and {{sup|∷}} thing grauen, neither shal you erect titles, nor {{ls}}et a notorious {{ls}}tone in your land, for to adore it.<noinclude>{{continues|for}}
+{{verse|chapter=26|verse=1|align=float}}{{outside L|∷ Heretikes holding their corrupt cour{{ls}}e, wil nedes}}{{dropinitial|I}} T{{sc|he}} Lord your God: you shal not make to your {{ls}}elues an idol and {{sup|∷}} thing grauen, neither shal you erect titles, nor {{ls}}et a notorious {{ls}}tone in your land, for to adore it.<noinclude>{{continues|for}}
 {{sidenotes end}}</noinclude>

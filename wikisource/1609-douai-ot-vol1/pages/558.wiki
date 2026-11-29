@@ -8,5 +8,5 @@
 
 {{c|''Thola ruleth in I{{ls}}rael twentie three yeares.'' 3. ''Iair twentie two.'' 6. ''The people fal againe to idolatrie, are afflicted by the Phili{{ls}}thimes, and Ammonites.'' 10. ''they crie to God for helpe, who biddeth them cal for helpe to the goddes whom they haue {{ls}}erued.'' 16. ''but crying {{ls}}til to God, and throwing away their idoles, he hath compa{{ls}}sion of them.''}}
 
-{{verse|chapter=10|verse=1|align=float}}{{dropinitial|A}}FTER Abimelech there aro{{ls}}e Ruler in I{{ls}}rael Thola the {{ls}}onne of Phua the vncle of Abimelech, a man of I{{ls}}{{ls}}achar, which dwelt in Samir of mount Ephraim: {{verse|chapter=10|verse=2|align=float}}† and iudged<noinclude>{{continues|I{{ls}}rael}}
+{{verse|chapter=10|verse=1|align=float}}{{dropinitial|A}}F{{sc|ter}} Abimelech there aro{{ls}}e Ruler in I{{ls}}rael Thola the {{ls}}onne of Phua the vncle of Abimelech, a man of I{{ls}}{{ls}}achar, which dwelt in Samir of mount Ephraim: {{verse|chapter=10|verse=2|align=float}}† and iudged<noinclude>{{continues|I{{ls}}rael}}
 {{sidenotes end}}</noinclude>

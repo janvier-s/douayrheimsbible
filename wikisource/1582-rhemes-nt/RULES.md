@@ -127,7 +127,7 @@ Small capitals are kept as `{{sc|…}}` (in the XML, `<hi rend="smallcaps">`):
 - sacred names with a full capital first: `{{sc|Iesvs}}`, `{{sc|Christ}}`, `{{sc|Lord}}`, `{{sc|God}}`;
 - display capitals in headings and arguments, never left as spaced letters from the OCR.
 
-A chapter's opening word after its drop initial is the one exception: it is plain capitals, not small caps, even when it is a sacred name (owner 2026-11-26, §4.6). Later occurrences of the same word keep their small caps.
+A chapter's opening word after its drop initial is the one exception: it is plain capitals, not small caps, even when it is a sacred name (owner 2026-11-26, §4.6). Later occurrences of the same word keep their small caps. The 1609 Old Testament sets it differently (owner 2026-11-29): the letter after the drop initial is a full capital and the rest of the word is in small caps, `{{dropinitial|A}}N{{sc|d}}`, `{{dropinitial|A}}L{{sc|beit}}`. When the initial is a word of its own, the next word takes that form: `{{dropinitial|I}} H{{sc|ave}}`. The catchword before it stays in plain capitals (AND). `volume.json` `drop_word_sc` turns this on.
 
 Enforced by: `sc`, `W-spaced-caps`
 
@@ -140,6 +140,8 @@ Enforced by: `W-rh-caps`, `W-header`
 ### 4.6 Drop initials
 
 A chapter's woodcut initial is `{{dropinitial|…}}`, carrying the verse marker, with the rest of the opening word in plain capitals: `{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE booke`. The owner chose this on 2026-11-26 in place of the earlier `{{sc|He}}`: the rule applies to every chapter opening, with no exception for sacred names (`{{dropinitial|I}}ESVS`, `{{dropinitial|C}}HRIST`), and leaves every other small cap unchanged. In the sidenotes format (§5.3) the verse number goes in the margin like the others, before the initial, and so does a left note whose anchor falls in the lines beside the initial (a float after the initial is pushed right by its width): `{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3, 31.''}}{{dropinitial|T}}HE booke of the * generation`. The verse numbers are placed by `Index:1582_Rhemes_New_Testament.pdf/styles.css`, which sets them just left of the text column, so that a drop initial or a note on the same line cannot push them aside. The same stylesheet starts each note below the one before it on the same side (`clear`), so notes never overlap, and sets the left notes 1em further out than `{{outside L}}` does, clear of two-digit verse numbers.
+
+In the 1609 Old Testament the drop initial is exactly two lines high, its line spacing included. `Index:1609_Doway_Old_Testament.pdf/styles.css` sets the text at a line height of 1.6 and the initial's box at 2 × 1.6em = 3.2em with line-height 1. It takes 1px off the bottom margin, because 51.2px is not a whole layout unit and rounding would otherwise let the float catch a third line (owner 2026-11-29).
 
 Enforced by: `dropinitial`
 

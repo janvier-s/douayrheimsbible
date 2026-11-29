@@ -4,5 +4,5 @@
 
 {{c|''The precept of Pa{{ls}}ch to be made the fourtenth day of the fir{{ls}}t moone, is renewed.'' 6. ''But the vncleane, and trauelers in a iorney the fourtenth day of the {{ls}}econd moneth.'' 15. ''The campe mu{{ls}}t re{{ls}}t or march, as the cloud or piller of fire, remaineth ouer the tabernacle, or departeth.''}}
 
-{{verse|chapter=9|verse=1|align=float}}{{dropinitial|A}}ND our Lord {{ls}}pake to Moy{{ls}}es, in the de{{ls}}ert of Sinai the {{ls}}econd yeare, after they went out of the land of<noinclude>{{continues|Ægypt,}}
+{{verse|chapter=9|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} our Lord {{ls}}pake to Moy{{ls}}es, in the de{{ls}}ert of Sinai the {{ls}}econd yeare, after they went out of the land of<noinclude>{{continues|Ægypt,}}
 {{sidenotes end}}</noinclude>

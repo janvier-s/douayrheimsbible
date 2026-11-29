@@ -4,5 +4,5 @@
 
 {{c|''Hiram king of Tyre granteth timber and workmen for building the Temple: Salomon allowing victuals, and paying wages.'' 13. ''the number of workmen and ouer{{ls}}eers.''}}
 
-{{verse|chapter=5|verse=1|align=float}}{{dropinitial|H}}IRAM al{{ls}}o the king of Tyre {{ls}}ent his {{ls}}eruantes to Salomon: for he heard that they had auointed him king for his father: becau{{ls}}e Hiram had bene Dauids frend at al time. {{verse|chapter=5|verse=2|align=float|notext=2, 3}}† And Salomon {{ls}}ent to Hiram, {{ls}}aying; {{verse|chapter=5|verse=3|align=float|notext=}}† Thou knowe{{ls}}t the wil of Dauid my father, and that he could not build a hou{{ls}}e to the name of our Lord his God, becau{{ls}}e of warres<noinclude>{{continues|imminent}}
+{{verse|chapter=5|verse=1|align=float}}{{dropinitial|H}}I{{sc|ram}} al{{ls}}o the king of Tyre {{ls}}ent his {{ls}}eruantes to Salomon: for he heard that they had auointed him king for his father: becau{{ls}}e Hiram had bene Dauids frend at al time. {{verse|chapter=5|verse=2|align=float|notext=2, 3}}† And Salomon {{ls}}ent to Hiram, {{ls}}aying; {{verse|chapter=5|verse=3|align=float|notext=}}† Thou knowe{{ls}}t the wil of Dauid my father, and that he could not build a hou{{ls}}e to the name of our Lord his God, becau{{ls}}e of warres<noinclude>{{continues|imminent}}
 {{sidenotes end}}</noinclude>

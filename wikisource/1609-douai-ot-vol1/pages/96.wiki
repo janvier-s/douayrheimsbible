@@ -8,5 +8,5 @@
 
 {{c|''Sara dying Abraham {{ls}}olemnizeth her funeral.'' 4. ''byeth a field with a duble caue of Ephron,'' 15. ''for four hundreth {{ls}}icles.'' 19. ''and there burieth her.''}}
 
-{{verse|chapter=23|verse=1|align=float|notext=1, 2}}{{dropinitial|A}}ND Sara liued an hundred twentie {{ls}}euen yeares. {{verse|chapter=23|verse=2|align=float|notext=}}† And she died in the citie of Arbee which is<noinclude>{{continues|Hebron,}}
+{{verse|chapter=23|verse=1|align=float|notext=1, 2}}{{dropinitial|A}}N{{sc|d}} Sara liued an hundred twentie {{ls}}euen yeares. {{verse|chapter=23|verse=2|align=float|notext=}}† And she died in the citie of Arbee which is<noinclude>{{continues|Hebron,}}
 {{sidenotes end}}</noinclude>

@@ -4,5 +4,5 @@
 
 {{c|''Gedeon marching with thirtie two thou{{ls}}and men, al that are fearful, and that drinke water kneeling are dimi{{ls}}{{ls}}ed, & onlie three hundred that drinke litle remaine.'' 9. ''By a Madianites dreame Gedeon is encouraged.'' 16. ''By a {{ls}}tratageme the enemie is frihgted & ouerthrowne.'' 24. ''The Ephraites kil Oreb and Zeb.''}}
 
-{{verse|chapter=7|verse=1|align=float}}{{dropinitial|T}}HERFORE Ierobaal, which is al{{ls}}o Gedeon, ry{{ls}}ing in the night, and al the people with him, came to the fountaine that is called Harad. and the campe of Madian was<noinclude>{{continues|in the}}
+{{verse|chapter=7|verse=1|align=float}}{{dropinitial|T}}H{{sc|erfore}} Ierobaal, which is al{{ls}}o Gedeon, ry{{ls}}ing in the night, and al the people with him, came to the fountaine that is called Harad. and the campe of Madian was<noinclude>{{continues|in the}}
 {{sidenotes end}}</noinclude>
