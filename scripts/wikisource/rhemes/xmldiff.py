@@ -270,6 +270,8 @@ def run(book, outp):
     stats = dict(verses=0, text=0, notes_n=0, notes_text=0, notes_anchor=0)
     for jc in jb['chapters']:
         c = jc['chapter']
+        if c == 0:  # not printed text (Tobias: a stray copy of the Argument)
+            continue
         xv = chapter_verses(xch[c])
         for v in jc['verses']:
             n = v['verse']

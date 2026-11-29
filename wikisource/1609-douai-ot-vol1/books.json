@@ -609,5 +609,19 @@
 			[983, 983, ""],
 			[984, 1008, "Nehemias."]
 		]
+	},
+	"tobias": {
+		"first": 1009,
+		"last": 1030,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"argument_page": 1009,
+		"argument_intros": [1, 0],
+		"argument_roman": [1, 0],
+		"first_head_cha": false,
+		"title_lines": [["xx-larger", "THE BOOKE OF TOBIAS."]],
+		"running": ["THE BOOKE", "OF TOBIAS."],
+		"running_topics": [[1011, 1030, ""]]
 	}
 }

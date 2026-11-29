@@ -1226,6 +1226,9 @@ def main(argv):
     run = BookRun(repo=repo, book=book_name, first=first, out=out_dir, maxp=maxp or 10 ** 6,
                   cfg=cfg, vol=vol, data=data_dir, ornaments=ornaments)
     book = json.loads((run.data / f'{run.book}.json').read_text())
+    # A chapter 0 is not printed text: in Tobias it is a stray modern copy of the Argument (the print has
+    # the Argument once, in intros). verify-ebooks.ts skips it the same way.
+    book['chapters'] = [c for c in book['chapters'] if c.get('chapter') != 0]
     if run.cfg.argument_page == run.first:
         run.out.mkdir(parents=True, exist_ok=True)
         write_argument(book, run.first, run=run)

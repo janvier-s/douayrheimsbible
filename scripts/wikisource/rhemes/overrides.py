@@ -3,6 +3,10 @@ Plain per-book values are in books.json (config.py). Moved verbatim from generat
 
 # The title lines as printed, where the title does not split at its last ' OF'.
 ARGUMENT_TITLES = {('2-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE BOOKE'), ('larger', 'OF NEHEMIAS.')],
+                   # 1609 pp. 989-990 (wiki 1009-1010): the essay on the deuterocanonical books, then Tobias's Argument
+                   ('tobias', 1): [('x-larger', 'ANNOTATIONS.'), ('', "''Concerning the bookes of'' TOBIAS, IVDITH, WISDOM,"),
+                                   ('', "ECCLESIASTICVS, ''and'' MACHABEES.")],
+                   ('tobias', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF TOBIE.')],
                    ('1-esdras', 1): [('x-larger', 'THE CONTINVANCE OF THE CHVRCH'), ('larger', 'AND RELIGION, IN THE FIFTH AGE.'),
                                    ('', 'From the fundation of the Temple, to the captiuitie in Babylon. The ſpace of 430. yeares.')],
                    ('1-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKES OF ESDRAS.')],
@@ -55,7 +59,8 @@ ARGUMENT_TITLES = {('2-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE BOOKE'), 
                                     ('larger', 'BOOKE OF KINGES.')]}
 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
-ARGUMENT_BREAKS = {'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
+ARGUMENT_BREAKS = {'tobias': ['{{c|{{x-larger|THE ARGVMENT OF THE}}}}'],  # 1609 p. 990 opens with Tobias's Argument
+                   'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
                    'romans': ['beleeued him to be', 'any Catholike of this time.', 'Gal. 4. ſaying', 'may, and geuing no offence'],
                    'apocalypse': ['comming of Antichriſt: After al'],
                    # pp. 954-963: the fifth-age Continuance essay, then the Argument of Esdras (print pb 935-943).
@@ -281,6 +286,8 @@ PAGE_STARTS = {
     ('2-esdras', 1007): 'magistrates',
     ('2-esdras', 1008): 'and people',
     ('2-esdras', 991): '@chap', ('2-esdras', 997): '@chap', ('2-esdras', 1002): 'and the princes',
+    # Tobias: checked on the page-foot crops (rh.py page-breaks, 2026-11-29)
+    ('tobias', 1028): 'li de gloria martyrvm',
                # 2 Paralipomenon and 1 Esdras: first body line of each page on the Vision OCR of the
                # page image, the foot lines and catchwords on the scan (2026-11-28)
                ('2-paralipomenon', 924): 'and the inhabitantes os iervsalem',
@@ -554,6 +561,8 @@ CATCHWORDS = {
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     ('1-paralipomenon', 840): 'ſume',
+    ('tobias', 1027): "''li. de''",
+    ('tobias', 1009): '',  # p. 989 has no catchword, only the signature Dddddd 3
     ('genesis', 38): 'ANNO', ('genesis', 110): 'ANNO-', ('leviticus', 300): 'breſt,', ('exodus', 178): 'ANNO-', ('3-kings', 734): "''ces prouided''",
     ('genesis', 30): 'manded',
     ('genesis', 34): 'iection',
