@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES)
+                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, NOTE_PARAGRAPHS)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -103,6 +103,7 @@ def sidenotes_body(body, side_inner, side_outer, book=None):
     # the anchor (* or ∷) goes before its note, as the 1610 pages set it; ∷ is raised like ‖
     body = re.sub(rf'((?:{_NOTE_SENT} ?)+)([*∷]) ?',
                   lambda m: ('{{sup|∷}}' if m.group(2) == '∷' else m.group(2)) + ' ' + m.group(1).rstrip() + ' ', body)
+    body = re.sub(r' +(?=\n|$)', '', body)  # a note that ends a paragraph leaves no trailing space
     # the print's verse-start †; a chapter's first verse sits in its drop initial's fl= and has none
     def _dagger(m):
         c, v = (int(x) for x in re.findall(r'\d+', m.group(1)))
@@ -549,6 +550,8 @@ def build_stream(book, ann, run=None):
                     paras[0] = re.sub(r"^\{\{dropinitial\|([^}]*)\}\}('')?", r"\2\1", paras[0])  # no drop initial mid-Argument
                     if carried:
                         paras[0] = '{{MOUTER|' + finish(carried, run=run) + '}}' + paras[0]
+                    for k in TRAILING_ARGUMENTS[prev].get('rule_paras', []):  # a ruled-off paragraph with its own initial
+                        paras[k] = '{{rule|80%}}\n\n' + re.sub(r"^('')?(\w)", lambda m: '{{dropinitial|' + m.group(2) + '}}' + (m.group(1) or ''), paras[k])
                     for p_ in paras:
                         tt_p = tokens_of(p_, ch=ch, kind='intro')
                         tt_p[0]['block'] = True
@@ -598,7 +601,7 @@ def build_stream(book, ann, run=None):
                     tt_intro = tokens_of(ptext, ch=ch, kind='intro')
                     tt_intro[0]['block'] = True
                     S += tt_intro
-        for art in (chap.get('articles', []) if (run is not None and run.vol.render_articles) else []):
+        def _emit_article(art):
             if book_name == '3-kings' and ch == 7:
                 art_head = (
                     "{{rule|80%}}\n\n"
@@ -607,8 +610,10 @@ def build_stream(book, ann, run=None):
                     "{{c|{{larger|the parting of Iſrael out of Ægypt, to the fundation}}}}\n"
                     "{{c|{{larger|of the Temple. The ſpace of 480. yeares.}}}}"
                 )
-            else:
+            elif art.get('title'):
                 art_head = '{{c|{{larger|' + finish(art['title'], run=run) + '}}}}'
+            else:  # an untitled paragraph inside a chapter (Esther 10: S. Jerome's note before the Greek parts)
+                art_head = ''
             # Group any unanchored '◦' margin notes with the immediately following numbered marker
             # so they are emitted at their place without shifting later numbered <mn>[N]</mn> notes.
             art_by_marker, pending_unanchored = {}, []
@@ -636,13 +641,18 @@ def build_stream(book, ann, run=None):
                 return ''.join(out)
             art_paras = render_argument_paras(art, 0 if (book_name == '3-kings' and ch == 7) else 1, _art_mark, run=run)
             if art_paras:
-                tt0 = tokens_of(art_head + '\n\n' + art_paras[0], ch=ch, kind='ann')
+                tt0 = tokens_of((art_head + '\n\n' if art_head else '') + art_paras[0], ch=ch, kind='ann')
                 tt0[0]['block'] = True
-                S += tt0
+                S.extend(tt0)
                 for ap in art_paras[1:]:
                     ttp = tokens_of(ap, ch=ch, kind='ann')
                     ttp[0]['block'] = True
-                    S += ttp
+                    S.extend(ttp)
+        # an article stands before its chapter, or (after_verse) after that verse of it
+        arts = chap.get('articles', []) if (run is not None and run.vol.render_articles) else []
+        for art in arts:
+            if art.get('after_verse') is None:
+                _emit_article(art)
         if book_name != 'philemon' and not (book_name in ('2-peter', '2-john', '3-john', 'jude') and ch == 1):
             if (book_name == 'acts' or book_name == 'romans') and ch == 1:
                 side = (chap.get('summary_notes') or [{}, {}])[1].get('text', '') if book_name == 'acts' else ''
@@ -675,6 +685,7 @@ def build_stream(book, ann, run=None):
                     S += tokens_of("{{c|''" + finish(s[k:].lstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary_cont')
                 else:
                     S += tokens_of(pre + "{{c|''" + finish(s, run=run) + "''}}", block=True, ch=ch, kind='summary')
+        block_next = False
         for v in chap['verses']:
             if book_name == '2-peter' and ch == 1:
                 if v['verse'] in (1, 2, 3):
@@ -705,8 +716,15 @@ def build_stream(book, ann, run=None):
                         t['w'] = k
                     S += vt
                     continue
+            if NOTE_PARAGRAPHS.get((book_name, ch, v['verse']), ('', [], 'after'))[2:3] == ('before',):
+                tt_np = tokens_of(note_paragraph(v, ch, run=run), ch=ch, kind='summary')
+                tt_np[0]['block'] = True
+                S += tt_np
             vt = tokens_of(finish(render_verse(v, ch, run=run), dropcap=v['verse'] == 1, ch=ch, run=run), ch=ch, kind='verse', verse=v['verse'])
             vt[0]['vstart'] = True
+            if block_next:
+                vt[0]['block'] = True
+                block_next = False
             for k, t in enumerate(vt):
                 t['w'] = k
             # a verse-end citation printed beside an earlier line (it may be on another page)
@@ -720,6 +738,15 @@ def build_stream(book, ann, run=None):
                 for t in vt[:14]:
                     t['nopara'] = True
             S += vt
+            np_text = note_paragraph(v, ch, run=run) if NOTE_PARAGRAPHS.get((book_name, ch, v['verse']), ('', [], 'after'))[2:3] != ('before',) else ''
+            if np_text:
+                tt_np = tokens_of(np_text, ch=ch, kind='ann')
+                tt_np[0]['block'] = True
+                S += tt_np
+                block_next = True  # the verse after the paragraph opens a new one
+            for art in arts:
+                if art.get('after_verse') == v['verse']:
+                    _emit_article(art)
         anns = ann.get(ch, [])
         if anns:
             if book_name in ('philemon', '2-john', 'jude'):
@@ -932,9 +959,12 @@ def render_verse(v, ch, run=None):
         star = '' if unstarred else '* '
         return f'⟦cr:{m.group(1)}⟧' + ('{{MINNER|' + f"''{refs[i]['text']}''" + '}}' if i < len(refs) and refs[i]['text'].strip() else '') + star
 
+    np_ = NOTE_PARAGRAPHS.get((book_name, ch, v['verse']))
+    np_labels = {np_[0], *(e[0] for e in np_[1])} if np_ else set()
+
     def _one_na(lbl):
         n = notes.get(lbl)
-        if not n:
+        if not n or lbl in np_labels:  # set in the paragraph after the verse (note_paragraph)
             return ''
         tag = f'⟦na:{lbl}⟧'
         # A variant reading (the note anchored to an <alt> span) is set in the inner
@@ -973,6 +1003,45 @@ def render_verse(v, ch, run=None):
 
 
 
+
+
+def note_paragraph(v, ch, run=None):
+    """The NOTE_PARAGRAPHS paragraph after verse v ('' if none): the note's text in italic, with the
+    verse's other notes set at their marks inside it."""
+    book_name = run.book if run is not None else BOOK
+    spec = NOTE_PARAGRAPHS.get((book_name, ch, v['verse']))
+    if not spec:
+        return ''
+    notes = {n.get('label'): n for n in v.get('notes', [])}
+    txt = notes[spec[0]]['text']
+    out, pos = '', 0
+    for lbl, mark, after, *side in spec[1]:
+        i = txt.index(after, pos) + len(after)
+        nt = notes[lbl]['text']
+        tag = ({'in': 'MINNER', 'out': 'MOUTER'}[side[0]] if side and side[0]
+               else 'MINNER' if ITALIC_REF.match(nt) or nt.startswith('<i>') else 'MOUTER')
+        if mark == '∷' and not nt.lstrip().startswith('∷'):
+            nt = '∷ ' + nt
+        out += txt[pos:i] + '⟦np⟧{{' + tag + '|' + nt + '}}' + (mark + ' ' if mark else '')
+        pos = i
+    out += txt[pos:]
+    # the paragraph's own <i>…</i> runs become '' runs, closed around each margin note
+    segs, ital, res = re.split(r'(</?i>|⟦np⟧\{\{M(?:INNER|OUTER)\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[*∷]? ?)', out), False, ''
+    after_note = False
+    for sg in segs:
+        if sg == '<i>':
+            ital = True; res += "''"
+        elif sg == '</i>':
+            ital = False; res += "''"
+        elif sg.startswith('⟦np⟧'):
+            res += ("'' " if ital else ' ') + sg[4:].rstrip() + ' ' + ("''" if ital else '')
+            after_note = True
+            continue
+        else:
+            res += sg.lstrip() if after_note else sg
+        after_note = after_note and not sg.strip()
+    res = re.sub(r"''\s*''", ' ', res)
+    return finish(re.sub(r'  +', ' ', res).strip(), run=run)
 
 
 def render_annotation(a, ch=None, ai=None, run=None):

@@ -289,6 +289,7 @@ PAGE_STARTS = {
     # Tobias: checked on the page-foot crops (rh.py page-breaks, 2026-11-29)
     ('tobias', 1028): 'li de gloria martyrvm',
     # Judith: checked on the page-foot crops (rh.py page-breaks, 2026-11-29)
+    ('esther', 1062): '@chap', ('esther', 1075): 'heaven thov art lord os al',
     ('judith', 1038): 'and it came to passe when', ('judith', 1043): 'os ovr lord and vttered their', ('judith', 1052): '@chap',
                # 2 Paralipomenon and 1 Esdras: first body line of each page on the Vision OCR of the
                # page image, the foot lines and catchwords on the scan (2026-11-28)
@@ -566,7 +567,8 @@ CATCHWORDS = {
     ('tobias', 1027): "''li. de''",
     ('tobias', 1009): '',  # p. 989 has no catchword, only the signature Dddddd 3
     ('tobias', 1030): "''diuers''",
-    ('judith', 1037): 'AND', ('judith', 1042): 'of our', ('judith', 1051): 'CHAP.', ('judith', 1052): 'culiar', ('judith', 1054): 'ding',
+    ('esther', 1061): 'CHAP.', ('esther', 1074): 'heauen.',
+    ('judith', 1055): "''which''", ('judith', 1037): 'AND', ('judith', 1042): 'of our', ('judith', 1051): 'CHAP.', ('judith', 1052): 'culiar', ('judith', 1054): 'ding',
     ('genesis', 38): 'ANNO', ('genesis', 110): 'ANNO-', ('leviticus', 300): 'breſt,', ('exodus', 178): 'ANNO-', ('3-kings', 734): "''ces prouided''",
     ('genesis', 30): 'manded',
     ('genesis', 34): 'iection',
@@ -852,11 +854,28 @@ TRAILING_ARGUMENTS = {
     'tobias': dict(next='judith', cut='diuers whom', notes=3,
                    lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF IVDITH.')],
                    split_note=('Others Doctors both ', ('be', 'fore', 'before'))),
+    # pp. 1035-1036: Judith ends, the Argument of Esther begins under an ornament band (set as a rule);
+    # on p. 1036 its third paragraph follows a rule with its own drop initial (rule_paras: index in the rest)
+    'judith': dict(next='esther', cut='which may be diuided', notes=4,
+                   lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF ESTHER.')], rule_paras=[1]),
 }
 
 # Verses the print begins without a † or a margin number (the data divides them as the Vulgate does):
 # (book, chapter, verse). The page keeps the verse anchor, without the †.
 UNMARKED_VERSES = {('judith', 4, 6)}  # p. 1014 (wiki 1034): no † or 6 before 'that they should take'; the margin goes 5, 7
+
+# A verse note the print sets as a paragraph of its own after the verse (or 'before' it), with other notes of
+# the verse anchored inside it: (book, chapter, verse): (paragraph note label, [(note label, mark, text the
+# note follows[, 'in'|'out' margin])][, 'before']). The note's <i> runs are kept. Esther: S. Jerome's notes on
+# the Greek parts, read on the scans (pp. 1052-1056).
+NOTE_PARAGRAPHS = {
+    ('esther', 10, 3): ('2', [('a', '∷', 'That'), ('1', '*', 'written in')]),
+    ('esther', 11, 1): ('2', [('3', '∷', 'nor with any of', 'in')]),
+    ('esther', 12, 6): ('2', [('3', '*', 'in the volum:')]),
+    ('esther', 13, 7): ('1', [('2', '', 'where it is read,'), ('3', '*', 'nor extant with', 'in')]),
+    ('esther', 15, 1): ('2', [], 'before'),
+    ('esther', 15, 3): ('2', []),
+}
 
 SPLIT_NOTES = {
     ('2-paralipomenon', 932): 'common conuer{{ls}}ation with',
@@ -864,6 +883,8 @@ SPLIT_NOTES = {
     # Judith: margin notes that run onto the next page, read on the margin crops (2026-11-29)
     ('judith', 1034): ('managed al{{ls}}o the temporal ', ('af', 'fayres', 'affayres')), ('judith', 1035): 'could not be',
     ('judith', 1039): 'before they', ('judith', 1043): 'commendable, but',
+    ('esther', 1063): ('in delaying to propo{{ls}}e her ', ('peti', 'tion', 'petition')), ('esther', 1065): 'of al the Iewes',
+    ('esther', 1066): 'Such honour is due to',
     ('2-esdras', 1003): ('E{{ls}}dras went againe to babylon, and obtayning a ', ('fa', 'uorable', 'fauorable')),
     ('matthew', 67): 'that gouerne',
     ('matthew', 82): 'of S. Paul Ian.',
