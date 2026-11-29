@@ -116,7 +116,8 @@ PAREN_TITLES = {*[('mark', 2, i) for i in range(6)], *[('mark', 3, i) for i in r
 # Verse glosses the print sets in the INNER margin, beside the citations, though they carry
 # the gloss mark ∷: (book, chapter, verse, note label), checked on the scans. Matt 1:16
 # "∷ de qua." sits in the right (inner) margin of page 4 (wiki 32), not the outer.
-INNER_NOTES = {('matthew', 1, 16, '1'), ('1-corinthians', 16, 22, '2')}
+INNER_NOTES = {('matthew', 1, 16, '1'), ('1-corinthians', 16, 22, '2'),
+               ('4-kings', 18, 18, '1')}  # 1609 p. 800 (wiki 820): '∷ or recorder.' in the inner margin (owner 2026-11-29)
 
 # Verse glosses the print marks with * (not ∷) and sets in the INNER margin, beside the
 # citations: (book, chapter, verse, note label), checked on the scans. Rendered like a
