@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, NOTE_PARAGRAPHS)
+                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, NOTE_PARAGRAPHS, END_MATTERS)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -472,6 +472,19 @@ def trailing_argument(prev_book, data_dir, run=None):
     return head, first, rest, carried
 
 
+def trailing_rest_paras(prev_book, data_dir, run=None):
+    """The paragraphs of a TRAILING_ARGUMENTS Argument after the cut: above the next book's title, or
+    on its own page when the next book has an argument_page (Job p. 1060, wiki 1080)."""
+    _, _, rest, carried = trailing_argument(prev_book, data_dir, run=run)
+    paras = render_argument_paras(rest, 1, argument_mark(rest['notes'], run=run), run=run)
+    paras[0] = re.sub(r"^\{\{dropinitial\|([^}]*)\}\}('')?", r"\2\1", paras[0])  # no drop initial mid-Argument
+    if carried:
+        paras[0] = '{{MOUTER|' + finish(carried, run=run) + '}}' + paras[0]
+    for k in TRAILING_ARGUMENTS[prev_book].get('rule_paras', []):  # a ruled-off paragraph with its own initial
+        paras[k] = '{{rule|80%}}\n\n' + re.sub(r"^('')?(\w)", lambda m: '{{dropinitial|' + m.group(2) + '}}' + (m.group(1) or ''), paras[k])
+    return paras
+
+
 def argument_mark(notes, run=None):
     """mark_fn for render_argument_paras: a citation note (italic or numbered) stands inside when the
     volume sets unstarred references there, else outside."""
@@ -544,15 +557,8 @@ def build_stream(book, ann, run=None):
                 title_wiki = '{{c|{{xx-larger|THE HOLY GOSPEL}}}}\n{{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}\n{{c|{{larger|' + cfg.title_end + '}}}}'
             if title_wiki:
                 prev = next((k for k, v in TRAILING_ARGUMENTS.items() if v['next'] == book_name), None)
-                if prev:  # the rest of an Argument begun on the previous book's last page
-                    _, _, rest, carried = trailing_argument(prev, data_dir, run=run)
-                    paras = render_argument_paras(rest, 1, argument_mark(rest['notes'], run=run), run=run)
-                    paras[0] = re.sub(r"^\{\{dropinitial\|([^}]*)\}\}('')?", r"\2\1", paras[0])  # no drop initial mid-Argument
-                    if carried:
-                        paras[0] = '{{MOUTER|' + finish(carried, run=run) + '}}' + paras[0]
-                    for k in TRAILING_ARGUMENTS[prev].get('rule_paras', []):  # a ruled-off paragraph with its own initial
-                        paras[k] = '{{rule|80%}}\n\n' + re.sub(r"^('')?(\w)", lambda m: '{{dropinitial|' + m.group(2) + '}}' + (m.group(1) or ''), paras[k])
-                    for p_ in paras:
+                if prev and cfg.argument_page is None:  # the rest of an Argument begun on the previous book's last page
+                    for p_ in trailing_rest_paras(prev, data_dir, run=run):
                         tt_p = tokens_of(p_, ch=ch, kind='intro')
                         tt_p[0]['block'] = True
                         S += tt_p
@@ -601,8 +607,11 @@ def build_stream(book, ann, run=None):
                     tt_intro = tokens_of(ptext, ch=ch, kind='intro')
                     tt_intro[0]['block'] = True
                     S += tt_intro
-        def _emit_article(art):
-            if book_name == '3-kings' and ch == 7:
+        def _emit_article(art, head_lines=None):
+            if head_lines:  # an end matter's title, line by line as printed (END_MATTERS)
+                art_head = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' if size else f'{{{{c|{line}}}}}'
+                                     for size, line in head_lines)
+            elif book_name == '3-kings' and ch == 7:
                 art_head = (
                     "{{rule|80%}}\n\n"
                     "{{c|{{x-larger|THE CONTINVANCE OF THE CHVRCH}}}}\n"
@@ -757,6 +766,12 @@ def build_stream(book, ann, run=None):
                 at = tokens_of(finish(render_annotation(a, ch, ai, run=run), run=run), ch=ch, kind='ann', ann=ai)
                 at[0]['block'] = True
                 S += at
+        if book_name in END_MATTERS and chap is book['chapters'][-1]:
+            em_cfg = END_MATTERS[book_name]
+            for em, lines in zip(book.get('endMatters') or [], em_cfg['heads']):
+                _emit_article(em, head_lines=lines)  # after the last chapter and its annotations (Job's Recapitulation)
+            if em_cfg.get('close'):
+                S += tokens_of(em_cfg['close'], block=True, ch=ch, kind='ann')
     if book_name == 'acts':
         trailer = (
             "\n\n{{c|{{smaller|The end of the Actes of the Apoſtles.}}}}\n"
@@ -1226,6 +1241,8 @@ def write_argument(book, wiki, run=None):
         # No drop initial on the continuation paragraph: strip {{dropinitial|P}} -> P
         cont_paras[0] = re.sub(r'^\{\{dropinitial\|([^}]*)\}\}\'\'', r"''\1", cont_paras[0])
         body = '\n\n'.join(cont_paras) + '\n\n{{rule|80%}}\n\n' + argument_body(book['intros'][0], 0, roman, run=run)
+    elif (prev := next((k for k, v in TRAILING_ARGUMENTS.items() if v['next'] == book_name), None)):
+        body = '\n\n'.join(trailing_rest_paras(prev, run.data if run is not None else DATA, run=run))
     else:
         for ii in cfg.argument_intros:
             r = (ii in roman) if isinstance(roman, tuple) else roman

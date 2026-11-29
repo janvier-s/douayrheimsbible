@@ -51,3 +51,14 @@ def test_article_locs_round_trip():
     assert loc.resolve(store, '8:art0')[1] == 'text'
     assert loc.resolve(store, '8:art0/n10')[1] == 'text'
     assert loc.resolve(store, '8:art0/n.9')[1] == 'text'
+
+
+def test_resolve_end_matter():
+    # Job's Recapitulation sits in endMatters, after the chapters
+    store = loc.load_store(paths.DATA, 'job')
+    em = store.bj['endMatters'][0]
+    assert loc.resolve(store, 'end:0') == (em, 'text')
+    assert loc.resolve(store, 'end:0:title') == (em, 'title')
+    assert loc.resolve(store, 'end:0#notes') == (em, 'notes')
+    with pytest.raises(ValueError):
+        loc.resolve(store, 'end:9')

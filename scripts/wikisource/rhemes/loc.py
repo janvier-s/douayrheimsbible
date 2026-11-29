@@ -2,6 +2,7 @@
 
 A loc (without the book) is one of
     arg:N | arg:title | arg:N/nM                 an intro's text, the first intro's title, an intro note
+    end:N | end:N:title                          an end matter's text or title (Job's Recapitulation)
     C:sum | C:sum/nM                             a chapter summary, a summary note (by marker)
     C:artN | C:artN:title | C:artN/nM | C:artN/n.K  an inter-chapter article (0-indexed), its title, or a note
     C:VaN | C:VaN:title | C:VaN/mnM | C:VaN/mn.K annotation N of chapter C (counted in the chapter), its title,
@@ -58,6 +59,10 @@ def find_text(book_json, anns, loc, check_verse=True):
     if m:
         it = book_json['intros'][0 if m.group(1) == 'title' else int(m.group(1))]
         return it, 'title' if m.group(1) == 'title' else 'text'
+    m = re.fullmatch(r'end:(\d+)(:title)?', loc)
+    if m:
+        it = book_json['endMatters'][int(m.group(1))]
+        return it, 'title' if m.group(2) else 'text'
     m = re.fullmatch(r'(\d+):sum(?:/n(.+))?', loc)
     if m:
         ch = _chapter(book_json, int(m.group(1)))

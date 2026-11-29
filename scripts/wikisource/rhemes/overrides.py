@@ -289,6 +289,8 @@ PAGE_STARTS = {
     # Tobias: checked on the page-foot crops (rh.py page-breaks, 2026-11-29)
     ('tobias', 1028): 'li de gloria martyrvm',
     # Judith: checked on the page-foot crops (rh.py page-breaks, 2026-11-29)
+    ('job', 1093): 'os innocentes the earth', ('job', 1115): 'i have made a covenant', ('job', 1118): 'waies this thersore is',
+    ('job', 1119): 'to me sor the', ('job', 1121): 'excedingly thersore iob in', ('job', 1125): '@chap',
     ('esther', 1062): '@chap', ('esther', 1075): 'heaven thov art lord os al',
     ('judith', 1038): 'and it came to passe when', ('judith', 1043): 'os ovr lord and vttered their', ('judith', 1052): '@chap',
                # 2 Paralipomenon and 1 Esdras: first body line of each page on the Vision OCR of the
@@ -568,6 +570,10 @@ CATCHWORDS = {
     ('tobias', 1009): '',  # p. 989 has no catchword, only the signature Dddddd 3
     ('tobias', 1030): "''diuers''",
     ('esther', 1061): 'CHAP.', ('esther', 1074): 'heauen.',
+    ('esther', 1079): "''to good''", ('job', 1080): 'THE',
+    ('job', 1092): 'of inno-', ('job', 1107): 'me as', ('job', 1114): 'I haue', ('job', 1117): 'waies.', ('job', 1118): 'to me:',
+    ('job', 1120): 'cedingly.', ('job', 1124): 'CHAP.',
+    ('job', 1130): "''preſeuering''", ('job', 1131): "''knowlege''",  # 1130: the print's catchword misprint (p. 1111 opens 'perſeuering')
     ('judith', 1055): "''which''", ('judith', 1037): 'AND', ('judith', 1042): 'of our', ('judith', 1051): 'CHAP.', ('judith', 1052): 'culiar', ('judith', 1054): 'ding',
     ('genesis', 38): 'ANNO', ('genesis', 110): 'ANNO-', ('leviticus', 300): 'breſt,', ('exodus', 178): 'ANNO-', ('3-kings', 734): "''ces prouided''",
     ('genesis', 30): 'manded',
@@ -738,6 +744,7 @@ SPLIT_WORDS = {
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     ('1-paralipomenon', 840): ('pre', 'ſume', 'preſume'),
+    ('job', 1131): ('ac', 'knowlege', 'acknowlege'), ('job', 1120): ('ex', 'cedingly', 'excedingly'),
     ('judith', 1052): ('pe', 'culiar', 'peculiar'), ('judith', 1054): ('proui', 'ding', 'prouiding'),
     ('3-kings', 734): ('Ordinan', 'ces', 'Ordinances'),
     ('genesis', 30): ('cō', 'manded', 'cōmanded'),
@@ -858,6 +865,18 @@ TRAILING_ARGUMENTS = {
     # on p. 1036 its third paragraph follows a rule with its own drop initial (rule_paras: index in the rest)
     'judith': dict(next='esther', cut='which may be diuided', notes=4,
                    lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF ESTHER.')], rule_paras=[1]),
+    # pp. 1059-1060: Esther ends, the Argument of Job begins under a rule and fills p. 1060 (wiki 1080)
+    'esther': dict(next='job', cut='to good and bad', notes=3,
+                   lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF IOB.')]),
+}
+
+# A book's end matters (data endMatters) set after its last verse, in the order of the data: `heads`, the title
+# lines of each as printed [[(size or '', line), ...], ...]; `close`, wikitext the print sets after them.
+# Their <i> runs are kept as in an article.
+END_MATTERS = {
+    # pp. 1110-1114 (wiki 1130-1134); the volume closes under a double rule
+    'job': dict(heads=[[('x-larger', 'A BRIEF RECAPITVLATION'), ('larger', 'of this ſtrange and ſacred hiſtorie.')]],
+                close='{{rule|80%}}\n\n{{c|{{larger|THE END OF THE FIRST TOME.}}}}'),
 }
 
 # Verses the print begins without a † or a margin number (the data divides them as the Vulgate does):
@@ -885,6 +904,8 @@ SPLIT_NOTES = {
     ('judith', 1039): 'before they', ('judith', 1043): 'commendable, but',
     ('esther', 1063): ('in delaying to propo{{ls}}e her ', ('peti', 'tion', 'petition')), ('esther', 1065): 'of al the Iewes',
     ('esther', 1066): 'Such honour is due to',
+    ('job', 1086): 'This di{{ls}}puter hauing', ('job', 1106): 'After imputation of fal{{ls}}e crimes, this',
+    ('job', 1108): 'Heretikes doing and teaching again{{ls}}t their owne', ('job', 1121): 'Aboue al other Lawgeuers God is mo{{ls}}t able to',
     ('2-esdras', 1003): ('E{{ls}}dras went againe to babylon, and obtayning a ', ('fa', 'uorable', 'fauorable')),
     ('matthew', 67): 'that gouerne',
     ('matthew', 82): 'of S. Paul Ian.',
