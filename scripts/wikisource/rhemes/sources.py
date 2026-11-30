@@ -38,7 +38,10 @@ def xml_text():
 
 def load_books(repo=None):
     """Per-book run table from books.json: first/last wiki page, ornaments flag, golden flag."""
-    return json.loads(((Path(repo) / paths.BOOKS_JSON.relative_to(paths.REPO)) if repo else paths.BOOKS_JSON).read_text())
+    bj = paths.BOOKS_JSON
+    if repo and bj.is_relative_to(paths.REPO):  # a volume outside the repo (RHEMES_VOLUME=/abs/path) is read as is
+        bj = Path(repo) / bj.relative_to(paths.REPO)
+    return json.loads(bj.read_text())
 
 
 def manifest():

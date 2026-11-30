@@ -108,3 +108,15 @@ def test_1610_tome_2_volume():
     assert vol.xml_path.name == 'A11777.xml' and vol.tk_dir and vol.tk_split
     assert (vol.printed(15), vol.printed(1004), vol.printed(1006)) == (15, 1004, 1002)
     assert json.loads((d / 'manifest.json').read_text()) == {}
+
+
+def test_load_books_from_a_volume_outside_the_repo(tmp_path):
+    """RHEMES_VOLUME=/abs/path (a trial copy of a volume) works for rh.py generate, which passes the repo."""
+    import os
+    import subprocess
+    import sys
+    (tmp_path / 'books.json').write_text('{"proverbs": {"first": 267, "last": 316}}')
+    code = 'from rhemes import paths, sources; print(sources.load_books(paths.REPO)["proverbs"]["first"])'
+    out = subprocess.run([sys.executable, '-c', code], cwd=paths.HERE, env={**os.environ, 'RHEMES_VOLUME': str(tmp_path)},
+                         capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == '267'
