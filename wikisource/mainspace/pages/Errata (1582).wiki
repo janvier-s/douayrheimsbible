@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Errata (1582)
+ | previous = [[../Explication of Certain Words|Explication of Certain Words]]
+ | next     = 
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=800 to=800 />
+{{sidenotes end}}

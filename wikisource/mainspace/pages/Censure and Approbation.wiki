@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Censure and Approbation
+ | previous = [[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]
+ | next     = [[../Preface|Preface]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=2 to=2 />
+{{sidenotes end}}

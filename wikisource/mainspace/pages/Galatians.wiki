@@ -1,0 +1,13 @@
+{{other versions|Galatians (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Galatians
+ | previous = [[../2 Corinthians|2 Corinthians]]
+ | next     = [[../Ephesians|Ephesians]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=522 to=539 />
+{{sidenotes end}}

@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Sum of the Old Testament
+ | previous = [[../Sum and Partition of the Holy Bible|Sum and Partition of the Holy Bible]]
+ | next     = [[../Of Moses the Author of the Five Books|Of Moses the Author of the Five Books]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1609 Doway Old Testament.pdf" from=17 to=17 />
+{{sidenotes end}}

@@ -1,0 +1,361 @@
+{
+	"_doc": "Hand-written config for rh.py transclude (scripts/wikisource/rhemes/mainspace.py): what the data cannot give. Books are listed by books.json key; their pages, sections and chapters are derived from books.json and the pages.",
+	"root": "Bible (Douay-Rheims Original)",
+	"root_link_text": "The Holie Bible (Douay-Rheims)",
+	"redirect": "The New Testament of Iesus Christ (1582)",
+	"tome2": "[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]",
+	"volumes": {
+		"1609": {
+			"dir": "wikisource/1609-douai-ot-vol1",
+			"index": "1609 Doway Old Testament.pdf",
+			"year": 1609,
+			"heading": "Tome 1 (1609)",
+			"title_pages": [1, 2]
+		},
+		"1582": {
+			"dir": "wikisource/1582-rhemes-nt",
+			"index": "1582 Rhemes New Testament.pdf",
+			"year": 1582,
+			"heading": "The New Testament (1582)",
+			"title_pages": [1]
+		}
+	},
+	"names": {
+		"genesis": ["Genesis", "Genesis"],
+		"exodus": ["Exodus", "Exodus"],
+		"leviticus": ["Leviticus", "Leviticus"],
+		"numbers": ["Numbers", "Numbers"],
+		"deuteronomy": ["Deuteronomy", "Deuteronomy"],
+		"josue": ["Josue", "Joshua"],
+		"judges": ["Judges", "Judges"],
+		"ruth": ["Ruth", "Ruth"],
+		"1-kings": ["1 Kings", "1 Samuel"],
+		"2-kings": ["2 Kings", "2 Samuel"],
+		"3-kings": ["3 Kings", "1 Kings"],
+		"4-kings": ["4 Kings", "2 Kings"],
+		"1-paralipomenon": ["1 Paralipomenon", "1 Chronicles"],
+		"2-paralipomenon": ["2 Paralipomenon", "2 Chronicles"],
+		"1-esdras": ["1 Esdras", "Ezra"],
+		"2-esdras": ["2 Esdras", "Nehemiah"],
+		"tobias": ["Tobias", "Tobit"],
+		"judith": ["Judith", "Judith"],
+		"esther": ["Esther", "Esther"],
+		"job": ["Job", "Job"],
+		"matthew": ["Matthew", "Matthew"],
+		"mark": ["Mark", "Mark"],
+		"luke": ["Luke", "Luke"],
+		"john": ["John", "John"],
+		"acts": ["Acts", "Acts"],
+		"romans": ["Romans", "Romans"],
+		"1-corinthians": ["1 Corinthians", "1 Corinthians"],
+		"2-corinthians": ["2 Corinthians", "2 Corinthians"],
+		"galatians": ["Galatians", "Galatians"],
+		"ephesians": ["Ephesians", "Ephesians"],
+		"philippians": ["Philippians", "Philippians"],
+		"colossians": ["Colossians", "Colossians"],
+		"1-thessalonians": ["1 Thessalonians", "1 Thessalonians"],
+		"2-thessalonians": ["2 Thessalonians", "2 Thessalonians"],
+		"1-timothy": ["1 Timothy", "1 Timothy"],
+		"2-timothy": ["2 Timothy", "2 Timothy"],
+		"titus": ["Titus", "Titus"],
+		"philemon": ["Philemon", "Philemon"],
+		"hebrews": ["Hebrews", "Hebrews"],
+		"james": ["James", "James"],
+		"1-peter": ["1 Peter", "1 Peter"],
+		"2-peter": ["2 Peter", "2 Peter"],
+		"1-john": ["1 John", "1 John"],
+		"2-john": ["2 John", "2 John"],
+		"3-john": ["3 John", "3 John"],
+		"jude": ["Jude", "Jude"],
+		"apocalypse": ["Apocalypse", "Revelation"]
+	},
+	"entries": [
+		{
+			"title": "Preface to the Old Testament",
+			"volume": "1609",
+			"first": 3,
+			"last": 14
+		},
+		{
+			"title": "Sum and Partition of the Holy Bible",
+			"volume": "1609",
+			"first": 15,
+			"last": 16
+		},
+		{
+			"title": "Sum of the Old Testament",
+			"volume": "1609",
+			"first": 17,
+			"last": 17
+		},
+		{
+			"title": "Of Moses the Author of the Five Books",
+			"volume": "1609",
+			"first": 18,
+			"last": 18
+		},
+		{
+			"book": "genesis",
+			"volume": "1609",
+			"first": 19
+		},
+		{
+			"book": "exodus",
+			"volume": "1609"
+		},
+		{
+			"book": "leviticus",
+			"volume": "1609"
+		},
+		{
+			"book": "numbers",
+			"volume": "1609"
+		},
+		{
+			"book": "deuteronomy",
+			"volume": "1609"
+		},
+		{
+			"book": "josue",
+			"volume": "1609"
+		},
+		{
+			"book": "judges",
+			"volume": "1609"
+		},
+		{
+			"book": "ruth",
+			"volume": "1609"
+		},
+		{
+			"book": "1-kings",
+			"volume": "1609"
+		},
+		{
+			"book": "2-kings",
+			"volume": "1609"
+		},
+		{
+			"book": "3-kings",
+			"volume": "1609"
+		},
+		{
+			"book": "4-kings",
+			"volume": "1609"
+		},
+		{
+			"book": "1-paralipomenon",
+			"volume": "1609"
+		},
+		{
+			"book": "2-paralipomenon",
+			"volume": "1609"
+		},
+		{
+			"book": "1-esdras",
+			"volume": "1609"
+		},
+		{
+			"book": "2-esdras",
+			"volume": "1609"
+		},
+		{
+			"book": "tobias",
+			"volume": "1609"
+		},
+		{
+			"book": "judith",
+			"volume": "1609"
+		},
+		{
+			"book": "esther",
+			"volume": "1609"
+		},
+		{
+			"book": "job",
+			"volume": "1609"
+		},
+		{
+			"title": "To the Courteous Reader",
+			"volume": "1609",
+			"first": 1135,
+			"last": 1135
+		},
+		{
+			"title": "Censure and Approbation",
+			"volume": "1582",
+			"first": 2,
+			"last": 2
+		},
+		{
+			"title": "Preface",
+			"volume": "1582",
+			"first": 3,
+			"last": 24
+		},
+		{
+			"title": "Signification of the Numbers and Marks",
+			"volume": "1582",
+			"first": 25,
+			"last": 25
+		},
+		{
+			"title": "Books of the New Testament",
+			"volume": "1582",
+			"first": 26,
+			"last": 28
+		},
+		{
+			"title": "Sum of the New Testament",
+			"volume": "1582",
+			"first": 29,
+			"last": 30
+		},
+		{
+			"book": "matthew",
+			"volume": "1582"
+		},
+		{
+			"book": "mark",
+			"volume": "1582"
+		},
+		{
+			"book": "luke",
+			"volume": "1582"
+		},
+		{
+			"book": "john",
+			"volume": "1582"
+		},
+		{
+			"title": "Sum and Order of the Evangelical History",
+			"volume": "1582",
+			"first": 309,
+			"last": 313
+		},
+		{
+			"book": "acts",
+			"volume": "1582"
+		},
+		{
+			"title": "Tables after the Acts",
+			"volume": "1582",
+			"first": 402,
+			"last": 404
+		},
+		{
+			"book": "romans",
+			"volume": "1582"
+		},
+		{
+			"book": "1-corinthians",
+			"volume": "1582"
+		},
+		{
+			"book": "2-corinthians",
+			"volume": "1582"
+		},
+		{
+			"book": "galatians",
+			"volume": "1582"
+		},
+		{
+			"book": "ephesians",
+			"volume": "1582"
+		},
+		{
+			"book": "philippians",
+			"volume": "1582"
+		},
+		{
+			"book": "colossians",
+			"volume": "1582"
+		},
+		{
+			"book": "1-thessalonians",
+			"volume": "1582"
+		},
+		{
+			"book": "2-thessalonians",
+			"volume": "1582"
+		},
+		{
+			"book": "1-timothy",
+			"volume": "1582"
+		},
+		{
+			"book": "2-timothy",
+			"volume": "1582"
+		},
+		{
+			"book": "titus",
+			"volume": "1582"
+		},
+		{
+			"book": "philemon",
+			"volume": "1582"
+		},
+		{
+			"book": "hebrews",
+			"volume": "1582"
+		},
+		{
+			"book": "james",
+			"volume": "1582"
+		},
+		{
+			"book": "1-peter",
+			"volume": "1582"
+		},
+		{
+			"book": "2-peter",
+			"volume": "1582"
+		},
+		{
+			"book": "1-john",
+			"volume": "1582"
+		},
+		{
+			"book": "2-john",
+			"volume": "1582"
+		},
+		{
+			"book": "3-john",
+			"volume": "1582"
+		},
+		{
+			"book": "jude",
+			"volume": "1582"
+		},
+		{
+			"book": "apocalypse",
+			"volume": "1582"
+		},
+		{
+			"title": "Table of the Epistles and Gospels",
+			"volume": "1582",
+			"first": 774,
+			"last": 776
+		},
+		{
+			"title": "Table of Controversies",
+			"volume": "1582",
+			"first": 777,
+			"last": 798
+		},
+		{
+			"title": "Explication of Certain Words",
+			"volume": "1582",
+			"first": 799,
+			"last": 799
+		},
+		{
+			"title": "Errata (1582)",
+			"volume": "1582",
+			"first": 800,
+			"last": 800
+		}
+	],
+	"root_header": "{{other versions|Bible (Douay-Rheims)}}\n{{header\n | title       = Douay Rheims Bible\n | author      = | override_author = [[Portal:English College|English College at Douai and Rheims]]\n | translator  = \n | section     = \n | previous    = \n | next        = \n | year        = c/1582/1610\n | notes       = \n}}",
+	"root_footer": "{{translation license\n| original = {{PD-old}}\n| translation = {{PD-old}}\n}}\n\n[[Category:16th century works]]\n[[Category:17th century works]]\n[[Category:Bible]]"
+}

@@ -1,0 +1,13 @@
+{{other versions|Hebrews (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Hebrews
+ | previous = [[../Philemon|Philemon]]
+ | next     = [[../James|James]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]] · [[#chapter_7|7]] · [[#chapter_8|8]] · [[#chapter_9|9]] · [[#chapter_10|10]] · [[#chapter_11|11]] · [[#chapter_12|12]] · [[#chapter_13|13]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=629 to=667 fromsection="hebrews" />
+{{sidenotes end}}

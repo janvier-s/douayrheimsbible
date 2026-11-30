@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = To the Courteous Reader
+ | previous = [[../Job|Job]]
+ | next     = [[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1609 Doway Old Testament.pdf" from=1135 to=1135 />
+{{sidenotes end}}

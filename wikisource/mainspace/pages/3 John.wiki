@@ -1,0 +1,13 @@
+{{other versions|3 John (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = 3 John
+ | previous = [[../2 John|2 John]]
+ | next     = [[../Jude|Jude]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=718 to=719 fromsection="3-john" />
+{{sidenotes end}}

@@ -1,0 +1,13 @@
+{{other versions|James (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = James
+ | previous = [[../Hebrews|Hebrews]]
+ | next     = [[../1 Peter|1 Peter]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=668 to=681 />
+{{sidenotes end}}

@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Sum of the New Testament
+ | previous = [[../Books of the New Testament|Books of the New Testament]]
+ | next     = [[../Matthew|Matthew]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=29 to=30 />
+{{sidenotes end}}

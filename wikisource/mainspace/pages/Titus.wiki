@@ -1,0 +1,13 @@
+{{other versions|Titus (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Titus
+ | previous = [[../2 Timothy|2 Timothy]]
+ | next     = [[../Philemon|Philemon]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=622 to=627 fromsection="titus" tosection="titus" />
+{{sidenotes end}}

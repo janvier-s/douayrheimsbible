@@ -1,0 +1,13 @@
+{{other versions|1 Samuel (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = 1 Kings
+ | previous = [[../Ruth|Ruth]]
+ | next     = [[../2 Kings|2 Kings]]
+ | year     = 1609
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]] · [[#chapter_7|7]] · [[#chapter_8|8]] · [[#chapter_9|9]] · [[#chapter_10|10]] · [[#chapter_11|11]] · [[#chapter_12|12]] · [[#chapter_13|13]] · [[#chapter_14|14]] · [[#chapter_15|15]] · [[#chapter_16|16]] · [[#chapter_17|17]] · [[#chapter_18|18]] · [[#chapter_19|19]] · [[#chapter_20|20]] · [[#chapter_21|21]] · [[#chapter_22|22]] · [[#chapter_23|23]] · [[#chapter_24|24]] · [[#chapter_25|25]] · [[#chapter_26|26]] · [[#chapter_27|27]] · [[#chapter_28|28]] · [[#chapter_29|29]] · [[#chapter_30|30]] · [[#chapter_31|31]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1609 Doway Old Testament.pdf" from=591 to=656 fromsection="1-kings" tosection="1-kings" />
+{{sidenotes end}}

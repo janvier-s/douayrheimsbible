@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Tables after the Acts
+ | previous = [[../Acts|Acts]]
+ | next     = [[../Romans|Romans]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=402 to=404 />
+{{sidenotes end}}

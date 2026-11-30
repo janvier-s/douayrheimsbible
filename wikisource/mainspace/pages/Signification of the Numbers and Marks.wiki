@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Signification of the Numbers and Marks
+ | previous = [[../Preface|Preface]]
+ | next     = [[../Books of the New Testament|Books of the New Testament]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=25 to=25 />
+{{sidenotes end}}

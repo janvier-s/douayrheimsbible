@@ -1,0 +1,13 @@
+{{other versions|Colossians (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Colossians
+ | previous = [[../Philippians|Philippians]]
+ | next     = [[../1 Thessalonians|1 Thessalonians]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=563 to=572 />
+{{sidenotes end}}

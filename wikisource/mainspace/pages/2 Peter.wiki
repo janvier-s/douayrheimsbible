@@ -1,0 +1,13 @@
+{{other versions|2 Peter (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = 2 Peter
+ | previous = [[../1 Peter|1 Peter]]
+ | next     = [[../1 John|1 John]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=694 to=701 fromsection="2-peter" />
+{{sidenotes end}}

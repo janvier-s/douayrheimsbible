@@ -1,0 +1,13 @@
+{{other versions|Romans (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Romans
+ | previous = [[../Tables after the Acts|Tables after the Acts]]
+ | next     = [[../1 Corinthians|1 Corinthians]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]] · [[#chapter_7|7]] · [[#chapter_8|8]] · [[#chapter_9|9]] · [[#chapter_10|10]] · [[#chapter_11|11]] · [[#chapter_12|12]] · [[#chapter_13|13]] · [[#chapter_14|14]] · [[#chapter_15|15]] · [[#chapter_16|16]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=405 to=451 />
+{{sidenotes end}}

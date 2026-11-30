@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Table of Controversies
+ | previous = [[../Table of the Epistles and Gospels|Table of the Epistles and Gospels]]
+ | next     = [[../Explication of Certain Words|Explication of Certain Words]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=777 to=798 />
+{{sidenotes end}}

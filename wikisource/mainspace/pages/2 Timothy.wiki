@@ -1,0 +1,13 @@
+{{other versions|2 Timothy (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = 2 Timothy
+ | previous = [[../1 Timothy|1 Timothy]]
+ | next     = [[../Titus|Titus]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=613 to=622 fromsection="2-timothy" tosection="2-timothy" />
+{{sidenotes end}}

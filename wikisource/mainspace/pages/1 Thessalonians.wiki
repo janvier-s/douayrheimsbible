@@ -1,0 +1,13 @@
+{{other versions|1 Thessalonians (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = 1 Thessalonians
+ | previous = [[../Colossians|Colossians]]
+ | next     = [[../2 Thessalonians|2 Thessalonians]]
+ | year     = 1582
+ | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=573 to=580 tosection="1-thessalonians" />
+{{sidenotes end}}

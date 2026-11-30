@@ -1,0 +1,13 @@
+{{other versions|2 John (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = 2 John
+ | previous = [[../1 John|1 John]]
+ | next     = [[../3 John|3 John]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=716 to=718 fromsection="2-john" tosection="2-john" />
+{{sidenotes end}}

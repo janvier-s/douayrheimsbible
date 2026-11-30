@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Preface
+ | previous = [[../Censure and Approbation|Censure and Approbation]]
+ | next     = [[../Signification of the Numbers and Marks|Signification of the Numbers and Marks]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1582 Rhemes New Testament.pdf" from=3 to=24 />
+{{sidenotes end}}

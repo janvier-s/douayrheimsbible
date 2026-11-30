@@ -1,0 +1,12 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Sum and Partition of the Holy Bible
+ | previous = [[../Preface to the Old Testament|Preface to the Old Testament]]
+ | next     = [[../Sum of the Old Testament|Sum of the Old Testament]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<pages index="1609 Doway Old Testament.pdf" from=15 to=16 />
+{{sidenotes end}}
