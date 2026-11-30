@@ -1,6 +1,6 @@
 # Transcluding the 1582 NT and 1609 OT on Wikisource: design
 
-Date: 2026-11-30. Status: draft for the owner's approval.
+Date: 2026-11-30. Status: approved by the owner on 2026-11-30.
 
 ## Intent
 
@@ -78,7 +78,7 @@ __NOTOC__
 - `{{other versions|X (Bible)}}` uses the existing version pages (e.g. `1 Samuel (Bible)` for 1 Kings). *(Claude's call.)*
 - `previous`/`next` run through the whole Bible in print order: 1609 front matter, Genesis … Job, closing address; then the NT. The 1610 gap between Job and the NT is shown by linking the 1610 Index from Job's `next` until that tome is done. *(Claude's call.)*
 - `{{sidenotes begin}}`/`{{sidenotes end}}` wrap the `<pages>` tag because the pages' own copies are in `<noinclude>`. To be confirmed in the pilot.
-- Front and back matter subpages, named after their printed titles in modern spelling (e.g. `/Preface to the Reader (1582)`, `/Tables of the Epistles and Gospels`, `/Errata (1582)`), one per item in the 1582 and 1609 contents. *(Claude's call; full list in the plan.)*
+- Front and back matter subpages, named after their printed titles in modern spelling (e.g. `/Preface` (the 1582 preface, replacing the hand-typed page), `/Tables of the Epistles and Gospels`, `/Errata (1582)`), one per item in the 1582 and 1609 contents. *(Claude's call; full list in the plan.)*
 - Mid-book essays (OT p. 721 "The Continuance of the Church", the fifth-age essay before 1 Esdras) stay in the book page where the print puts them.
 
 ### Root page
@@ -96,10 +96,10 @@ After the books are posted, each Index's `Transclusion` field goes to `yes`. Don
 3. Rest of the NT, then the 1609 OT, in batches (owner approval per batch).
 4. Root page and Index `Transclusion=yes`.
 
-## Decisions for the owner
+## Decisions by the owner (2026-11-30)
 
-1. `Bible (Douay-Rheims Original)/Preface` (MasterOfHighground's hand-typed text): replace it with the scan-backed transclusion of pp. 3–24, or leave it and use a different name for ours?
-2. `The New Testament of Iesus Christ (1582)`: turn it into a redirect to the root page, or keep it as a landing page for the NT?
+1. `Bible (Douay-Rheims Original)/Preface` is overwritten with the scan-backed transclusion of the 1582 preface (pp. 3–24); MasterOfHighground's text stays in the page history.
+2. `The New Testament of Iesus Christ (1582)` becomes a redirect to `Bible (Douay-Rheims Original)`.
 
 ## Left to the builder
 
