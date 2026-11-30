@@ -129,7 +129,8 @@ INNER_NOTES = {('matthew', 1, 16, '1'), ('1-corinthians', 16, 22, '2'),
 # starred citation: the note in the inner margin, * in the text. 2 Par 23:5 "the vvekelie
 # vvatch." (p. 925, scan 2-paralipomenon-036).
 STAR_NOTES = {('2-paralipomenon', 23, 5, '1'),
-              ('exodus', 2, 3, '1')}  # 1609 p. 177: '* bitume', note 'a kind of glevv' in the inner margin (its 'a' is not a margin letter)
+              ('exodus', 2, 3, '1'),
+              ('judith', 10, 3, '1'), ('judith', 10, 5, '1')}  # 1609 p. 1025 (wiki 1045): '* Sanda-lia.', '* Stiped barley.' in the inner margin  # 1609 p. 177: '* bitume', note 'a kind of glevv' in the inner margin (its 'a' is not a margin letter)
 
 OUTER_NOTES = {('matthew', 26, 5, 3), ('matthew', 26, 8, 0), ('john', 2, 3, 1), ('john', 2, 5, 0),
                ('john', 3, 0, 1), ('john', 3, 1, 0), ('john', 3, 1, 2), ('john', 4, 0, 1), ('john', 4, 0, 3),
