@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Genesis]], Chapter 46
+ | previous = [[../Chapter 45|Chapter 45]]
+ | next     = [[../Chapter 47|Chapter 47]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=158 to=161 fromsection="genesis-ch46" tosection="genesis-ch46" />
+</div>
+{{sidenotes end}}

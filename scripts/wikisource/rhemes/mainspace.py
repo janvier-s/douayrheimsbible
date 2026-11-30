@@ -5,7 +5,11 @@ item, the root page and the 1582 redirect, transcluded from the Page: namespace 
   rh.py transclude diff [NAME…]                  live vs local, read-only (default: every page)
   rh.py transclude post NAME… [--post] --summary TEXT [--delay SECONDS]
                                                  dry run without --post; NAME is a file stem
-                                                 (Genesis, "2 John", _root, _nt1582)
+                                                 (Genesis, "2 John", "Genesis/Chapter 3", _root, _nt1582)
+
+A book with "chapter_pages" in its books.json (one too large for one transclusion: the 2 MB post-expand
+include limit) gets one subpage per chapter (…/Genesis/Chapter 3), cut by the chapter section labels on
+its pages; its book page keeps what comes before chapter 1 and links the chapters.
 
 Posting refuses (before any edit) a page whose newest revision is not ours, or is ours but not the
 revision the manifest recorded, unless the owner decided to overwrite it (OVERWRITE_OK). Every edit
@@ -37,6 +41,7 @@ OVERWRITE_OK = {'Bible (Douay-Rheims Original)/Preface', 'The New Testament of I
 
 _SPLIT = re.compile(r'<section end="([^"]+)" /><section begin="([^"]+)" />')
 _ANCHOR = re.compile(r'\{\{Chapter\|(\d+)\|')
+_CHAPTER_LABEL = re.compile(r'-(?:intro|ch\d+)$')
 
 
 @dataclass
@@ -52,6 +57,8 @@ class Entry:
     chapters: list = field(default_factory=list)
     index: str = ''
     book: str | None = None
+    chapter: int | None = None  # a chapter subpage (…/Genesis/Chapter 3) of a chapter_pages book
+    subpages: list = field(default_factory=list)  # a chapter_pages book: its chapter Entries
 
 
 def _cfg():
@@ -69,7 +76,33 @@ def shared_pages(pages_dir: Path) -> dict:
     out = {}
     for f in Path(pages_dir).glob('*.wiki'):
         for m in _SPLIT.finditer(f.read_text()):
-            out[m.group(2)] = (int(f.stem), m.group(1))
+            if not _CHAPTER_LABEL.search(m.group(2)):
+                out[m.group(2)] = (int(f.stem), m.group(1))
+    return out
+
+
+def chapter_spans(pages_dir: Path, key: str, first: int, last: int) -> dict:
+    """A chapter_pages book's labels on its pages ("<key>-intro", "<key>-ch<N>", generate.chapter_sections):
+    {label: (first page, last page, fromsection, tosection)}. A labelled page closes its labels at its end, so a
+    section's last page is the one where the next label begins, or the page before when the next one opens its
+    page (no empty section there); the last section runs to the book's last page."""
+    begins, ends = {}, {}
+    for n in range(first, last + 1):
+        for kind, label in re.findall(r'<section (begin|end)="(' + re.escape(key) + r'-(?:intro|ch\d+))" />',
+                                      (Path(pages_dir) / f'{n}.wiki').read_text()):
+            if kind == 'begin':
+                begins.setdefault(label, n)
+            else:
+                ends.setdefault(label, set()).add(n)
+    order = sorted(begins, key=begins.get)
+    out = {}
+    for i, label in enumerate(order):
+        if i + 1 < len(order):
+            nxt = begins[order[i + 1]]
+            stop = nxt if nxt in ends.get(label, ()) else nxt - 1
+        else:
+            stop = last
+        out[label] = (begins[label], stop, label, label if stop in ends.get(label, ()) else None)
     return out
 
 
@@ -114,16 +147,25 @@ def load_config() -> list:
             e.last, e.tosection = ends[0], key
         anchors = [int(n) for n in _ANCHOR.findall(_book_text(pages_dir, e, key))]
         e.chapters = anchors if len(anchors) > 1 else []
+        spans = chapter_spans(pages_dir, key, e.first, e.last)
+        if spans:  # chapter_pages: the book page keeps what comes before chapter 1, each chapter its own subpage
+            intro = spans.get(f'{key}-intro')
+            ch1 = spans[f'{key}-ch{anchors[0]}'][0]
+            e.last, e.tosection = (intro[1], intro[3]) if intro and intro[3] else (ch1 - 1, None)
+            for n in anchors:
+                a, b, fs, ts = spans[f'{key}-ch{n}']
+                e.subpages.append(Entry(f'{name}/Chapter {n}', first=a, last=b, fromsection=fs, tosection=ts,
+                                        book=key, chapter=n, **common))
         out.append(e)
     return out
 
 
-def _link(x):
+def _link(x, up=1):
     if x is None:
         return ''
     if isinstance(x, str):
         return x
-    return f'[[../{x.title}|{x.title}]]'
+    return f'[[{"../" * up}{x.title}|{x.title}]]'
 
 
 def _pages_tag(e):
@@ -140,7 +182,8 @@ def render_entry(e, prev, nxt) -> str:
     notes = ''
     if e.chapters:
         label = cfg.get('chapters_label', {}).get(e.book, 'Chapters')  # Psalms: "Psalms"
-        notes = '{{c|{{sc|' + label + '}}<br>' + ' · '.join(f'[[#chapter_{n}|{n}]]' for n in e.chapters) + '}}'
+        target = '/Chapter {n}' if e.subpages else '#chapter_{n}'
+        notes = '{{c|{{sc|' + label + '}}<br>' + ' · '.join(f'[[{target.format(n=n)}|{n}]]' for n in e.chapters) + '}}'
     return ((f'{{{{other versions|{e.other_versions}}}}}\n' if e.other_versions else '') +
             '{{header\n'
             f' | title    = [[{cfg["root"]}|{cfg["root_link_text"]}]]\n'
@@ -153,6 +196,27 @@ def render_entry(e, prev, nxt) -> str:
             '__NOTOC__\n'
             # centred reading column with 9.5em gutters for {{outside L}}/{{outside R}} notes (Index CSS is scoped inside the transclusion and can't style this wrapper)
             '{{sidenotes begin}}\n<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">\n' + _pages_tag(e) +
+            '\n</div>\n{{sidenotes end}}\n')
+
+
+def render_chapter(c, book, nxt_book) -> str:
+    """A chapter subpage: …/Genesis/Chapter 3, between the chapters before and after it (the book page before
+    chapter 1, the next book after the last chapter)."""
+    cfg = _cfg()
+    chs = [s.chapter for s in book.subpages]
+    i = chs.index(c.chapter)
+    prev = f'[[../Chapter {chs[i - 1]}|Chapter {chs[i - 1]}]]' if i else f'[[../|{book.title}]]'
+    nxt = f'[[../Chapter {chs[i + 1]}|Chapter {chs[i + 1]}]]' if i + 1 < len(chs) else _link(nxt_book, up=2)
+    return ('{{header\n'
+            f' | title    = [[{cfg["root"]}|{cfg["root_link_text"]}]]\n'
+            f' | section  = [[../|{book.title}]], Chapter {c.chapter}\n'
+            f' | previous = {prev}\n'
+            f' | next     = {nxt}\n'
+            f' | year     = {c.year}\n'
+            ' | notes    = \n'
+            '}}\n'
+            '__NOTOC__\n'
+            '{{sidenotes begin}}\n<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">\n' + _pages_tag(c) +
             '\n</div>\n{{sidenotes end}}\n')
 
 
@@ -219,9 +283,17 @@ def build(out: Path = PAGES):
     files = {'_root': render_root(entries), '_nt1582': render_redirect()}
     for e, prev, nxt in neighbours(entries):
         files[e.title] = render_entry(e, prev, nxt)
+        for c in e.subpages:
+            files[c.title] = render_chapter(c, e, nxt)
     for stem, text in files.items():
+        (out / f'{stem}.wiki').parent.mkdir(parents=True, exist_ok=True)
         (out / f'{stem}.wiki').write_text(text)
     return files
+
+
+def all_stems() -> list:
+    """Every generated page, chapter subpages included ("Genesis/Chapter 1")."""
+    return sorted(str(p.relative_to(PAGES).with_suffix('')) for p in PAGES.rglob('*.wiki'))
 
 
 def _same(a, b):
@@ -302,7 +374,7 @@ def main(argv):
         return 0
     from .wikipost import Wiki
     if cmd == 'diff':
-        diff(Wiki(), argv or sorted(p.stem for p in PAGES.glob('*.wiki')))
+        diff(Wiki(), argv or all_stems())
         return 0
     if cmd == 'post':
         summary = _opt(argv, '--summary')

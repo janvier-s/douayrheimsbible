@@ -109,7 +109,7 @@ def test_print_order_and_coverage():
     assert len(cfg) == 20 + 27 + 16  # 5 OT + 11 NT front/back matter items (the plan table)
     for vol, total, title_pages in (('1609', 1135, {1, 2}), ('1582', 800, {1})):
         seen = {}
-        for e in cfg:
+        for e in (x for b in cfg for x in (b, *b.subpages)):  # a chapter_pages book's chapters cover its pages
             if e.volume != vol:
                 continue
             for n in range(e.first, e.last + 1):
@@ -118,9 +118,9 @@ def test_print_order_and_coverage():
                 seen[(n, sec)] = e.title
         pages = {n for n, _ in seen}
         assert pages == set(range(1, total + 1)) - title_pages, (vol, sorted(set(range(1, total + 1)) - title_pages - pages))
-        # a page covered twice is a shared page, split by its labels
-        for n in {n for n, s in seen if s}:
-            assert sum(1 for m, _ in seen if m == n) == 2, (vol, n)
+        # a page with a book label is shared by two books, split by its labels (a chapter label may open its page)
+        for n in {n for n, s in seen if s and not re.search(r'-(?:intro|ch\d+)$', s)}:
+            assert sum(1 for m, _ in seen if m == n) >= 2, (vol, n)
 
 
 def test_douay_names_and_other_versions():
@@ -306,3 +306,38 @@ def test_psalms_header_lists_psalms_not_chapters(with_tome2):
     assert '{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]]}}' in render_entry(pr, None, None)
     assert '{{other versions|Song of Songs (Bible)}}' not in render_entry(pr, None, None)
     assert ps.other_versions == 'Psalms (Bible)' and ps.index == '1610 Douai Old Testament.pdf' and ps.year == 1610
+
+
+def test_chapter_spans_cut_by_the_labels(tmp_path):
+    """A labelled page closes its labels at its end: a chapter runs to the page where the next begins, or the page
+    before when the next opens its page; the last runs to the book's end."""
+    pages = {
+        1: '<section begin="bk-intro" />Title<section end="bk-intro" /><section begin="bk-ch1" />one<section end="bk-ch1" />',
+        2: 'one more',
+        3: '<section begin="bk-ch1" />end of one<section end="bk-ch1" /><section begin="bk-ch2" />two<section end="bk-ch2" />',
+        4: '<section begin="bk-ch3" />three<section end="bk-ch3" />',  # chapter 3 opens its page
+        5: 'three more',
+    }
+    for n, t in pages.items():
+        (tmp_path / f'{n}.wiki').write_text(t)
+    assert mainspace.chapter_spans(tmp_path, 'bk', 1, 5) == {
+        'bk-intro': (1, 1, 'bk-intro', 'bk-intro'),
+        'bk-ch1': (1, 3, 'bk-ch1', 'bk-ch1'),
+        'bk-ch2': (3, 3, 'bk-ch2', 'bk-ch2'),
+        'bk-ch3': (4, 5, 'bk-ch3', None),
+    }
+
+
+def test_genesis_has_chapter_subpages(tmp_path):
+    """Genesis (chapter_pages) is too large for one transclusion: its book page keeps the Argument and title,
+    each chapter is a subpage, and the chapter subpages chain from the book page to Exodus."""
+    g = by_title(load_config(), 'Genesis')
+    assert (g.first, g.last, g.tosection) == (19, 21, 'genesis-intro')
+    assert [c.chapter for c in g.subpages] == list(range(1, 51))
+    c1, c50 = g.subpages[0], g.subpages[-1]
+    assert (c1.title, c1.first, c1.fromsection) == ('Genesis/Chapter 1', 21, 'genesis-ch1')
+    assert (c50.last, c50.tosection) == (173, None)
+    files = mainspace.build(tmp_path)
+    assert '[[/Chapter 1|1]]' in files['Genesis']
+    assert ' | previous = [[../|Genesis]]\n' in files['Genesis/Chapter 1']
+    assert ' | next     = [[../../Exodus|Exodus]]\n' in files['Genesis/Chapter 50']

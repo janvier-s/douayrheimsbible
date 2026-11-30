@@ -6,6 +6,7 @@
 		"golden": true,
 		"ocr": "transkribus",
 		"first_head_cha": true,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE BOOKE OF"],
 			["x-larger", "GENESIS, IN HEBREW"],

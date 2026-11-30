@@ -30,6 +30,9 @@ Keys of a book in books.json (only `first` and `last` are required):
                     {{outside L}}/{{outside R}}, after Page:1610_Douai_Old_Testament.pdf/336) is the default for
                     every page; false keeps a book on {{MarginNote}} and {{verse}}, [first, last] limits it
                     to those wiki pages
+  chapter_pages     the main namespace gives the book one subpage per chapter (…/Genesis/Chapter 1): the
+                    pages label the part before chapter 1 "<book>-intro" and each chapter "<book>-ch<N>",
+                    one label after the other (a book too large for one transclusion: 2 MB post-expand limit)
 """
 from typing import NamedTuple
 
@@ -54,6 +57,7 @@ class Book(NamedTuple):
     running_topics: tuple | None = None  # optional ((first_wiki, last_wiki, label), ...) for OT topical heads
     holy_week: tuple | None = None  # (first, last, frozenset of skipped pages)
     sidenotes: bool | tuple = True  # True (the whole book), False, or (first, last) wiki pages
+    chapter_pages: bool = False  # one main-namespace subpage per chapter; chapter section labels on the pages
 
 
 KEYS = set(Book._fields) - {'name'}

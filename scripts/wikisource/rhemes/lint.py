@@ -23,6 +23,7 @@ Checks (E = error, W = warning):
   E-status    <pagequality> level 3 or more without a named proofreader
   E-chapter   a body chapter heading without {{Chapter|N|…}}, or N not the chapter of the next verse on the page
   E-section   <section begin/end> labels unbalanced or out of order on a page, or a label that is not a books.json key
+              (or, for a chapter_pages book, "<key>-intro" / "<key>-ch<N>")
   E-verse     verse numbers out of order, repeated or skipped (across pages, per chapter)
   E-darkmode  table style contains 'background' (triggers MediaWiki night-mode color:#202122) or '!' (th header borders/shading)
   E-lemma-split  the annotation mark ‖ splits a word (a lemma offset off by some letters)
@@ -360,7 +361,8 @@ def _check_sections(n, body, keys, out):
     open_ = None
     for m in _SECTION.finditer(body):
         kind, label = m.groups()
-        if not re.fullmatch(r'[a-z0-9-]+', label) or (keys and label not in keys):
+        book = re.sub(r'-(?:intro|ch\d+)$', '', label)  # chapter_pages labels: "<book>-intro", "<book>-ch<N>"
+        if not re.fullmatch(r'[a-z0-9-]+', label) or (keys and label not in keys and book not in keys):
             out.append(('E-section', n, f'section label {label!r} is not a books.json key'))
         if kind == 'begin':
             if open_:

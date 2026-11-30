@@ -77,6 +77,35 @@ def wrap_sections(body: str) -> str:
     return '<section begin="' + m.group(1) + '" />' + body + '<section end="' + m.group(2) + '" />'
 
 
+# A chapter_pages book (books.json): the sentinel before each body chapter heading (and its side head)
+# becomes a chapter section label per page, so the main namespace can give each chapter its own subpage.
+CHSEC = ''
+_CHSEC_AT = re.compile(CHSEC + r'(?=.*?\{\{Chapter\|(\d+)\|)', re.S)
+
+
+def chapter_sections(body: str, cur: str, book: str) -> tuple:
+    """Turn the chapter sentinels on one page into labels "<book>-ch<N>" (N from the {{Chapter|N|…}} that
+    follows). The page's labels run one after the other: cur (the label open at the top of the page:
+    "<book>-intro" before chapter 1) up to the last chapter begun. Returns (body, label open at the end)."""
+    first = cur
+
+    def one(m):
+        nonlocal cur
+        if not m.group(1):
+            raise ValueError(f'{book}: chapter sentinel without a {{{{Chapter|N|…}}}} after it')
+        prev, cur = cur, f'{book}-ch{m.group(1)}'
+        return section_split(prev, cur)
+
+    out = _CHSEC_AT.sub(one, body)
+    if CHSEC in out:
+        raise ValueError(f'{book}: chapter sentinel without a {{{{Chapter|N|…}}}} after it')
+    if out == body:
+        return body, cur
+    out = '<section begin="' + first + '" />' + out + '<section end="' + cur + '" />'
+    # a chapter that opens the page: no empty section for the chapter before
+    return re.sub(r'^<section begin="([^"]+)" /><section end="\1" />', '', out), cur
+
+
 def chapter_head(ch: int) -> str:
     """A body chapter heading with its {{Chapter}} anchor (#chapter_N, WS:BIBLE); the annotation heading has none."""
     return '{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|Chap. ' + to_roman(ch) + '.}}}}}}}}'
@@ -727,7 +756,8 @@ def build_stream(book, ann, run=None):
                 # "THE THIRD part": both words in small caps; "THE fourth part": the lower-case word stays roman
                 m = re.match(r'(\S+(?: [A-Z]{2,}\b)?)(.*)', finish(side, caps=False, run=run))  # the side head sets its own small caps (SIDE_SC)
                 head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((book_name, ch), lambda x: x)(m.group(2)) + '}}'
-            S += tokens_of(head + chapter_head(ch), block=True, ch=ch, kind='chap')
+            S += tokens_of((CHSEC if run is not None and run.cfg.chapter_pages else '') + head + chapter_head(ch),
+                           block=True, ch=ch, kind='chap')
             s = re.sub(r'<na>(?:\[\d+\]|\([a-z]\)(?:\[\d+\])?)</na>\s*', '', chap.get('summary', '')).strip()
             for w in SUMMARY_STARS.get((book_name, ch), []):
                 s = s.replace(w, '* ' + w, 1)
@@ -1490,6 +1520,7 @@ def main(argv):
     verso_t, recto_t = run.cfg.running
     ital_carry = False
     carried_note = ''
+    chapter_label = f'{run.book}-intro'  # chapter_pages: the section label open at the top of the next page
     for n, p in enumerate(pages):
         wiki = run.first + n
         a, b = starts[n], (starts[n + 1] if n + 1 < len(starts) else len(S))
@@ -1581,7 +1612,11 @@ def main(argv):
         if sn:
             page_body, carried_note = split_margin_note(page_body, sn)
         if SEC in page_body:
+            if run.cfg.chapter_pages:
+                raise SystemExit(f'{run.book}: chapter_pages on a book that shares a page with the next one is not supported yet')
             page_body = wrap_sections(page_body.replace(SEC, section_split(run.book, next_in_stream(run.book)), 1))
+        if run.cfg.chapter_pages:
+            page_body, chapter_label = chapter_sections(page_body, chapter_label, run.book)
         page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
         (run.out / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header, title_cap=run.vol.rh_title_cap)) +
                                               # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text

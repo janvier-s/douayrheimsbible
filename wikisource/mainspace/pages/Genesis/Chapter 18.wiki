@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Genesis]], Chapter 18
+ | previous = [[../Chapter 17|Chapter 17]]
+ | next     = [[../Chapter 19|Chapter 19]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=86 to=88 fromsection="genesis-ch18" tosection="genesis-ch18" />
+</div>
+{{sidenotes end}}

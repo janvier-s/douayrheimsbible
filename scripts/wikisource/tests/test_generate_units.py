@@ -537,3 +537,19 @@ def test_next_in_stream():
     assert generate.next_in_stream('tobias') == 'judith'
     assert generate.next_in_stream('ruth') == '1-kings'
     assert generate.next_in_stream('matthew') is None
+
+
+def test_chapter_sections_label_each_chapter():
+    """chapter_pages: the sentinel before a chapter heading becomes "<book>-ch<N>", the labels follow one another
+    from the one open at the top of the page, and a chapter that opens the page leaves no empty section."""
+    from rhemes.generate import CHSEC, chapter_sections
+    head = lambda n: CHSEC + '{{MOUTER|side}}{{c|{{larger|{{sc|{{Chapter|' + str(n) + '|Chap. X.}}}}}}}}'
+    body, cur = chapter_sections('end of one\n' + head(2) + '\ntwo', 'bk-ch1', 'bk')
+    assert body == ('<section begin="bk-ch1" />end of one\n<section end="bk-ch1" /><section begin="bk-ch2" />'
+                    + head(2)[1:] + '\ntwo<section end="bk-ch2" />')
+    assert cur == 'bk-ch2'
+    body, cur = chapter_sections(head(3) + '\nthree', 'bk-ch2', 'bk')
+    assert body.startswith('<section begin="bk-ch3" />{{MOUTER') and cur == 'bk-ch3'
+    assert chapter_sections('no heading', 'bk-ch3', 'bk') == ('no heading', 'bk-ch3')
+    with pytest.raises(ValueError):
+        chapter_sections(CHSEC + 'no anchor', 'bk-ch3', 'bk')

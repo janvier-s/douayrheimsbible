@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Io{{ls}}eph.|{{sc|Genesis.}}|131}}</noinclude>before ab{{ls}}olution of {{ls}}ins{{outside R|Di{{ls}}orderlie remi{{ls}}{{ls}}ion is hurtful.}}: ''Ne {{ls}}i inordinate culpa dimittitur, is qui e{{ls}}t cnlpabilis in reatu grauius a{{ls}}tringatur: Lest, if the fault be di{{ls}}orderly remitted, he that is faultie be more greuou{{ls}}ly intangled in guilt of con{{ls}}cience'': therefore with much di{{ls}}cretion {{ls}}eueritie in {{ls}}hew, and clemencie in mind are required.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Io{{ls}}eph.|{{sc|Genesis.}}|131}}</noinclude><section begin="genesis-ch42" />before ab{{ls}}olution of {{ls}}ins{{outside R|Di{{ls}}orderlie remi{{ls}}{{ls}}ion is hurtful.}}: ''Ne {{ls}}i inordinate culpa dimittitur, is qui e{{ls}}t cnlpabilis in reatu grauius a{{ls}}tringatur: Lest, if the fault be di{{ls}}orderly remitted, he that is faultie be more greuou{{ls}}ly intangled in guilt of con{{ls}}cience'': therefore with much di{{ls}}cretion {{ls}}eueritie in {{ls}}hew, and clemencie in mind are required.
 
 9. ''You are {{ls}}pies.''] {{outside R|Io{{ls}}eph calleth his brothers {{ls}}pies for their good.}}To the {{ls}}ame purpo{{ls}}e he calleh them {{ls}}pies. After the maner of examiners calling {{ls}}u{{ls}}pected per{{ls}}ons, as they may {{ls}}eme to be: therby to trie what they would an{{ls}}wer. Al for their hol{{ls}}ome penance, and withal to procure them afterwards more compa{{ls}}{{ls}}ion among the Ægyptians. S. Aug. q. 139. {{ls}}uper. Gen.
 
@@ -6,11 +6,11 @@
 
 38. ''Vnto hel.''] {{outside R|Diuers man{{ls}}ions in hel.}}To that place where {{ls}}oules remaine, as before. chap. 37. v. 35. For this phra{{ls}}e, of ''bringing vnto hel'', and ''de{{ls}}cending into hel'', v{{ls}}ually {{ls}}poken in the old Te{{ls}}tament, of al {{ls}}ortes of {{ls}}oules both iu{{ls}}t and wicked, {{ls}}ignifieth that al went that time to hel, that is, to a lowe place, farre di{{ls}}tant from heauen. But {{ls}}ome to re{{ls}}t, and {{ls}}ome to paine. VVherupon S. Hierom {{ls}}aith: Hel is a place. wherin {{ls}}oules are included, either in re{{ls}}t, or in paines, according to the qualitie of their de{{ls}}erts.
 
-{{c|{{larger|{{sc|{{Chapter|43|Chap. XLIII.}}}}}}}}
+<section end="genesis-ch42" /><section begin="genesis-ch43" />{{c|{{larger|{{sc|{{Chapter|43|Chap. XLIII.}}}}}}}}
 
 {{c|''The famine pre{{ls}}{{ls}}ing, the land, Iacob willith his {{ls}}onnes to goe againe int. Ægypt to bye more corne:'' 3. ''Who refu{{ls}}ing to goe without Beniamin.'' 11. ''he is {{ls}}ent with them, and pre{{ls}}ents and duble money, le{{ls}}t the former were brought back by error.'' 16. ''Io{{ls}}eph {{ls}}eing Beniamin,'' 23. ''deliuereth Simeon, and intertaineth them al at dinner.''}}
 
 {{verse|chapter=43|verse=1|align=float}}{{dropinitial|I}}N {{sc|the}} meane time the famine did oppre{{ls}}{{ls}}e al the land very {{ls}}ore. {{verse|chapter=43|verse=2|align=float}}† And the proui{{ls}}ion being {{ls}}pent, which they had bronght out of Ægypt, Iacob {{ls}}aid to his {{ls}}onnes: Goe againe, and by vs a little victual.
 
-{{verse|chapter=43|verse=3|align=float}}† Iudas an{{ls}}wered: That {{ls}}ame man denounced vnto vs vnder atte{{ls}}tation of an oath, {{ls}}aing: You shal not {{ls}}ee my face, vnle{{ls}}{{ls}}e you bring your<noinclude>{{continues|younge{{ls}}t}}
+{{verse|chapter=43|verse=3|align=float}}† Iudas an{{ls}}wered: That {{ls}}ame man denounced vnto vs vnder atte{{ls}}tation of an oath, {{ls}}aing: You shal not {{ls}}ee my face, vnle{{ls}}{{ls}}e you bring your<section end="genesis-ch43" /><noinclude>{{continues|younge{{ls}}t}}
 {{sidenotes end}}</noinclude>

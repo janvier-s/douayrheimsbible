@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Genesis]], Chapter 48
+ | previous = [[../Chapter 47|Chapter 47]]
+ | next     = [[../Chapter 49|Chapter 49]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=164 to=167 fromsection="genesis-ch48" tosection="genesis-ch48" />
+</div>
+{{sidenotes end}}
