@@ -3,7 +3,7 @@
 	"root": "Bible (Douay-Rheims Original)",
 	"root_link_text": "The Holie Bible (Douay-Rheims)",
 	"redirect": "The New Testament of Iesus Christ (1582)",
-	"tome2": "[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]",
+	"order": ["1609", "1610", "1582"],
 	"volumes": {
 		"1609": {
 			"dir": "wikisource/1609-douai-ot-vol1",
@@ -11,6 +11,14 @@
 			"year": 1609,
 			"heading": "Tome 1 (1609)",
 			"title_pages": [1, 2]
+		},
+		"1610": {
+			"dir": "wikisource/1610-douai-ot-vol2",
+			"index": "1610 Douai Old Testament.pdf",
+			"year": 1610,
+			"heading": "Tome 2 (1610)",
+			"title_pages": [1],
+			"fallback": "[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]"
 		},
 		"1582": {
 			"dir": "wikisource/1582-rhemes-nt",
@@ -41,6 +49,35 @@
 		"judith": ["Judith", "Judith"],
 		"esther": ["Esther", "Esther"],
 		"job": ["Job", "Job"],
+		"psalms": ["Psalms", "Psalms"],
+		"proverbs": ["Proverbs", "Proverbs"],
+		"ecclesiastes": ["Ecclesiastes", "Ecclesiastes"],
+		"canticle-of-canticles": ["Canticle of Canticles", "Song of Songs"],
+		"wisdom": ["Wisdom", "Wisdom"],
+		"ecclesiasticus": ["Ecclesiasticus", "Ecclesiasticus"],
+		"isaias": ["Isaias", "Isaiah"],
+		"jeremias": ["Jeremias", "Jeremiah"],
+		"lamentations": ["Lamentations", "Lamentations"],
+		"baruch": ["Baruch", "Baruch"],
+		"ezechiel": ["Ezechiel", "Ezekiel"],
+		"daniel": ["Daniel", "Daniel"],
+		"osee": ["Osee", "Hosea"],
+		"joel": ["Joel", "Joel"],
+		"amos": ["Amos", "Amos"],
+		"abdias": ["Abdias", "Obadiah"],
+		"jonas": ["Jonas", "Jonah"],
+		"micheas": ["Micheas", "Micah"],
+		"nahum": ["Nahum", "Nahum"],
+		"habacuc": ["Habacuc", "Habakkuk"],
+		"sophonias": ["Sophonias", "Zephaniah"],
+		"aggeus": ["Aggeus", "Haggai"],
+		"zacharias": ["Zacharias", "Zechariah"],
+		"malachias": ["Malachias", "Malachi"],
+		"1-machabees": ["1 Machabees", "1 Maccabees"],
+		"2-machabees": ["2 Machabees", "2 Maccabees"],
+		"prayer-of-manasses": ["Prayer of Manasses", "Prayer of Manasses"],
+		"3-esdras": ["3 Esdras", "1 Esdras"],
+		"4-esdras": ["4 Esdras", "2 Esdras"],
 		"matthew": ["Matthew", "Matthew"],
 		"mark": ["Mark", "Mark"],
 		"luke": ["Luke", "Luke"],
@@ -69,6 +106,7 @@
 		"jude": ["Jude", "Jude"],
 		"apocalypse": ["Apocalypse", "Revelation"]
 	},
+	"chapters_label": { "psalms": "Psalms" },
 	"entries": [
 		{
 			"title": "Preface to the Old Testament",

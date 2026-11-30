@@ -51,13 +51,17 @@ class Entry:
     other_versions: str | None = None
     chapters: list = field(default_factory=list)
     index: str = ''
+    book: str | None = None
 
 
 def _cfg():
     return json.loads(CONFIG.read_text())
 
 
-TOME2 = _cfg()['tome2']
+def volume_order(cfg=None) -> list:
+    """The volumes in print order (mainspace.json "order": 1609 tome 1, 1610 tome 2, 1582 NT)."""
+    cfg = cfg or _cfg()
+    return cfg.get('order') or list(cfg['volumes'])
 
 
 def shared_pages(pages_dir: Path) -> dict:
@@ -83,14 +87,16 @@ def _book_text(pages_dir, e, key):
 
 
 def load_config() -> list:
-    """Every main-namespace entry in print order: Tome 1 (1609), then the New Testament (1582)."""
+    """Every main-namespace entry in print order: the volumes in `order` (1609, 1610, 1582), each volume's
+    entries in the order mainspace.json lists them."""
     cfg = _cfg()
+    rank = {v: i for i, v in enumerate(volume_order(cfg))}
     vols = {}
     for v, vc in cfg['volumes'].items():
         d = paths.REPO / vc['dir']
         vols[v] = (vc, d / 'pages', json.loads((d / 'books.json').read_text()), shared_pages(d / 'pages'))
     out = []
-    for item in cfg['entries']:
+    for item in sorted(cfg['entries'], key=lambda it: rank[it['volume']]):  # stable: within a volume, as listed
         vc, pages_dir, books, shared = vols[item['volume']]
         common = dict(volume=item['volume'], year=vc['year'], index=vc['index'])
         if 'book' not in item:
@@ -99,7 +105,8 @@ def load_config() -> list:
         key = item['book']
         name, other = cfg['names'][key]
         b = books[key]
-        e = Entry(name, first=item.get('first', b['first']), last=b['last'], other_versions=other + ' (Bible)', **common)
+        e = Entry(name, first=item.get('first', b['first']), last=b['last'], other_versions=other + ' (Bible)', book=key,
+                  **common)
         if key in shared:
             e.first, e.fromsection = shared[key][0], key
         ends = [p for p, prev in shared.values() if prev == key]
@@ -132,7 +139,8 @@ def render_entry(e, prev, nxt) -> str:
     cfg = _cfg()
     notes = ''
     if e.chapters:
-        notes = '{{c|{{sc|Chapters}}<br>' + ' · '.join(f'[[#chapter_{n}|{n}]]' for n in e.chapters) + '}}'
+        label = cfg.get('chapters_label', {}).get(e.book, 'Chapters')  # Psalms: "Psalms"
+        notes = '{{c|{{sc|' + label + '}}<br>' + ' · '.join(f'[[#chapter_{n}|{n}]]' for n in e.chapters) + '}}'
     return ((f'{{{{other versions|{e.other_versions}}}}}\n' if e.other_versions else '') +
             '{{header\n'
             f' | title    = [[{cfg["root"]}|{cfg["root_link_text"]}]]\n'
@@ -152,14 +160,16 @@ def render_root(entries) -> str:
     cfg = _cfg()
     vols = cfg['volumes']
     lines = [cfg['root_header'], '']
-    for v in ('1609', '1582'):
+    for v in volume_order(cfg):
         vc = vols[v]
+        own = [e for e in entries if e.volume == v]
+        if not own:  # a volume with no books yet: a link to its Index only
+            lines += [f'== {vc["heading"]} ==', f'* {fallback(v, cfg)}', '']
+            continue
         tp = vc['title_pages']
         lines += [f'== {vc["heading"]} ==', f'<pages index="{vc["index"]}" from={tp[0]} to={tp[-1]} />', '']
-        lines += [f'* [[/{e.title}|{e.title}]]' for e in entries if e.volume == v]
+        lines += [f'* [[/{e.title}|{e.title}]]' for e in own]
         lines.append('')
-        if v == '1609':
-            lines += ['== Tome 2 (1610) ==', f'* {TOME2}', '']
     lines.append(cfg['root_footer'])
     return '\n'.join(lines) + '\n'
 
@@ -168,15 +178,32 @@ def render_redirect() -> str:
     return f'#REDIRECT [[{_cfg()["root"]}]]\n'
 
 
+def fallback(volume, cfg=None):
+    """The link that stands for a volume with no books yet (its Index page)."""
+    vc = (cfg or _cfg())['volumes'][volume]
+    return vc.get('fallback') or f'[[Index:{vc["index"]}|{vc["heading"]}]]'
+
+
 def neighbours(entries):
-    """(entry, previous, next) in print order; the 1610 tome stands between Job's tome and the NT."""
+    """(entry, previous, next) in print order. Across a volume boundary the neighbour is the next volume's
+    first entry, unless a volume between them in print order has no books yet: then it is that volume's
+    Index link (so Job links to the 1610 tome until its books are built, then to its first entry)."""
+    cfg = _cfg()
+    order = volume_order(cfg)
+    present = {e.volume for e in entries}
+
+    def gap(a, b):  # the first empty volume strictly between volumes a and b in print order
+        lo, hi = sorted((order.index(a), order.index(b)))
+        between = [v for v in order[lo + 1:hi] if v not in present]
+        return (between[0] if order.index(a) < order.index(b) else between[-1]) if between else None
+
     for i, e in enumerate(entries):
         prev = entries[i - 1] if i else None
         nxt = entries[i + 1] if i + 1 < len(entries) else None
-        if prev is not None and prev.volume != e.volume:
-            prev = TOME2
-        if nxt is not None and nxt.volume != e.volume:
-            nxt = TOME2
+        if prev is not None and prev.volume != e.volume and (g := gap(prev.volume, e.volume)):
+            prev = fallback(g, cfg)
+        if nxt is not None and nxt.volume != e.volume and (g := gap(e.volume, nxt.volume)):
+            nxt = fallback(g, cfg)
         yield e, prev, nxt
 
 

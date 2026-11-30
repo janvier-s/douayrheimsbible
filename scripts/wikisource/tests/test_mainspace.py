@@ -82,7 +82,7 @@ def test_matthew_page_exact():
 def test_job_and_ot_boundary():
     cfg = load_config()
     i = index_of(cfg, 'Job')
-    page = render_entry(cfg[i], cfg[i - 1], mainspace.TOME2)
+    page = render_entry(cfg[i], cfg[i - 1], mainspace.fallback('1610'))
     assert ' | next     = [[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]\n' in page
     assert '<pages index="1609 Doway Old Testament.pdf" from=1079 to=1134 fromsection="job" />' in page
     assert '{{other versions|Job (Bible)}}' in page
@@ -249,3 +249,60 @@ def test_dry_run_posts_nothing(ms_env):
     mainspace.post(w, ['Jude'], summary='x', really=False, delay=0)
     assert w.edits == [] and w.creates == []
     assert not (ms_env / 'manifest.json').exists()
+
+
+def test_neighbours_link_to_the_empty_1610_tome_while_it_has_no_books():
+    cfg = load_config()
+    links = {e.title: (prev, nxt) for e, prev, nxt in mainspace.neighbours(cfg)}
+    tome2 = '[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]'
+    assert links['To the Courteous Reader'][1] == tome2
+    assert links['Censure and Approbation'][0] == tome2
+    assert links['Job'][1].title == 'To the Courteous Reader'
+
+
+@pytest.fixture
+def with_tome2(tmp_path, monkeypatch):
+    """mainspace.json with a 1610 volume that has two books (Psalms ending mid-page, Proverbs starting there)."""
+    vol = tmp_path / '1610'
+    (vol / 'pages').mkdir(parents=True)
+    (vol / 'books.json').write_text(json.dumps({'psalms': {'first': 15, 'last': 17}, 'proverbs': {'first': 17, 'last': 18}}))
+    pages = {15: '{{Chapter|1|PSALME I.}} a', 16: '{{Chapter|2|PSALME II.}} b',
+             17: '{{Chapter|3|PSALME III.}} c<section end="psalms" /><section begin="proverbs" />{{Chapter|1|CHAP. I.}} d',
+             18: '{{Chapter|2|CHAP. II.}} e'}
+    for n, t in pages.items():
+        (vol / 'pages' / f'{n}.wiki').write_text(t)
+    cfg = json.loads(mainspace.CONFIG.read_text())
+    cfg['volumes']['1610']['dir'] = str(vol)
+    i = next(i for i, it in enumerate(cfg['entries']) if it['volume'] == '1582')
+    cfg['entries'][i:i] = [{'book': 'psalms', 'volume': '1610'}, {'book': 'proverbs', 'volume': '1610'}]
+    conf = tmp_path / 'mainspace.json'
+    conf.write_text(json.dumps(cfg))
+    monkeypatch.setattr(mainspace, 'CONFIG', conf)
+    return load_config()
+
+
+def test_three_volumes_in_print_order(with_tome2):
+    cfg = with_tome2
+    titles = [e.title for e in cfg]
+    assert titles.index('To the Courteous Reader') + 1 == titles.index('Psalms')
+    assert titles.index('Proverbs') + 1 == titles.index('Censure and Approbation')
+    links = {e.title: (prev, nxt) for e, prev, nxt in mainspace.neighbours(cfg)}
+    assert links['To the Courteous Reader'][1].title == 'Psalms'
+    assert links['Psalms'][0].title == 'To the Courteous Reader'
+    assert links['Proverbs'][1].title == 'Censure and Approbation'
+    assert links['Censure and Approbation'][0].title == 'Proverbs'
+    root = render_root(cfg)
+    assert 'Second Tome' not in root
+    assert ('== Tome 2 (1610) ==\n<pages index="1610 Douai Old Testament.pdf" from=1 to=1 />\n\n'
+            '* [[/Psalms|Psalms]]\n* [[/Proverbs|Proverbs]]\n') in root
+    assert root.index('Tome 1 (1609)') < root.index('Tome 2 (1610)') < root.index('The New Testament (1582)')
+
+
+def test_psalms_header_lists_psalms_not_chapters(with_tome2):
+    cfg = with_tome2
+    ps, pr = by_title(cfg, 'Psalms'), by_title(cfg, 'Proverbs')
+    assert (ps.first, ps.last, ps.tosection, pr.first, pr.fromsection) == (15, 17, 'psalms', 17, 'proverbs')
+    assert ' | notes    = {{c|{{sc|Psalms}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]]}}\n' in render_entry(ps, None, None)
+    assert '{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]]}}' in render_entry(pr, None, None)
+    assert '{{other versions|Song of Songs (Bible)}}' not in render_entry(pr, None, None)
+    assert ps.other_versions == 'Psalms (Bible)' and ps.index == '1610 Douai Old Testament.pdf' and ps.year == 1610
