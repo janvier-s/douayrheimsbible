@@ -143,8 +143,8 @@ def render_entry(e, prev, nxt) -> str:
             f' | notes    = {notes}\n'
             '}}\n'
             '__NOTOC__\n'
-            # left gutter for {{outside L}} notes: Index CSS is scoped inside the transclusion and can't add it
-            '{{sidenotes begin}}\n<div style="margin-left:9.5em">\n' + _pages_tag(e) +
+            # centred reading column with 9.5em gutters for {{outside L}}/{{outside R}} notes (Index CSS is scoped inside the transclusion and can't style this wrapper)
+            '{{sidenotes begin}}\n<div style="max-width:36em;margin:0 auto;padding:0 9.5em">\n' + _pages_tag(e) +
             '\n</div>\n{{sidenotes end}}\n')
 
 
