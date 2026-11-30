@@ -8,7 +8,7 @@
 
 {{c|''Io{{ls}}eph informing his father of his brethrens faults.'' 5. ''and telling his dreames, is by them more hated.'' 13. ''being {{ls}}ent to vi{{ls}}ite them,'' 18. ''they fir{{ls}}t thinke to kil him,'' 26. ''but by Iudas coun{{ls}}el {{ls}}el him to the I{{ls}}maelites.'' 29. ''vnwiting to Ruben.'' 33. ''his father lamenteth {{ls}}uppo{{ls}}ing him to be {{ls}}laine by {{ls}}ome wild bea{{ls}}t.'' 36. ''He is {{ls}}old againe to Putiphar in Ægypt.''}}
 
-{{verse|chapter=37|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} Iacob dwelt in the land of Chanaan, wherin his father {{ls}}oiourned. {{verse|chapter=37|verse=2|align=float}}† And {{sup|∷}} {{outside R|∷ The{{ls}}e things folowing hapned to Iacob,}} the{{ls}}e are his generations:
+{{verse|chapter=37|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} Iacob dwelt in the land of Chanaan, wherin his father {{ls}}oiourned. {{verse|chapter=37|verse=2|align=float}}† And {{sup|∷}} {{outside R|∷ The{{ls}}e things folowing hapned to Iacob, <includeonly>in his generations, that is in his children. ''See S. Chri{{ls}}o{{ls}}t. ho.'' 23. ''in Gen''.</includeonly>}} the{{ls}}e are his generations:
 
 Io{{ls}}eph when he was {{ls}}ixten e yeares old, fed the flock with<noinclude>{{continues|his}}
 {{sidenotes end}}</noinclude>

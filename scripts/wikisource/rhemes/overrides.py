@@ -897,6 +897,21 @@ NOTE_PARAGRAPHS = {
     ('esther', 15, 3): ('2', []),
 }
 
+# A margin note that runs onto the next page and that the 1582 NT data keeps as two notes (the rest is
+# an unmarked note at the head of page N): (book, N): the end of the first half on page N-1. The pages
+# are joined for transclusion (generate.join_carried_note); SPLIT_NOTES pages are joined the same way.
+CARRIED_NOTES = {
+    ('mark', 146): 'frō his', ('luke', 163): 'in the meane time', ('luke', 188): 'but teacheth that',
+    ('luke', 193): 'Exorci{{ls}}mes, and', ('luke', 239): '|Sab|Sabboth.|title=Sabboth.}}',
+    ('john', 267): '|per|per{{ls}}on|title=person}}', ('1-corinthians', 463): 'not al {{ls}}inners, but',
+    ('1-corinthians', 481): 'vvhich is a part of the', ('1-corinthians', 493): 'are al our forefathers',
+    ('galatians', 532): 'venial {{ls}}innes, men', ('colossians', 569): 'explicated: and that',
+    ('2-thessalonians', 582): 'Saincts, that is, by the', ('1-timothy', 595): 'Princes & powers,',
+    ('1-john', 713): '{{ls}}pecial faith and', ('2-john', 718): 'is tolerable:',
+    ('jude', 722): '{{ls}}uperior, or that', ('apocalypse', 741): 'the multitude folovving',
+    ('apocalypse', 768): '(that is the time of',
+}
+
 SPLIT_NOTES = {
     ('2-paralipomenon', 932): 'common conuer{{ls}}ation with',
     ('tobias', 1030): ('Others Doctors both ', ('be', 'fore', 'before')),  # TRAILING_ARGUMENTS

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1024|{{sc|Ivdith.}}|}}</noinclude>{{outside L|for diuers euil circum{{ls}}tances the fact was reproued by Iacob. ''Gen.''34. & 49.}}Ægyptians, when they ran armed after thy {{ls}}eruantes, tru{{ls}}ting in chariotes, and in their hor{{ls}}emen, and in a multitude of men of warre. {{verse|chapter=9|verse=7|align=float}}† But thou did{{ls}}t looke ouer their campe. and darkene{{ls}}{{ls}}e wearied them.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1024|{{sc|Ivdith.}}|}}</noinclude><noinclude>{{outside L|for diuers euil circum{{ls}}tances the fact was reproued by Iacob. ''Gen.''34. & 49.}}</noinclude>Ægyptians, when they ran armed after thy {{ls}}eruantes, tru{{ls}}ting in chariotes, and in their hor{{ls}}emen, and in a multitude of men of warre. {{verse|chapter=9|verse=7|align=float}}† But thou did{{ls}}t looke ouer their campe. and darkene{{ls}}{{ls}}e wearied them.
 
 {{verse|chapter=9|verse=8|align=float}}† The depth held their feete, and the waters ouerwhelmed them.
 

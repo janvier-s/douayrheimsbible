@@ -497,7 +497,7 @@ def lint(d, ov=None):
         n = int(f.stem)
         if n in book_starts:
             last_ch, last_v = vol.midpage_starts.get(n, (None, None))
-        t = f.read_text()
+        t = text.page_view(f.read_text())  # a joined run-over note is checked as the Page: shows it
         body = NOINC.sub('', t)
         if not t.isascii() and unicodedata.normalize('NFC', t) != t:
             out.append(('E-nfc', n, 'text is not NFC-normalised'))

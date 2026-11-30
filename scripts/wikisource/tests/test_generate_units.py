@@ -403,13 +403,33 @@ def test_split_margin_note():
     from rhemes import generate
     body = "text {{outside R|∷ Chri{{ls}}t {{ls}}hal be glorified, that is, by the great honour.}} end"
     updated, rem = generate.split_margin_note(body, 'that is, by the')
-    assert updated == "text {{outside R|∷ Chri{{ls}}t {{ls}}hal be glorified, that is, by the}} end"
+    assert updated == ("text {{outside R|∷ Chri{{ls}}t {{ls}}hal be glorified, that is, by the "
+                       "<includeonly>great honour.</includeonly>}} end")
     assert rem == "great honour."
 
     body_hw = "text {{outside L|Peter beareth the per{{ls}}on of al.}} end"
     updated_hw, rem_hw = generate.split_margin_note(body_hw, ('Peter beareth the ', ('per', 'ſon', 'perſon')))
-    assert updated_hw == "text {{outside L|Peter beareth the {{hws|per|per{{ls}}on|title=person}}}} end"
+    assert updated_hw == ("text {{outside L|Peter beareth the {{hws|per|per{{ls}}on|title=person}}"
+                          "<includeonly>{{hwe|{{ls}}on|per{{ls}}on|title=person}} of al.</includeonly>}} end")
     assert rem_hw == "{{hwe|{{ls}}on|per{{ls}}on|title=person}} of al."
+
+
+def test_join_carried_note(tmp_path):
+    """A note the data keeps as two notes is joined for transclusion; each Page: looks the same."""
+    from rhemes import generate, text
+    head, foot = '<noinclude><pagequality level="1" user="" />{{sidenotes begin}}</noinclude>', '<noinclude>{{sidenotes end}}</noinclude>\n'
+    p0 = head + 'a {{outside R|∷ Such be heretikes, or that}} b {{outside R|x.}} c' + foot
+    p1 = head + '{{sup|‖}} {{outside L|refu{{ls}}e to obey (a=b).}}for the body' + foot
+    (tmp_path / '721.wiki').write_text(p0)
+    (tmp_path / '722.wiki').write_text(p1)
+    generate.join_carried_note(tmp_path, 722, 'or that')
+    q0, q1 = (tmp_path / '721.wiki').read_text(), (tmp_path / '722.wiki').read_text()
+    assert '{{outside R|1=∷ Such be heretikes, or that <includeonly>refu{{ls}}e to obey (a=b).</includeonly>}}' in q0
+    assert '<noinclude>{{outside L|refu{{ls}}e to obey (a=b).}}</noinclude>for the body' in q1
+    assert text.page_view(q1) == p1
+    assert text.page_view(q0) == p0.replace('|∷', '|1=∷').replace('or that}}', 'or that }}')
+    generate.join_carried_note(tmp_path, 722, 'or that')  # idempotent
+    assert (tmp_path / '722.wiki').read_text() == q1
 
 
 def test_render_two_cols():

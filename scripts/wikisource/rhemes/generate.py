@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, NOTE_PARAGRAPHS, END_MATTERS)
+                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, NOTE_PARAGRAPHS, END_MATTERS)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -534,7 +534,7 @@ def trailing_rest_paras(prev_book, data_dir, run=None):
     paras = render_argument_paras(rest, 1, argument_mark(rest['notes'], run=run), run=run)
     paras[0] = re.sub(r"^\{\{dropinitial\|([^}]*)\}\}('')?", r"\2\1", paras[0])  # no drop initial mid-Argument
     if carried:
-        paras[0] = '{{MOUTER|' + finish(carried, run=run) + '}}' + paras[0]
+        paras[0] = '<noinclude>{{MOUTER|' + finish(carried, run=run) + '}}</noinclude>' + paras[0]  # joined on the page before
     for k in TRAILING_ARGUMENTS[prev_book].get('rule_paras', []):  # a ruled-off paragraph with its own initial
         paras[k] = '{{rule|80%}}\n\n' + re.sub(r"^('')?(\w)", lambda m: '{{dropinitial|' + m.group(2) + '}}' + (m.group(1) or ''), paras[k])
     return paras
@@ -1211,6 +1211,31 @@ def render_two_cols(page_body):
     return re.sub(r'<col-left>(.*?)</col-left>\.?\s*<col-right>(.*?)</col-right>\.?\s*', _tbl, page_body, flags=re.S)
 
 
+_PAGE_PARTS = re.compile(r'^(<noinclude>.*?</noinclude>)(.*)(<noinclude>(?:(?!<noinclude>).)*?</noinclude>\n?)$', re.S)
+_NOTE = re.compile(r'\{\{outside (R?L|R)\|((?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*)\}\}')
+
+
+def join_carried_note(out, wiki, tail):
+    """CARRIED_NOTES: page `wiki` opens with the rest of a note that the data keeps as a note of its own
+    (1582 NT). The note on page wiki-1 ending in `tail` gets that rest in <includeonly>, and the carried
+    note is wrapped in <noinclude>: each Page: is unchanged to the eye, the transclusion shows one note."""
+    f0, f1 = out / f'{wiki - 1}.wiki', out / f'{wiki}.wiki'
+    h0, b0, t0 = _PAGE_PARTS.match(f0.read_text()).groups()
+    h1, b1, t1 = _PAGE_PARTS.match(f1.read_text()).groups()
+    if '<noinclude>{{outside' in b1[:40]:
+        return  # already joined
+    m1 = _NOTE.search(b1)
+    assert m1 and m1.start() < 200, f'CARRIED_NOTES {wiki}: no margin note at the head of the page'
+    part2 = re.sub(r'^1=', '', m1.group(2))
+    ends = [m for m in _NOTE.finditer(b0) if m.group(2).endswith(tail)]
+    assert len(ends) == 1, f'CARRIED_NOTES {wiki}: expected 1 note on {wiki - 1} ending {tail!r}, found {len(ends)}'
+    m0 = ends[0]
+    part1 = re.sub(r'^1=', '', m0.group(2))
+    joined = f'{{{{outside {m0.group(1)}|{text.note_param(part1 + part2)}{text.join_tail(part1, part2)}}}}}'
+    f0.write_text(h0 + b0[:m0.start()] + joined + b0[m0.end():] + t0)
+    f1.write_text(h1 + b1[:m1.start()] + '<noinclude>' + m1.group(0) + '</noinclude>' + b1[m1.end():] + t1)
+
+
 def split_margin_note(page_body, spec):
     """Split a margin note that overflows onto page N+1 in the 1582 print (SPLIT_NOTES).
     Returns (updated_page_body, carried_remainder)."""
@@ -1244,8 +1269,8 @@ def split_margin_note(page_body, spec):
         part1 += "''"
         part2 = "''" + part2
     assert part1 and part2, f'SPLIT_NOTES {spec!r}: empty split half'
-    p1_prefix = '1=' if '=' in re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', part1) else ''
-    new_tpl = f'{{{{outside {side_code}|{p1_prefix}{part1}}}}}'
+    # the rest rides along in <includeonly>, so the transcluded chapter shows one note
+    new_tpl = f'{{{{outside {side_code}|{text.note_param(part1 + part2)}{text.join_tail(part1, part2)}}}}}'
     return page_body[:m.start()] + new_tpl + page_body[m.end():], part2
 
 
@@ -1550,7 +1575,7 @@ def main(argv):
         if carried_note:
             side_code = 'R' if side_outer == 'right' else 'L'
             cn_prefix = '1=' if '=' in re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', carried_note) else ''
-            page_body = f'{{{{outside {side_code}|{cn_prefix}{carried_note}}}}}' + page_body
+            page_body = f'<noinclude>{{{{outside {side_code}|{cn_prefix}{carried_note}}}}}</noinclude>' + page_body
             carried_note = ''
         sn = SPLIT_NOTES.get((run.book, wiki))
         if sn:
@@ -1581,6 +1606,9 @@ def main(argv):
             for nm in re.finditer(r'\{\{outside (?:R?L|R)\|((?:[^{}]|\{\{[^{}]*\}\})*)\}\}', page_body):
                 if nm.start() >= len(page_body) * 0.82 and len(nm.group(1)) >= 140:
                     qa_warnings.append(f'  p.{wiki}: long foot margin note ({len(nm.group(1))} chars) — check SPLIT_NOTES')
+    for (bk, wiki), tail in CARRIED_NOTES.items():
+        if bk == run.book and run.first < wiki < run.first + len(pages):
+            join_carried_note(run.out, wiki, tail)
     guard = page_guard(run, pages, shift_bodies, cfg_raw, maxp)
     if qa_warnings:
         report.append('\nQA warnings (check before proofing):')

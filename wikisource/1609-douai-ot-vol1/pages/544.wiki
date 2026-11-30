@@ -4,5 +4,5 @@
 
 {{c|''The Canticle of Debbora and Barac geuing thankes after their victorie.''}}
 
-{{verse|chapter=5|verse=1|align=float}}{{outside L|∷ The greater ble{{ls}}{{ls}}e the le{{ls}}{{ls}}e,}}{{dropinitial|A}}N{{sc|d}} Debbora and Barac the {{ls}}onne of Abinoem {{ls}}ang in that day, {{ls}}aying: {{verse|chapter=5|verse=2|align=float}}† You that of I{{ls}}rael haue voluntarily offered your liues to peril, {{sup|∷}} ble{{ls}}{{ls}}e our Lord.<noinclude>{{continues|Heare}}
+{{verse|chapter=5|verse=1|align=float}}{{outside L|∷ The greater ble{{ls}}{{ls}}e the le{{ls}}{{ls}}e, <includeonly>by imparting {{ls}}piritual benefites, {{ls}}o God, and {{ls}}uperiors ble{{ls}}{{ls}}e their {{ls}}ubiectes. Men ble{{ls}}{{ls}}e God, & the le{{ls}}{{ls}}e their betters, by geuing thankes, and pray{{ls}}es.</includeonly>}}{{dropinitial|A}}N{{sc|d}} Debbora and Barac the {{ls}}onne of Abinoem {{ls}}ang in that day, {{ls}}aying: {{verse|chapter=5|verse=2|align=float}}† You that of I{{ls}}rael haue voluntarily offered your liues to peril, {{sup|∷}} ble{{ls}}{{ls}}e our Lord.<noinclude>{{continues|Heare}}
 {{sidenotes end}}</noinclude>

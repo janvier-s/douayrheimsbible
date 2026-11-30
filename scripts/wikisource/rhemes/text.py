@@ -78,6 +78,30 @@ def wiki_to_plain(text: str) -> str:
     return t.replace('}}', ' ').replace('|', ' ')
 
 
+# A margin note that runs over a page break (SPLIT_NOTES, CARRIED_NOTES) is joined for transclusion:
+# the first half carries the rest in <includeonly>, and the next page's carried half is wrapped in
+# <noinclude>. Each Page: shows what the print shows; the transcluded chapter shows one note.
+_OUTSIDE_RE = r'\{\{(?:outside (?:R?L|R)|MOUTER)\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}'
+_CARRIED = re.compile(r'<noinclude>(' + _OUTSIDE_RE + r')</noinclude>')
+_INCLUDEONLY = re.compile(r'<includeonly>.*?</includeonly>', re.S)
+
+
+def page_view(t: str) -> str:
+    """A Page: wikitext as the Page namespace shows it: <includeonly> text dropped, a carried
+    margin note's <noinclude> wrapper removed (the note itself kept)."""
+    return _CARRIED.sub(r'\1', _INCLUDEONLY.sub('', t))
+
+
+def note_param(content: str) -> str:
+    """'1=' when a note's text has a top-level '=' (it would otherwise be read as a named parameter)."""
+    return '1=' if '=' in re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', content) else ''
+
+
+def join_tail(part1: str, part2: str) -> str:
+    """The first half of a run-over note with the rest in <includeonly> (no space after {{hws}})."""
+    return part1 + ('' if part2.startswith('{{hwe|') else ' ') + '<includeonly>' + part2 + '</includeonly>'
+
+
 def pagequality_bare(t):
     return re.sub(r'<pagequality level="\d" user="[^"]*"\s*/>', '<pagequality />', t).rstrip('\n')
 

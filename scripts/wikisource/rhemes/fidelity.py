@@ -18,6 +18,7 @@ from collections import Counter
 from typing import NamedTuple
 
 from . import text
+text_mod = text
 
 
 class Feature(NamedTuple):
@@ -79,7 +80,7 @@ plain = text.wiki_to_plain
 
 
 def count(text: str) -> Counter:
-    raw = unicodedata.normalize('NFC', text)
+    raw = unicodedata.normalize('NFC', text_mod.page_view(text))
     p = plain(raw)
     src = {'raw': raw, 'plain': p, 'nfd': unicodedata.normalize('NFD', p), 'body': plain(_NOINC.sub(' ', raw))}
     return Counter({n: len(rx.findall(src[s])) for n, (s, rx) in _PATTERNS.items()})

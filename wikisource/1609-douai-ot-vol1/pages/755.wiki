@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ieroboam.|{{sc|Of Kinges.}}|735}}</noinclude>{{outside R|calues, and other thinges to the images of calues.}}went vpon the altar, which he had built in Bethel, the fiftenth day of the eight moneth, which he had forged out of his owne hart: and he made a {{ls}}olemnitie to the children of I{{ls}}rael, and went vp vpon the altar, to burne incen{{ls}}e.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ieroboam.|{{sc|Of Kinges.}}|735}}</noinclude><noinclude>{{outside R|calues, and other thinges to the images of calues.}}</noinclude>went vpon the altar, which he had built in Bethel, the fiftenth day of the eight moneth, which he had forged out of his owne hart: and he made a {{ls}}olemnitie to the children of I{{ls}}rael, and went vp vpon the altar, to burne incen{{ls}}e.
 
 {{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
