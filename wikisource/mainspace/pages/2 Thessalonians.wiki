@@ -9,5 +9,7 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
+<div style="margin-left:9.5em">
 <pages index="1582 Rhemes New Testament.pdf" from=580 to=590 fromsection="2-thessalonians" />
+</div>
 {{sidenotes end}}

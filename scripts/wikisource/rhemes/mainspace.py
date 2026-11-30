@@ -143,7 +143,9 @@ def render_entry(e, prev, nxt) -> str:
             f' | notes    = {notes}\n'
             '}}\n'
             '__NOTOC__\n'
-            '{{sidenotes begin}}\n' + _pages_tag(e) + '\n{{sidenotes end}}\n')
+            # left gutter for {{outside L}} notes: Index CSS is scoped inside the transclusion and can't add it
+            '{{sidenotes begin}}\n<div style="margin-left:9.5em">\n' + _pages_tag(e) +
+            '\n</div>\n{{sidenotes end}}\n')
 
 
 def render_root(entries) -> str:

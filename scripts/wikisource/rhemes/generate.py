@@ -161,7 +161,7 @@ _ANY_OUTSIDE = re.compile(r"\{\{outside (?:R?L|R)\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{
 _FLOAT_VERSE = re.compile(r'\{\{verse\|chapter=(\d+)\|verse=(\d+)\|align=float\}\}')
 DROP_SPAN = 160  # print characters beside a drop initial (about its two lines in the reader's column)
 MERGE_DROP_CHARS = 48   # verse 1 beside a drop initial sharing line 1 with verse 2 (e.g. Num 28:1–2 -> "1, 2")
-MERGE_VERSE_CHARS = 42  # short verse sharing a line with the next verse (e.g. Num 27:15–16 -> "15, 16")
+MERGE_VERSE_CHARS = 50  # short verse sharing a line with the next verse (e.g. Num 27:15–16 -> "15, 16")
 MERGE_CHAIN_CHARS = 55  # max cumulative chars for 3+ short verses on one line (e.g. 1 Thess 5:16–18)
 
 

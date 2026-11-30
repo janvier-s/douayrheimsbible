@@ -9,5 +9,7 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
+<div style="margin-left:9.5em">
 <pages index="1582 Rhemes New Testament.pdf" from=452 to=496 tosection="1-corinthians" />
+</div>
 {{sidenotes end}}

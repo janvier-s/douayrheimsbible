@@ -9,5 +9,7 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
+<div style="margin-left:9.5em">
 <pages index="1609 Doway Old Testament.pdf" from=591 to=656 fromsection="1-kings" tosection="1-kings" />
+</div>
 {{sidenotes end}}

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|344|{{sc|the actes}}|{{sc|Cha. XVII.}}}}</noinclude>vvhere doe penance, {{verse|chapter=17|verse=31|align=float}}† for that he hath appointed a day wherein he vvil iudge the world in equitie, by a man whom he hath appointed, giuing al men faith, ray{{ls}}ing him vp from the dead.
 
-{{verse|chapter=17|verse=32|align=float}}† And vvhen they had heard the re{{ls}}urrection of the dead, certaine in deede mocked, but certaine {{ls}}aid, Vve vvil heare thee againe concerning this point. {{verse|chapter=17|verse=33|align=float}}† So Paul vvent forth out of the middes of them. {{verse|chapter=17|verse=34|align=float}}† But certaine men ioyning vnto him, did beleeue: among vvhom vvas al{{ls}}o {{sup|∷}} {{outside L|∷ Dyony{{ls}}ius Areopagita.}} {{sup|‖}} Diony{{ls}}ius Areopagîta, and a vvoman named Dámaris, and others vvith them.⊣
+{{verse|chapter=17|verse=32|align=float}}† And vvhen they had heard the re{{ls}}urrection of the dead, certaine in deede mocked, but certaine {{ls}}aid, Vve vvil heare thee againe concerning this point. {{verse|chapter=17|verse=33|align=float|notext=33, 34}}† So Paul vvent forth out of the middes of them. {{verse|chapter=17|verse=34|align=float|notext=}}† But certaine men ioyning vnto him, did beleeue: among vvhom vvas al{{ls}}o {{sup|∷}} {{outside L|∷ Dyony{{ls}}ius Areopagita.}} {{sup|‖}} Diony{{ls}}ius Areopagîta, and a vvoman named Dámaris, and others vvith them.⊣
 
 {{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. XVII.}}}}
 

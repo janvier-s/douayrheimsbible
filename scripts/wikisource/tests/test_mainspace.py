@@ -31,7 +31,9 @@ EXPECTED_MATTHEW = (
     '}}\n'
     '__NOTOC__\n'
     '{{sidenotes begin}}\n'
+    '<div style="margin-left:9.5em">\n'
     '<pages index="1582 Rhemes New Testament.pdf" from=31 to=113 />\n'
+    '</div>\n'
     '{{sidenotes end}}\n'
 )
 
