@@ -553,3 +553,30 @@ def test_chapter_sections_label_each_chapter():
     assert chapter_sections('no heading', 'bk-ch3', 'bk') == ('no heading', 'bk-ch3')
     with pytest.raises(ValueError):
         chapter_sections(CHSEC + 'no anchor', 'bk-ch3', 'bk')
+
+
+def test_lemma_on_the_drop_word_goes_after_it():
+    """1609 Gen 1:1: a lemma at the start of a chapter's verse 1 is marked after the drop-initial word
+    ("IN ‖ The beginning"), not before the verse (owner 2026-11-30)."""
+    from rhemes import generate, volume
+    v = {'verse': 1, 'text': 'IN THE beginning God created', 'lemmas': [[0, 13, 1]]}
+    run = generate.BookRun(book='genesis', vol=volume.Volume(drop_word_sc=True))
+    assert generate.render_verse(v, 1, run=run).endswith('IN ‖ THE beginning God created')
+    other = generate.render_verse({**v, 'verse': 2}, 1, run=run)  # not a chapter opening: the mark stays first
+    assert other.endswith('} ‖ IN THE beginning God created')
+
+
+def test_unanchored_note_follows_its_word():
+    """A note with no anchor floats on its word's line in the reader's column: it goes after the word
+    (owner 2026-11-30, Gen p. 23 "2." beside "Secondly"); anchored notes and italic runs are left alone."""
+    from rhemes import generate
+    f = generate._note_after_word
+    assert f('Gospel. {{outside R|2.}}Secondly holie') == 'Gospel. Secondly{{outside R|2.}} holie'
+    assert f('† {{outside L|a}}al{{ls}}o {{ls}}aid') == '† al{{ls}}o{{outside L|a}} {{ls}}aid'
+    for keep in ('the * {{outside L|b}} generation', 'and {{sup|∷}} {{outside R|∷ x}} they',
+                 "x {{outside R|a}}''or b''", "x {{outside R|a}}God'' b", 'Melchi{{ls}}edech {{outside R|a}}, whom',
+                 '{{outside L|a}}{{dropinitial|I}}N', 'x {{outside R|a}}word{{sup|c}} b'):
+        assert f(keep) == keep
+    body = 'Gospel. {{MOUTER|2.}}Secondly'
+    assert generate.sidenotes_body(body, 'left', 'right') == 'Gospel. {{outside R|2.}}Secondly'
+    assert generate.sidenotes_body(body, 'left', 'right', notes_after_word=True) == 'Gospel. Secondly{{outside R|2.}}'

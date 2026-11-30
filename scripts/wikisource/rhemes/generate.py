@@ -160,8 +160,9 @@ def _positional(tpl_open, body, i):
     return text.template_has_top_eq(body, i + len(tpl_open))
 
 
-def sidenotes_body(body, side_inner, side_outer, book=None):
+def sidenotes_body(body, side_inner, side_outer, book=None, notes_after_word=False):
     """The page body in the sidenotes format (see above); the MINNER/MOUTER sentinels resolved.
+    notes_after_word (a chapter_pages book): an unanchored note follows its word (_note_after_word).
     A verse in UNMARKED_VERSES keeps its anchor but gets no †, as the print has none."""
     # the anchor (* or ∷) goes before its note, as the 1610 pages set it; ∷ is raised like ‖
     body = re.sub(rf'((?:{_NOTE_SENT} ?)+)([*∷]) ?',
@@ -180,8 +181,28 @@ def sidenotes_body(body, side_inner, side_outer, book=None):
                 body = body[:i + len(t)] + '1=' + body[i + len(t):]
     body = _drop_opening(body)
     body = _merge_close_verses(body)
+    if notes_after_word:
+        body = _note_after_word(body)
     # a line opening with * or # would become a list
     return re.sub(r'(?m)^([*#])', r'<nowiki/>\1', body)
+
+
+_NOTE_RUN = re.compile(r"((?:\{\{outside (?:R?L|R)\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\})+)"
+                       r"((?:[^\W_]|\{\{ls\}\})(?:[^\s{}<\[\]|']|\{\{ls\}\})*+)(?!['{<\[])")  # not into or out of an italic run
+_ANCHOR_BEFORE = re.compile(r"(?:[*∷‖]|\{\{sup\|[^{}]*\}\}) ?$")
+
+
+def _note_after_word(body):
+    """A note with no anchor, set before the word it is beside ("Gospel. {{outside R|2.}}Secondly"),
+    moves after that word ("Secondly{{outside R|2.}}"): a float before a line break stays on the line
+    above, so in the reader's column it sat a line too high whenever the word wrapped (owner 2026-11-30).
+    After the word it always floats on the word's line. A note after its anchor (*, ∷, ‖, a margin
+    letter) stays where it is."""
+    def one(m):
+        if _ANCHOR_BEFORE.search(body[max(0, m.start() - 12):m.start()]):
+            return m.group(0)
+        return m.group(2) + m.group(1)
+    return _NOTE_RUN.sub(one, body)
 
 
 _DROP = re.compile(r'\{\{dropinitial\|([^{}|]+)\|fl=\{\{verse\|(chapter=\d+\|verse=\d+)\}\}\}\}')
@@ -1016,6 +1037,11 @@ def render_verse(v, ch, run=None):
     for start in sorted({l[0] for l in v.get('lemmas', [])}, reverse=True):
         if 0 < start < len(raw) and raw[start - 1].isalpha() and raw[start].isalpha() and not os.environ.get('WS_OLD_LEMMAS'):
             raise ValueError(f'ch {ch} v {v.get("verse")}: lemma at {start} starts inside a word: {raw[max(0, start - 10):start + 10]!r}')
+        if start == 0 and v.get('verse') == 1 and run is not None and run.vol.drop_word_sc:
+            # the 1609 print marks a lemma that opens the chapter after the drop-initial word: "IN ‖ The beginning"
+            w = re.match(r'[^\W\d_]+\s*', raw)
+            if w:
+                start = w.end()
         raw = raw[:start] + '‖ ' + raw[start:]
     refs = [r for r in v.get('cross_refs', []) if r.get('source') != 'sancta']
     notes = {n['label']: n for n in v.get('notes', [])}
@@ -1422,7 +1448,8 @@ def write_argument_pages(body, wiki, run=None):
         inner = 'right' if outer == 'left' else 'left'
         side = sidenotes_page(pg, run=run)
         if side:  # \x01 outer, \x02 inner: the sentinels sidenotes_body() resolves
-            arg_text = sidenotes_body(arg_text.replace(margin('\x01', '')[:-2], '{{MOUTER|').replace(margin('\x02', '')[:-2], '{{MINNER|'), inner, outer)
+            arg_text = sidenotes_body(arg_text.replace(margin('\x01', '')[:-2], '{{MOUTER|').replace(margin('\x02', '')[:-2], '{{MINNER|'), inner, outer,
+                                     notes_after_word=run is not None and run.cfg.chapter_pages)
             arg_text = re.sub(r' (\{\{outside (?:R?L|R)\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}[,.;:?!\)])', r'\1', arg_text)
         arg_text = arg_text.replace('\x01', outer).replace('\x02', inner)
         nxt = pages[k + 1].split()[0] if book_name in ARGUMENT_BREAKS and k + 1 < len(pages) else ''
@@ -1580,7 +1607,7 @@ def main(argv):
         body = end_body(body, (b < len(S) and (opens_para(S, b, paras) or S[b]['text'].startswith('<col-left>'))) or (wiki in run.vol.nop_pages))
         sidenotes = sidenotes_page(wiki, run=run)
         if sidenotes:
-            body = sidenotes_body(body, side_inner, side_outer, book=run.book)
+            body = sidenotes_body(body, side_inner, side_outer, book=run.book, notes_after_word=run.cfg.chapter_pages)
         body = body.replace('{{MINNER|', '{{MarginNote|margin=' + side_inner + '|margin-width=65|text=')
         body = body.replace('{{MOUTER|', '{{MarginNote|margin=' + side_outer + '|margin-width=65|text=')
         def _catch(k):

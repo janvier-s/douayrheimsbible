@@ -830,7 +830,7 @@ MANUAL_PARAS = {('matthew', 1): [[2, 0]], ('matthew', 5): [[3, 0]], ('matthew', 
 NO_PARAS = {('matthew', 13): [[45, 0]], ('matthew', 19): [[5, 0], [8, 0]], ('matthew', 22): [[16, 0]],
             ('matthew', 26): [[2, 0], [3, 0]], ('mark', 4): [[3, 0]], ('mark', 6): [[50, 7]],
             ('mark', 7): [[26, 0], [27, 0]], ('mark', 9): [[3, 0]], ('mark', 13): [[33, 0]], ('mark', 15): [[36, 0]],
-            ('ruth', 4): [[22, 0]]}
+            ('ruth', 4): [[22, 0]], ('genesis', 1): [[31, 0]]}  # Gen 1:31 runs on (owner 2026-11-30)
 
 # Chapter summaries split across a page break in the print: (book, chapter) -> substring ending page N.
 SPLIT_SUMMARIES = {
