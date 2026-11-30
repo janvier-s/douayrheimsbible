@@ -1,0 +1,23 @@
+{
+	"name": "1610-douai-ot-vol2",
+	"index_pdf": "1610_Douai_Old_Testament.pdf",
+	"live_base": "",
+	"page_offset": 0,
+	"page_offset_from": {
+		"1006": 4
+	},
+	"xml_name": "A11777.xml",
+	"xml_path": "~/Documents/Bible-n-stuff/original-douay-rheims-ot/A11777.xml",
+	"tk_dir": "~/facsimiles/transkribus-ot/pages",
+	"tk_split": "~/facsimiles/transkribus-ot/split",
+	"xml_gaps_work": "~/facsimiles/xml-gaps-ot",
+	"midpage_starts": {},
+	"midpage_resets": [],
+	"running_overrides": {},
+	"nop_pages": [],
+	"unstarred_refs": true,
+	"render_articles": true,
+	"rh_title_cap": true,
+	"vision_breaks": true,
+	"drop_word_sc": true
+}

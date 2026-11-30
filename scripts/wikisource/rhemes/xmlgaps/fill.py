@@ -14,7 +14,7 @@ import os
 import re
 import unicodedata
 
-from .paths import BOOKS_JSON, DATA, OCR, PAGE_OFFSET, PAGEMAPS, TK
+from .paths import BOOKS_JSON, DATA, OCR, PAGE_OFFSET, PAGEMAPS, TK, VOLUME
 
 with open(BOOKS_JSON, encoding='utf-8') as _f:
     BOOKS = json.load(_f)
@@ -181,7 +181,8 @@ def fileno(book, pdf):
 
 
 def files(book, pb, eng):
-    n = fileno(book, pb + PAGE_OFFSET)
+    b = BOOKS.get(book, {})
+    n = fileno(book, VOLUME.wiki_for(pb, b.get('first'), b.get('last')) or pb + PAGE_OFFSET)
     out = []
     for k in (0, -1, 1, -2, 2):
         m = n + k

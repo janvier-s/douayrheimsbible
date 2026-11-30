@@ -42,6 +42,8 @@ def load(argv):
     with open(xml, encoding='utf-8') as f:
         raw = f.read()
     slugs = B.order(P.BOOKS_JSON)
+    if not slugs:
+        raise SystemExit(f'xml-gaps: no books in {P.BOOKS_JSON}')
     spec = opt(argv, '--books')
     if not spec:
         if argv[0] != 'status':

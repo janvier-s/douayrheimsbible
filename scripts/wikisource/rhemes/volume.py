@@ -15,7 +15,8 @@ from . import paths
 class Volume:
     name: str = ''
     index_pdf: str = ''
-    page_offset: int = 28
+    page_offset: int = 28  # printed page = wiki page - offset
+    page_offset_from: dict[int, int] = field(default_factory=dict)  # wiki page -> offset from there on (the print renumbers)
     xml_name: str = ''
     xml_path: Path | None = None
     tk_dir: Path | None = None  # per-page OCR: <book>/<book>-NNN.{jpg,vision.tsv,tess.tsv}
@@ -31,6 +32,22 @@ class Volume:
     vision_breaks: bool = False  # page breaks to the printed catchword (pagebreaks.refine)
     drop_word_sc: bool = False  # after a drop initial: a capital, then small caps ({{dropinitial|A}}N{{sc|d}})
     live_base: str = ''  # a commit whose pages/ all equal live (rh.py status); move it after each post
+
+    def offset(self, wiki: int) -> int:
+        """The page offset at wiki page `wiki`: page_offset, or the last page_offset_from entry at or before it."""
+        at = [k for k in self.page_offset_from if k <= wiki]
+        return self.page_offset_from[max(at)] if at else self.page_offset
+
+    def printed(self, wiki: int) -> int:
+        return wiki - self.offset(wiki)
+
+    def wiki_for(self, printed: int, first: int | None = None, last: int | None = None) -> int | None:
+        """The wiki page that carries printed number `printed`, within first..last when given (the 1610 tome
+        prints pp. 1002-1004 twice, so a printed number alone can be two pages); None when none or two fit."""
+        offs = {self.page_offset, *self.page_offset_from.values()}
+        hits = sorted({printed + o for o in offs if self.printed(printed + o) == printed
+                       and (first is None or printed + o >= first) and (last is None or printed + o <= last)})
+        return hits[0] if len(hits) == 1 else None
 
     def render_running(self, wiki: int, *, printed: int, verso: str, recto: str, cha: str) -> str | None:
         """Return an overridden {{rh|…}} for `wiki` if configured in running_overrides, else None."""
@@ -52,6 +69,7 @@ def from_dict(d: dict) -> Volume:
         name=d.get('name', ''),
         index_pdf=d.get('index_pdf', ''),
         page_offset=int(d.get('page_offset', 28)),
+        page_offset_from={int(k): int(v) for k, v in d.get('page_offset_from', {}).items()},
         xml_name=d.get('xml_name', ''),
         xml_path=Path(xp).expanduser() if xp else None,
         tk_dir=Path(tk).expanduser() if tk else None,

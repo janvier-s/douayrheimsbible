@@ -1331,7 +1331,7 @@ def argument_body(intro, ii, roman, run=None):
 def write_argument_pages(body, wiki, run=None):
     book_name = run.book if run is not None else BOOK
     out_dir = run.out if run is not None else OUT
-    page_offset = run.vol.page_offset if run is not None else volume.load().page_offset
+    vol = run.vol if run is not None else volume.load()
     sp = ARGUMENT_SPLIT.get(book_name)
     pages = [body]
     if sp:  # the Argument runs over two scan pages, the second word broken across them
@@ -1375,8 +1375,8 @@ def write_argument_pages(body, wiki, run=None):
         if k == len(pages) - 1 and book_name in ARGUMENT_BREAKS:
             arg_text += '\n{{nop}}'  # the next page opens a book
         left = pg % 2 == 0 or (k == 0 and book_name in ('mark', 'luke'))  # Mark's and Luke's published first page
-        head = f'{{{{rh|{pg - page_offset}||}}}}' if left else f'{{{{rh|||{pg - page_offset}}}}}'
-        ov = run.vol.render_running(pg, printed=pg - page_offset, verso='', recto='', cha='') if run is not None else None
+        head = f'{{{{rh|{vol.printed(pg)}||}}}}' if left else f'{{{{rh|||{vol.printed(pg)}}}}}'
+        ov = run.vol.render_running(pg, printed=vol.printed(pg), verso='', recto='', cha='') if run is not None else None
         if ov is not None:  # the Argument pages' own running heads (1 Esdras 955-963: "Continuance of the")
             head = ov
         arg_text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', arg_text)  # John: the print's centred heading
@@ -1403,7 +1403,7 @@ def page_guard(run, pages, bodies, cfg_raw, maxp):
         errs.append(f'p.{wiki}: body matches scan {pages[n + d]["src"]} ({other:.0%}) better than its own '
                     f'{pages[n]["src"]} ({own:.0%}): pages shifted by {d:+d}')
     texts = [p.get('text', '') for p in pages]
-    for n, d, k in alignmod.page_number_shifts(texts, [run.first + i - run.vol.page_offset for i in range(len(pages))]):
+    for n, d, k in alignmod.page_number_shifts(texts, [run.vol.printed(run.first + i) for i in range(len(pages))]):
         wiki = run.first + n
         if (run.book, wiki) in SHIFT_OK:
             continue
@@ -1468,7 +1468,7 @@ def main(argv):
     for n, p in enumerate(pages):
         wiki = run.first + n
         a, b = starts[n], (starts[n + 1] if n + 1 < len(starts) else len(S))
-        printed = wiki - run.vol.page_offset
+        printed = run.vol.printed(wiki)
         side_inner, side_outer = ('left', 'right') if wiki % 2 else ('right', 'left')
         chs = [t['ch'] for t in S[a:b] if t['kind'] == 'verse'] or [S[a]['ch'] if a < len(S) else 0]
         if run.cfg.running_topics is not None:

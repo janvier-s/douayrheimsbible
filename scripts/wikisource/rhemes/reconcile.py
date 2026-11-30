@@ -121,7 +121,7 @@ def write_pages(book, gen, pages, manifest, rng=None):
 def mark_status(pages, manifest, base):
     """status = changed when the page text differs from the live-equal commit base (pagequality ignored).
     base is the volume's live_base (volume.json): a commit whose pages all equal live."""
-    if not base:
+    if not base and any((Path(pages) / f'{k}.wiki').exists() for k in manifest):
         raise SystemExit(f'no live_base in {Path(pages).parent / "volume.json"}: set it to a commit whose pages equal live')
     changes = {}
     for key, ent in manifest.items():

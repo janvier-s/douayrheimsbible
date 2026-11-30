@@ -86,3 +86,25 @@ def test_xmlgaps_paths_come_from_volume_json(tmp_path):
                                              str(tmp_path / 'split'), str(tmp_path / 'work')]
     vol = volume.load(paths.volume_dir('1609-douai-ot-vol1'))
     assert vol.tk_split and vol.xml_gaps_work and vol.xml_path.name == 'A11777.xml'
+
+
+def test_piecewise_page_offset_1610_pagelist():
+    """Index:1610 Douai Old Testament.pdf: <pagelist 3=3 1005=Apocrypha 1006=1002 …>: the print numbers
+    pp. 1002-1004 a second time after the Apocrypha divider, so the offset is 0, then 4 from wiki 1006."""
+    vol = volume.from_dict({'page_offset': 0, 'page_offset_from': {'1006': 4}})
+    assert [vol.printed(w) for w in (3, 1004, 1006, 1128)] == [3, 1004, 1002, 1124]
+    assert vol.wiki_for(1002) is None  # two pages print 1002
+    assert vol.wiki_for(1002, first=1006, last=1128) == 1006
+    assert vol.wiki_for(1002, first=900, last=1004) == 1002
+    assert vol.wiki_for(500) == 500
+    one = volume.from_dict({'page_offset': 20})
+    assert one.printed(1135) == 1115 and one.wiki_for(1115) == 1135
+
+
+def test_1610_tome_2_volume():
+    d = paths.volume_dir('1610-douai-ot-vol2')
+    vol = volume.load(d)
+    assert vol.name == '1610-douai-ot-vol2' and vol.index_pdf == '1610_Douai_Old_Testament.pdf'
+    assert vol.xml_path.name == 'A11777.xml' and vol.tk_dir and vol.tk_split
+    assert (vol.printed(15), vol.printed(1004), vol.printed(1006)) == (15, 1004, 1002)
+    assert json.loads((d / 'manifest.json').read_text()) == {}
