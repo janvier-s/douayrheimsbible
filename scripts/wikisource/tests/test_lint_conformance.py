@@ -237,3 +237,9 @@ def test_w_quote_ignores_section_tags(tmp_path):
 
 def test_w_nop_sees_past_section_end(tmp_path):
     assert 'W-nop' not in codes(tmp_path, 'a\n{{nop}}<section end="ruth" />', '{{dropinitial|B}}b')
+
+
+def test_e_ligature(tmp_path):
+    for bad in ("''Seß.'' 4.", 'reﬆt', 'ﬁre', 'Duacen{{Ligature Latin long-s-i}}'):
+        assert 'E-ligature' in codes(tmp_path, bad), bad
+    assert 'E-ligature' not in codes(tmp_path, "''Se{{ls}}s.'' 4. Cæsar œconomie")

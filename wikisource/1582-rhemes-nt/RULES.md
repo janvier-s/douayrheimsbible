@@ -78,9 +78,9 @@ Enforced by: `macron`, data tests
 
 ### 3.6 Ligatures and &c.
 
-Keep æ, œ and &c. as printed.
+Keep æ, œ and &c. as printed. Typographic ligatures are written as their letters, as Wikisource advises: the italic ſs ligature is `{{ls}}s` (never ß), ſt is `{{ls}}t` (never ﬆ), and fi, fl, ff and ct are plain letters. No `{{Ligature …}}` templates (owner 2026-11-30; the print's ſs in _Confeſs._, _Seſs._ and _commiſsion_ is one joined glyph).
 
-Enforced by: `ae`, `oe`, `etc`
+Enforced by: `ae`, `oe`, `etc`, `E-ligature`
 
 ### 3.7 NFC
 
@@ -338,6 +338,7 @@ Enforced by: wikipost
 | `ae`             | feature | §3.6  |
 | `oe`             | feature | §3.6  |
 | `etc`            | feature | §3.6  |
+| `E-ligature`     | lint    | §3.6  |
 | `E-nfc`          | lint    | §3.7  |
 | `E-artifact`     | lint    | §3.7  |
 | `dquote`         | feature | §3.8  |

@@ -27,6 +27,7 @@ Checks (E = error, W = warning):
   E-darkmode  table style contains 'background' (triggers MediaWiki night-mode color:#202122) or '!' (th header borders/shading)
   E-lemma-split  the annotation mark ‖ splits a word (a lemma offset off by some letters)
   E-longs     forbidden s{{ls}} (sſ, RULES §3.1) or illegal word-final i{{ls}}/a{{ls}} (is/as)
+  E-ligature  a typographic ligature (ß, ﬆ, ﬁ…, {{Ligature …}}): write its letters (RULES §3.6)
   E-lang      bare Greek, Hebrew, or Aramaic outside {{lang|…}} (RULES §3.9)
   E-artifact  double combining macron (ō̄), editorial half-brackets (˹˺), inline box-drawing (│┘),
               modifier anchor typo (ᶜ), curly single quotes (‘’), raw HTML entities (&amp;), or nested {{sc|{{sc|
@@ -421,7 +422,13 @@ def _check_spacing_quotes(n, body, body_lines, out):
         out.append(('W-quote', n, f'quote mark near …{near(flat, m.start(), m.end())}'))
 
 
+_LIGATURE = re.compile(r'[\uFB00-\uFB06ß]|\{\{\s*[Ll]igature')
+
+
 def _check_orthography_artifacts(n, body, out):
+    # typographic ligatures are written as their letters (RULES §3.6): ſs not ß, ſt not ﬆ, fi not ﬁ
+    for m in _LIGATURE.finditer(body):
+        out.append(('E-ligature', n, f'typographic ligature {m.group(0)!r}: write its letters near …{near(body, m.start(), m.end())}'))
     # long-s hygiene (RULES §3.1): never s{{ls}} or word-final i{{ls}}/a{{ls}}
     for m in _ILLEGAL_LONGS.finditer(body):
         out.append(('E-longs', n, f'illegal long-s {m.group(0)!r} near …{near(body, m.start(), m.end())}'))

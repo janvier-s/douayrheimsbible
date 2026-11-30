@@ -11,7 +11,8 @@ Abbreviations: the rule leaves an abbreviation's last s round (Chrys.), but the 
 sets it long before the period, in both testaments: Pſ., Chryſ., Chriſ., Theſ.,
 Epheſ., Ioſ., verſ., Baptiſ., Ambroſ., Dionyſ., Baſ., Geneſ., remiſ., hæreſ.,
 Catechiſ., Confeſ., Arauſ., aduerſ. (about 60 read on the scans, none round; Nov 17 2026).
-Seſs. and Theſs. are the print's ß ligature (ſs) and stay; Nyſſ. and the 1609
+Seſs. and Theſs. are the print's italic ſs ligature, written as its letters ſs ({{ls}}s, never ß:
+RULES §3.6, owner 2026-11-30); Nyſſ. and the 1609
 Theſſ. (Judges 9:8) print two long s. Applied by hand after the rule (see git log).
 Applied in 0ffb97e0.
 """
