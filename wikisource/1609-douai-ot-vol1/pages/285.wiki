@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Sacrifices.|{{sc|Leviticvs.}}|265}}</noinclude>{{c|{{larger|{{sc|Chap. II.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Sacrifices.|{{sc|Leviticvs.}}|265}}</noinclude>{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
 {{c|''How to offer flovvre,'' 4. ''loaues, wafers, with oile and incen{{ls}}e, without leauen or honie,'' 12. ''al{{ls}}o fir{{ls}}t fruictes.'' 13. ''And {{ls}}alt in euerie oblation.''}}
 

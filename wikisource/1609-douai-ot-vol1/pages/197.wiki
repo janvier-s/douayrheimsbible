@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|of Ægypt.|{{sc|Exodvs.}}|177}}</noinclude>{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|of Ægypt.|{{sc|Exodvs.}}|177}}</noinclude>{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''The {{ls}}econd plague is of frogges.'' 7. ''the enchanters make the like.'' 8. ''Pharao promi{{ls}}eth to let the I{{ls}}raelites goe and {{ls}}acrifice, {{ls}}o the frogges be taken away'' 13. ''Which being donne he breaketh promi{{ls}}e.'' 16. ''The third plague is of {{ls}}ciniphes.'' 18. ''which the enchanters can not make.'' 21. ''The fourth is of flies.'' 29. ''Pharao againe promi{{ls}}eth to di{{ls}}mi{{ls}}{{ls}}e the people of God, but doth it not.''}}
 

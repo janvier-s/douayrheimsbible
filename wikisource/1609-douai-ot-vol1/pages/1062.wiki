@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1042|{{sc|Esther.}}|}}</noinclude>{{c|{{larger|{{sc|Chap. IIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1042|{{sc|Esther.}}|}}</noinclude>{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
 {{c|''Al the Iewes lament their imminent danger.'' 5. ''Mardocheus willeth E{{ls}}ther to intreate the king for their {{ls}}aftie.'' 11. ''she fearing to goe to the king contrarie to his law vncalled,'' 15. ''yet they al fa{{ls}}ting and praying for her, she doth it.''}}
 

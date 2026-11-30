@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. XXVI.}}|{{sc|of the apostles.}}|365}}</noinclude>haue brought him forth to you, and e{{ls}}pecially to thee, king Agrippa, that examination being made, I may haue vvhat to vvrite. {{verse|chapter=25|verse=27|align=float}}† For it {{ls}}eemeth to me vvithout rea{{ls}}on, to {{ls}}end a pri{{ls}}oner, & not to {{ls}}ignifie {{sup|c}} {{outside L|''c {{lang|grc|τὰς κατ ἀυτοῦ αἰτίας}}.''}} his cau{{ls}}es.
 
-{{c|{{larger|{{sc|Chap. XXVI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|26|Chap. XXVI.}}}}}}}}
 
 {{c|''In that honorable Audience being permitted to {{ls}}peake,'' 2 ''he declareth to the king vvhat he fir{{ls}}t vvas,'' 12 ''and hovv miraculou{{ls}}ly he vvas conuerted,'' 19 ''and that he hath preached {{ls}}ince, as he vvas commaunded from heauen, and as the Prophets had foretold of Chri{{ls}}t.'' 24 ''Which {{ls}}trange tale Fe{{ls}}tus the Heathen Pre{{ls}}ident hearing, {{ls}}aith that he is mad.'' 25 ''But he an{{ls}}vvereth, and exhorteth them al to be Chri{{ls}}tians as he is.'' 30 ''They finally pronounce that he might be {{ls}}et at libertie, but only for his appeale.''}}
 

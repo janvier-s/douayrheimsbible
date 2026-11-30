@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Daughters may inherite.|{{sc|Nvmeri.}}|379}}</noinclude>{{c|{{larger|{{sc|Chap. XXVII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Daughters may inherite.|{{sc|Nvmeri.}}|379}}</noinclude>{{c|{{larger|{{sc|{{Chapter|27|Chap. XXVII.}}}}}}}}
 
 {{c|''Salphaads daughters {{ls}}uccede to their fathers inheritance.'' 8. ''And the law is e{{ls}}tablished that for lack of {{ls}}onnes daughters shal inherite, and for lack al{{ls}}o of daughters the next of kinne,'' 12. ''God commandeth Moy{{ls}}es to a{{ls}}cend into Mount Abarim, and thence view the promi{{ls}}ed Land, but fortelleth him that he shal die, and not goe into it.'' 15. ''He then prayeth God to prouide an other to lead the people,'' 18. ''and Io{{ls}}ue is de{{ls}}igned in pre{{ls}}ence of Eleazar and the people.''}}
 

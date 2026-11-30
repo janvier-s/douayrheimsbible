@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|682|{{sc|Second Booke}}|Dauid.}}</noinclude>{{outside L|{{hwe|uer{{ls}}ion|conuer{{ls}}ion|title=conuersion}} of Gentiles perteineth to the Church of Chri{{ls}}t. which is here forshewed and de{{ls}}cribed to haue perpetual {{ls}}eede for euer.}}{{verse|chapter=22|verse=48|align=float}}† God which geue{{ls}}t me reuenges, and throwe{{ls}}t downe peoples vnder me. {{verse|chapter=22|verse=49|align=float}}† Which bringe{{ls}}t me out from myne enemies, and from them that re{{ls}}i{{ls}}t me do{{ls}}t lift me vp: from the wicked man thou shalt deliuer me. {{verse|chapter=22|verse=50|align=float}}† Therfore wil I confe{{ls}}{{ls}}e vnto thee o Lord among the Gentiles, and wil {{ls}}ing to thy name. {{verse|chapter=22|verse=51|align=float}}† Magnifying the {{ls}}aluations of his king, and doing mercie to his Chri{{ls}}t Dauid, and to his {{ls}}eede for euer.
 
-{{c|{{larger|{{sc|Chap. XXIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|23|Chap. XXIII.}}}}}}}}
 
 {{c|''The la{{ls}}t wordes of Dauid concerning reward of the good,'' 6. ''and punishment of the bad.'' 8. ''A Catalogue of Dauids valiant men.''}}
 

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Salomon.|{{sc|Paralipomenon.}}|873}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Salomon.|{{sc|Paralipomenon.}}|873}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''The Temple is begunne to be built in mount Moria, the fourth yeare of Salomons reigne.'' 3. ''the forme wherof is de{{ls}}cribed, and the precious matter,'' 8. ''e{{ls}}pecially of Sancta {{ls}}anctorum.'' 14. ''with a co{{ls}}tlie veile,'' 15. ''and two excellent pillers before the gate.''}}
 

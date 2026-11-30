@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|402|{{sc|Devteronomie.}}|Again{{ls}}t whom}}</noinclude>Amorrheite that dwelt in the mountaines i{{ls}}{{ls}}uing forth, and coming to meete you, pur{{ls}}ewed you, as bees are wont to pur{{ls}}ew: and {{ls}}mote you from Seir as farre as Horma. {{verse|chapter=1|verse=45|align=float}}† And when returning you wept before our Lord, he heard you not, neither would he conde{{ls}}cend to your voice. {{verse|chapter=1|verse=46|align=float}}† You abode therfore in Cadesbarne a great time.
 
-{{c|{{larger|{{sc|Chap. II.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
 {{c|''VVith commemoration of Gods continual protection of the I{{ls}}raelites, they are forbid to fight again{{ls}}t the Idumeans,'' 9. ''the Moabites, or Ammonites.'' 24. ''But against Sehon King of He{{ls}}ebon they should fight, kil him and al his, and po{{ls}}{{ls}}e{{ls}}{{ls}}e his land.''}}
 

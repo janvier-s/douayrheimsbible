@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Othoniel.|{{sc|Ivdges.}}|521}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Othoniel.|{{sc|Ivdges.}}|521}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''The people a{{ls}}{{ls}}otiating them {{ls}}elues with Gentiles, again{{ls}}t whom they ought to fight.'' 8. ''are inuaded by forraine kinges:'' 9. ''but repenting are deliuered by Othoniel.'' 12. ''Falling againe, afflicted, and repenting,'' 15. ''are deliuered by Aod,'' 21. ''{{ls}}ecretly killing Eglon their enemie.'' 31. ''After him Samgar defendeth I{{ls}}rael again{{ls}}t the Phili{{ls}}thimes.''}}
 

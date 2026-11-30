@@ -2,7 +2,7 @@
 {{c|{{x-larger|KINGES; ACCORDING TO THE}}}}
 {{c|{{larger|HEBREWES THE FIRST OF MALACHIM.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''King Dauid waxing old, Abi{{ls}}ag a Sunamite is brought to him.'' 5. ''Adonias pretending to reigne,'' 11. ''Nathan and Beth{{ls}}abee obtaine,'' 28. ''that Salomon is declared and annointed King.'' 41. ''Wherupon Adonias (his folowers parting to their hou{{ls}}es)'' 50. ''fleeth to the altar in the tabernacle, but vpon promi{{ls}}e of {{ls}}afetie doth homage to Salomon.''}}
 

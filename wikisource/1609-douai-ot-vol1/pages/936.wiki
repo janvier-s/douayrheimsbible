@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|916|{{sc|Second Booke Of}}|Ezechias.}}</noinclude>{{c|{{larger|{{sc|Chap. XXIX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|916|{{sc|Second Booke Of}}|Ezechias.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|29|Chap. XXIX.}}}}}}}}
 
 {{c|''Ezechias repayreth the Temple, and diuine {{ls}}eruiee'' 5. ''Zelou{{ls}}ly exhorteth offenders to repentance,'' 12. ''the Temple is purified in {{ls}}ixtene daies.'' 18. ''the king and nobles offer ho{{ls}}tes, which the Prie{{ls}}tes immolate.'' 25. ''With {{ls}}olemne mu{{ls}}ick (ordained by king Dauid) and great ioy of al the people.''}}
 

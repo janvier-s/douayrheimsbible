@@ -67,6 +67,7 @@ def wiki_word_key(w):
 def wiki_to_plain(text: str) -> str:
     """The print text of wikitext: template names, parameter keys, tags, attributes and files removed."""
     t = re.sub(r'\|notext=[^{}|]*', '', wiki_to_ls(nfc(text))).replace('|align=float}}', '}}')
+    t = re.sub(r'\{\{Chapter\|\d+\|', '{{Chapter|', t)  # the anchor's number is not print text
     t = _FILE.sub(' ', t)
     t = _ATTR.sub(' ', t)
     t = _TAG.sub(' ', t)

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Samuel.|{{sc|Of Kinges.}}|581}}</noinclude>becau{{ls}}e thou ha{{ls}}t borne a {{ls}}onne. Who an{{ls}}wered them not, nor gaue heede to it. {{verse|chapter=4|verse=21|align=float}}† And she called the childe Ichabod, {{ls}}aing: The glorie is tran{{ls}}lated from I{{ls}}rael, becau{{ls}}e the arke of God is taken, and for her father in law, and for her hu{{ls}}band; {{verse|chapter=4|verse=22|align=float}}† and she {{ls}}aid: The glorie is tran{{ls}}lated from I{{ls}}rael, for that the arke of God was taken.
 
-{{c|{{larger|{{sc|Chap. V.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
 {{c|''Dagon falleth downe twi{{ls}}e in pre{{ls}}ence of the Arke, his head and handes broken of.'' 6. ''The Phili{{ls}}thijms being {{ls}}ore plagued in al their cities where the arke cometh,'' 11. ''determine to {{ls}}end it backe to the I{{ls}}raelites.''}}
 

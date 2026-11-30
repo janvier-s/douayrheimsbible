@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|880|{{sc|Second Booke Of}}|Salomon.}}</noinclude>thy Prie{{ls}}tes Lord God put on {{ls}}aluation, & thy Saintes reioy{{ls}}e in good thinges. {{verse|chapter=6|verse=42|align=float}}† Lord God turne not away from the face of thy Chri{{ls}}t: remember the mercies of Dauid thy {{ls}}eruant.
 
-{{c|{{larger|{{sc|Chap. VII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''Fire from heauen deuoureth the holocau{{ls}}tes, and glorie replenisheth the Temple.'' 5. ''More {{ls}}acrifices are offered,'' 8. ''and the Temple is dedicated, with {{ls}}even daies {{ls}}olemnitie, the eight day collection is made.'' 12. ''God {{ls}}ignifieth that he hath heard Salomons prayer.'' 17. ''conditionally (as it was made) if they {{ls}}erue him,'' 19. ''otherwi{{ls}}e he wil punish them.''}}
 

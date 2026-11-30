@@ -2,7 +2,7 @@
 
 {{verse|chapter=14|verse=30|align=float}}† And there was warre betwen Roboam and Ieroboam alwaies. {{verse|chapter=14|verse=31|align=float}}† And Roboam {{ls}}lept with his fathers, and was buried with them in the citie of Dauid: and his mothers name was Naama an Ammonite: and Abias his {{ls}}onne reigned for him.
 
-{{c|{{larger|{{sc|Chap. XV.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
 {{c|''Abias reigneth wickedly in Iuda three yeares.'' 8. ''After him his {{ls}}onne A{{ls}}a {{ls}}ucceding de{{ls}}troyeth idolatrie, reigning fourtie one yeares.'' 16. ''VVho hauing''}}
 {{nop}}<noinclude>{{continues|''warres''}}

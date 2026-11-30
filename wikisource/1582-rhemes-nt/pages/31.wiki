@@ -2,7 +2,7 @@
 {{c|{{larger|OF IESVS CHRIST ACCOR-}}}}
 {{c|DING TO MATTHEW.}}
 
-{{outside R|{{sc|The first}} part of this Go{{ls}}pel, of the Infancie of our Sauiour Chri{{ls}}t.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside R|{{sc|The first}} part of this Go{{ls}}pel, of the Infancie of our Sauiour Chri{{ls}}t.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{outside L|''Gen.'' 12. 22. 2. ''Reg.'' 7. ''P{{ls}}al.'' 131.}}{{c|''The pedegree of Ie{{ls}}us, to {{ls}}hew that he is Chri{{ls}}t, promi{{ls}}ed to * Abraham and * Dauid.'' 18. ''That he was conceiued and borne of a Virgin, as E{{ls}}ay prophecied of him.''}}
 

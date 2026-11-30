@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Irregularities.|{{sc|Leviticvs.}}|305}}</noinclude>blemish of the {{ls}}eede of Aaron the prie{{ls}}t, shal not approch to offer the ho{{ls}}tes to the Lord, nor the breades to his God. {{verse|chapter=21|verse=22|align=float}}† He shal eate notwith{{ls}}tanding of the breades, that are offered in the Sanctuarie, {{verse|chapter=21|verse=23|align=float}}† yet {{ls}}o that he enter not within the veilen, or approch to the altar, becau{{ls}}e he hath a blemish, and he mu{{ls}}t not contaninate my Sanctuarie. I the Lord that {{ls}}anctifie them. {{verse|chapter=21|verse=24|align=float}}† Moy{{ls}}es therfore {{ls}}pake to Aaron, and to his {{ls}}onnes and to al I{{ls}}rael, al thinges that had bene commanded him.
 
-{{c|{{larger|{{sc|Chap. XXII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|22|Chap. XXII.}}}}}}}}
 
 {{c|''VVho may eate of {{ls}}anctified things.'' 17. ''And what things may be offered.''}}
 

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|956|{{sc|First Booke}}|Artaxerxes}}</noinclude>Riuer, that is for them which know the law of thy God, yea and the ignorant teach ye frely. {{verse|chapter=7|verse=26|align=float}}† And euerie one that shal not doe the law of thy God, and the law of thy king diligently, there shal be iudgement of him, either vnto death, or into banishment, or to the confi{{ls}}cation of his {{ls}}ub{{ls}}tance, or at the lea{{ls}}t into pri{{ls}}on. {{verse|chapter=7|verse=27|align=float}}† Ble{{ls}}{{ls}}ed be our Lord, the God of our fathers, which hath put this in the kinges hart, that he would glorifie the hou{{ls}}e of our Lord, which is in Ieru{{ls}}alem, {{verse|chapter=7|verse=28|align=float}}† and hath inclined his mercie toward me before the king and his coun{{ls}}elers, and al the mightie princes of the king: and I taking courage by the hand of our Lord my God, which was on me, gathered together out of I{{ls}}rael princes that should goe vp with me.
 
-{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''E{{ls}}dras reciteth tho{{ls}}e that came with him from Babylon.'' 21. ''the fa{{ls}}t which he appointed.'' 33. ''and how they brought the holie ve{{ls}}{{ls}}el into the Temple.''}}
 

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|598|{{sc|the epistle of s. pavl}}|{{sc|Cha. III.}}}}</noinclude>good vvorkes. {{verse|chapter=2|verse=15|align=float}}† The{{ls}}e things {{ls}}peake, and exhort ⊣ and rebuke {{sup|∷}} {{outside L|∷ Bi{{ls}}hops mu{{ls}}t be {{ls}}tout and cōmaund in Gods cau{{ls}}e, and the people mu{{ls}}t in no vvi{{ls}}e di{{ls}}obey or contemne them.}} vvith al authoritie. Let no man contemne thee.
 
-{{c|{{larger|{{sc|Chap. III.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''To teach them obedience vnto Princes, and meekenes tovvardes al men, con{{ls}}idering that we al{{ls}}o were as they, til God of his goodnes brought vs to Bapti{{ls}}me.'' 8 ''To teach good vvorkes,'' 9 ''and to auoid vaine que{{ls}}tions,'' 10 ''and ob{{ls}}tinate Heretikes.''}}
 

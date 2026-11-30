@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Tobias.}}|995}}</noinclude>tempe{{ls}}t thou make{{ls}}t a calme, and after teares and weeping thou powre{{ls}}t in ioyfulne{{ls}}{{ls}}e. {{verse|chapter=3|verse=23|align=float}}† Be thy name God of I{{ls}}rael ble{{ls}}{{ls}}ed foreuer. {{verse|chapter=3|verse=24|align=float}}† At that time the prayers of both were heard in the {{ls}}ight of the glorie of the high God: {{verse|chapter=3|verse=25|align=float}}† and the holie Angel of our Lord Raphael was {{ls}}ent, to cure them both, who{{ls}}e prayers at one time were {{sup|∷}} {{outside R|∷ ''Act.'' 10. An Angel shewed Cornelius that his prayers were heard ''Apoc.'' 5. prayers of the faithful are offered to God by Angels. & other Sainctes.}} recited in the {{ls}}ight of our Lord.
 
-{{c|{{larger|{{sc|Chap. IIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
 {{c|''Tobias thincking he shal dye, geueth his {{ls}}onne godlie admonitions.'' 7. ''e{{ls}}pecially exhorteth him to geue almes diligently.'' 13. ''to flee al fornication, pride, and fraude.'' 21. ''And telleth him of money lent to a freind.''}}
 

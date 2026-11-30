@@ -4,7 +4,7 @@
 
 {{verse|chapter=7|verse=40|align=float}}† Al the{{ls}}e be the {{ls}}onnes of A{{ls}}er, princes of their kinredes, the cho{{ls}}en and mo{{ls}}t valiant dukes of dukes: and their number of the age that was fitte for battel, was {{ls}}ix and twentie thou{{ls}}and.
 
-{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''The progenie of Beniamin is further recited vnto Saul:'' 33. ''and his I{{ls}}{{ls}}ue.''}}
 

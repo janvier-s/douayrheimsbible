@@ -2,7 +2,7 @@
 {{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}
 {{c|{{larger|DING TO LVKE.}}}}
 
-{{outside L|{{sc|The first}} part: of the Infancy both of the Precur{{ls}}or, and of CHRIST him{{ls}}elf.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside L|{{sc|The first}} part: of the Infancy both of the Precur{{ls}}or, and of CHRIST him{{ls}}elf.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''The Annunciation and Conception, fir{{ls}}t of the Precur{{ls}}or:'' 26. ''and {{ls}}ixe moneths after, of Chri{{ls}}t al{{ls}}o him {{ls}}elf.'' 39. ''The Vi{{ls}}itation of our Ladie, vvhere both the mothers doe prophecie.'' 57. ''The Natiuitie and Circunci{{ls}}ion of the Precur{{ls}}or, where his father doth prophecie.'' 80. ''The Precur{{ls}}or is from a child an Eremite.''}}
 

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|954|{{sc|First Booke}}|Artaxerxes.}}</noinclude>immolate the Pha{{ls}}e for al the children of the tran{{ls}}migration, and for theyr brethren the Prie{{ls}}tes, and them {{ls}}elues. {{verse|chapter=6|verse=21|align=float}}† And the children of I{{ls}}rael that were returned from the tran{{ls}}migration, did eate, and al that had {{ls}}eparated them {{ls}}elues from the coinquination of the Gentiles of the earth vnto them, to {{ls}}eeke our Lord the God of I{{ls}}rael. {{verse|chapter=6|verse=22|align=float}}† And they made the {{ls}}olemnitie of Azymes {{ls}}euen dayes in ioy, becau{{ls}}e our Lord had made them ioyful, and had turned the hart of the king of A{{ls}}{{ls}}ur to them, that he {{ls}}hould helpe theyr handes in the worke of the hou{{ls}}e of our Lord the God of I{{ls}}rael.
 
-{{c|{{larger|{{sc|Chap. VII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''E{{ls}}dras, with manie other Prie{{ls}}tes and Leuites, a{{ls}}cendeth to Ieru{{ls}}alem to teach, and a{{ls}}{{ls}}i{{ls}}t the people.'' 11. ''bringing Artaxerxes Edict, declareth it to the people,'' 27. ''and geueth thankes to God.''}}
 

@@ -6,7 +6,7 @@
 
 17. ''The {{ls}}acrifice.'') {{outside L|Martyrdom.}}The obedience of faith and martyrdom be {{ls}}o acceptable actes to God, vvhen they be voluntarily referred to his honour, that by a metaphore they be called {{ls}}acrifice and plea{{ls}}ant ho{{ls}}tes to God.
 
-{{c|{{larger|{{sc|Chap. III.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''He vvarneth them of the Fal{{ls}}e-apo{{ls}}tles,'' 4 ''{{ls}}hevving that him {{ls}}elf had much more to bragge of in Iudai{{ls}}me then they: but that he maketh price of nothing but only of Chri{{ls}}t, and of Chri{{ls}}tian iu{{ls}}tice, and of {{ls}}uffering vvith him (''12 ''vvherein yet he acknovvledgeth his imperfection)'' 17 ''exhorting them to beare Chri{{ls}}tes Cro{{ls}}{{ls}}e vvith him, and not to imitate tho{{ls}}e bellygods.''}}
 

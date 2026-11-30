@@ -185,7 +185,9 @@ Enforced by: `E-margin`, `margin_note`, `W-paren-letter`
 
 Verses are `{{verse|chapter=N|verse=M}}`. In the sidenotes format they are `{{verse|chapter=N|verse=M|align=float}}` followed by the print's † (§2.1): the number floats in the left margin, as `{{verseline}}` sets it on the 1610 pages, without `{{verseline}}`'s white background, which shows in dark mode. A chapter's first verse is set before its drop initial (§4.6). Where consecutive verses in the same paragraph are short enough to share a rendered line (such as a short verse 1 beside a drop initial or short verses like Num 27:15–16 / 1 Thess 5:16–18), the first verse carries `|notext=N, M` and the absorbed verse(s) pass `|notext=` so every verse keeps its anchor without overlapping numbers in the margin. Verses are in the print's order and numbering, with none repeated or skipped.
 
-Enforced by: `verse`, `E-verse`
+A body chapter heading carries `{{Chapter|N|…}}` round the printed words (`{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}`, WS:BIBLE), so the page looks the same and gains the anchor `#chapter_N` that the main-namespace book pages link to. N is the chapter of the verses that follow. The annotation heading (`Chap. II.` under A N N O T A T I O N S) carries none, so each chapter has one anchor.
+
+Enforced by: `verse`, `E-verse`, `E-chapter`
 
 ### 5.5 The annotation mark never splits a word
 
@@ -362,6 +364,7 @@ Enforced by: wikipost
 | `margin_note`    | feature | §5.3  |
 | `verse`          | feature | §5.4  |
 | `E-verse`        | lint    | §5.4  |
+| `E-chapter`      | lint    | §5.4  |
 | `E-lemma-split`  | lint    | §5.5  |
 | `E-hw-title`     | lint    | §5.6  |
 | `W-catchword`    | lint    | §5.7  |

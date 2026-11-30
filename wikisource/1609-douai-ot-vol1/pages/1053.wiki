@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Ivdith.}}|1033}}</noinclude>{{hwe|culiar|peculiar|title=peculiar}} goodes of Holofernes, they gaue to Iudith in gold, and {{ls}}iluer, and garmentes, and pretious {{ls}}tones, and al {{ls}}tuffe, and al the thinges were deliuered her of the people. {{verse|chapter=15|verse=15|align=float}}† And al the people reioy{{ls}}ed with wemen, and virgins, and yongmen, on in{{ls}}trumentes and harpes.
 
-{{c|{{larger|{{sc|Chap. XVI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
 {{c|''Iudith {{ls}}ingeth a canticle of thanks geuing to our Lord.'' 22. ''The people goe to Ieru{{ls}}alem and offer {{ls}}acrifices.'' 25. ''She in great honour liueth a widow til her death in good old age.'' 30. ''the people haue long peace, and a fea{{ls}}tiual-day is in{{ls}}tituted in perpetual memorie of her fact.''}}
 

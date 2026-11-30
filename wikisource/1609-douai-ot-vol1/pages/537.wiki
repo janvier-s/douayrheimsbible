@@ -2,7 +2,7 @@
 {{c|{{xxx-larger|IVDGES,}}}}
 {{c|{{larger|IN HEBREW SOPHETIM.}}}}
 
-{{outside R|{{sc|The}} fir{{ls}}t part. A general recapitulation of the peoples {{ls}}tate.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside R|{{sc|The}} fir{{ls}}t part. A general recapitulation of the peoples {{ls}}tate.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Vnder a general captaine of the tribe of Iuda, a{{ls}}{{ls}}i{{ls}}ted by the tribe of Simeon, I{{ls}}rael {{ls}}ubdueth diuers cities of the gentiles (''12. ''Othoniel taking Cariath {{ls}}epher po{{ls}}{{ls}}e{{ls}}{{ls}}eth it, and marieth Calebs daughter, obtainig al{{ls}}o addition of her dowrie)'' 21. ''Iebu{{ls}}eites yet dwel in Hieru{{ls}}alem with Beniamin,'' 27. ''and the Chananeites with diuers of the tribes.''}}
 

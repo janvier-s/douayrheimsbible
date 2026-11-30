@@ -471,3 +471,23 @@ def test_ot_parenthesized_na_and_unstarred_refs():
     assert '{{MOUTER|∷ Likewiſe heauen}}∷ ' in out
     assert '{{MOUTER|∷ As we ſay brick}}∷ ' in out
     assert "{{MINNER|''Mat. 19, 5.''}}" in out
+
+
+def test_chapter_head_has_anchor():
+    from rhemes import generate
+    assert generate.chapter_head(2) == '{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}'
+
+
+@needs_ocr
+def test_annotation_head_has_no_anchor(mark_pages):
+    # a second chapter_N id under ANNOTATIONS would make the header links jump to the notes
+    for t in mark_pages.values():
+        for m in re.finditer(r'A N N O T A T I O N S\}\}\}\} \{\{c\|\{\{sc\|([^{}]*)', t):
+            assert not m.group(1).startswith('{{Chapter'), m.group(0)
+        assert '{{c|{{sc|{{Chapter|' not in t
+    assert sum(t.count('{{Chapter|') for t in mark_pages.values()) == 16
+
+
+def test_chapter_anchor_number_not_print_text():
+    from rhemes import text
+    assert text.wiki_to_plain('{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}').split() == ['Chap.', 'II.']

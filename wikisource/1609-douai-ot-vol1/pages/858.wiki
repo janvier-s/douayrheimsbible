@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|838|{{sc|The First Booke Of}}|Dauid.}}</noinclude>{{c|{{larger|{{sc|Chap. XI.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|838|{{sc|The First Booke Of}}|Dauid.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
 {{c|''Dauid is elected and annointed king.'' 5. ''He ouerthroweth the Iebu{{ls}}ites taking the towre of Sion in Ieru{{ls}}alem, and pro{{ls}}pereth.'' 10. ''His valiant men, and their heroical actes are recited.'' 17. ''He de{{ls}}iring water from the ci{{ls}}terne of Bethleem, wil not drink it, but offereth it in {{ls}}acrifice, becau{{ls}}e it is brought with danger of his valiant mens liues.'' 20. ''Other valiant men of the {{ls}}econd order, are likewi{{ls}}e recited.''}}
 

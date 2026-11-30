@@ -1,7 +1,7 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||595}}</noinclude>{{c|{{xx-larger|THE EPISTLE}}}}
 {{c|{{larger|OF PAVL TO TITVS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Of what qualitie the Prie{{ls}}ts and Bi{{ls}}hops mu{{ls}}t be:'' 9 ''namely learned, con{{ls}}idering the Iudaical {{ls}}educers of that time.'' 12 ''That the Creten{{ls}}ians mu{{ls}}t be roughly v{{ls}}ed, to haue them continue {{ls}}ound in faith.''}}
 

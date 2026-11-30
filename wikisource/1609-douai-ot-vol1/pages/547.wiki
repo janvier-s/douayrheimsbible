@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Gedeon.|{{sc|Ivdges.}}|527}}</noinclude>{{c|{{larger|{{sc|Chap. VI.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Gedeon.|{{sc|Ivdges.}}|527}}</noinclude>{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
 {{c|''The people falling againe to {{ls}}inne, are oppre{{ls}}{{ls}}ed by the Madianites.'' 12. ''An Angel appearing to Gedeon, {{ls}}endeth him to deliuer I{{ls}}rael,'' 17. ''confirming his mi{{ls}}{{ls}}ion by miracle.'' 25. ''So he fir{{ls}}t de{{ls}}troyeth Baals altar.'' 34. ''then gathereth an armie again{{ls}}t Idolaters.'' 36. ''and is a{{ls}}{{ls}}ured againe of Gods protection by two miracles in a fleece of woolle.''}}
 

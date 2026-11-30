@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Balaam.|{{sc|Nvmeri.}}|371}}</noinclude>{{c|{{larger|{{sc|Chap. XXIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Balaam.|{{sc|Nvmeri.}}|371}}</noinclude>{{c|{{larger|{{sc|{{Chapter|23|Chap. XXIII.}}}}}}}}
 
 {{c|''Balaam endeuoureth to cur{{ls}}e I{{ls}}rael, but God forceth him to ble{{ls}}{{ls}}e them.'' 11. ''Againe he vrgeth him to cur{{ls}}e them, but he {{ls}}til prophecieth good things of them.'' 26. ''Yet Balac in{{ls}}i{{ls}}teth willing him to cur{{ls}}e, or not to ble{{ls}}{{ls}}e them.''}}
 

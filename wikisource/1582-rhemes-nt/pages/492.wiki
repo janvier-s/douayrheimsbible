@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|464|{{sc|the first epistle of s. pavl}}|{{sc|Cha. XV.}}}}</noinclude>{{outside L|{{sc|The}} 7. part. Of the re{{ls}}urrection of the dead.}}{{c|{{larger|{{sc|Chap. XV.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|464|{{sc|the first epistle of s. pavl}}|{{sc|Cha. XV.}}}}</noinclude>{{outside L|{{sc|The}} 7. part. Of the re{{ls}}urrection of the dead.}}{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
 {{c|''He proueth the Re{{ls}}urrection of the dead by the Re{{ls}}urrection of Chri{{ls}}t, and vvith many other arguments: and'' 31 ''an{{ls}}vvereth al{{ls}}o obiections made again{{ls}}t it.'' 49 ''And then exhorteth in re{{ls}}pect of it, vnto good life.''}}
 

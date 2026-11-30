@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Abram.|{{sc|Genesis.}}|51}}</noinclude>{{outside R|{{sc|The}} beginning of the third Age.}}{{c|{{larger|{{sc|Chap. XII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Abram.|{{sc|Genesis.}}|51}}</noinclude>{{outside R|{{sc|The}} beginning of the third Age.}}{{c|{{larger|{{sc|{{Chapter|12|Chap. XII.}}}}}}}}
 
 {{c|''Abram commanded by God to leaue his countrie, with promi{{ls}}e to be ble{{ls}}{{ls}}ed in his {{ls}}eede,'' 5. ''taking his wife Sarai, and his nephew Lot,'' 6. ''wandreth in the land of Chanaan,'' 7. ''erecteth an Altar in Sichem,'' 8. ''an other in Bethel.'' 10. ''Thence by occasion of famine pa{{ls}}{{ls}}eth into Ægipt.'' 14. ''Where his wife (called his {{ls}}i{{ls}}ter) is taken into the kings house,'' 19. ''but vntouched is re{{ls}}tored to him.''}}
 

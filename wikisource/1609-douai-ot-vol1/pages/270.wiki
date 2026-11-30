@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|250|{{sc|Exodvs.}}|Ceremonies.}}</noinclude>{{c|{{larger|{{sc|Chap. XXXV.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|250|{{sc|Exodvs.}}|Ceremonies.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|35|Chap. XXXV.}}}}}}}}
 
 {{c|''The precept of the Sabbath is yet renewed.'' 4. ''Fir{{ls}}t fruites, and other giftes are required, and duly offered, for the making of the tabernacle and other thinges therto belonging, which are here recited.'' 30. ''Be{{ls}}eleel and Ooliab are appointed workmen for this purpo{{ls}}e.''}}
 

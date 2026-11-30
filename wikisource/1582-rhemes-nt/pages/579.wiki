@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. V.}}|{{sc|to the thessalonians.}}|551}}</noinclude>{{c|{{larger|{{sc|Chap. V.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. V.}}|{{sc|to the thessalonians.}}|551}}</noinclude>{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
 {{c|''To talke of the time of the Re{{ls}}urrection is not nece{{ls}}{{ls}}arie, but to prepare our {{ls}}elues again{{ls}}t that time {{ls}}o {{ls}}odaine and {{ls}}o terrible to the vnprepared.'' 12 ''He be{{ls}}eecheth the laitie to be obedient,'' 14 ''and the Clergie to be vigilant, vvith many {{ls}}hort precepts moe.''}}
 

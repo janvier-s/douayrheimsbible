@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Of Kinges.}}|663}}</noinclude>in his hou{{ls}}e, & {{ls}}ayd: Why haue thy {{ls}}eruantes burnt my corne with fire? {{verse|chapter=14|verse=32|align=float}}† And Ab{{ls}}alom an{{ls}}wered Ioab: I {{ls}}ent to thee be{{ls}}eching thee that thou woulde{{ls}}t come vnto me, and I might {{ls}}end thee to the king, and thou {{ls}}houlde{{ls}}t {{ls}}ay to him: Wherefore came I out of Ge{{ls}}{{ls}}ur? It was better for me to be there: I be{{ls}}ech thee therefore that I may {{ls}}ee the face of the king: & if he be mindeful of mine iniquitie, let him kil me. {{verse|chapter=14|verse=33|align=float}}† Ioab therefore entring in to the king, told him al thinges: and Ab{{ls}}alom was called, and he entered in to the king: and adored vpon the face of the earth before him: and the king ki{{ls}}{{ls}}ed Ab{{ls}}alom.
 
-{{c|{{larger|{{sc|Chap. XV.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
 {{c|''Ab{{ls}}alom getteth fauour of the people,'' 7. ''and con{{ls}}pireth in Hebron agayn{{ls}}t his father.'' 14. ''VVho fleeing,'' 19. ''with difficultie permitteth Ethai a {{ls}}tranger to goe with him:'' 24. ''but {{ls}}endeth Sadoc, and other prie{{ls}}tes and leuites with the arke back into the citie.'' 31. ''Sendeth Chu{{ls}}ai to defeate Achitophels coun{{ls}}el.''}}
 

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Sacrifices.|{{sc|Leviticvs.}}|269}}</noinclude>victime, for his {{ls}}inne, to wit, an ewe without {{ls}}potte; {{verse|chapter=4|verse=33|align=float}}† he {{ls}}hal put his hand vpon the head therof, and shal immolate it in the place where the ho{{ls}}tes of holocau{{ls}}ts are wont to be {{ls}}layne. {{verse|chapter=4|verse=34|align=float}}† And the prie{{ls}}t shal take of the bloud therof with his finger, and touching the hornes of the altar of holocau{{ls}}t, the re{{ls}}t he shal powre at the foote therof. {{verse|chapter=4|verse=35|align=float}}† Al the fatte al{{ls}}o he shal take away, as the fatte of the ramme, that is offered for pacifiques, is wont to be taken away: and shal burne it vpon the altar, a burnt {{ls}}acrifice of our Lord: and he shal pray for him, and for his {{ls}}inne, and it shal be forgiuen him.
 
-{{c|{{larger|{{sc|Chap. V.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
 {{c|''Of ho{{ls}}tes, for the {{ls}}inne of concealing an others periurie.'' 2. ''for vncleanes'' 4. ''for vaine {{ls}}wearinge'' 14. ''for errour in exerci{{ls}}ing holie rites,'' 17. ''& for anie {{ls}}inne committed by ignorance.''}}
 

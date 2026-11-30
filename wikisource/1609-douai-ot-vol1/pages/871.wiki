@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Paralipomenon.}}|851}}</noinclude>iu{{ls}}tice to al his people. {{verse|chapter=18|verse=15|align=float}}† Moreouer Ioab the {{ls}}onne of Saruia was ouer the armie, and Io{{ls}}aphat the {{ls}}onne of Ahilud commenter. {{verse|chapter=18|verse=16|align=float}}† And Sadoc the {{ls}}onne of Achitob, & Ahimelech the {{ls}}onne of Abiathar, Prie{{ls}}tes: and Su{{ls}}a, Scribe. {{verse|chapter=18|verse=17|align=float}}† Banaias al{{ls}}o the {{ls}}onne of Ioiada ouer the legions Cerethi, and Phelethi: moreouer the {{ls}}onnes of Dauid the chief at the kinges hand.
 
-{{c|{{larger|{{sc|Chap. XIX.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|19|Chap. XIX.}}}}}}}}
 
 {{c|''The king of Ammon euil intreating king Dauids men, whom he had curteou{{ls}}ly {{ls}}ent to condole the death of his father, is ouerthrowen in battel.'' 16. ''with the A{{ls}}{{ls}}yrians his hyred confederates.''}}
 

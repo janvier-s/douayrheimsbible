@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|to timothee.}}|569}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|to timothee.}}|569}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''Of vvhat qualitie they mu{{ls}}t be, vvhom he ordaineth Bi{{ls}}hops,'' 8 ''and Deacons.'' 14 ''and the cau{{ls}}e of his vvriting to be, the excellencie of the Catholike Church, and of Chri{{ls}}t, vvho is the obiect of our religion.''}}
 

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|578|{{sc|First Booke}}|Heli. Samuel.}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|578|{{sc|First Booke}}|Heli. Samuel.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''Samuel thri{{ls}}e called vpon in {{ls}}leepe by vi{{ls}}ion from God, repaireth to Heli,'' 10. ''the fourth time our Lord reueleth to him the euil, that shal fall to Heli, and his hou{{ls}}e.'' 16. ''Which he, being reque{{ls}}ted, declateth to Heli.''}}
 

@@ -6,7 +6,7 @@
 
 {{c|{{xx-larger|THE BOOKE OF ESTHER}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''King A{{ls}}{{ls}}uerus celebrateth a great banket to shew his glorie,'' 10. ''calleth quene Va{{ls}}thi therto. who refu{{ls}}ing to come, is by adui{{ls}}e of his coun{{ls}}el depo{{ls}}ed.''}}
 

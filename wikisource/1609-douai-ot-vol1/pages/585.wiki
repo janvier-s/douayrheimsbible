@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||565}}</noinclude>{{c|{{xx-larger|THE BOOKE OF RVTH.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''By occa{{ls}}ion of famine Elimelech of Bethleem going with his wife Noemi, and two {{ls}}onnes, into the Land of Moab, there dieth.'' 4. ''His {{ls}}onnes marrie wiues of that countrie, and die without i{{ls}}{{ls}}ue.'' 6. ''Noemi returning home wardes hardly per{{ls}}wadeth one of her daughters in law, to part from her.'' 15. ''The other, called Ruth, wil needes goe with her, profe{{ls}}{{ls}}ing the {{ls}}ame God and Religion.'' 19. ''So the{{ls}}e two arriue in Betheleem.''}}
 

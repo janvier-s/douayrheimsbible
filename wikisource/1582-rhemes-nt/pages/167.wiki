@@ -12,7 +12,7 @@
 
 78. ''The orient.''] {{outside R|The Heretikes controule both Greeke and Latin text.}}Maruel not if Heretikes controule the old authentical tran{{ls}}lation, as though it differed from the greeke: whereas here they make much a doe to controule not only al the greeke interpreters of the old te{{ls}}tament, but al{{ls}}o S. Luke him {{ls}}elf, for the word {{lang|grc|ἀνατολὴ}}, as differing from the Hebrew.{{outside R|Beza.}}
 
-{{c|{{larger|{{sc|Chap. II.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
 {{c|''The Natiuitie of Chri{{ls}}t,'' 8. ''and manife{{ls}}tation thereof to the Shepheards by an Angel, and by them to others.'' 21. ''His Circunci{{ls}}ion.'' 22. ''His Pre{{ls}}entation, together with Simeons (as al{{ls}}o Annes) atte{{ls}}tation and prophecying of his Pa{{ls}}sion, of the Iewes reprobation, and of the Gentils illumination.'' 41. ''His annual a{{ls}}cending to Hieru{{ls}}alem with his parents, to whom he was {{ls}}ubiect, and his fulnes of wi{{ls}}edom {{ls}}hewed among the Doctors at twelue yeres of his age.''}}
 

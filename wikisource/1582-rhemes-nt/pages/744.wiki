@@ -12,7 +12,7 @@
 
 20. ''Idols of gold.''] Here againe the nevv Tran{{ls}}latours abu{{ls}}e the people, for ''idols'' {{ls}}aying ''images'': {{outside L|Heret. tran{{ls}}lation.}}the place being plainely again{{ls}}t the pourtraites of the Heathen Gods, vvhich are here and in the P{{ls}}alme 95 called, ''dæmonia, Diuels''.
 
-{{c|{{larger|{{sc|Chap. X.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
 {{c|''An other {{ls}}trong Angel crying out,'' 3 ''{{ls}}euen thunders do {{ls}}peake.'' 6 ''The Angel {{ls}}weareth that there {{ls}}hal be time no more, but at the voice of the {{ls}}euenth Angel the my{{ls}}terie {{ls}}hal be fully accompli{{ls}}hed.'' 9 ''He giueth Iohn a booke to deuoure.''}}
 {{nop}}<noinclude>{{continues|AND}}

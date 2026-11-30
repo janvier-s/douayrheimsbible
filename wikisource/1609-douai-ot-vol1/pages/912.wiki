@@ -2,7 +2,7 @@
 
 {{verse|chapter=14|verse=14|align=float}}† and they {{ls}}troke al the cities round about Gerara: for great terrour had inuaded al men: and they {{ls}}poyled the cities, and caried away much praye. {{verse|chapter=14|verse=15|align=float}}† Yea and de{{ls}}troying the sheepecotes of sheepe, they tooke an infinite multitude of cattel, and of camels: and returned into Ieru{{ls}}alem.
 
-{{c|{{larger|{{sc|Chap. XV.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
 {{c|''Azarias prophecieth that I{{ls}}rael shal lack the true God, Prie{{ls}}tes, and the law, a long time,'' 8. ''which king A{{ls}}a hearing mo{{ls}}t {{ls}}eriou{{ls}}ly de{{ls}}troyeth idolatrie.'' 12. ''maketh couenant and oath to {{ls}}erue God.'' 16. ''And depo{{ls}}eth his mother for offering {{ls}}acrifice to Priapus.''}}
 

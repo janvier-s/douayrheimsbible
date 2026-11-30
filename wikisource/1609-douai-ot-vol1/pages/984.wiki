@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|964|{{sc|Second Booke}}|Nehemias.}}</noinclude>to the prayer of thy {{ls}}eruants, which will feare thy name: and direct thy {{ls}}eruant this day, and giue him mercy before this man. for I was the kings cupbearer.
 
-{{c|{{larger|{{sc|Chap. II.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
 {{c|''Nehemias obtaining commißion from king Artaxerxes cometh to Ieru{{ls}}alem:'' 11. ''{{ls}}ecretty vieweth the broken walles, and ruines of the citie,'' 17. ''and exhorteth al the Iewes to the reedifying therof.''}}
 

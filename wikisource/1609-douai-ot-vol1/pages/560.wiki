@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|540|{{sc|Ivdges.}}|Iephte.}}</noinclude>{{c|{{larger|{{sc|Chap. XI.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|540|{{sc|Ivdges.}}|Iephte.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
 {{c|''Iephte reiected by his brethrens, is intreated by the ancientes of Galaad to returne and fight for them again{{ls}}t the Ammonites.'' 12. ''With whom he fir{{ls}}t pleadeth the cau{{ls}}e of I{{ls}}rael by iu{{ls}}t rea{{ls}}ons,'' 26. ''and long pre{{ls}}cription. But they per{{ls}}i{{ls}}ting ob{{ls}}tinate, he (''30. ''incon{{ls}}ideratly vowing)'' 32. ''ouerthroweth them,'' 34. ''and {{ls}}acrificeth his onlie daughter.''}}
 

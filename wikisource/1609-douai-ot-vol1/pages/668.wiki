@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|648|{{sc|Second Booke}}|Dauid.}}</noinclude>I{{ls}}rael, {{verse|chapter=6|verse=22|align=float}}† both wil I play, & wil become more vile then I haue beene: and I wil be humble in mine eies, and with the handmaydes, of whom thou {{ls}}peake{{ls}}t, I wil appeare more glorious. {{verse|chapter=6|verse=23|align=float}}† Therefore vnto Michol the daughter of Saul was there no child borne vnto the day of her death.
 
-{{c|{{larger|{{sc|Chap. VII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''Dauids good purpo{{ls}}e to build a Temple is differred by Gods appointment,'' 12. ''VVith promi{{ls}}e that his {{ls}}onne shal performe it, and be e{{ls}}tablished in the kingdom.'' 18. ''For al which he rendereth thankes to God.''}}
 

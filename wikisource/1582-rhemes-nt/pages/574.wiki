@@ -2,7 +2,7 @@
 {{c|{{x-larger|OF PAVL TO THE}}}}
 {{c|{{larger|THESSALONIANS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''He thanketh God for them,'' 4 ''and gathereth that they are elect. becau{{ls}}e his preaching at their fir{{ls}}t conuer{{ls}}ion vvas vvith diuine povver, and they on the other {{ls}}ide receiued it vvith al ioy, notvvith{{ls}}tanding the great per{{ls}}ecution that vvas rai{{ls}}ed again{{ls}}t them.''}}
 

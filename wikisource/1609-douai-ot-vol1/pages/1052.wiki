@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1032|{{sc|Ivdith.}}|}}</noinclude>{{c|{{larger|{{sc|Chap. XV.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1032|{{sc|Ivdith.}}|}}</noinclude>{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
 {{c|''The A{{ls}}{{ls}}yrians flee for feare,'' 3. ''the Hebrewes pur{{ls}}ue them,'' 7. ''and are enriched by the spoyles.'' 9. ''The high prie{{ls}}t with others come from Ieru{{ls}}alem and pray{{ls}}e Iudith.'' 14. ''The goodes of Holofernes are geuen to her.''}}
 

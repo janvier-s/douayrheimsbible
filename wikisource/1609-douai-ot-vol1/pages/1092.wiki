@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1072|{{sc|The Booke}}|}}</noinclude>thy lippes with iubilation. {{verse|chapter=8|verse=22|align=float}}† They that hate thee, shal be clothed with confu{{ls}}ion: and the tabernacle of the impious shal not {{ls}}tand.
 
-{{c|{{larger|{{sc|Chap. IX.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
 {{c|''Iob approueth that no man auouching his owne iu{{ls}}tice before God is iu{{ls}}tified.'' 22. ''Teacheth that affliction of the innocent {{ls}}tandeth wel with Gods iu{{ls}}tice, wi{{ls}}dom, and powre.''}}
 

@@ -2,7 +2,7 @@
 {{c|{{x-larger|OF PAVL TO THE}}}}
 {{c|{{larger|COLOSSIANS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Saying, that he thanketh God for their excellent faith and charitie, and continually praieth for their encrea{{ls}}e, he doeth vvithal giue vvitnes to the preaching of their Apo{{ls}}tle Epaphras, and extolleth the grace of God in bringing them to Chri{{ls}}t, vvho is cheefe aboue al, and peacemaker by his bloud. This is the Go{{ls}}pel not of Epaphras alone, but of the vniuer{{ls}}al Church, and of Paul him {{ls}}elf vvho al{{ls}}o {{ls}}uffereth for it.''}}
 

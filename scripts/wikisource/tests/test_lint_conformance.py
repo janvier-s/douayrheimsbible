@@ -202,3 +202,16 @@ def test_braces_edge_cases():
     assert lint.braces('{{{}}}') == ''
     assert lint.braces('line1\n{{open\nstill') == '1 unclosed {{ (outermost opened on line 2)'
     assert lint.braces('ok\nline2\n}}') == 'line 3: }} without a matching {{'
+
+
+def test_e_chapter_without_anchor(tmp_path):
+    assert 'E-chapter' in codes(tmp_path, '{{c|{{larger|{{sc|Chap. II.}}}}}}\n{{verse|chapter=2|verse=1|align=float}}X')
+
+
+def test_e_chapter_number_mismatch(tmp_path):
+    assert 'E-chapter' in codes(tmp_path, '{{c|{{larger|{{sc|{{Chapter|3|Chap. II.}}}}}}}}\n{{verse|chapter=2|verse=1|align=float}}X')
+
+
+def test_e_chapter_ok(tmp_path):
+    assert 'E-chapter' not in codes(tmp_path, '{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}\n{{verse|chapter=2|verse=1|align=float}}X')
+    assert 'E-chapter' not in codes(tmp_path, '{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}')  # no verse follows on the page

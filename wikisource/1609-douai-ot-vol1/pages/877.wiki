@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Paralipomenon.}}|857}}</noinclude>{{c|{{larger|{{sc|Chap. XXIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Paralipomenon.}}|857}}</noinclude>{{c|{{larger|{{sc|{{Chapter|23|Chap. XXIII.}}}}}}}}
 
 {{c|''King Dauid being old con{{ls}}tituteth Salomon king.'' 3. ''di{{ls}}po{{ls}}eth the offices of Leuites.'' 7. ''to wit, the families of Ger{{ls}}on,'' 12. ''of Caath,'' 21. ''and of Merari: (''26. ''cea{{ls}}{{ls}}ing to carrie the tabernacle.)'' 27. ''to {{ls}}erue in the temple.''}}
 

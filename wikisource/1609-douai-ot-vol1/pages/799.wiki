@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Of I{{ls}}rael Ioram. Iehu.|{{sc|Of Kinges.}}|779}}</noinclude>{{c|{{larger|{{sc|Chap. IX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Of I{{ls}}rael Ioram. Iehu.|{{sc|Of Kinges.}}|779}}</noinclude>{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
 {{c|''Iehu is anointed king of I{{ls}}rael,'' 7. ''to de{{ls}}troy the hou{{ls}}e of Achab and Iezabel.'' 14. ''He pre{{ls}}ently killeth Ioram king of I{{ls}}rael,'' 27. ''Likewi{{ls}}e Ochozias king of Iuda.'' 30. ''al{{ls}}o Iezabel, who is eaten by dogges.''}}
 

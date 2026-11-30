@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Tobias.}}|999}}</noinclude>the holie Patriarches. {{verse|chapter=6|verse=21|align=float}}† And the third night thou shalt obteyne a ble{{ls}}{{ls}}ing that {{ls}}ound children may be procreated of you. {{verse|chapter=6|verse=22|align=float}}† And when the third night is pa{{ls}}t, thou shalt take the virgin with the feare of our Lord, moued rather for loue of childeren then for lu{{ls}}t, that in the {{ls}}eede of Abraham thou may{{ls}}t obteyne ble{{ls}}{{ls}}ing in children.
 
-{{c|{{larger|{{sc|Chap. VII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''They are kindly entertained by Raguel.'' 10 ''Tobias demandeth Sara to wife, which Raguel, encoredged by the Angel, granteth.'' 15. ''and the mariage is made.''}}
 

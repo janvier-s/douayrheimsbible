@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|340|{{sc|Nvmeri.}}|Ordination of}}</noinclude>and their libamentes: twelue bucke goates for {{ls}}inne. {{verse|chapter=7|verse=88|align=float}}† For pacifique ho{{ls}}tes, oxen twentie fowre, rammes {{ls}}ixtie, bucke goates {{ls}}ixtie, lambes of a yeare old {{ls}}ixtie. The{{ls}}e thinges were offered in the dedication of the altar, when it was anointed. {{verse|chapter=7|verse=89|align=float}}† And when Moy{{ls}}es entred into the tabernacle of couenant, to con{{ls}}ult the oracle, he heard the voice of him that {{ls}}pake to him from the propitiatorie, that was ouer the arke betwen the two Cherubs, from whence al{{ls}}o he {{ls}}pake to him.
 
-{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''Seuen lampes are {{ls}}o placed on the golden candle{{ls}}tucke, that they may shine towardes the breades of propo{{ls}}ition.'' 5. ''The ordination of the Leuites.'' 24. ''And at what age they shal {{ls}}erue in the tabernacle.''}}
 

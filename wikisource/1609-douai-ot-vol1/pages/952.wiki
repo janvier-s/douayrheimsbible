@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|932|{{sc|Second Booke Of}}|Ioachaz. Ioakim.}}</noinclude>of Io{{ls}}ias & of his mercies: which are commanded by the law of our Lord: {{verse|chapter=35|verse=27|align=float}}† his workes al{{ls}}o the fir{{ls}}t and the la{{ls}}t, are writen in the Booke of the kinges of Iuda and I{{ls}}rael.
 
-{{c|{{larger|{{sc|Chap. XXXVI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|36|Chap. XXXVI.}}}}}}}}
 
 {{c|''Ioachaz reigneth three monethes.'' 4. ''His brother Eliakim (named Ioakim) eleuen yeares,'' 9. ''his {{ls}}onne Ioachin three monethes,'' 11. ''his vncle Sedecias eleuen yeares.'' 14. ''Mo{{ls}}t Prie{{ls}}tes, and people contemning the admonitions of Prophetes,'' 17. ''manie are {{ls}}laine by the Chaldees, the Temple and Ieru{{ls}}alem {{ls}}poiled and burnt.'' 20. ''The {{ls}}ayd kinges {{ls}}ucce{{ls}}{{ls}}iuely, and people are caryed captiue into Babylon.'' 22. ''After {{ls}}euentie yeares Cyrus king of Per{{ls}}ia, relea{{ls}}eth the captiuitie, and geueth leaue to reedifie the Temple.''}}
 

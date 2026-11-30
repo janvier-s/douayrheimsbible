@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|980|{{sc|Second Booke}}|Nehemias.}}</noinclude>{{ls}}ight, {{ls}}erued not thee, nor returned from their mo{{ls}}t wicked deui{{ls}}es. {{verse|chapter=9|verse=36|align=float}}† Behold we our {{ls}}elues this day are bondmen: and the land, which thou gaue{{ls}}t our fathers, that they should eate the bread therof, and the good thinges that are therof, and our {{ls}}elues are {{ls}}eruantes in it. {{verse|chapter=9|verse=37|align=float}}† And the fruites therof are multiplied to the kinges, whom thon ha{{ls}}t {{ls}}ette ouer vs for our {{ls}}innes, and they haue dominion ouer our bodies, and ouer our bea{{ls}}tes, according to their wil, and we are in great tribulation. {{verse|chapter=9|verse=38|align=float}}† Therfore vpon al the{{ls}}e thinges we our {{ls}}elues make a couenant, and write, and our Princes, our Leuites, and our Prie{{ls}}tes {{ls}}igne it.
 
-{{c|{{larger|{{sc|Chap. X.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
 {{c|''Manie, in name of al, {{ls}}ub{{ls}}cribe to the couenant made with God.'' 30. ''Namely not to marrie with {{ls}}trangers,'' 31. ''to keepe the Sabbath day, and the {{ls}}euenth yeare.'' 32. ''To pay oblations,'' 35. ''Fir{{ls}}t fruites,'' 38. ''and Tithes.''}}
 

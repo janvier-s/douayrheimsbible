@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|850|{{sc|First Booke Of}}|Dauid.}}</noinclude>Lord thou art God: and thou ha{{ls}}t {{ls}}poken to thy {{ls}}eruant {{ls}}o great benefittes. {{verse|chapter=17|verse=27|align=float}}† And thou ha{{ls}}t begunne to ble{{ls}}{{ls}}e the hou{{ls}}e of thy {{ls}}eruant, that it be alwaies before thee: for thee ô Lord ble{{ls}}{{ls}}ing it, it shal be ble{{ls}}{{ls}}ed for euer.
 
-{{c|{{larger|{{sc|Chap. XVIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|18|Chap. XVIII.}}}}}}}}
 
 {{c|''King Dauid hath great victories, making manie nations tributarie,'' 15. ''his chiefe officeres are recounted.''}}
 

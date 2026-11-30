@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Iob.}}|1105}}</noinclude>{{c|{{larger|{{sc|Chap. XXXIX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Iob.}}|1105}}</noinclude>{{c|{{larger|{{sc|{{Chapter|39|Chap. XXXIX.}}}}}}}}
 
 {{c|''God Almightie pro{{ls}}ecuteth his di{{ls}}cour{{ls}}e, shewing his admirable powre and prouidence in liuing creatures.'' 34. ''Wherupon Iob acknowlegeth his owne ouer{{ls}}ight in {{ls}}ome light wordes.''}}
 

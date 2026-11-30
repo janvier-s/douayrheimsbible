@@ -2,7 +2,7 @@
 {{c|{{x-larger|OF PAVL TO THE}}}}
 {{c|{{larger|GALATIANS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''After the foundation laide in the {{ls}}alutation,'' 6 ''he exclaimeth again{{ls}}t the Galatians, and their fal{{ls}}e apo{{ls}}tles,'' 11 ''con{{ls}}idering that the Go{{ls}}pel which he preached to them, he had it immediatly of Chri{{ls}}t him {{ls}}elf.'' 13 ''Which to {{ls}}hew he beginneth to tel the {{ls}}torie of his conuer{{ls}}ion and preaching {{ls}}ince then, that as he learned nothing of the other Apo{{ls}}tles, {{ls}}o yet he had their approbation.''}}
 

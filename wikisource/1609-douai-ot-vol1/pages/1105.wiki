@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Iob.}}|1085}}</noinclude>{{c|{{larger|{{sc|Chap. XXI.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Iob.}}|1085}}</noinclude>{{c|{{larger|{{sc|{{Chapter|21|Chap. XXI.}}}}}}}}
 
 {{c|''Iob requiring his freindes to heare him,'' 7. ''di{{ls}}cour{{ls}}eth of the cau{{ls}}e, why {{ls}}ome euil men pro{{ls}}per al this life.''}}
 

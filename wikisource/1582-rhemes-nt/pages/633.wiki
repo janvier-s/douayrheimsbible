@@ -2,6 +2,6 @@
 
 {{verse|chapter=2|verse=16|align=float}}† For no vvhere doth he take Angels: but {{sup|c}} {{outside R|c The dignitie of man, in that Chri{{ls}}t tooke our nature vnto his per{{ls}}on in Deitie, and not the nature of Angels.}} the {{ls}}eede of Abraham he taketh. {{verse|chapter=2|verse=17|align=float}}† VVherevpon he ought in al things to be like vnto his brethren: that he might become a merciful and faithful high Prie{{ls}}t before God, that he might repropitiate the {{ls}}innes of the people. {{verse|chapter=2|verse=18|align=float}}† For in that vvherein him {{ls}}elf {{ls}}uffered and vvas tempted: he is able to helpe them al{{ls}}o that are tempted.
 
-{{c|{{larger|{{sc|Chap. III.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 {{nop}}<noinclude>{{continues|''By''}}
 {{sidenotes end}}</noinclude>

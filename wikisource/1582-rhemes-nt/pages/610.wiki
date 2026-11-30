@@ -4,7 +4,7 @@
 
 23. ''Water.''] You {{ls}}ee hovv lavvful and hovv holy a thing it is, to fa{{ls}}t from {{ls}}ome meates or drinkes, either certaine daies, or alvvaies, as this B. Bi{{ls}}hop Timothee did: vvho vvas hardly induced by the Apo{{ls}}tle to drinke a litle vvine vvith his vvater in re{{ls}}pect of his infirmities. And marke vvithal, vvhat a calumnious and {{ls}}tale cauillation it is, that to ab{{ls}}taine from certaine meates and drinkes for puni{{ls}}hment of the body or deuotion, is to condemne Gods creatures. See an homilie of S. Chry{{ls}}o{{ls}}tom vpon the{{ls}}e vvordes, to. 5.
 
-{{c|{{larger|{{sc|Chap. VI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
 {{c|''Vvhat to teach {{ls}}eruants.'' 3 ''If any teach again{{ls}}t the doctrine of the Church ob{{ls}}tinately, he doth it of pride and for lucre.'' 11 ''But the Catholike Bi{{ls}}hop mu{{ls}}t follovv vertue, hauing his eie alvvaies to life euerla{{ls}}ting and to the comming of Chri{{ls}}t.'' 17 ''Vvhat to commaund the riche.'' 20 ''Finally, to keepe mo{{ls}}t carefully the Catholike Churches doctrine, vvithout mutation.''}}
 

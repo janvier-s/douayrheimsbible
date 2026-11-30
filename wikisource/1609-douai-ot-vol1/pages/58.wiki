@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|38|{{sc|Genesis.}}|Noe.}}</noinclude>{{c|{{larger|{{sc|Chap. IX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|38|{{sc|Genesis.}}|Noe.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
 {{c|''God reneweth the ble{{ls}}{{ls}}ing of multiplication,'' 3 ''alloweth the eating of flesh, but not of bloud.'' 8. ''promi{{ls}}eth neuer againe to de{{ls}}troy the world by water'' 22. ''Cham {{ls}}aw, and reported his fathers nakednes, which Sem and Iapheth couered.'' 24. ''For which he his cur{{ls}}ed, and they are ble{{ls}}{{ls}}ed.''}}
 

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Nehemias.|{{sc|Of Esdras.}}|971}}</noinclude>{{c|{{larger|{{sc|Chap. VI.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Nehemias.|{{sc|Of Esdras.}}|971}}</noinclude>{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
 {{c|''The enemies guilfully offer to make league with the Iewes'' 3. ''but Nehemias procedeth in building the walles:'' 16. ''and al bordering nations feare them.''}}
 

@@ -4,7 +4,7 @@
 
 {{verse|chapter=17|verse=18|align=float}}† After this man al{{ls}}o Iozabad, and with him an hundred eightie thou{{ls}}and readie {{ls}}ouldiars. {{verse|chapter=17|verse=19|align=float}}† Al the{{ls}}e were at the hand of the king, be{{ls}}ide others, whom he had put in walled cities, in al Iuda.
 
-{{c|{{larger|{{sc|Chap. XVIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|18|Chap. XVIII.}}}}}}}}
 
 {{c|''Io{{ls}}aphat ioyned in affinitie with wicked Achab king of I{{ls}}rael, goeth with him again{{ls}}t Ramoth Galaad, four hundred fal{{ls}}e prophetes promi{{ls}}ing {{hws|victo|victorie.|title=victorie.}}''}}
 {{nop}}<noinclude>{{continues|''rie.'' 14.}}

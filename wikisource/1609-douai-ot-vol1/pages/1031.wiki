@@ -2,7 +2,7 @@
 
 {{c|{{xx-larger|THE BOOKE OF IVDITH.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Nabuchodone{{ls}}or king of A{{ls}}{{ls}}yrians ouercometh Arphaxad king of the Medes:'' 7. ''{{ls}}ummoneth manie other nations to {{ls}}ubmitte them{{ls}}elues to his Empyre:'' 11. ''which they refu{{ls}}ing he threatneth reuenge.''}}
 

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|786|{{sc|Fovrth Booke}}|Of Iuda Ioas.}}</noinclude>and Phelethi, and al the people of the land, and they brought the king from the hou{{ls}}e of our Lord: and they came by the way of the gate of the shildebearers into the palace, and he {{ls}}ate vpon the throne of the kinges. {{verse|chapter=11|verse=20|align=float}}† And al the people of the land reioy{{ls}}ed, and the citie was quiet: but Athalia was {{ls}}laine with the {{ls}}word in the kinges hou{{ls}}e. {{verse|chapter=11|verse=21|align=float}}† And Ioas was {{ls}}euen yeares old, when he began to reigne.
 
-{{c|{{larger|{{sc|Chap. XII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|12|Chap. XII.}}}}}}}}
 
 {{c|''Ioas willeth the prie{{ls}}tes to repaire what needeth in the temple, receiuing al the money offered there.'' 6. ''Which they not performing, the high priest prouideth that al is amended,'' 16. ''the prie{{ls}}tes receiuing only the money due to them{{ls}}elues.'' 17. ''Hazael king of Syria taking Geth, and threatning Ieru{{ls}}alem is pacified with money.'' 19. ''Ioas is traitarou{{ls}}ly {{ls}}laine by his {{ls}}eruantes, and his {{ls}}onne Ama{{ls}}ias reigneth.''}}
 

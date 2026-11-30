@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. X.}}|{{sc|to the corinthians.}}|487}}</noinclude>12. ''Doth not onely {{ls}}upply.''] {{outside R|Almes redound to Gods honour.}}When almes are giuen, {{ls}}pecially to holy men, not onely the giuers obtaine great benefite thereby, and the vvantes of others be {{ls}}upplied, but God al{{ls}}o by the receiuers continual praiers and thankes giuing therfore, is excedingly honoured: {{ls}}o that charitie be{{ls}}tovved in this {{ls}}ort, is an acte of Gods wor{{ls}}hip and of religion.
 
-{{c|{{larger|{{sc|Chap. X.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
 {{c|''Again{{ls}}t the fal{{ls}}e Apo{{ls}}tles, graunting the infirmitie of his per{{ls}}on, he doth notwith{{ls}}tanding {{ls}}et out the power of his Apo{{ls}}tle{{ls}}hip,'' 12 ''reprehending them al{{ls}}o for chalenging to them {{ls}}elues the prai{{ls}}e of other mens labours.''}}
 

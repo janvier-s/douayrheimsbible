@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Iob.}}|1071}}</noinclude>of men? why ha{{ls}}t thou {{ls}}ette me contrarie to thee, and I am become burdenous to my {{ls}}elf? {{verse|chapter=7|verse=21|align=float}}† Why doe{{ls}}t thou not take away my {{ls}}inne, and why doe{{ls}}t thou not take away mine iniquitie? Behold now I shal {{ls}}leepe in the du{{ls}}t: and if thou {{ls}}eeke me in the morning, I shal not be.
 
-{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''Baldad chargeth Iob to haue {{ls}}poken, vniu{{ls}}tly exhorting him to turne to God, and {{ls}}o he shal pro{{ls}}per better then heretofore.'' 13. ''shewing that hypocrites shal not pro{{ls}}per,'' 20. ''inferreth (fal{{ls}}ly) that God afflicteth not the {{ls}}incere, nor helpeth the malignant.''}}
 

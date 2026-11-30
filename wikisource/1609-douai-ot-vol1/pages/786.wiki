@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|766|{{sc|Third Booke}}|Of I{{ls}}r. Ioram. Eli{{ls}}eus.}}</noinclude>de{{ls}}troyed the cities: & euerie principal field they filled euerie man ca{{ls}}ting {{ls}}tones: and they {{ls}}topt vp al the fountaines of waters: and cut downe al trees that bare fruite, {{ls}}o that there remained onlie brike walles: and the citie was be{{ls}}ette of the {{ls}}lingers, and for a great part therof was {{ls}}trooken. {{verse|chapter=3|verse=26|align=float}}† Which when the king of Moab had {{ls}}eene, to witte, that the enemies had preuayled, he tooke with him {{ls}}euen hundred men that drew {{ls}}word, to breake in vpon the king of Edom: and they could not. {{verse|chapter=3|verse=27|align=float}}† And taking his fir{{ls}}t begotten {{ls}}onne, that should haue reigned for him, he offered him an holocau{{ls}}t vpon the wal: and there was great indignation in I{{ls}}rael, and forthwith they retyred from him, and returned into their countrie.
 
-{{c|{{larger|{{sc|Chap. IIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
 {{c|''Eli{{ls}}eus {{ls}}o multiplieth a poore widowes oyle, that she payeth her debtes and liueth of the re{{ls}}t.'' 8. ''By his prayers a Sunamite woman hath a {{ls}}onne.'' 18. ''Which dying he ray{{ls}}eth to life.'' 38. ''He taketh away the bitternes of coloquintida, which by chance was put in the potte,'' 42. ''and feedeth manie with few loaues.''}}
 

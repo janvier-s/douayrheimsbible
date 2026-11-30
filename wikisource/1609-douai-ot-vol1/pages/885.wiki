@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Paralipomenon.}}|865}}</noinclude>the heardes that fed in Saron, the ouer{{ls}}eer was Setrai a Saronite: and ouer the oxen in the valleis Saphat the {{ls}}onne of Adli: {{verse|chapter=27|verse=30|align=float}}† but ouer the camels, Vbil an I{{ls}}maelite: and ouer the a{{ls}}{{ls}}es, Iadias a Meronathite: {{verse|chapter=27|verse=31|align=float}}† ouer the sheepe al{{ls}}o Iaziz an Agarene. al the{{ls}}e, princes of the {{ls}}ub{{ls}}tance of king Dauid. {{verse|chapter=27|verse=32|align=float}}† And Ionathan Dauids vncle, a coun{{ls}}eler, a man wi{{ls}}e and learned: He and Iahiel the {{ls}}onne of Hachamoni were with the kinges {{ls}}onnes. {{verse|chapter=27|verse=33|align=float}}† Achitophel al{{ls}}o the kinges coun{{ls}}eler, and Chu{{ls}}ai an Arachite the kinges freinde. {{verse|chapter=27|verse=34|align=float}}† After Achitophel was Ioiada the {{ls}}onne of Banaias, and Abiathar. And the prince of the kinges armie was Ioab.
 
-{{c|{{larger|{{sc|Chap. XXVIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|28|Chap. XXVIII.}}}}}}}}
 
 {{c|''Agayne king Dauid calling al his {{ls}}tates together, with commemoration of Gods {{ls}}ingular fauour in electing him, and Salomon,'' 8. ''exhorteth them al, and namely his {{ls}}onne to {{ls}}erue God {{ls}}incerly:'' 10. ''and to build the temple, de{{ls}}cribing in what forme to make it.''}}
 

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|592|{{sc|First Booke}}|Samuel. Saul.}}</noinclude>there is not the like to him in al the people. And al the people cried, and {{ls}}ayd: God {{ls}}aue the King. {{verse|chapter=10|verse=25|align=float}}† And Samuel {{ls}}pake to the people the law of the kingdom, and wrote it in a booke, and layd it vp before our Lord: and Samuel di{{ls}}mi{{ls}}{{ls}}ed al the people, euerie one into his owne hou{{ls}}e. {{verse|chapter=10|verse=26|align=float}}† But Saul al{{ls}}o departed vnto his hou{{ls}}e into Gabaa: and there went with him part of the armie, they who{{ls}}e hartes God had touched. {{verse|chapter=10|verse=27|align=float}}† But the children of Belial {{ls}}ayd: What shal this fellow be able to {{ls}}aue vs? and they de{{ls}}pi{{ls}}ed him, and brought him not pre{{ls}}entes: but he di{{ls}}{{ls}}embled as though he heard not.
 
-{{c|{{larger|{{sc|Chap. XI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
 {{c|''Ammonites fighting again{{ls}}t Iabes Galaad, and the citie readie to yelde,'' 5. ''Saul gathereth an armie,'' 11. ''ouerthroweth the enimie,'' 14. ''and is e{{ls}}tablished King.''}}
 

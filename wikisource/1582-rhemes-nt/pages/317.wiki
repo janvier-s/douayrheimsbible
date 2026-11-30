@@ -2,7 +2,7 @@
 {{c|{{xx-larger|THE ACTES OF THE}}}}
 {{c|{{x-larger|APOSTLES.}}}}
 
-{{outside R|{{sc|The}} 1. part. The expectation of the Holy Gho{{ls}}t between the A{{ls}}cen{{ls}}ion of Chri{{ls}}t, and the beginning of the Church.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside R|{{sc|The}} 1. part. The expectation of the Holy Gho{{ls}}t between the A{{ls}}cen{{ls}}ion of Chri{{ls}}t, and the beginning of the Church.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Chri{{ls}}t now ready to a{{ls}}cend, biddeth the Apo{{ls}}tles to expect the Holy Gho{{ls}}t which he had promi{{ls}}ed, foretelling where (being {{ls}}trengthened by him) they {{ls}}hould begin his Church, and hovv far they {{ls}}hould cary it.'' 9 ''After his A{{ls}}cen{{ls}}ion they are warned by two Angels to {{ls}}et their mindes vpon his {{ls}}econd comming.'' 14 ''In the daies of their expectation,'' 15 ''Peter beginneth to execute his vicar{{ls}}hip, giuing in{{ls}}truction and order, by vvhich Mathias is elected Apo{{ls}}tle in the place of Iudas.''}}
 

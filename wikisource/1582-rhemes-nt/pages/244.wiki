@@ -2,7 +2,7 @@
 {{c|{{x-larger|OF IESVS CHRIST ACCOR-}}}}
 {{c|{{larger|DING TO IOHN.}}}}
 
-{{outside L|{{sc|The}} 1. parte: {{sc|The actes}} of Chri{{ls}}t before his manife{{ls}}tation, whiles Iohn Bapti{{ls}}t was yet baptizing.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside L|{{sc|The}} 1. parte: {{sc|The actes}} of Chri{{ls}}t before his manife{{ls}}tation, whiles Iohn Bapti{{ls}}t was yet baptizing.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''The preface of the Euangeli{{ls}}t, commending Chri{{ls}}t (as being God the Sonne incarnate) to the Gentils, and {{ls}}etting out the blindnes of the Ievves in not receiuing him.'' 19 ''Then, the te{{ls}}timonies of Iohn Bapti{{ls}}t, fir{{ls}}t to the {{ls}}olemne legacie of the Iewes:'' 29 ''{{ls}}econdly, when he {{ls}}aw {{sc|Iesvs}} come to him:'' 35 ''thirdly, to his ovvne Di{{ls}}ciples al{{ls}}o, putting them ouer from him {{ls}}elf to {{sc|Iesvs}}. Who made it plainer to them that he is Chri{{ls}}t,'' 40 ''and {{ls}}o began he al{{ls}}o to haue Di{{ls}}ciples.''}}
 

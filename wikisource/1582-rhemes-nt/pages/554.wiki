@@ -2,7 +2,7 @@
 {{c|{{x-larger|OF PAVL TO THE}}}}
 {{c|{{larger|PHILIPPIANS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Hauing {{ls}}ignified that he v{{ls}}eth to thanke God for their vertue,'' 9 ''and al{{ls}}o to pray for their encrea{{ls}}e:'' 12 ''he certifieth them (for their confirmatiō & comfort) vvhat good vvas come through his trouble at Rome,'' 24 ''& that he doubteth not (though he rather de{{ls}}ire martyrdom) but to come againe vnto them,'' 27 ''exhorting them to liue as they ought to do,'' 28 ''and namely not to {{ls}}hrinke for per{{ls}}ecution.''}}
 

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. IX.}}|{{sc|the apocalypse.}}|715}}</noinclude>inhabiters on the earth: becau{{ls}}e of the re{{ls}}t of the voices of the three Angels vvhich vvere to {{ls}}ound vvith the trompet.
 
-{{c|{{larger|{{sc|Chap. IX.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
 {{c|''The fifth Angel {{ls}}ounding the trompet, a {{ls}}tarre falleth.'' 3 ''The i{{ls}}{{ls}}uing forth of locu{{ls}}tes from the {{ls}}moke of the deepe pitte to vexe men,'' 7 ''and the de{{ls}}cription of them.'' 13 ''The {{ls}}ixt Angel {{ls}}ounding, foure Angels are let loo{{ls}}e;'' 18 ''vvhich vvith a great troupe of hor{{ls}}emen do murder the third part of men.''}}
 

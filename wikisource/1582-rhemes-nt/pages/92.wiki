@@ -10,7 +10,7 @@
 
 40. ''On the{{ls}}e two.''] {{outside L|Not onely faith.}}Hereby it is euident that al dependeth not vpon faith only, but much more vpon charitie (though faith be the fir{{ls}}t) which is the loue of God and of our neighbour, which is the {{ls}}umme of al the law and the Prophetes: becau{{ls}}e he that hath this double charitie expre{{ls}}{{ls}}ed here by the{{ls}}e two principal commaundemēts, fulfilleth and accompli{{ls}}heth al that is commaunded in the Law and the Prophetes.
 
-{{c|{{larger|{{sc|Chap. XXIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|23|Chap. XXIII.}}}}}}}}
 
 {{c|''The Scribes and Phari{{ls}}ees after al this, continuing {{ls}}til incorrigible, although he wil haue the doctrine of their Chaire obeied, yet again{{ls}}t their workes (and namely their ambition) he openly inueigheth, crying to them eight woes for their eightfold hypocri{{ls}}ie and blindnes:'' 34 ''and {{ls}}o concluding with the mo{{ls}}t worthy reprobation of that per{{ls}}ecuting generation and their mother-citie Ieru{{ls}}alem with her Temple.''}}
 

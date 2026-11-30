@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|246|{{sc|Exodvs.}}|Moy{{ls}}es prayeth}}</noinclude>{{c|{{larger|{{sc|Chap. XXXIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|246|{{sc|Exodvs.}}|Moy{{ls}}es prayeth}}</noinclude>{{c|{{larger|{{sc|{{Chapter|33|Chap. XXXIII.}}}}}}}}
 
 {{c|''Gods wrath being mitigated by Moy{{ls}}es, the people mourne for their {{ls}}inne.'' 7. ''Moy{{ls}}es pitcheth the tabernacle without the campe, and therin conuer{{ls}}eth familiarly with God.'' 18. ''de{{ls}}iring to {{ls}}ee his glorie.''}}
 

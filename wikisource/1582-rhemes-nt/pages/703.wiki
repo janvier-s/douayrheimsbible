@@ -2,7 +2,7 @@
 {{c|{{x-larger|EPISTLE OF IOHN}}}}
 {{c|{{larger|THE APOSTLE.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Good cau{{ls}}e there is to beleeue the Apo{{ls}}tles preaching.'' 5 ''And this is one point of their preaching, that to haue participation vvith God, we mu{{ls}}t not onely beleeue, but al{{ls}}o ab{{ls}}taine from al mortal {{ls}}inne,'' 8 ''though we al {{ls}}inne venially.''}}
 

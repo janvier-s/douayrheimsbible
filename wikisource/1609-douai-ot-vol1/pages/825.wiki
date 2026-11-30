@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ezechias.|{{sc|Of Kinges.}}|805}}</noinclude>{{c|{{larger|{{sc|Chap. XX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ezechias.|{{sc|Of Kinges.}}|805}}</noinclude>{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
 
 {{c|''Ezechias being {{ls}}ick is told by I{{ls}}aias that he shal die: but praying to God obtayneth fiftenne yeares longer life,'' 8. ''and in confirmation therof receiueth a {{ls}}igne in Achaz dial, returning back tenne lines.'' 12. ''To the A{{ls}}{{ls}}yrians bringing him pre{{ls}}ents, he sheweth al his trea{{ls}}ures.'' 16. ''Which I{{ls}}aias reprouing prophecieth the captiuitie of Iuda.'' 20. ''Ezechias dieth, and his {{ls}}onne Mana{{ls}}{{ls}}es reigneth.''}}
 

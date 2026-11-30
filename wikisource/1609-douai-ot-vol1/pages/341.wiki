@@ -3,7 +3,7 @@
 {{c|{{x-larger|(OR NVMBERS) IN}}}}
 {{c|{{larger|HEBREW VAIEDABBER.}}}}
 
-{{outside R|{{sc|The}} fir{{ls}}t part. Of tho{{ls}}e which are nūbred of the 12. Tribes fitte for warre, & of the Leuites de{{ls}}igned to {{ls}}erue the Tabernacle.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside R|{{sc|The}} fir{{ls}}t part. Of tho{{ls}}e which are nūbred of the 12. Tribes fitte for warre, & of the Leuites de{{ls}}igned to {{ls}}erue the Tabernacle.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Al the men of twelue tribes of I{{ls}}rael, of the age of twentie yeares and vpwardes (but not vnder, nor wemen,) are numbred:'' 20. ''and are found in al {{ls}}ix hundred thirtie thou{{ls}}and and fiue hundred fiftie.'' 47. ''The Leuites not yet numbred, are de{{ls}}igned to {{ls}}erue about the Tabernacle.''}}
 

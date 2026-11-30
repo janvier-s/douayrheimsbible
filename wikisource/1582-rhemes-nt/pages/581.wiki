@@ -2,7 +2,7 @@
 {{c|{{x-larger|EPISTLE OF PAVL TO}}}}
 {{c|{{larger|THE THESSALONIANS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''He thanketh God for their increa{{ls}}e in faith and charitie, and con{{ls}}tancie in per{{ls}}ecution (a{{ls}}{{ls}}uring them that they merite thereby the kingdom of God, as their per{{ls}}ecutors do damnation:)'' 11 ''and al{{ls}}o praieth for their accompli{{ls}}hment.''}}
 

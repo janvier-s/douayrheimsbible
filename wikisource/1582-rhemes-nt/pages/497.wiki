@@ -2,7 +2,7 @@
 {{c|{{x-larger|EPISTLE OF PAVL TO THE}}}}
 {{c|{{larger|CORINTHIANS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''By his troubles in A{{ls}}ia he comforteth them. and (again{{ls}}t his Aduer{{ls}}aries the fal{{ls}}e apo{{ls}}tles of the Ievves) alleageth to them the te{{ls}}timonie of his ovvne and al{{ls}}o of their con{{ls}}cience,'' 17 ''an{{ls}}vvering them that obiected lightnes again{{ls}}t him, for not comming to Corinth according to his promis.''}}
 

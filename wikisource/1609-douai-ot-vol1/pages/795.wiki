@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Eli{{ls}}eus.|{{sc|Of Kinges.}}|775}}</noinclude>{{c|{{larger|{{sc|Chap. VII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Eli{{ls}}eus.|{{sc|Of Kinges.}}|775}}</noinclude>{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''Eli{{ls}}eus prophecieth plentie of corne the next day, and death to a chief man that wil not beleue it.'' 3. ''Foure Lepers going to yeld them{{ls}}elues to the Syrians,'' 6. ''Who by Gods prouidence are frighted and fled away,'' 9. ''bring newes therof to Samaria,'' 12. ''Which by trial is found true,'' 16. ''And {{ls}}o there is plentie of corne, and the incredulous nobleman is trod to death, with pre{{ls}}{{ls}}e of multitude in the gate, as the prophet fortold.''}}
 

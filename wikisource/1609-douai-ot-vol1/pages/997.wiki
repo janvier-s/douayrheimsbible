@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Nehemias.|{{sc|Of Esdras.}}|977}}</noinclude>{{c|{{larger|{{sc|Chap. IX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Nehemias.|{{sc|Of Esdras.}}|977}}</noinclude>{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
 {{c|''The people repenting in fa{{ls}}ting and {{ls}}akcloth, put away their wiues of {{ls}}trange nations.'' 5. ''E{{ls}}dras confe{{ls}}{{ls}}eth Gods benefites, and the peoples ingratitude.'' 32. ''prayeth for them, and maketh league with God.''}}
 

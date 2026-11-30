@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Achans {{ls}}inne puni{{ls}}hed.|{{sc|Iosve.}}|481}}</noinclude>{{c|{{larger|{{sc|Chap. VII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Achans {{ls}}inne puni{{ls}}hed.|{{sc|Iosve.}}|481}}</noinclude>{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''For the {{ls}}inne of Achan, re{{ls}}eruing {{ls}}ecretly to him{{ls}}elf certaine money, and other precious thinges, the I{{ls}}raelites are beaten in battel.'' 13. ''But the offender being found out, and {{ls}}toned to death, Gods Wrath is turned from them.''}}
 

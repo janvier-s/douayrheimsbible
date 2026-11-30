@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|616|{{sc|First Booke}}|Dauid. Ionathas.}}</noinclude>them into the citie. {{verse|chapter=20|verse=41|align=float}}† And when the boy was gone, Dauid ro{{ls}}e out of his place, which did bend to the South, and falling flatt on the ground, adored thri{{ls}}e: and ki{{ls}}{{ls}}ing one an other, they wept together, but Dauid more. {{verse|chapter=20|verse=42|align=float}}† Ionathas therefore {{ls}}aid to Dauid: Goe in peace: what{{ls}}oeuer we haue {{ls}}worne both of vs in the name of our Lord, {{ls}}aying: Our Lord be betwen me and thee, and betwen my {{ls}}eede and thy {{ls}}eede for euer. {{verse|chapter=20|verse=43|align=float}}† And Dauid aro{{ls}}e, and departed: but Ionathas al{{ls}}o entred into the Citie.
 
-{{c|{{larger|{{sc|Chap. XXI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|21|Chap. XXI.}}}}}}}}
 
 {{c|''In ca{{ls}}e of nece{{ls}}{{ls}}itie Achimelech the prie{{ls}}t giueth halowed bread to Dauid,'' 8. ''al{{ls}}o the {{ls}}word which he had taken from Goliath'' 10. ''Then Dauid going to Achis king of Geth, is forced to faine him{{ls}}elf madde.''}}
 

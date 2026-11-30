@@ -3,7 +3,7 @@
 {{c|{{x-larger|PAVL THE APOSTLE}}}}
 {{c|{{larger|TO THE ROMANES.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''The foundation of his Apo{{ls}}tle{{ls}}hip being laid,'' 8 ''he highly commendeth the Romanes, and prote{{ls}}teth his affection tovvardes them. and {{ls}}o comming to the matter, {{ls}}aith, our Chri{{ls}}tian Catholike doctrine (that teacheth al to beleeue) to be the vvay to {{ls}}aluation:'' 18 ''becau{{ls}}e the Gentiles (fir{{ls}}t of al) could not be {{ls}}aued by their Philo{{ls}}ophie, whereby they knew God, for {{ls}}o much as they did not {{ls}}erue him, but Idols: he therfore iu{{ls}}tly permitting them to fall into al kind of mo{{ls}}t damnable {{ls}}inne.''}}
 

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|192|{{sc|Exodvs.}}|I{{ls}}rael parteth}}</noinclude>{{c|{{larger|{{sc|Chap. XIIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|192|{{sc|Exodvs.}}|I{{ls}}rael parteth}}</noinclude>{{c|{{larger|{{sc|{{Chapter|14|Chap. XIIII.}}}}}}}}
 
 {{c|''Pharao per{{ls}}ecuting the children of I{{ls}}rael with a great armie.'' 10. ''they murmur again{{ls}}t Moy{{ls}}es,'' 13. ''but are encoureged by him, and pa{{ls}}{{ls}}e through the red {{ls}}ea drie foote.'' 23. ''Pharao and his ho{{ls}}te wilfully following are drowned.''}}
 

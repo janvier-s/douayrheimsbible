@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|The portion of Iuda.|{{sc|Iosve.}}|497}}</noinclude>{{c|{{larger|{{sc|Chap. XV.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|The portion of Iuda.|{{sc|Iosve.}}|497}}</noinclude>{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
 {{c|''The borders of the lotte of Iuda,'' 13. ''including Calebs particular inheritance (''16. ''out of which he geueth Cariath Sepher, and his daughter to Othoniel, for winning it:)'' 21. ''with the names of the cities therof.'' 63. ''the Iebu{{ls}}eite yet dwelling with Iuda in Hieru{{ls}}alem.''}}
 

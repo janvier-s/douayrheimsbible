@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|708|{{sc|the apocalypse.}}|{{sc|Cha. V.}}}}</noinclude>at the con{{ls}}ecration, and doe {{ls}}eruice there to our common Lord and Mai{{ls}}ter, as S. Chry{{ls}}o{{ls}}tom vvriteth ''li.'' 6 ''de Sacerdotio''. and ''ho.'' 1. ''de verb. E{{ls}}a. to.'' 1. The Greekes call it, the hymne ''Tri{{ls}}agios'', that is, ''Thri{{ls}}e holy''.
 
-{{c|{{larger|{{sc|Chap. V.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
 {{c|4 ''S. Iohn vveeping, becau{{ls}}e no man could open the booke {{ls}}ealed vvith {{ls}}euen {{ls}}eales:'' 6 ''the Lambe that vvas {{ls}}laine, opened it: vvhich being done,'' 9 ''the foure bea{{ls}}tes and foure and tventie {{ls}}eniors, vvith an innumerable multitude of Angels & al creatures, did glorifie him excedingly.''}}
 

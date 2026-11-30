@@ -2,7 +2,7 @@
 {{c|{{larger|which also is called:}}}}
 {{c|{{x-larger|THE SECOND OF ESDRAS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Nehemias hearing the mi{{ls}}erable {{ls}}tate of his countrie men in Iurie,'' 4. ''lamenteth, fa{{ls}}teth, and prayeth God for their relief.''}}
 

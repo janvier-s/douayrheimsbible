@@ -3,7 +3,7 @@
 {{c|{{larger|CAL THE FIRST OF}}}}
 {{c|{{larger|KINGES.}}}}
 
-{{outside R|{{sc|The{{ls}}e}} bookes are read at Mattins from the fea{{ls}}t of the B. Trinitie vntil the fir{{ls}}t {{ls}}undaie of Augu{{ls}}t.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside R|{{sc|The{{ls}}e}} bookes are read at Mattins from the fea{{ls}}t of the B. Trinitie vntil the fir{{ls}}t {{ls}}undaie of Augu{{ls}}t.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Elcana hauing two wiues, the one called Anna, is barren, and for the {{ls}}ame is reproched by the other, called Phenenna.'' 9. ''Anna voweth, and prayeth for a man child,'' 19. ''conceiueth and beareth a {{ls}}onne, calleth him Samuel:'' 24. ''and pre{{ls}}enteth him to the {{ls}}eruice of God in Silo.''}}
 

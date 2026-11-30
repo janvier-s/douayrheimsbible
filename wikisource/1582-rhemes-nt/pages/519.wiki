@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. XII.}}|{{sc|to the corinthians.}}|491}}</noinclude>{{c|{{larger|{{sc|Chap. XII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. XII.}}|{{sc|to the corinthians.}}|491}}</noinclude>{{c|{{larger|{{sc|{{Chapter|12|Chap. XII.}}}}}}}}
 
 {{c|''He telleth of his incomparable vi{{ls}}ions,'' 5 ''but for humilitie liketh better to talke of his infirmities:'' 11 ''putting the fault in the Corinthians for that he is faine thus to rehear{{ls}}e his ovvne commendations.'' 13 ''Where againe he rea{{ls}}oneth the matter with them like a father, why they {{ls}}hould preferre tho{{ls}}e fal{{ls}}e Apo{{ls}}tles before him.'' 20 ''And feareth le{{ls}}t at his comming he {{ls}}hal be compelled to excommunicate many of them.''}}
 

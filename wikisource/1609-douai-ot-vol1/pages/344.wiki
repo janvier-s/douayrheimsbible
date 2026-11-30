@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|324|{{sc|Nvmeri.}}|Order of camping}}</noinclude>{{c|{{larger|{{sc|Chap. II.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|324|{{sc|Nvmeri.}}|Order of camping}}</noinclude>{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
 {{c|''At the ea{{ls}}t {{ls}}ide of the Tabernacle the tribe of Iuda as chiefe, with I{{ls}}{{ls}}achar and Zabulon do pitch their tents, and march fir{{ls}}t:'' 10. ''on the {{ls}}outh Ruben, with Simeon and Gad (''17. ''the Tabernacle is caried, and erected by the Leuites; who lodge and march round about it)'' 18. ''on the wea{{ls}}t {{ls}}ide, Ephraim with Mana{{ls}}{{ls}}es and Beniamin:'' 25. ''on the north, Dan with A{{ls}}er and Nephthali.''}}
 

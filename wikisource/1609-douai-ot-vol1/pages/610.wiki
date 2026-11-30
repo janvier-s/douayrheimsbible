@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|590|{{sc|First Booke}}|Samuel. Saul.}}</noinclude>called Saul in the high chāber, {{ls}}aying: Ari{{ls}}e that I may di{{ls}}mi{{ls}}{{ls}}e thee. And Saul aro{{ls}}e: and they went both forth: to witte, he and Samuel. {{verse|chapter=9|verse=27|align=float}}† And when they came downe in the vttermo{{ls}}t part of the citie, Samuel {{ls}}aid to Saul: Speake to the {{ls}}eruant that he goe before vs, and pa{{ls}}{{ls}}e: but {{ls}}tay thou alitle while, that I may tel thee the word of our Lord.
 
-{{c|{{larger|{{sc|Chap. X.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
 {{c|''Saul is annointed king, and confirmed by {{ls}}ignes that his ordinance is of God.'' 10. ''He prophecieth, which the people doth admire.'' 17. ''Samuel calleth the people together, for appointing a king, the lotte falleth on Saul.'' 25. ''and the law of the king is againe mentioned.''}}
 

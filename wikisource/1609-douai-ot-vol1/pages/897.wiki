@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Salomon.|{{sc|Paralipomenon.}}|877}}</noinclude>{{c|{{larger|{{sc|Chap. VI.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Salomon.|{{sc|Paralipomenon.}}|877}}</noinclude>{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
 {{c|''Salomon ble{{ls}}{{ls}}eth the people.'' 4. ''prayeth to God, geuing thankes for benefites receiued,'' 16. ''and reque{{ls}}ting continual protection, and that God wil heare the prayers of the people,'' 32. ''yea al{{ls}}o of {{ls}}trangers that pray in the Temple.''}}
 

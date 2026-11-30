@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|414|{{sc|Devteronomie.}}|Preceptes and}}</noinclude>al the daies of our life, as it is at this day. {{verse|chapter=6|verse=25|align=float}}† And he wil be merciful to vs, if we keepe and doe al his preceptes before the Lord our God, as he commanded vs.
 
-{{c|{{larger|{{sc|Chap. VII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''No league nor felowship to be had with the Gentiles:'' 5. ''but their altares, groues, and al their idoles to be de{{ls}}troyed.'' 17. ''God promi{{ls}}eth victories to his people, willing them to tru{{ls}}t in him, and {{ls}}erue him.''}}
 

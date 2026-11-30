@@ -2,7 +2,7 @@
 {{c|{{x-larger|EPISTLE OF PAVL TO}}}}
 {{c|{{larger|TIMOTHEE.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Vvith his prai{{ls}}es he couertly exhorteth him not to be di{{ls}}maied for his trouble,'' 6 ''(hauing grace giuen in Orders to helpe him,'' 8 ''and knovving for vvhat cau{{ls}}e he is per{{ls}}ecuted) and namely vvith the example of One{{ls}}iphorus.''}}
 

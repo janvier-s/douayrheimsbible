@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Debbora and Barac.|{{sc|Ivdges.}}|523}}</noinclude>{{c|{{larger|{{sc|Chap. IIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Debbora and Barac.|{{sc|Ivdges.}}|523}}</noinclude>{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
 {{c|''Againe the people {{ls}}inning are oppre{{ls}}{{ls}}ed, and crying to God,'' 4. ''by direction of Debbora a prophete{{ls}}{{ls}}e, Barac fighteth again{{ls}}t Si{{ls}}ara their enemie.'' 15. ''Who {{ls}}tricken with feare, and fleeing away,'' 17. ''Iahel pretending his {{ls}}aftie killeth him in her hou{{ls}}e.''}}
 

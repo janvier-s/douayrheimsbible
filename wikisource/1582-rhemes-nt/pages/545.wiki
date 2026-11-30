@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|to the ephesians.}}|517}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|to the ephesians.}}|517}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''For vvitne{{ls}}{{ls}}ing the vocation of the Gentils, as being the Apo{{ls}}tle of the Gentils, he is in pri{{ls}}on:'' 13 ''Vvherein the Gentils therfore haue cause to reioyce, rather then to {{ls}}hrinke. So he {{ls}}aith,'' 14 ''and al{{ls}}o praieth to God (vvho is almightie) to confirme their invvard man, though the outvvard be infirmed by per{{ls}}ecutions.''}}
 

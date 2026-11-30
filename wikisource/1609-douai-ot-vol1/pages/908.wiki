@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|888|{{sc|Second Booke Of}}|Roboam.}}</noinclude>and concubines: for he had maried eightene wiues, and three{{ls}}core concubines: and he begat eight and twentie {{ls}}onnes, and three{{ls}}core daughters. {{verse|chapter=11|verse=22|align=float}}† But he appoynted for head Abias the {{ls}}onne of Maacha duke ouer al his brethren: for he meant to make him king, {{verse|chapter=11|verse=23|align=float}}† becau{{ls}}e he was wi{{ls}}er, and mightier aboue al his {{ls}}onnes, and in al the co{{ls}}tes of Iuda, and of Beniamin, and in al the walled cities: and he gaue them much meate, and he de{{ls}}ired manie wiues.
 
-{{c|{{larger|{{sc|Chap. XII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|12|Chap. XII.}}}}}}}}
 
 {{c|''For the {{ls}}innes of Roboam, and the people manie {{ls}}trong cities, al{{ls}}o Ieru{{ls}}alem; are taken and {{ls}}poyled by the king of Ægypt.'' 8. ''They repent, and the Ægyptians depart,'' 9. ''but carie away the trea{{ls}}ures.'' 13. ''Roboam dieth, and his {{ls}}onne Abias reigneth.''}}
 

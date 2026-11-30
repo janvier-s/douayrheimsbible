@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|986|{{sc|Second Booke}}|Nehemias.}}</noinclude>the daies of Dauid, and A{{ls}}aph from the beginning there were princes appoynted of the {{ls}}inging men in {{ls}}ong pray{{ls}}ing, and confe{{ls}}{{ls}}ing to God. {{verse|chapter=12|verse=46|align=float}}† And al I{{ls}}rael, in the daies of Zorobabel, and in the daies of Nehemias, gaue portions to the {{ls}}inging men, and to the porters day by day, and they {{sup|∷}} {{outside L|∷ As others gaue tithes to the Leuites: {{ls}}o they gaue to Prie{{ls}}tes. ''Num.'' 18. ''v.'' 21. 28.}} {{ls}}anctified the Leuites, and the Leuites {{ls}}anctified the children of Aaron.
 
-{{c|{{larger|{{sc|Chap. XIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
 {{c|''The law is read,'' 3. ''{{ls}}trange wemen are di{{ls}}mi{{ls}}{{ls}}ed.'' 5. ''Faultes in di{{ls}}tribution of the trea{{ls}}ure are amended,'' 10. ''and due portions geuen to the Leuites.'' 15. ''Breakers of the Sabbath are corrected,'' 23. ''and tho{{ls}}e which maried wemen of {{ls}}trange nations.''}}
 

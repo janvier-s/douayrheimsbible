@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|54|{{sc|Genesis.}}|Abram.}}</noinclude>{{c|{{larger|{{sc|Chap. XIIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|54|{{sc|Genesis.}}|Abram.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|14|Chap. XIIII.}}}}}}}}
 
 {{c|''The king of Sodom with other foure kings are ouercome in battle, by foure others:'' 12. ''where Lot is taken'' 14. ''but Abram with'' 318. ''per{{ls}}ons pro{{ls}}ecuting and ouercoming the victorers,'' 16. ''re{{ls}}cued Lot, with al the captiues and pray.'' 18. ''Melchi{{ls}}edech King and Prie{{ls}}t ble{{ls}}{{ls}}ed Abram,'' 20. ''Abram payed tithes to him.'' 21. ''and rendered the {{ls}}poile to the king of Sodom.''}}
 

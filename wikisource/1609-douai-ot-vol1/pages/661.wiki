@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Of Kinges.}}|641}}</noinclude>him in the {{ls}}epulchre of his father in Bethlehem: and Ioab, and the men that were with him, walked al the night, and in the very twilight they came into Hebron.
 
-{{c|{{larger|{{sc|Chap. III.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''I{{ls}}bo{{ls}}eths forces daily decay, Dauid increa{{ls}}eth in powre, and hath manie {{ls}}onnes.'' 7. ''Abner vpon occa{{ls}}ion of a {{ls}}lander breaketh from Isbo{{ls}}eth, and {{ls}}erueth Dauid, bringing Michol to him, and much people of I{{ls}}rael.'' 23. ''Ioab of emulation and reuenge killeth Abner.'' 28. ''for which Dauid is offended with Ioab,'' 31. ''and mourneth for Abner.''}}
 

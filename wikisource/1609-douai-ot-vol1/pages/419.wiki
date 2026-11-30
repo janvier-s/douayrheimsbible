@@ -2,7 +2,7 @@
 {{c|{{x-larger|DEVTERONOMIE, IN}}}}
 {{c|{{larger|HEBREW ELLE HADDEBARIM.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Moy{{ls}}es beginneth, the fir{{ls}}t day of the eleuenth moneth and fourtith yeare after the children of I{{ls}}rael parted from Ægypt, to repete and explicate the Law;'' 6. ''fir{{ls}}t putting them in mind of Gods munificence, his owne and other {{ls}}uperiors care ouer them, their ingratitude, incredultie, murmuring,'' 34. ''and punishment for the {{ls}}ame.''}}
 

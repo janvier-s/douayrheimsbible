@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Cyrus. Zorobabel.|{{sc|Of Esdras.}}|949}}</noinclude>{{c|{{larger|{{sc|Chap. IIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Cyrus. Zorobabel.|{{sc|Of Esdras.}}|949}}</noinclude>{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
 {{c|''The {{ls}}chi{{ls}}matical Samaritanes, becau{{ls}}e they are not admitted to communicate with the Iewes, endeuour to hinder the building of the Temple.'' 5. ''which neuertheles proceedeth, al the dayes of king Cyrus.'' 7. ''but is hundered by Artaxerxes, til the {{ls}}econd yeare of Darius.''}}
 

@@ -48,6 +48,11 @@ ROMAN = ['', 'I', 'II', 'III', 'IIII', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'
          'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIIII', 'XXV', 'XXVI', 'XXVII', 'XXVIII']
 
 
+def chapter_head(ch: int) -> str:
+    """A body chapter heading with its {{Chapter}} anchor (#chapter_N, WS:BIBLE); the annotation heading has none."""
+    return '{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|Chap. ' + to_roman(ch) + '.}}}}}}}}'
+
+
 def to_roman(n: int) -> str:
     """16th/17th-century print Roman numerals (IIII for 4, XL for 40, up to 399 for Psalms/OT)."""
     if 0 <= n < len(ROMAN):
@@ -693,7 +698,7 @@ def build_stream(book, ann, run=None):
                 # "THE THIRD part": both words in small caps; "THE fourth part": the lower-case word stays roman
                 m = re.match(r'(\S+(?: [A-Z]{2,}\b)?)(.*)', finish(side, caps=False, run=run))  # the side head sets its own small caps (SIDE_SC)
                 head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((book_name, ch), lambda x: x)(m.group(2)) + '}}'
-            S += tokens_of(head + '{{c|{{larger|{{sc|Chap. ' + to_roman(ch) + '.}}}}}}', block=True, ch=ch, kind='chap')
+            S += tokens_of(head + chapter_head(ch), block=True, ch=ch, kind='chap')
             s = re.sub(r'<na>(?:\[\d+\]|\([a-z]\)(?:\[\d+\])?)</na>\s*', '', chap.get('summary', '')).strip()
             for w in SUMMARY_STARS.get((book_name, ch), []):
                 s = s.replace(w, '* ' + w, 1)
@@ -871,7 +876,7 @@ def build_stream(book, ann, run=None):
         b2 = json.loads((data_dir / '2-peter.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
-        head = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n{{c|{{larger|{{sc|Chap. I.}}}}}}'
+        head = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n' + chapter_head(1)
         if summary:
             head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')

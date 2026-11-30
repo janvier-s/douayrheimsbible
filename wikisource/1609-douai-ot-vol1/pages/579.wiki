@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Battle again{{ls}}t Beniamin.|{{sc|Ivdges.}}|559}}</noinclude>{{c|{{larger|{{sc|Chap. XX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Battle again{{ls}}t Beniamin.|{{sc|Ivdges.}}|559}}</noinclude>{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
 
 {{c|''Al the other tribes fighting again{{ls}}t Beniamin,'' 13. ''becau{{ls}}e they wil not punish the malefactors,'' 21. ''haue the wor{{ls}}e,'' 25. ''al{{ls}}o the {{ls}}econd time.'' 29. ''but the third time the Beniamites are al {{ls}}laine {{ls}}auing {{ls}}ix hundred men.''}}
 

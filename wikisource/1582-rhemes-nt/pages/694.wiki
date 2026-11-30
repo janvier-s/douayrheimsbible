@@ -4,7 +4,7 @@
 {{c|{{x-larger|EPISTLE OF PETER}}}}
 {{c|{{larger|THE APOSTLE.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Hovv much God hath done for them, making them Chri{{ls}}tians:'' 5 ''and that they againe mu{{ls}}t doe their part, not hauing onely faith, but al other vertues al{{ls}}o and good vvorkes, that {{ls}}o they may haue the more a{{ls}}{{ls}}urance to enter into the kingdom of heauen.'' 13 ''And that he is {{ls}}o careful to admoni{{ls}}h them, knovving that his death is at hand, knovving al{{ls}}o mo{{ls}}t certainly the comming of Chri{{ls}}t by the vvitnes of the Father him {{ls}}elf, as al{{ls}}o by the Prophets. Concerning vvhom he vvarneth them that they folovv not priuate {{ls}}pirites, but the holy Gho{{ls}}t ({{ls}}peaking novv in the Church.)''}}
 

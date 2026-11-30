@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Iob.}}|1101}}</noinclude>{{hwe|cedingly|excedingly|title=excedingly}}. {{verse|chapter=35|verse=16|align=float}}† Therfore Iob in vaine openeth his mouth, and without knowledge multiplieth wordes.
 
-{{c|{{larger|{{sc|Chap. XXXVI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|36|Chap. XXXVI.}}}}}}}}
 
 {{c|''Yet further Eliu sheweth, that God by his powre and wi{{ls}}dome geueth to euerie one that is iu{{ls}}t.'' 16. ''inferring (fal{{ls}}ly) that al Iobs affliction is for his {{ls}}innes.'' 22. ''di{{ls}}cour{{ls}}ing {{ls}}til of Gods powre, wi{{ls}}dom, and prouidence.''}}
 

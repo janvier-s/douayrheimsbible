@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|696|{{sc|Third Booke}}|Salomon.}}</noinclude>{{c|{{larger|{{sc|Chap. IIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|696|{{sc|Third Booke}}|Salomon.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
 {{c|''Chiefe men of Salomons kingdom are recited by their names, and offices.'' 22. ''likewi{{ls}}e the proui{{ls}}ion of victuals for his hou{{ls}}e,'' 26. ''the number of his hor{{ls}}es,'' 29. ''his wi{{ls}}edom excelleth al others.'' 32. ''he writte manie parables and ver{{ls}}es, and lernedly di{{ls}}cour{{ls}}ed of al thinges.''}}
 

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Io{{ls}}eph.|{{sc|Genesis.}}|119}}</noinclude>{{c|{{larger|{{sc|Chap. XXXVIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Io{{ls}}eph.|{{sc|Genesis.}}|119}}</noinclude>{{c|{{larger|{{sc|{{Chapter|38|Chap. XXXVIII.}}}}}}}}
 
 {{c|''Iudas hauing three {{ls}}onnes by a Chananite.'' 6. ''marieth the fir{{ls}}t, and after his death, the {{ls}}econd to Thamar.'' 10. ''VVho al{{ls}}o dying, he delayeth to match the third VVith her.'' 15. ''But him {{ls}}elfe begetteth of her (taking her for a harlote) two {{ls}}onnes twinnes, Phares and Zara.''}}
 

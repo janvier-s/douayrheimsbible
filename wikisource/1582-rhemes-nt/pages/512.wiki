@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|484|{{sc|the second epistle of s. pavl}}|{{sc|Cha. VIII.}}}}</noinclude>{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|484|{{sc|the second epistle of s. pavl}}|{{sc|Cha. VIII.}}}}</noinclude>{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''By the example of the poore Macedonians he exhorteth them to contribute largely vnto the Church of Hieru{{ls}}alem,'' 7 ''and by prai{{ls}}ing of them,'' 9 ''and by the example of Chri{{ls}}t.'' 14 ''and by their ovvne {{ls}}piritual profite in being partakers of that Churches merites,'' 16 ''and by commending the collectors that he {{ls}}endeth.''}}
 

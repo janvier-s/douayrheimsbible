@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Samuel. Saul.|{{sc|Of Kinges.}}|601}}</noinclude>{{c|{{larger|{{sc|Chap. XV.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Samuel. Saul.|{{sc|Of Kinges.}}|601}}</noinclude>{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
 {{c|''Saul is commanded vtterly to de{{ls}}troy the Amalecites.'' 8. ''but he taking Agag their king {{ls}}pareth his life, & chiefe of the praye.'' 10. ''For which di{{ls}}obedience (''20. ''though pretending that the be{{ls}}t thinges were re{{ls}}erued for {{ls}}acrifice) he is depo{{ls}}ed from his kingdom.'' 24. ''Then acknowledgeth his fault.'' 32. ''Samuel cutteth Agag in peeces'' 35. ''and mourneth for Saul.''}}
 

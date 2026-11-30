@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1026|{{sc|Ivdith.}}|}}</noinclude>guard {{ls}}aid to him: Who can contemne the people of the Hebrewes, which haue {{sup|∷}} {{outside L|∷ S. Fulgentius probably iudgeth that Iudith was now about fourtie yeares old. ''Epi{{ls}}t.''2.''cap.''6.}} {{ls}}o beautiful wemē, that we should not worthely fight again{{ls}}t them for the{{ls}}e? {{verse|chapter=10|verse=19|align=float}}† Iudith therfore {{ls}}eeing Holofernes {{ls}}itting in a canopie, which was wouen of purple, and gold, and emerauld, and pretious {{ls}}tones: {{verse|chapter=10|verse=20|align=float}}† and when she had looked in his face, she adored him, falling pro{{ls}}trate vpon the ground. And the {{ls}}eruantes of Holofernes lifted her vp, their lord commanding it.
 
-{{c|{{larger|{{sc|Chap. XI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
 {{c|''Holofernes demanding Iudith the cau{{ls}}e of her coming:'' 4, ''she deceiueth him with a probable narration.''}}
 

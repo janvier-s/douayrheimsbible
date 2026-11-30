@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|828|{{sc|First Booke Of}}|Genealogies.}}</noinclude>God tooke away before them. {{verse|chapter=5|verse=26|align=float}}† And the God of I{{ls}}rael ray{{ls}}ed vp the {{ls}}pirit of Phul king of the A{{ls}}{{ls}}yrians, and the {{ls}}pirit of Thelgathphalna{{ls}}ar king of A{{ls}}{{ls}}ur: and he tran{{ls}}ported Ruben, and Gad, and the halfe tribe of Mana{{ls}}{{ls}}es, and brought them into Lahela, and into Habor, and to Ara, and to the riuer of Gozan, vntil this day.
 
-{{c|{{larger|{{sc|Chap. VI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
 {{c|''The genealogies of Leui,'' 4. ''with the right line of Aaron by Eleazar to Io{{ls}}adech, high prie{{ls}}t in the captiuitie of Babylon,'' 16. ''other progenies of his three {{ls}}onnes; Ger{{ls}}on, Caath, and Merari,'' 31. ''with their offices in the temple:'' 49. ''only Aarons {{ls}}onnes admitted to prie{{ls}}thood.'' 54. ''Particular po{{ls}}{{ls}}e{{ls}}{{ls}}ions of the Leuites dwelling among{{ls}}t the other tribes.''}}
 

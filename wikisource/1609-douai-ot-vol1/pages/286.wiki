@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|266|{{sc|Leviticvs.}}|Sacrifices.}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|266|{{sc|Leviticvs.}}|Sacrifices.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''How the pacifique ho{{ls}}tes mu{{ls}}t be offered of beues,'' 6. ''shepe,'' 7. ''lambes,'' 12. ''and goates.''}}
 

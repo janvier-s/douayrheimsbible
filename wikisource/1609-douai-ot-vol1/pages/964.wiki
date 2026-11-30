@@ -1,7 +1,7 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|944||}}</noinclude>{{c|{{xx-larger|THE FIRST BOOKE}}}}
 {{c|{{x-larger|OF ESDRAS.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Cyrus king of Per{{ls}}ia moued by diuine in{{ls}}piration, relea{{ls}}eth Gods people from captiuitie, with licen{{ls}}e to returne and build the Temple in Ieru{{ls}}alem:'' 7. ''re{{ls}}toring the holie ve{{ls}}{{ls}}el, which Nabuchodono{{ls}}or had taken from thence.''}}
 

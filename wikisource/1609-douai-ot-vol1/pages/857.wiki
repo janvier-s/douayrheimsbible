@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Saul.|{{sc|Paralipomenon.}}|837}}</noinclude>{{c|{{larger|{{sc|Chap. X.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Saul.|{{sc|Paralipomenon.}}|837}}</noinclude>{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
 {{c|''King Saul with his three {{ls}}onnes are {{ls}}laine by the Phili{{ls}}tians.'' 8. ''Who {{ls}}poile the armie and carie away Sauls head.'' 11. ''The men of Iabes Galaad burie his bodie and his {{ls}}onnes, fa{{ls}}ting for them {{ls}}euen daies. And the kingdom is tran{{ls}}lated to Dauid.''}}
 

@@ -21,6 +21,7 @@ Checks (E = error, W = warning):
   E-tpl-italic italics open across a {{MarginNote}} or any template with '' inside (breaks the layout)
   E-foot-ital italics unbalanced in the running head or the footer
   E-status    <pagequality> level 3 or more without a named proofreader
+  E-chapter   a body chapter heading without {{Chapter|N|…}}, or N not the chapter of the next verse on the page
   E-verse     verse numbers out of order, repeated or skipped (across pages, per chapter)
   E-darkmode  table style contains 'background' (triggers MediaWiki night-mode color:#202122) or '!' (th header borders/shading)
   E-lemma-split  the annotation mark ‖ splits a word (a lemma offset off by some letters)
@@ -121,7 +122,8 @@ _TAG_OR_ATTR = re.compile(r'<[^>]+>|\b[a-zA-Z0-9_-]+="[^"]*"')
 _J_WORD = re.compile(r'\b[A-Za-z]*[jJ][A-Za-z]*\b')
 _ROMAN_J = re.compile(r'[ivxlcdm]+j', re.I)
 _LATIN_IJ = re.compile(r'[A-Za-z]*(?:ij|ji)(?:s|ms?|mes|ns)?')
-_CHAP_OR_ANNOT = re.compile(r'\{\{c\|\{\{larger\|(?:\{\{sc\|Chap|A N N O T)')
+_CHAP_OR_ANNOT = re.compile(r'\{\{c\|\{\{larger\|(?:\{\{sc\|(?:\{\{Chapter\|\d+\|)?Chap|A N N O T)')
+_CHAP_HEAD = re.compile(r'\{\{c\|\{\{larger\|\{\{sc\|(\{\{Chapter\|(\d+)\|)?Chap\.')
 
 
 def rh_cells(block):
@@ -349,6 +351,16 @@ def _check_tables(n, body, out):
 _UNMARKED = _unmarked_pages()
 
 
+def _check_chapters(n, body, out):
+    for m in _CHAP_HEAD.finditer(body):
+        if not m.group(1):
+            out.append(('E-chapter', n, 'chapter heading without {{Chapter|N|…}} anchor'))
+            continue
+        v = VERSE.search(body, m.end())
+        if v and int(v.group(1) or v.group(3)) != int(m.group(2)):
+            out.append(('E-chapter', n, f'{{{{Chapter|{m.group(2)}|…}}}} but the next verse is in chapter {v.group(1) or v.group(3)}'))
+
+
 def _check_verses(n, t, body, last_ch, last_v, midpage_resets, out):
     for m in VERSE.finditer(body):
         ch, v = int(m.group(1) or m.group(3)), int(m.group(2) or m.group(4))
@@ -469,6 +481,7 @@ def lint(d, ov=None):
         foot = blocks[-1] if len(blocks) > 1 else ''
         body_lines = body.split('\n')
         _check_structure(n, t, body, blocks, foot, out)
+        _check_chapters(n, body, out)
         _check_italics_bold(n, body, blocks, foot, out)
         _check_templates_margins(n, t, body, body_lines, out)
         bodies[n] = body

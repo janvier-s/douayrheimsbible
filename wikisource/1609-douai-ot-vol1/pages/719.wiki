@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Salomon.|{{sc|Of Kinges.}}|699}}</noinclude>Hiram hewed: moreouer the Giblians prepared timber and {{ls}}tones, to build the hou{{ls}}e.
 
-{{c|{{larger|{{sc|Chap. VI.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
 {{c|''In the yeare foure hundred and foure {{ls}}core after the I{{ls}}raelites came from Ægypt, Salomon, the fourth yeare of his reigne, beginneth to build the Temple.'' 2. ''The principal partes with the greatnes, forme, and ornamentes thereof are de{{ls}}cribed.'' 38. ''It is in building {{ls}}euen yeares.''}}
 

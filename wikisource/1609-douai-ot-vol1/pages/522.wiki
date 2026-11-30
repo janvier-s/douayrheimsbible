@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|502|{{sc|Iosve.}}|Surueyers diuide {{ls}}euen partes.}}</noinclude>{{c|{{larger|{{sc|Chap. XVIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|502|{{sc|Iosve.}}|Surueyers diuide {{ls}}euen partes.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|18|Chap. XVIII.}}}}}}}}
 
 {{c|''From the campe of I{{ls}}rael in Silo {{ls}}urueyers are {{ls}}ent to diuide the re{{ls}}t of the Land into {{ls}}euen partes, for the {{ls}}euen tribes yet without portions.'' 10. ''VVhich being donne, Io{{ls}}ue ca{{ls}}teth lottes for them,'' 11. ''and the fir{{ls}}t lotte falleth to Beniamim,'' 12. ''who{{ls}}e part is de{{ls}}cribed by the limites,'' 21. ''with the names of the principal cities.''}}
 

@@ -2,7 +2,7 @@
 {{c|{{x-larger|IOSVE, IN HEBREW}}}}
 {{c|{{larger|IEHOSVA.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Io{{ls}}ue encoreged by our Lord,'' 10. ''admonisheth the people to prepare them{{ls}}elues to pa{{ls}}{{ls}}e ouer Iordan;'' 12. ''and al the able men of the tribes of Ruben, Gad, and halfe Mana{{ls}}{{ls}}es to march armed before the re{{ls}}t.'' 16. ''Al promi{{ls}}e to doe what{{ls}}oeuer he commandeth.''}}
 

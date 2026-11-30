@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||991}}</noinclude>{{c|{{xx-larger|THE BOOKE OF TOBIAS.}}}}
 
-{{outside R|{{sc|This}} booke is read at Mattins the third weke of September.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside R|{{sc|This}} booke is read at Mattins the third weke of September.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Tobias of the tribe of Nephthali, neuer communicateth in Ierobams {{ls}}ci{{ls}}me.'' 9. ''teacheth his {{ls}}onne to feare God, and flee {{ls}}inne.'' 11. ''Being in captiuitie eateth not forbidden meates, as others do.'' 13. ''Among{{ls}}t other workes of mercie, he lendeth tenne talentes of {{ls}}iluer to Gabelus.'' 21. ''Is per{{ls}}ecuted and {{ls}}poyled.'' 24. ''Shorty the king being {{ls}}laine, he recouereth libertie and his goodes.''}}
 

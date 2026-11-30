@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Cyrus.|{{sc|Of Esdras.}}|945}}</noinclude>{{hwe|lettes|goblettes|title=goblettes}} of gold thirtie, {{verse|chapter=1|verse=10|align=float}}† goblettes of {{ls}}iluer of the {{ls}}econd order, foure hundred tenne: other ve{{ls}}{{ls}}els a thou{{ls}}and. {{verse|chapter=1|verse=11|align=float}}† Al the ve{{ls}}{{ls}}els of gold and {{ls}}iluer, fiue thou{{ls}}and foure hundred: Sa{{ls}}{{ls}}aba{{ls}}ar tooke al with them, that went vp from the tran{{ls}}migration of Babylon into Ieru{{ls}}alem.
 
-{{c|{{larger|{{sc|Chap. II.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
 {{c|''The names and number of {{ls}}pecial men, which returned vnder the conduct of Zorobabel into Ieru{{ls}}alem.'' 66. ''their {{ls}}ub{{ls}}tance of cattel,'' 68. ''and their oblations for the reedifying of the Temple.''}}
 

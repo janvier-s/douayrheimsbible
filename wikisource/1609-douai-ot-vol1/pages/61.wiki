@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Sem.|{{sc|Genesis.}}|41}}</noinclude>{{c|{{larger|{{sc|Chap. X.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Sem.|{{sc|Genesis.}}|41}}</noinclude>{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
 {{c|''The genealogie of Noes children, by whom the world was increa{{ls}}ed againe, after the floud.''}}
 

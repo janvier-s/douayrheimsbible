@@ -4,7 +4,7 @@
 
 {{verse|chapter=11|verse=44|align=float}}† Ozia an A{{ls}}tarothite, Samma, and Iehiel the {{ls}}onnes of Hotham an Arorite, {{verse|chapter=11|verse=45|align=float}}† Iedihel the {{ls}}onne of Zamri, and Ioha his brother a Tho{{ls}}aite, {{verse|chapter=11|verse=46|align=float}}† Eliel a Mahumite, and Ictibai, and Io{{ls}}aia the {{ls}}onnes of Elnaim, and Iethma a Moabite, Eliel, and Obed, and Ia{{ls}}iel of Ma{{ls}}obia.
 
-{{c|{{larger|{{sc|Chap. XII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|12|Chap. XII.}}}}}}}}
 
 {{c|''Who folowed dauid when he fled from Saul.'' 23. ''And who came into Hebron to make him king.''}}
 

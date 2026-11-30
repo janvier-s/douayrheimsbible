@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Of I{{ls}}rael Achab.|{{sc|Of Kinges.}}|751}}</noinclude>{{c|{{larger|{{sc|Chap. XX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Of I{{ls}}rael Achab.|{{sc|Of Kinges.}}|751}}</noinclude>{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
 
 {{c|''The Syrians threatning and be{{ls}}ieging Samaria,'' 13. ''God {{ls}}ignifieth by a prophet to Achab, that he shal haue the victorie.'' 20. ''Which he obtaineth.'' 23. ''Al{{ls}}o the {{ls}}econd yeare fighting in the champaine.'' 31. ''But {{ls}}auing the king of Syrians life, and making league with him,'' 35. ''one of the children of the prophetes being {{ls}}laine, for not {{ls}}tryking when he was {{ls}}o commanded,'' 37. ''an other denounceth reuenge to Achab, for not killing the Syrian King.''}}
 

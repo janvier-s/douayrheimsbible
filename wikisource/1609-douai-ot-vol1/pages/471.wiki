@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|and cur{{ls}}es|{{sc|Devteronomie.}}|451}}</noinclude>Amen. {{verse|chapter=27|verse=26|align=float}}† Cur{{ls}}ed be he that obydeth not in the wordes of this law, and fulfilleth them not in worke. and al the people shal {{ls}}ay: Amen.
 
-{{c|{{larger|{{sc|Chap. XXVIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|28|Chap. XXVIII.}}}}}}}}
 
 {{c|''Diuers ble{{ls}}{{ls}}ings are promi{{ls}}ed to the ob{{ls}}eruers of Gods commandmentes.'' 15. ''and cur{{ls}}es threatned to tran{{ls}}gre{{ls}}{{ls}}ors.''}}
 

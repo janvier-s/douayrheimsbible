@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|628|{{sc|First Booke}}|Saul. Dauid.}}</noinclude>thinges. {{verse|chapter=26|verse=22|align=float}}† And Dauid an{{ls}}wering, {{ls}}ayd: Behold the kings {{ls}}peare, let one of the kings {{ls}}eruants pa{{ls}}{{ls}}e, and take it. {{verse|chapter=26|verse=23|align=float}}† And our Lord wil reward euerie one according to his iu{{ls}}tice, and fidelitie: for our Lord hath deliuered thee this day into my hand, & I would not extend my hand vpon the annointed of our Lord. {{verse|chapter=26|verse=24|align=float}}† And as thy life hath bene magnified to day in myne eies, {{ls}}o be my life magnified in the eies of our Lord, and deliuer he me from al di{{ls}}tre{{ls}}{{ls}}e. {{verse|chapter=26|verse=25|align=float}}† Saul therefore {{ls}}ayd to Dauid: Ble{{ls}}{{ls}}ed art thou my {{ls}}onne Dauid: and truly doing thou shalt doe, and preuayling thou shalt preuaile. And Dauid went into his way, and Saul returned into his place.
 
-{{c|{{larger|{{sc|Chap. XXVII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|27|Chap. XXVII.}}}}}}}}
 
 {{c|''Dauid for more {{ls}}ecuritie goeth againe to Achis king of Geth,'' 5. ''obtaineth of him the citie of Siceleg, (''6. ''by which meanes it becometh {{ls}}ubiect to the kinges of Iuda)'' 8. ''and maketh prayes vpon the enemies of King Achis.''}}
 

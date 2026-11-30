@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|542|{{sc|the epistle of s. pavl}}|{{sc|Cha. III.}}}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|542|{{sc|the epistle of s. pavl}}|{{sc|Cha. III.}}}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''He exhorteth to mortifie and put of al corrupt maners of the old man, and to put on {{ls}}uch vertues as are for the nevv man.'' 18 ''In particular al{{ls}}o, vviues and hu{{ls}}bands, children and parents, {{ls}}eruants and mai{{ls}}ters, ech {{ls}}ort to do their duetie.''}}
 

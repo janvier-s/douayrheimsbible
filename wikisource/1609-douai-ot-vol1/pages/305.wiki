@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|vncleane.|{{sc|Leviticvs.}}|285}}</noinclude>daies in the bloud of her purification: No holie thing shal she touch, neither shal she enter into the Sanctuarie, vntil the daies of her purification be expired. {{verse|chapter=12|verse=5|align=float}}† But if she beare a woman child, she shal be vncleane two weekes, according to the cu{{ls}}tome of the fluxe of her flowers, and {{ls}}ixtie {{ls}}ix daies she shal remaine in the bloud of her purification. {{verse|chapter=12|verse=6|align=float}}† And when the daies of her purification are expired, for a {{ls}}onne, or for a daughter, she shal bring a lambe of a yeare old for an holocau{{ls}}t, and a young pigeon or a turtle for {{ls}}inne, to the dore of the tabernacle of te{{ls}}timonie, and shal deliuer them to the prie{{ls}}t, {{verse|chapter=12|verse=7|align=float}}† who shal offer them before our Lord, and shal pray for her, and {{ls}}o she shal be clean{{ls}}ed from the fluxe of her bloud. this is the lawe for her that beareth a man child or woman child. {{verse|chapter=12|verse=8|align=float}}† And if her hand finde not, neither is able to offer a lambe, she shal take two turtles, or two young pigeons, one for an holocau{{ls}}t, and an other for {{ls}}inne. and the prie{{ls}}t shal pray for her, and {{ls}}o she shal be clean{{ls}}ed.
 
-{{c|{{larger|{{sc|Chap. XIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
 {{c|''The law concerning lepro{{ls}}ie in men,'' 47. ''and in garments.''}}
 

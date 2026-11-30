@@ -2,7 +2,7 @@
 {{c|{{x-larger|EXODVS. IN HEBREW}}}}
 {{c|{{larger|VEELLE SEMOTH.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''The {{ls}}mal number of I{{ls}}raelites much increa{{ls}}ing in Ægypt,'' 6. ''e{{ls}}pecially after the death of Io{{ls}}eph and his brethren,'' 8. ''a new king, that knew not Io{{ls}}eph in vaine {{ls}}triueth to hinder their multiplication,'' 11. ''by impo{{ls}}ing workes vpon them,'' 15. ''and by commanding to kil,'' 22. ''and to drowne al the mal-children of them. God in the meane time rewardeth the midwiues, that fearing him, killed not the children.''}}
 

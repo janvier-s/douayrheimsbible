@@ -1,7 +1,7 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||655}}</noinclude>{{c|{{xx-larger|THE FIRST EPISTLE}}}}
 {{c|{{x-larger|OF PETER THE APOSTLE.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''He comforteth them in their per{{ls}}ecutions (being now by Bapti{{ls}}me made the children of God) vvith the hope of their heauenly inheritance:'' 6 ''{{ls}}hewing how meritorious it is for them to be {{ls}}o con{{ls}}tant in faith,'' 10 ''and confirming them therein vvith the authoritie of the Prophets and of the Holy Gho{{ls}}t.'' 15 ''Exhorting them to liue al{{ls}}o accordingly in al holines,'' 15 ''con{{ls}}idering the holines of God, the vprightnes of his iudgement, the price of their redemption by Chri{{ls}}t,'' 22 ''and the vertue of the {{ls}}eede in them (Which is grace regeneratiue in Bapti{{ls}}me) foretold by the Prophet al{{ls}}o.''}}
 

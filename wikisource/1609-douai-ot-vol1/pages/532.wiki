@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|512|{{sc|Iosve.}}|Io{{ls}}ue exhorteth}}</noinclude>{{c|{{larger|{{sc|Chap. XXIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|512|{{sc|Iosve.}}|Io{{ls}}ue exhorteth}}</noinclude>{{c|{{larger|{{sc|{{Chapter|23|Chap. XXIII.}}}}}}}}
 
 {{c|''Io{{ls}}ue being old admonisheth the people to keepe Gods commandementes.'' 12. ''and to auoide mariages, and al {{ls}}ocietie with gentiles, le{{ls}}t falling to idolatrie God as certainly punish them, as he hath benne benificial, and bountiful to them.''}}
 

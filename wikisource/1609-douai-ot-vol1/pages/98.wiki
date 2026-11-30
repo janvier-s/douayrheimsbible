@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|78|{{sc|Genesis.}}|Abraham.}}</noinclude>{{verse|chapter=23|verse=20|align=float}}† And the field was made {{ls}}ure to Abraham, and the caue, that was in it, for a po{{ls}}{{ls}}e{{ls}}{{ls}}ion to burie in, of the Children of Heth.
 
-{{c|{{larger|{{sc|Chap. XXIIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|24|Chap. XXIIII.}}}}}}}}
 
 {{c|''Abrahams {{ls}}eruant adiured and {{ls}}ent by him into Me{{ls}}opotamia, to {{ls}}eke a wife for I{{ls}}aac,'' 12. ''prayeth to God for a {{ls}}igne, findeth Rebecca,'' 34. ''and demanding her for this purpo{{ls}}e,'' 50. ''with her parents,'' 58. ''and her owne con{{ls}}ent, she goeth with him,'' 67. ''is maried to I{{ls}}aac: who therby is comforted for the death of his mother.''}}
 

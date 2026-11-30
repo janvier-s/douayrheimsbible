@@ -2,7 +2,7 @@
 {{c|{{x-larger|EPISTLE OF PAVL TO}}}}
 {{c|{{larger|TIMOTHEE.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''He recommendeth vnto him, to inhibite certaine Ievves vvho iangled of the Lavv as though it vvere contrarie to his preaching.'' 11 ''Again{{ls}}t vvhom he auoucheth his mini{{ls}}terie, though he acknovvledge his vnvvorthines.''}}
 

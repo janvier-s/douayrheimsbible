@@ -2,7 +2,7 @@
 {{c|{{x-larger|VITICVS, IN HEBREW}}}}
 {{c|{{larger|VAICRA.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Diuers rites in oering holocau{{ls}}tes, as wel of cattle,'' 14. ''as of birdes.''}}
 

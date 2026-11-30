@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|860|{{sc|First Booke Of}}|Dauid.}}</noinclude>al{{ls}}o did ca{{ls}}t lottes agayn{{ls}}t their brethren the {{ls}}onnes of Aaron before Dauid the king and Sadoc, and Ahimelech, and the princes of the Prie{{ls}}tlie and Leuitical families, as wel the elder as the yonger. Lotte diuided al equally.
 
-{{c|{{larger|{{sc|Chap. XXV.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|25|Chap. XXV.}}}}}}}}
 
 {{c|''Foure {{ls}}onnes of A{{ls}}aph, {{ls}}ix of Idithun, and fourtene of Heman, chiefe mu{{ls}}icians,'' 7. ''with their brethren in al two hundred and four{{ls}}core,'' 8. ''are di{{ls}}tributed by Lottes, in foure and twentie companies, to {{ls}}erue in the temple.''}}
 

@@ -2,7 +2,7 @@
 {{c|{{x-larger|SAMVEL, WHICH WE CAL THE}}}}
 {{c|{{larger|SECOND OF KINGES.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Dauid hearing that Saul and Ionathas are {{ls}}laine,'' 11. ''mourneth with al his familie, weeping and fa{{ls}}ting.'' 13. ''cau{{ls}}eth him to be {{ls}}laine who affirmed that he had killed king Saul.'' 18. ''He traineth vp archers.'' 19. ''and inuiteth al{{ls}}o al I{{ls}}rael to mourne.''}}
 

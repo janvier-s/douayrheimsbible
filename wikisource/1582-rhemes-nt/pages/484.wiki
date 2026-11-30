@@ -10,7 +10,7 @@
 
 25. ''Schi{{ls}}me in the body.''] {{outside L|Schi{{ls}}me.}}As Charitie and vnitie of {{ls}}pirit, is the proper bond and vveale of the common Body: {{ls}}o is diui{{ls}}ion or Schi{{ls}}me, vvhich is the interruption of peace and mutual Societie betvvene the partes of the {{ls}}ame, the {{ls}}pecial plague of the Church, and as odious to God as rebellion to the temporal Soueraine.
 
-{{c|{{larger|{{sc|Chap. XIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
 {{c|''That aboue al other Giftes they {{ls}}hould {{ls}}eeke after Charitie: as that vvithout vvhich nothing profiteth,'' 4 ''and vvhich doth al as it is to be done, and remaineth al{{ls}}o in heauen.''}}
 

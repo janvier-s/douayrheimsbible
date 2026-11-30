@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1054|{{sc|Esther.}}|}}</noinclude>{{c|{{larger|{{sc|Chap. XIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1054|{{sc|Esther.}}|}}</noinclude>{{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
 {{c|''A copie of the epi{{ls}}tle which Aman {{ls}}ent to al prouinces to de{{ls}}troy the Iewes.'' 8. ''And Mardocheus his prayer for the people.''}}
 

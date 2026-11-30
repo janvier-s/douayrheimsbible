@@ -8,7 +8,7 @@
 
 47. ''Increa{{ls}}ed.''] {{outside L|{{lang|grc|Προσετίθει τῇ ἐκκλησίᾳ}}}}Moe and moe were added to the Church (as the Greeke {{outside R|''{{lang|grc|προσετίθει τῇ ἐκκλησίᾳ}}.''}}more plainely expre{{ls}}{{ls}}eth) that we may {{ls}}ee the vi{{ls}}ible propagation & increa{{ls}}e of the {{ls}}ame: from which time a diligent man may deduce the very {{ls}}ame vi{{ls}}ible Societie of men ioyned in Chri{{ls}}t, through the whole booke, and afterward by the Eccle{{ls}}ia{{ls}}tical {{ls}}torie, downe til our daies, again{{ls}}t the preten{{ls}}ed inui{{ls}}ible Church of the Heretikes.
 
-{{c|{{larger|{{sc|Chap. III.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''A miracle, and a Sermon of Peters to the people, {{ls}}hewing that {{sc|Iesvs}} is Chri{{ls}}t, and exhorting them to faith in him and penance for their {{ls}}innes, and {{ls}}o they {{ls}}hal haue by him (in Bapti{{ls}}me) the Benediction which was promi{{ls}}ed to Abraham.''}}
 

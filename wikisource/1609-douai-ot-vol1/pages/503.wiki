@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Hai de{{ls}}troyed|{{sc|Iosve.}}|483}}</noinclude>remaineth vntil this pre{{ls}}ent day. And the furie of our Lord was auerted from them. And the name of that place was called, The valley of Achor, vntil this day.
 
-{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''By {{ls}}tratageme of an ambushment the citie of Hai is taken and burned, and al the inhabitantes {{ls}}laine.'' 29. ''the king hanged.'' 30. ''An Altar built, sacrifice offered,'' 32. ''the law written in {{ls}}tones, the people ble{{ls}}{{ls}}ed, and the ble{{ls}}{{ls}}inges and cur{{ls}}inges read before them al.''}}
 

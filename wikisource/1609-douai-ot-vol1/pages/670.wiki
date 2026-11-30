@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|650|{{sc|Second Booke}}|Dauid.}}</noinclude>the{{ls}}e good thinges. {{verse|chapter=7|verse=29|align=float}}† Beginne therefore, and ble{{ls}}{{ls}}e the hou{{ls}}e of thy {{ls}}eruant, that it may be for euer before thee: becau{{ls}}e thou Lord God ha{{ls}}t {{ls}}poken, by thy ble{{ls}}{{ls}}ing shal the hou{{ls}}e of thy {{ls}}eruant be ble{{ls}}{{ls}}ed for euer.
 
-{{c|{{larger|{{sc|Chap. VIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
 {{c|''Diuers nations and countries to which I{{ls}}rael payed tribute, are {{ls}}ubdued by Dauid, and pay tribute to I{{ls}}rael.'' 16. ''Chief officers are mentioned.''}}
 

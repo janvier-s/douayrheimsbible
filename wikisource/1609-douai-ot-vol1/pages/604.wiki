@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|584|{{sc|First Booke}}|Samuel.}}</noinclude>our Lord God this holie one? and to whom shal he goe vp from vs? {{verse|chapter=6|verse=21|align=float}}† And they {{ls}}ent me{{ls}}{{ls}}engers to the inhabitantes of Caria Thiarim, {{ls}}aying: The Phili{{ls}}tijms haue brought backe the arke of our Lord, come downe & fetch it backe vnto you.
 
-{{c|{{larger|{{sc|Chap. VII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''The Arke is brought to the hou{{ls}}e of Abinadab in Gabaa,'' 3. ''By Samuels exhortation, the people ca{{ls}}t away the idols and {{ls}}erue only God.'' 10. ''Samuel offering {{ls}}acrifice and praying, I{{ls}}rael preuaileth again{{ls}}t the Phili{{ls}}thijms.''}}
 

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Of Kinges.}}|623}}</noinclude>{{c|{{larger|{{sc|Chap. XXV.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Dauid.|{{sc|Of Kinges.}}|623}}</noinclude>{{c|{{larger|{{sc|{{Chapter|25|Chap. XXV.}}}}}}}}
 
 {{c|''Samuel dieth and is mourned.'' 3. ''Dauid reque{{ls}}ting,'' 10. ''and not obtaining victuals of Nabal,'' 13. ''threatneth to kil him.'' 14 ''But his wife Abigail prudently preuenteth the reuenge,'' 18. ''by {{ls}}ending victuals,'' 23. ''and geuing good wordes.'' 37. ''Al which when Nabal vnder{{ls}}tandeth, he fainteth, and after tenne dayes dieth'' 39. ''Dauid marieth Abigail:'' 43. ''al{{ls}}o Achinoam:'' 44. ''and his wife Michol is geuen to an other.''}}
 

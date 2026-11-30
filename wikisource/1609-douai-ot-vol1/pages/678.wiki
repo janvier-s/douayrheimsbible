@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|658|{{sc|Second Booke}}|Dauid.}}</noinclude>{{c|{{larger|{{sc|Chap. XIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|658|{{sc|Second Booke}}|Dauid.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
 {{c|''Amnon rauisheth Thamar.'' 20. ''For which Ab{{ls}}alom killeth him.'' 37. ''and flyeth into Ge{{ls}}{{ls}}ur.''}}
 

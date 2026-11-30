@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|746|{{sc|Third Booke}}|Achab. Elias}}</noinclude>thee, returne into his bodie. {{verse|chapter=17|verse=22|align=float}}† And our Lord heard the voice of Elias: and the {{ls}}oule of the child returned into him, and he reuiued. {{verse|chapter=17|verse=23|align=float}}† And Elias tooke the childe, and brought him downe from the vpper chamber into the lower hou{{ls}}e, and deliuered him to his mother, and {{ls}}ayd to her: Behold thy {{ls}}onne liueth. {{verse|chapter=17|verse=24|align=float}}† And the woman {{ls}}ayd to Elias: Now, in this I haue knowen that thou art a man of God, and the word of our Lord in the mouth is true.
 
-{{c|{{larger|{{sc|Chap. XVIII.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|18|Chap. XVIII.}}}}}}}}
 
 {{c|''The third yeare of famine, Elias meeting the chief gouernour of Achabs hou{{ls}}e, hardly per{{ls}}wadeth him to tel Achab, that he is pre{{ls}}ent.'' 17. ''Achab blameth Elias; but Elias freely auoucheth that not he, but Achab trubleth I{{ls}}rael.'' 19. ''By a miracle foure hundred and fiftie fal{{ls}}prophetes are conuinced,'' 40. ''and are {{ls}}laine.'' 41. ''Elias prayeth and it rayneth.''}}
 

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|588|{{sc|First Booke}}|Samuel. Saul.}}</noinclude>{{c|{{larger|{{sc|Chap. IX.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|588|{{sc|First Booke}}|Samuel. Saul.}}</noinclude>{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
 {{c|''Saul by occa{{ls}}ion of {{ls}}eeking his fathers a{{ls}}{{ls}}es cometh to Samuel.'' 15. ''Who had a reuelation of his coming, and a commandment to annoint him.'' 22. ''He is entertained and lodged with Samuel.''}}
 

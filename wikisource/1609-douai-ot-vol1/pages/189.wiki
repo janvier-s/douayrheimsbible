@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Moy{{ls}}es.|{{sc|Exodvs.}}|169}}</noinclude>{{c|{{larger|{{sc|Chap. VII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Moy{{ls}}es.|{{sc|Exodvs.}}|169}}</noinclude>{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
 {{c|''Moy{{ls}}es being con{{ls}}tituted as God of Pharao, and Aaron as the prophet of Moy{{ls}}es, they declare Gods commandment to Pharao;'' 10. ''turne the rodde into a {{ls}}erpent;'' 17. ''& the water into bloud, which is the fir{{ls}}t plague.'' 22. ''The magicians doe the like by inchantments, and Pharaos hart is indurate.''}}
 

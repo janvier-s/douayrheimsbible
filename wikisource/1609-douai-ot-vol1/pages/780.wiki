@@ -7,7 +7,7 @@
 {{c|{{x-larger|ACCORDING TO THE HEBREWES,}}}}
 {{c|{{larger|THE SECOND OF MALACHIM.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Ochozias King of I{{ls}}rael con{{ls}}ulting Beelzebub, for his {{ls}}icknes, is blamed by Elias, and fortold, that he shal die.'' 9. ''Fire from heauen deuoureth two capitaines with ech of them fiftie men.'' 13. ''The third by his more mode{{ls}}tie e{{ls}}capeth the like danger,'' 15. ''With him Elias cometh to the King.'' 17. ''The {{ls}}ame King dieth, and his brother Ioram {{ls}}uccedeth.''}}
 

@@ -2,7 +2,7 @@
 {{c|{{x-larger|PARALIPOMENON.}}}}
 {{c|{{larger|IN HEBREW, DIBRE HAIAMIM.}}}}
 
-{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Salomon e{{ls}}tablished in the throne, offereth a thou{{ls}}and ho{{ls}}tes of {{ls}}acrifice,'' 7. ''asking wi{{ls}}dome,'' 12. ''it is geuen him; with riche{{ls}}{{ls}}e, and temporal glorie, which he asked not.'' 14. ''He prouideth manie chariottes and hor{{ls}}emen.''}}
 

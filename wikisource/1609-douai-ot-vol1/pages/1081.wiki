@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||1061}}</noinclude>{{c|{{xx-larger|THE BOOKE OF IOB.}}}}
 
-{{outside R|{{sc|This}} booke is read the two fir{{ls}}t wekes of September.}}{{c|{{larger|{{sc|Chap. I.}}}}}}
+{{outside R|{{sc|This}} booke is read the two fir{{ls}}t wekes of September.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|''Holie Iob offereth {{ls}}acrifice for euerie one of his children,'' 6. ''who{{ls}}e good e{{ls}}tate Satan enuying, by Gods permi{{ls}}sion {{ls}}poyleth him of al his goodes, and children,'' 20. ''for which he being pen{{ls}}iue offendeth not, but thanketh God for al.''}}
 

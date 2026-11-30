@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ioas.|{{sc|Paralipomenon.}}|905}}</noinclude>{{c|{{larger|{{sc|Chap. XXIII.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ioas.|{{sc|Paralipomenon.}}|905}}</noinclude>{{c|{{larger|{{sc|{{Chapter|23|Chap. XXIII.}}}}}}}}
 
 {{c|''Ioiada the Hiegh prie{{ls}}t annoynteth and crowneth Ioas king.'' 12. ''cau{{ls}}eth Athalia to be {{ls}}laine,'' 16. ''idolatrie to be de{{ls}}troyed.'' 18. ''and Gods {{ls}}eruice adnanced.''}}
 

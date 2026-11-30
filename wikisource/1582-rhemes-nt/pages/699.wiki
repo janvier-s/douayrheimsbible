@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|of s. peter.}}|671}}</noinclude>{{c|{{larger|{{sc|Chap. III.}}}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|of s. peter.}}|671}}</noinclude>{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
 {{c|''The{{ls}}e tvvo Epi{{ls}}tles he vvriteth to confirme them in the Apo{{ls}}tles doctrine, and vvarneth them of {{ls}}corners that {{ls}}hal come, and denie Dome{{ls}}day.'' 5 ''Who{{ls}}e vaine argument he an{{ls}}vvereth, and giueth the rea{{ls}}on of Gods {{ls}}o long patience,'' 10 ''exhorting to al holines of life in re{{ls}}pect of that terrible day.'' 16 ''Finally giuing vvarning of {{ls}}uch as mi{{ls}}interprete S. Paules Epi{{ls}}tles & the other Scriptures, and that vve mu{{ls}}t not for any thing fall from the true faith.''}}
 
