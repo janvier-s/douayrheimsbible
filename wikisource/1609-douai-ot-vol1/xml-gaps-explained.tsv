@@ -1,5 +1,2 @@
 # Gaps left in a book's XML span on purpose: book<TAB>pb<TAB>token (as rh.py xml-gaps shows it)<TAB>reason. Read by rh.py xml-gaps status and rh.py status.
 tobias	990	1●	second digit overprinted on the scan (Index p. 1010, margin "chap. 1?"); unreadable, 2026-11-29
-job	1061	⁂	margin note holding only a lost span beside 'Leſt perhaps my' (1:5); the scan (wiki 1081) shows nothing printed in the margin there; candidate for {del-note}, awaiting owner's decision (2026-11-30)
-job	1063	y●ô	print reads 'y:ô happie Engliſh Catholiques' (scan wiki 1083): a mark between y and ô that is not a clear letter; left as a gap (2026-11-30)
-job	1063	●●●	'S. Greg. li. 1. Moral. c. 2. & ●●●': the last word is blotted on the scan (wiki 1083), reads like 'rep?'; JSON has no reading (2026-11-30)
