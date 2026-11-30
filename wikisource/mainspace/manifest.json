@@ -9,9 +9,84 @@
   "sha1": "b2c32be27bd23d469b7af976f04563d3b6d724c8",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Books of the New Testament": {
+  "revid": 16502809,
+  "sha1": "6fb784ae212d768876aef9726b6a1ca7e8206315",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Censure and Approbation": {
+  "revid": 16502810,
+  "sha1": "c1a7058ce735ed73d9499a43f83b8a8c73795f15",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Errata (1582)": {
+  "revid": 16502814,
+  "sha1": "49636edb93817592c7faaaa13b0ab7c64dcbf9f4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Explication of Certain Words": {
+  "revid": 16502815,
+  "sha1": "5a64be015da367c73bc0c8872d87191a0654f8ff",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Jude": {
   "revid": 16502395,
   "sha1": "9bebf00880e7b3ec04f705b99bb998043d470d05",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Of Moses the Author of the Five Books": {
+  "revid": 16502817,
+  "sha1": "f2c31797ba3c1bf839625c49834d440049da7471",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Preface to the Old Testament": {
+  "revid": 16502819,
+  "sha1": "484e980b7122648183eae32a16ed690b00e0f9c3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Signification of the Numbers and Marks": {
+  "revid": 16502820,
+  "sha1": "58d323d2b5bc4fce7a8c940ecd123ea7e4f7671c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Sum and Order of the Evangelical History": {
+  "revid": 16502821,
+  "sha1": "a33dbbf811e9d599249921c8670c257b4dda6a4d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Sum and Partition of the Holy Bible": {
+  "revid": 16502822,
+  "sha1": "d86e1c61834f410ac493b22670a734a2eaa236ba",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Sum of the New Testament": {
+  "revid": 16502824,
+  "sha1": "5b4c300235b7d9ea969a78643b90518dd549ccea",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Sum of the Old Testament": {
+  "revid": 16502826,
+  "sha1": "8f8ffa423b9afee729978222b9261e9385a103d1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Table of Controversies": {
+  "revid": 16502829,
+  "sha1": "0f7dc6e804a700b977820e30430555bcad799b75",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Table of the Epistles and Gospels": {
+  "revid": 16502830,
+  "sha1": "d02e2d58b085d77f85eb3b8a5d91fb17e4c7f917",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Tables after the Acts": {
+  "revid": 16502831,
+  "sha1": "7aa92bc7ae49ce5bd4385056777b8c68a1e69733",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/To the Courteous Reader": {
+  "revid": 16502832,
+  "sha1": "3a5f84d656c9858e402433e490adc85938bf33fa",
   "status": "posted"
  }
 }
