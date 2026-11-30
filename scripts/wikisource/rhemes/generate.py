@@ -587,6 +587,7 @@ def build_stream(book, ann, run=None):
     cfg = run.cfg if run is not None else CFG
     data_dir = run.data if run is not None else DATA
     S = []
+    title_chsec = False  # chapter_pages: the book title took chapter 1's label sentinel
     for chap in book['chapters']:
         ch = chap['chapter']
         if ch == 1:
@@ -658,7 +659,9 @@ def build_stream(book, ann, run=None):
                         tt_p4 = tokens_of(p4, ch=ch, kind='intro')
                         tt_p4[0]['block'] = True
                         S += tt_p4
-                tt = tokens_of(title_wiki, block=True, ch=ch, kind='title')
+                # chapter_pages: the book title opens chapter 1's subpage, so its chapter label begins here
+                title_chsec = run is not None and run.cfg.chapter_pages
+                tt = tokens_of((CHSEC if title_chsec else '') + title_wiki, block=True, ch=ch, kind='title')
                 if hp:  # the woodcut band above the book title, riding on the title's first word
                     tt[0]['text'] = f"{{{{c|[[File:{hp['file']}|{hp['width']}]]}}}}\n" + tt[0]['text']
                 S += tt
@@ -756,8 +759,9 @@ def build_stream(book, ann, run=None):
                 # "THE THIRD part": both words in small caps; "THE fourth part": the lower-case word stays roman
                 m = re.match(r'(\S+(?: [A-Z]{2,}\b)?)(.*)', finish(side, caps=False, run=run))  # the side head sets its own small caps (SIDE_SC)
                 head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((book_name, ch), lambda x: x)(m.group(2)) + '}}'
-            S += tokens_of((CHSEC if run is not None and run.cfg.chapter_pages else '') + head + chapter_head(ch),
-                           block=True, ch=ch, kind='chap')
+            chsec = run is not None and run.cfg.chapter_pages and not title_chsec  # else the title began the label
+            title_chsec = False
+            S += tokens_of((CHSEC if chsec else '') + head + chapter_head(ch), block=True, ch=ch, kind='chap')
             s = re.sub(r'<na>(?:\[\d+\]|\([a-z]\)(?:\[\d+\])?)</na>\s*', '', chap.get('summary', '')).strip()
             for w in SUMMARY_STARS.get((book_name, ch), []):
                 s = s.replace(w, '* ' + w, 1)

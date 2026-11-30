@@ -294,7 +294,7 @@ def test_three_volumes_in_print_order(with_tome2):
     root = render_root(cfg)
     assert 'Second Tome' not in root
     assert ('== Tome 2 (1610) ==\n<pages index="1610 Douai Old Testament.pdf" from=1 to=1 />\n\n'
-            '* [[/Psalms|Psalms]]\n* [[/Proverbs|Proverbs]]\n') in root
+            '{{div col|colwidth=11em}}\n* [[/Psalms|Psalms]]\n* [[/Proverbs|Proverbs]]\n{{div col end}}\n') in root
     assert root.index('Tome 1 (1609)') < root.index('Tome 2 (1610)') < root.index('The New Testament (1582)')
 
 
@@ -329,10 +329,10 @@ def test_chapter_spans_cut_by_the_labels(tmp_path):
 
 
 def test_genesis_has_chapter_subpages(tmp_path):
-    """Genesis (chapter_pages) is too large for one transclusion: its book page keeps the Argument and title,
-    each chapter is a subpage, and the chapter subpages chain from the book page to Exodus."""
+    """Genesis (chapter_pages) is too large for one transclusion: its book page keeps the Argument, each chapter
+    is a subpage (the book title opens Chapter 1), and the chapter subpages chain from the book page to Exodus."""
     g = by_title(load_config(), 'Genesis')
-    assert (g.first, g.last, g.tosection) == (19, 21, 'genesis-intro')
+    assert (g.first, g.last, g.tosection) == (19, 20, None)
     assert [c.chapter for c in g.subpages] == list(range(1, 51))
     c1, c50 = g.subpages[0], g.subpages[-1]
     assert (c1.title, c1.first, c1.fromsection) == ('Genesis/Chapter 1', 21, 'genesis-ch1')

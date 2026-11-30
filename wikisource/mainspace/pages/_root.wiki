@@ -9,7 +9,8 @@
  | year        = c/1582/1610
  | notes       = 
 }}
-
+__NOTOC__
+<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
 == Tome 1 (1609) ==
 <pages index="1609 Doway Old Testament.pdf" from=1 to=2 />
 
@@ -17,6 +18,8 @@
 * [[/Sum and Partition of the Holy Bible|Sum and Partition of the Holy Bible]]
 * [[/Sum of the Old Testament|Sum of the Old Testament]]
 * [[/Of Moses the Author of the Five Books|Of Moses the Author of the Five Books]]
+
+{{div col|colwidth=11em}}
 * [[/Genesis|Genesis]]
 * [[/Exodus|Exodus]]
 * [[/Leviticus|Leviticus]]
@@ -37,10 +40,12 @@
 * [[/Judith|Judith]]
 * [[/Esther|Esther]]
 * [[/Job|Job]]
+{{div col end}}
+
 * [[/To the Courteous Reader|To the Courteous Reader]]
 
 == Tome 2 (1610) ==
-* [[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]
+{{c|[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]}}
 
 == The New Testament (1582) ==
 <pages index="1582 Rhemes New Testament.pdf" from=1 to=1 />
@@ -50,13 +55,15 @@
 * [[/Signification of the Numbers and Marks|Signification of the Numbers and Marks]]
 * [[/Books of the New Testament|Books of the New Testament]]
 * [[/Sum of the New Testament|Sum of the New Testament]]
+
+{{div col|colwidth=11em}}
 * [[/Matthew|Matthew]]
 * [[/Mark|Mark]]
 * [[/Luke|Luke]]
 * [[/John|John]]
-* [[/Sum and Order of the Evangelical History|Sum and Order of the Evangelical History]]
+* ''[[/Sum and Order of the Evangelical History|Sum and Order of the Evangelical History]]''
 * [[/Acts|Acts]]
-* [[/Tables after the Acts|Tables after the Acts]]
+* ''[[/Tables after the Acts|Tables after the Acts]]''
 * [[/Romans|Romans]]
 * [[/1 Corinthians|1 Corinthians]]
 * [[/2 Corinthians|2 Corinthians]]
@@ -79,10 +86,14 @@
 * [[/3 John|3 John]]
 * [[/Jude|Jude]]
 * [[/Apocalypse|Apocalypse]]
+{{div col end}}
+
 * [[/Table of the Epistles and Gospels|Table of the Epistles and Gospels]]
 * [[/Table of Controversies|Table of Controversies]]
 * [[/Explication of Certain Words|Explication of Certain Words]]
 * [[/Errata (1582)|Errata (1582)]]
+
+</div>
 
 {{translation license
 | original = {{PD-old}}

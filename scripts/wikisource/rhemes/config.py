@@ -31,8 +31,9 @@ Keys of a book in books.json (only `first` and `last` are required):
                     every page; false keeps a book on {{MarginNote}} and {{verse}}, [first, last] limits it
                     to those wiki pages
   chapter_pages     the main namespace gives the book one subpage per chapter (…/Genesis/Chapter 1): the
-                    pages label the part before chapter 1 "<book>-intro" and each chapter "<book>-ch<N>",
-                    one label after the other (a book too large for one transclusion: 2 MB post-expand limit)
+                    pages label each chapter "<book>-ch<N>", one label after the other, chapter 1 from the
+                    book title on (owner, 2026-11-30); what comes before the title (the Argument) stays on
+                    the book page (a book too large for one transclusion: 2 MB post-expand limit)
 """
 from typing import NamedTuple
 
