@@ -48,6 +48,35 @@ ROMAN = ['', 'I', 'II', 'III', 'IIII', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'
          'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIIII', 'XXV', 'XXVI', 'XXVII', 'XXVIII']
 
 
+# Where a book's stream also writes the start of the next book (its Argument or opening on a shared
+# page): the sentinel marks the cut and becomes section labels per page (transclusion, WS:BIBLE).
+SEC = '\ue004'
+NEXT_IN_STREAM = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessalonians', '1-timothy': '2-timothy',
+                  '2-timothy': 'titus', 'titus': 'philemon', 'philemon': 'hebrews', 'judges': 'ruth', 'ruth': '1-kings',
+                  '1-kings': '2-kings', '2-kings': '3-kings', '4-kings': '1-paralipomenon',
+                  '1-paralipomenon': '2-paralipomenon', '1-peter': '2-peter', '1-john': '2-john', '2-john': '3-john'}
+
+
+def next_in_stream(book_name):
+    """The book whose start this book's stream writes on its last page, or None."""
+    return NEXT_IN_STREAM.get(book_name) or TRAILING_ARGUMENTS.get(book_name, {}).get('next')
+
+
+def section_split(prev: str, nxt: str) -> str:
+    return '<section end="' + prev + '" /><section begin="' + nxt + '" />'
+
+
+_SPLIT = re.compile(r'<section end="([^"]+)" /><section begin="([^"]+)" />')
+
+
+def wrap_sections(body: str) -> str:
+    """A page that ends one book and starts the next: label both parts."""
+    m = _SPLIT.search(body)
+    if not m:
+        return body
+    return '<section begin="' + m.group(1) + '" />' + body + '<section end="' + m.group(2) + '" />'
+
+
 def chapter_head(ch: int) -> str:
     """A body chapter heading with its {{Chapter}} anchor (#chapter_N, WS:BIBLE); the annotation heading has none."""
     return '{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|Chap. ' + to_roman(ch) + '.}}}}}}}}'
@@ -856,7 +885,7 @@ def build_stream(book, ann, run=None):
             return tag + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
         arg_ital = (book_name in ('1-corinthians', 'judges', 'ruth', '1-kings', '2-kings', '4-kings'))  # italic trailing Arguments
         paras = render_argument_paras(intro, 0 if arg_ital else 1, mark, run=run)
-        p0 = head + '\n\n' + paras[0]
+        p0 = SEC + head + '\n\n' + paras[0]
         tt0 = tokens_of(p0, ch=ch_num, kind='ann')
         tt0[0]['block'] = True
         S += tt0
@@ -869,14 +898,14 @@ def build_stream(book, ann, run=None):
         ch_num = book['chapters'][-1]['chapter']
         paras = render_argument_paras(first, 1, argument_mark(first['notes'], run=run), run=run)
         for k, p_ in enumerate(paras):
-            tt_p = tokens_of((head + '\n\n' if k == 0 else '') + p_, ch=ch_num, kind='ann')
+            tt_p = tokens_of((SEC + head + '\n\n' if k == 0 else '') + p_, ch=ch_num, kind='ann')
             tt_p[0]['block'] = True
             S += tt_p
     elif book_name == '1-peter':
         b2 = json.loads((data_dir / '2-peter.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
-        head = '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n' + chapter_head(1)
+        head = SEC + '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n' + chapter_head(1)
         if summary:
             head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
@@ -899,7 +928,7 @@ def build_stream(book, ann, run=None):
         b2 = json.loads((data_dir / '2-john.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
-        head = '{{c|{{xx-larger|THE SECOND EPISTLE OF}}}}\n{{c|{{x-larger|IOHN THE APOSTLE.}}}}'
+        head = SEC + '{{c|{{xx-larger|THE SECOND EPISTLE OF}}}}\n{{c|{{x-larger|IOHN THE APOSTLE.}}}}'
         if summary:
             head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
@@ -919,7 +948,7 @@ def build_stream(book, ann, run=None):
         b3 = json.loads((data_dir / '3-john.json').read_text())
         ch1 = b3['chapters'][0]
         summary = ch1.get('summary', '')
-        head = '{{c|{{xx-larger|THE THIRD EPISTLE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
+        head = SEC + '{{c|{{xx-larger|THE THIRD EPISTLE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
         if summary:
             head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=1, kind='ann')
@@ -1526,6 +1555,8 @@ def main(argv):
         sn = SPLIT_NOTES.get((run.book, wiki))
         if sn:
             page_body, carried_note = split_margin_note(page_body, sn)
+        if SEC in page_body:
+            page_body = wrap_sections(page_body.replace(SEC, section_split(run.book, next_in_stream(run.book)), 1))
         page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
         (run.out / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header, title_cap=run.vol.rh_title_cap)) +
                                               # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text

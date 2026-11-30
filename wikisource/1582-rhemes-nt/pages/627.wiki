@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|to titvs.}}|599}}</noinclude>thee: {{ls}}alute them that loue vs in the faith. The grace of God be vvith you al. Amen.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. III.}}|{{sc|to titvs.}}|599}}</noinclude><section begin="titus" />thee: {{ls}}alute them that loue vs in the faith. The grace of God be vvith you al. Amen.
 
 {{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. III.}}}}
 
@@ -8,9 +8,9 @@
 
 11. ''By his owne iudgement.''] {{outside R|Heretikes cut them {{ls}}elues frō the Church.}}Other greuous offenders be {{ls}}eparated by excommunication from the communion of Saincts and the fellovv{{ls}}hip of Gods Church, by the {{ls}}entence of their Superiors in the {{ls}}ame Church: but Heretikes more mi{{ls}}erable and infortunate then they, runne out of the Church of their ovvne accord, and {{ls}}o giue {{ls}}entence again{{ls}}t their ovvne {{ls}}oules to damnation.
 
-{{c|{{larger|THE EPISTLE OF PAVL TO PHILEMON.}}}}
+<section end="titus" /><section begin="philemon" />{{c|{{larger|THE EPISTLE OF PAVL TO PHILEMON.}}}}
 {{c|{{larger|THE ARGVMENT.}}}}
 
 {{dropinitial|H}}earing of Philémons vertue, vvho vvas a Colo{{ls}}{{ls}}ian, he vvriteth a familiar letter from Rome (being pri{{ls}}oner there) about his fugitiue {{ls}}eruant One{{ls}}imus: not doubting but that he might commaund him, yet rather reque{{ls}}ting that he vvil forgiue him, yea and receiue him as he vvould Paul him {{ls}}elf, who al{{ls}}o hopeth to come vnto him.
-{{nop}}<noinclude>{{continues|PAVL}}
+{{nop}}<section end="philemon" /><noinclude>{{continues|PAVL}}
 {{sidenotes end}}</noinclude>

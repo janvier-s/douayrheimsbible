@@ -22,6 +22,7 @@ Checks (E = error, W = warning):
   E-foot-ital italics unbalanced in the running head or the footer
   E-status    <pagequality> level 3 or more without a named proofreader
   E-chapter   a body chapter heading without {{Chapter|N|…}}, or N not the chapter of the next verse on the page
+  E-section   <section begin/end> labels unbalanced or out of order on a page, or a label that is not a books.json key
   E-verse     verse numbers out of order, repeated or skipped (across pages, per chapter)
   E-darkmode  table style contains 'background' (triggers MediaWiki night-mode color:#202122) or '!' (th header borders/shading)
   E-lemma-split  the annotation mark ‖ splits a word (a lemma offset off by some letters)
@@ -351,6 +352,27 @@ def _check_tables(n, body, out):
 _UNMARKED = _unmarked_pages()
 
 
+_SECTION = re.compile(r'<section (begin|end)="([^"]*)" />')
+
+
+def _check_sections(n, body, keys, out):
+    open_ = None
+    for m in _SECTION.finditer(body):
+        kind, label = m.groups()
+        if not re.fullmatch(r'[a-z0-9-]+', label) or (keys and label not in keys):
+            out.append(('E-section', n, f'section label {label!r} is not a books.json key'))
+        if kind == 'begin':
+            if open_:
+                out.append(('E-section', n, f'section {label!r} begins inside {open_!r}'))
+            open_ = label
+        elif open_ != label:
+            out.append(('E-section', n, f'section end {label!r} without its begin'))
+        else:
+            open_ = None
+    if open_:
+        out.append(('E-section', n, f'section {open_!r} never ends on the page'))
+
+
 def _check_chapters(n, body, out):
     for m in _CHAP_HEAD.finditer(body):
         if not m.group(1):
@@ -392,7 +414,7 @@ def _check_spacing_quotes(n, body, body_lines, out):
             out.append(('W-space', n, f'{m.group(0)!r} near …{near(plain, m.start(), m.end())}'))
     for m in _NOTE_SPACE_PUNCT.finditer(body):
         out.append(('W-space', n, f'space before a margin note that precedes punctuation near …{near(body, m.start(), m.start() + 1)}'))
-    flat = body
+    flat = _SECTION.sub('', body)  # a section label's quotes are markup
     while INNER.search(flat):
         flat = INNER.sub('', flat)
     for m in _DBL_QUOTE.finditer(flat):
@@ -444,7 +466,7 @@ def _check_orthography_artifacts(n, body, out):
 def _check_cross_page_nop(bodies, out):
     for n, body in bodies.items():
         nxt = bodies.get(n + 1)
-        ends = body.rstrip()
+        ends = _SECTION.sub("", body).rstrip()  # a section end after {{nop}} is markup
         lead = LEAD_NOTES.sub('', nxt or '')
         # a book, Argument or section title (THE SVMME…): its own transclusion; chapter headings are not
         new_work = lead.startswith(('{{c|{{x-larger|', '{{c|{{xx-larger|', '{{c|[[File:')) or (
@@ -464,8 +486,10 @@ def lint(d, ov=None):
     vol_dir = Path(d).parent
     vol = volume.load(vol_dir)
     book_starts = set()
+    book_keys = set()
     bp = vol_dir / 'books.json'
     if bp.exists():
+        book_keys = set(json.loads(bp.read_text()))
         book_starts = {cfg['first'] for cfg in json.loads(bp.read_text()).values() if isinstance(cfg, dict) and 'first' in cfg}
     last_ch = last_v = None
     bodies = {}
@@ -482,6 +506,7 @@ def lint(d, ov=None):
         body_lines = body.split('\n')
         _check_structure(n, t, body, blocks, foot, out)
         _check_chapters(n, body, out)
+        _check_sections(n, body, book_keys, out)
         _check_italics_bold(n, body, blocks, foot, out)
         _check_templates_margins(n, t, body, body_lines, out)
         bodies[n] = body

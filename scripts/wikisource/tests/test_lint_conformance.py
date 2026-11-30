@@ -215,3 +215,25 @@ def test_e_chapter_number_mismatch(tmp_path):
 def test_e_chapter_ok(tmp_path):
     assert 'E-chapter' not in codes(tmp_path, '{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}\n{{verse|chapter=2|verse=1|align=float}}X')
     assert 'E-chapter' not in codes(tmp_path, '{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}')  # no verse follows on the page
+
+
+def test_e_section_unbalanced(tmp_path):
+    assert 'E-section' in codes(tmp_path, '<section begin="ruth" />text')
+
+
+def test_e_section_bad_label(tmp_path):
+    # labels are books.json keys (checked against books.json when the volume has one)
+    assert 'E-section' in codes(tmp_path, '<section begin="No Book" />a<section end="No Book" />')
+
+
+def test_e_section_ok(tmp_path):
+    assert 'E-section' not in codes(tmp_path, '<section begin="ruth" />a<section end="ruth" /><section begin="1-kings" />b<section end="1-kings" />')
+
+
+def test_w_quote_ignores_section_tags(tmp_path):
+    assert 'W-quote' not in codes(tmp_path, '<section begin="ruth" />a<section end="ruth" />')
+    assert 'W-quote' in codes(tmp_path, 'a "b" c')
+
+
+def test_w_nop_sees_past_section_end(tmp_path):
+    assert 'W-nop' not in codes(tmp_path, 'a\n{{nop}}<section end="ruth" />', '{{dropinitial|B}}b')

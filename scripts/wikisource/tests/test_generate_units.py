@@ -491,3 +491,29 @@ def test_annotation_head_has_no_anchor(mark_pages):
 def test_chapter_anchor_number_not_print_text():
     from rhemes import text
     assert text.wiki_to_plain('{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}').split() == ['Chap.', 'II.']
+
+
+def test_section_split():
+    from rhemes import generate
+    assert generate.section_split('ruth', '1-kings') == '<section end="ruth" /><section begin="1-kings" />'
+
+
+def test_wrap_sections_shared_page():
+    from rhemes import generate
+    body = 'tail of 1 Cor<section end="1-corinthians" /><section begin="2-corinthians" />Argument'
+    assert generate.wrap_sections(body) == ('<section begin="1-corinthians" />tail of 1 Cor'
+        '<section end="1-corinthians" /><section begin="2-corinthians" />Argument<section end="2-corinthians" />')
+
+
+def test_wrap_sections_plain_page_unchanged():
+    from rhemes import generate
+    assert generate.wrap_sections('just text') == 'just text'
+
+
+def test_next_in_stream():
+    from rhemes import generate
+    assert generate.next_in_stream('1-john') == '2-john'
+    assert generate.next_in_stream('2-john') == '3-john'
+    assert generate.next_in_stream('tobias') == 'judith'
+    assert generate.next_in_stream('ruth') == '1-kings'
+    assert generate.next_in_stream('matthew') is None

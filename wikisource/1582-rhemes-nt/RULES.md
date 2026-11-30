@@ -187,7 +187,9 @@ Verses are `{{verse|chapter=N|verse=M}}`. In the sidenotes format they are `{{ve
 
 A body chapter heading carries `{{Chapter|N|…}}` round the printed words (`{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}`, WS:BIBLE), so the page looks the same and gains the anchor `#chapter_N` that the main-namespace book pages link to. N is the chapter of the verses that follow. The annotation heading (`Chap. II.` under A N N O T A T I O N S) carries none, so each chapter has one anchor.
 
-Enforced by: `verse`, `E-verse`, `E-chapter`
+A page that ends one book and starts the next (the next book's Argument or opening set on the last page of the one before) carries section labels named by the `books.json` keys: `<section begin="judges" />…<section end="judges" /><section begin="ruth" />…<section end="ruth" />`, so each book page transcludes only its own part. The generator writes them; a page it cannot regenerate (1609 p. 982) has them by hand.
+
+Enforced by: `verse`, `E-verse`, `E-chapter`, `E-section`
 
 ### 5.5 The annotation mark never splits a word
 
@@ -365,6 +367,7 @@ Enforced by: wikipost
 | `verse`          | feature | §5.4  |
 | `E-verse`        | lint    | §5.4  |
 | `E-chapter`      | lint    | §5.4  |
+| `E-section`      | lint    | §5.4  |
 | `E-lemma-split`  | lint    | §5.5  |
 | `E-hw-title`     | lint    | §5.6  |
 | `W-catchword`    | lint    | §5.7  |
