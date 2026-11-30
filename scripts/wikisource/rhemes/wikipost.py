@@ -71,14 +71,17 @@ class Wiki:
         self.csrf = self.call({'action': 'query', 'meta': 'tokens'})['query']['tokens']['csrftoken']
         return self.user
 
-    def live(self, n):
+    def live_title(self, title):
         d = self.call({'action': 'query', 'prop': 'revisions', 'rvprop': 'ids|content|user|timestamp', 'rvslots': 'main',
-                       'titles': f'Page:{INDEX}/{n}'})
+                       'titles': title})
         p = d['query']['pages'][0]
         if 'missing' in p:
             return None
         r = p['revisions'][0]
         return {'text': r['slots']['main']['content'], 'revid': r['revid'], 'user': r['user']}
+
+    def live(self, n):
+        return self.live_title(f'Page:{INDEX}/{n}')
 
     def live_batch(self, nums, batch_size=50):
         """Batch-fetch latest live revision content + metadata (up to 50 titles per MediaWiki query)."""
@@ -109,13 +112,19 @@ class Wiki:
                 cont = dict(nxt)
         return out
 
-    def edit(self, n, text, summary, baserevid):
-        return self.call({'action': 'edit', 'title': f'Page:{INDEX}/{n}', 'text': text, 'summary': summary,
+    def edit_title(self, title, text, summary, baserevid):
+        return self.call({'action': 'edit', 'title': title, 'text': text, 'summary': summary,
                           'baserevid': baserevid, 'nocreate': 1, 'token': self.csrf}, post=True)
 
-    def create(self, n, text, summary):
-        return self.call({'action': 'edit', 'title': f'Page:{INDEX}/{n}', 'text': text, 'summary': summary,
+    def create_title(self, title, text, summary):
+        return self.call({'action': 'edit', 'title': title, 'text': text, 'summary': summary,
                           'createonly': 1, 'token': self.csrf}, post=True)
+
+    def edit(self, n, text, summary, baserevid):
+        return self.edit_title(f'Page:{INDEX}/{n}', text, summary, baserevid)
+
+    def create(self, n, text, summary):
+        return self.create_title(f'Page:{INDEX}/{n}', text, summary)
 
 
 norm = text.pagequality_bare

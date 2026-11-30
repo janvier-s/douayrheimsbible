@@ -1,15 +1,26 @@
 """Main-namespace pages of Bible (Douay-Rheims Original): one page per book, front- and back-matter
 item, the root page and the 1582 redirect, transcluded from the Page: namespace (WS:BIBLE).
 
-  rh.py transclude build            write wikisource/mainspace/pages/*.wiki
+  rh.py transclude build                         write wikisource/mainspace/pages/*.wiki
+  rh.py transclude diff [NAME…]                  live vs local, read-only (default: every page)
+  rh.py transclude post NAME… [--post] --summary TEXT [--delay SECONDS]
+                                                 dry run without --post; NAME is a file stem
+                                                 (Genesis, "2 John", _root, _nt1582)
+
+Posting refuses (before any edit) a page whose newest revision is not ours, or is ours but not the
+revision the manifest recorded, unless the owner decided to overwrite it (OVERWRITE_OK). Every edit
+passes baserevid, so a change made after the fetch fails the edit.
 
 Everything is derived from wikisource/mainspace/mainspace.json (print order, names, front matter),
 each volume's books.json (page ranges) and the generated pages (section labels on shared pages,
 {{Chapter|N|…}} anchors). Nothing here is hand-written except the root page's header and footer.
 """
+import difflib
+import hashlib
 import json
 import re
 import sys
+import time
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -18,6 +29,11 @@ from . import paths
 MS = paths.REPO / 'wikisource' / 'mainspace'
 CONFIG = MS / 'mainspace.json'
 PAGES = MS / 'pages'
+MANIFEST = MS / 'manifest.json'
+OWNER = 'Sokonok'  # the owner's account; a dry run checks against it without logging in
+# owner's decisions of 2026-11-30 (design) and the owner's own root page
+OVERWRITE_OK = {'Bible (Douay-Rheims Original)/Preface', 'The New Testament of Iesus Christ (1582)',
+                'Bible (Douay-Rheims Original)'}
 
 _SPLIT = re.compile(r'<section end="([^"]+)" /><section begin="([^"]+)" />')
 _ANCHOR = re.compile(r'\{\{Chapter\|(\d+)\|')
@@ -179,10 +195,94 @@ def build(out: Path = PAGES):
     return files
 
 
+def _same(a, b):
+    return a.rstrip('\n') == b.rstrip('\n')
+
+
+def _manifest():
+    return json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+
+
+def post(w, stems, summary, really=False, delay=12):
+    """Create or update the given pages. Checks every page before editing any."""
+    ours = w.login().split('@')[0] if really else OWNER
+    manifest = _manifest()
+    plan = []
+    for stem in stems:
+        f = PAGES / f'{stem}.wiki'
+        if not f.exists():
+            sys.exit(f'no such page file: {f}')
+        title, local = title_of(stem), f.read_text()
+        lv = w.live_title(title)
+        if lv is None:
+            plan.append(('create', title, local, None))
+        elif _same(lv['text'], local):
+            print(f'same   {title}')
+        elif title in OVERWRITE_OK or (lv['user'] == ours and manifest.get(title, {}).get('revid') == lv['revid']):
+            plan.append(('edit', title, local, lv['revid']))
+        else:
+            sys.exit(f'REFUSED {title}: newest revision {lv["revid"]} is by {lv["user"]}'
+                     f' (manifest revid {manifest.get(title, {}).get("revid")}); nothing was posted')
+    for k, (op, title, local, base) in enumerate(plan):
+        if not really:
+            print(f'would {op} {title}' + (f' (base {base})' if base else ''))
+            continue
+        if k and delay:
+            time.sleep(delay)
+        r = w.create_title(title, local, summary) if op == 'create' else w.edit_title(title, local, summary, base)
+        e = r.get('edit', {})
+        if e.get('result') != 'Success':
+            sys.exit(f'{op} failed for {title}: {r}')
+        manifest[title] = {'sha1': hashlib.sha1(local.encode()).hexdigest(), 'revid': e.get('newrevid'), 'status': 'posted'}
+        MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+        print(f'{op}d {title} -> {e.get("newrevid")}')
+
+
+def diff(w, stems):
+    n = 0
+    for stem in stems:
+        title, local = title_of(stem), (PAGES / f'{stem}.wiki').read_text()
+        lv = w.live_title(title)
+        if lv is None:
+            print(f'missing {title}')
+            n += 1
+        elif not _same(lv['text'], local):
+            n += 1
+            sys.stdout.writelines(difflib.unified_diff(lv['text'].rstrip('\n').splitlines(True), local.rstrip('\n').splitlines(True),
+                                                       f'live {title}', f'local {stem}.wiki'))
+            print()
+    print(f'{n} of {len(stems)} differ')
+    return n
+
+
+def _opt(argv, name, default=None):
+    if name in argv:
+        i = argv.index(name)
+        v = argv[i + 1]
+        del argv[i:i + 2]
+        return v
+    return default
+
+
 def main(argv):
-    if argv[:1] == ['build']:
+    argv = list(argv)
+    cmd = argv.pop(0) if argv else ''
+    if cmd == 'build':
         files = build()
         print(f'wrote {len(files)} pages to {PAGES.relative_to(paths.REPO)}')
+        return 0
+    from .wikipost import Wiki
+    if cmd == 'diff':
+        diff(Wiki(), argv or sorted(p.stem for p in PAGES.glob('*.wiki')))
+        return 0
+    if cmd == 'post':
+        summary = _opt(argv, '--summary')
+        delay = float(_opt(argv, '--delay', 12))
+        really = '--post' in argv
+        stems = [a for a in argv if a != '--post']
+        if not stems or (really and not summary):
+            sys.exit('usage: rh.py transclude post NAME… [--post] --summary TEXT')
+        post(Wiki(), stems, summary, really=really, delay=delay)
         return 0
     print(__doc__)
     return 2

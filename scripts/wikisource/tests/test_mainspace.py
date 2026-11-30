@@ -1,4 +1,5 @@
 """rh.py transclude: main-namespace pages of Bible (Douay-Rheims Original), generated from the data."""
+import json
 import re
 from pathlib import Path
 
@@ -153,3 +154,96 @@ def test_build_writes_every_page(tmp_path):
     assert mainspace.title_of('_root') == 'Bible (Douay-Rheims Original)'
     assert mainspace.title_of('_nt1582') == 'The New Testament of Iesus Christ (1582)'
     assert mainspace.title_of('2 John') == 'Bible (Douay-Rheims Original)/2 John'
+
+
+# --- posting (Task 4) ---
+
+class FakeWiki:
+    def __init__(self, pages):
+        self.pages = dict(pages)
+        self.edits = []    # (title, baserevid, text)
+        self.creates = []  # (title, text)
+
+    def login(self):
+        return 'Sokonok@bot'
+
+    def live_title(self, title):
+        return self.pages.get(title)
+
+    def edit_title(self, title, text, summary, baserevid):
+        self.edits.append((title, baserevid, text))
+        return {'edit': {'result': 'Success', 'newrevid': 1000 + len(self.edits)}}
+
+    def create_title(self, title, text, summary):
+        self.creates.append((title, text))
+        return {'edit': {'result': 'Success', 'newrevid': 2000 + len(self.creates)}}
+
+
+def live(user, revid, text='old'):
+    return {'text': text, 'revid': revid, 'user': user}
+
+
+@pytest.fixture
+def ms_env(tmp_path, monkeypatch):
+    pages = tmp_path / 'pages'
+    pages.mkdir()
+    for stem in ('Genesis', 'Preface', 'Jude', '_root'):
+        (pages / f'{stem}.wiki').write_text(f'new {stem}\n')
+    monkeypatch.setattr(mainspace, 'PAGES', pages)
+    monkeypatch.setattr(mainspace, 'MANIFEST', tmp_path / 'manifest.json')
+    return tmp_path
+
+
+def test_refuses_page_last_edited_by_someone_else(ms_env):
+    w = FakeWiki({'Bible (Douay-Rheims Original)/Genesis': live('Someone', 5)})
+    with pytest.raises(SystemExit):
+        mainspace.post(w, ['Genesis'], summary='x', really=True, delay=0)
+    assert w.edits == []
+
+
+def test_refuses_our_page_changed_since_the_manifest(ms_env):
+    (ms_env / 'manifest.json').write_text('{"Bible (Douay-Rheims Original)/Genesis": {"revid": 4}}')
+    w = FakeWiki({'Bible (Douay-Rheims Original)/Genesis': live('Sokonok', 5)})
+    with pytest.raises(SystemExit):
+        mainspace.post(w, ['Genesis'], summary='x', really=True, delay=0)
+
+
+def test_refuses_all_before_posting_any(ms_env):
+    w = FakeWiki({'Bible (Douay-Rheims Original)/Genesis': live('Someone', 5)})
+    with pytest.raises(SystemExit):
+        mainspace.post(w, ['Jude', 'Genesis'], summary='x', really=True, delay=0)
+    assert w.creates == [] and w.edits == []
+
+
+def test_overwrite_ok_preface(ms_env):
+    w = FakeWiki({'Bible (Douay-Rheims Original)/Preface': live('MasterOfHighground', 7)})
+    mainspace.post(w, ['Preface'], summary='x', really=True, delay=0)
+    assert w.edits[0][:2] == ('Bible (Douay-Rheims Original)/Preface', 7)
+
+
+def test_creates_missing_page_and_records_it(ms_env):
+    w = FakeWiki({})
+    mainspace.post(w, ['Jude'], summary='x', really=True, delay=0)
+    assert w.creates == [('Bible (Douay-Rheims Original)/Jude', 'new Jude\n')]
+    m = json.loads((ms_env / 'manifest.json').read_text())
+    assert m['Bible (Douay-Rheims Original)/Jude']['revid'] == 2001
+
+
+def test_our_page_with_manifest_revid_is_edited(ms_env):
+    (ms_env / 'manifest.json').write_text('{"Bible (Douay-Rheims Original)/Genesis": {"revid": 5}}')
+    w = FakeWiki({'Bible (Douay-Rheims Original)/Genesis': live('Sokonok', 5)})
+    mainspace.post(w, ['Genesis'], summary='x', really=True, delay=0)
+    assert w.edits[0][:2] == ('Bible (Douay-Rheims Original)/Genesis', 5)
+
+
+def test_unchanged_page_is_skipped(ms_env):
+    w = FakeWiki({'Bible (Douay-Rheims Original)/Jude': live('Someone', 5, 'new Jude')})
+    mainspace.post(w, ['Jude'], summary='x', really=True, delay=0)
+    assert w.edits == [] and w.creates == []
+
+
+def test_dry_run_posts_nothing(ms_env):
+    w = FakeWiki({})
+    mainspace.post(w, ['Jude'], summary='x', really=False, delay=0)
+    assert w.edits == [] and w.creates == []
+    assert not (ms_env / 'manifest.json').exists()
