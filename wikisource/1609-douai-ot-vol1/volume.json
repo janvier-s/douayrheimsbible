@@ -6,6 +6,8 @@
 	"xml_name": "A11777.xml",
 	"xml_path": "~/Documents/Bible-n-stuff/original-douay-rheims-ot/A11777.xml",
 	"tk_dir": "~/facsimiles/transkribus-ot/pages",
+	"tk_split": "~/facsimiles/transkribus-ot/split",
+	"xml_gaps_work": "~/facsimiles/xml-gaps-ot",
 	"midpage_starts": {},
 	"midpage_resets": [],
 	"running_overrides": {

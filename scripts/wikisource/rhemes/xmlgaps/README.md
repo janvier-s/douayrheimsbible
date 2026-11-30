@@ -6,7 +6,7 @@
 RHEMES_VOLUME=wikisource/1609-douai-ot-vol1 python3 -I scripts/wikisource/rh.py xml-gaps STAGE --books FIRST..LAST
 ```
 
-The book order and the range come from the volume's `books.json`. The XML comes from `xml_path` in its `volume.json`, and each book's span is its own `<div n="…" type="book">` (named in `rhemes/xmlspan.py`), so a new book needs no code. `--books A..B`, `A,B` and `A` all work. Working files go to `~/facsimiles/xml-gaps-ot/FIRST-LAST/` (`--work DIR` overrides this). The environment variables `ODR_OT_XML`, `ODR_TK_SPLIT` (Transkribus split, made by `rh.py ocr-split`) and `ODR_OT_OCR` (Vision/Tesseract pages) override the paths in `paths.py`.
+The book order and the range come from the volume's `books.json`. The XML comes from `xml_path` in its `volume.json`, and each book's span is its own `<div n="…" type="book">` (named in `rhemes/xmlspan.py`), so a new book needs no code. `--books A..B`, `A,B` and `A` all work. Working files go to `<xml_gaps_work>/FIRST-LAST/` (`--work DIR` overrides this). The OCR comes from `tk_split` (Transkribus split, made by `rh.py ocr-split`) and `tk_dir` (Vision/Tesseract pages) in `volume.json`. Select the volume with `RHEMES_VOLUME` (default `1609-douai-ot-vol1`; the 1610 tome is `RHEMES_VOLUME=1610-douai-ot-vol2`). The environment variables `ODR_OT_XML`, `ODR_TK_SPLIT`, `ODR_OT_OCR` and `ODR_XML_GAPS_WORK` override them.
 
 ## Stages, cheapest first
 

@@ -18,7 +18,9 @@ class Volume:
     page_offset: int = 28
     xml_name: str = ''
     xml_path: Path | None = None
-    tk_dir: Path | None = None
+    tk_dir: Path | None = None  # per-page OCR: <book>/<book>-NNN.{jpg,vision.tsv,tess.tsv}
+    tk_split: Path | None = None  # per-page Transkribus split (rh.py ocr-split), read by xml-gaps
+    xml_gaps_work: Path | None = None  # parent of the rh.py xml-gaps work dirs
     midpage_starts: dict[int, tuple[int, int]] = field(default_factory=dict)
     midpage_resets: frozenset[int] = field(default_factory=frozenset)
     running_overrides: dict[int, str] = field(default_factory=dict)
@@ -53,6 +55,8 @@ def from_dict(d: dict) -> Volume:
         xml_name=d.get('xml_name', ''),
         xml_path=Path(xp).expanduser() if xp else None,
         tk_dir=Path(tk).expanduser() if tk else None,
+        tk_split=Path(d['tk_split']).expanduser() if d.get('tk_split') else None,
+        xml_gaps_work=Path(d['xml_gaps_work']).expanduser() if d.get('xml_gaps_work') else None,
         midpage_starts={int(k): (int(v[0]), int(v[1])) for k, v in d.get('midpage_starts', {}).items()},
         midpage_resets=frozenset(int(x) for x in d.get('midpage_resets', [])),
         running_overrides={int(k): str(v) for k, v in d.get('running_overrides', {}).items()},

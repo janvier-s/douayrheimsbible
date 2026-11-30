@@ -19,7 +19,7 @@ apply each stage's rows before running the next.
   status               open gaps per book, each with its explanation from <volume>/xml-gaps-explained.tsv;
                        exits 1 while a gap is unexplained
 Options: --books defaults to every book of books.json for status; --work defaults to
-~/facsimiles/xml-gaps-ot/FIRST-LAST; --min (align score, default 0.6); --columns (crops: whole margin column
+<xml_gaps_work of volume.json>/FIRST-LAST; --min (align score, default 0.6); --columns (crops: whole margin column
 when a note cannot be placed); --xml PATH (instead of the volume's xml_path).
 """
 import json
@@ -37,6 +37,8 @@ def opt(argv, name, default=None):
 
 def load(argv):
     xml = opt(argv, '--xml', P.XML)
+    if not xml:
+        raise SystemExit(f'xml-gaps: no xml_path in {P.VOLUME_DIR}/volume.json (or pass --xml PATH)')
     with open(xml, encoding='utf-8') as f:
         raw = f.read()
     slugs = B.order(P.BOOKS_JSON)
@@ -48,6 +50,8 @@ def load(argv):
     else:
         chosen = B.parse_range(spec, slugs)
     sp = B.book_spans(raw, chosen)
+    if not opt(argv, '--work') and not P.WORK and argv[0] != 'status':
+        raise SystemExit(f'xml-gaps: no xml_gaps_work in {P.VOLUME_DIR}/volume.json (or pass --work DIR)')
     work = opt(argv, '--work') or os.path.join(P.WORK, chosen[0] if len(chosen) == 1 else f'{chosen[0]}-{chosen[-1]}')
     return xml, raw, sp, work
 

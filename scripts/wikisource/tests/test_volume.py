@@ -66,3 +66,23 @@ def test_orphan_foot_kind():
     assert text.orphan_foot_kind('Body.\n\n{{c|{{larger|LAVS DEO.}}}}') is None
     assert text.orphan_foot_kind('Body.\n\n{{dropinitial|A}}ND three words.')[0] == 'dropinitial'
     assert text.orphan_foot_kind('Body.\n\n{{dropinitial|A}}ND ' + 'word ' * 12) is None
+
+
+def test_xmlgaps_paths_come_from_volume_json(tmp_path):
+    """xml-gaps reads its XML, OCR dirs and work dir from the selected volume's volume.json (no vol-1 hardcodes)."""
+    import os
+    import subprocess
+    import sys
+    v = tmp_path / 'vol2'
+    v.mkdir()
+    (v / 'volume.json').write_text(json.dumps({'name': 'vol2', 'xml_path': str(tmp_path / 'x.xml'),
+                                               'tk_dir': str(tmp_path / 'pages'), 'tk_split': str(tmp_path / 'split'),
+                                               'xml_gaps_work': str(tmp_path / 'work')}))
+    env = {k: val for k, val in os.environ.items() if not k.startswith('ODR_')}
+    env['RHEMES_VOLUME'] = str(v)
+    code = 'from rhemes.xmlgaps import paths as P; print(P.VOLUME_DIR, P.XML, P.OCR, P.TK, P.WORK, sep="|")'
+    out = subprocess.run([sys.executable, '-c', code], cwd=paths.HERE, env=env, capture_output=True, text=True, check=True)
+    assert out.stdout.strip().split('|') == [str(v), str(tmp_path / 'x.xml'), str(tmp_path / 'pages'),
+                                             str(tmp_path / 'split'), str(tmp_path / 'work')]
+    vol = volume.load(paths.volume_dir('1609-douai-ot-vol1'))
+    assert vol.tk_split and vol.xml_gaps_work and vol.xml_path.name == 'A11777.xml'
