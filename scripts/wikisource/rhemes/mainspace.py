@@ -152,7 +152,7 @@ def render_entry(e, prev, nxt) -> str:
             '}}\n'
             '__NOTOC__\n'
             # centred reading column with 9.5em gutters for {{outside L}}/{{outside R}} notes (Index CSS is scoped inside the transclusion and can't style this wrapper)
-            '{{sidenotes begin}}\n<div style="max-width:36em;margin:0 auto;padding:0 9.5em">\n' + _pages_tag(e) +
+            '{{sidenotes begin}}\n<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">\n' + _pages_tag(e) +
             '\n</div>\n{{sidenotes end}}\n')
 
 
