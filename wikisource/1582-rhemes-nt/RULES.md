@@ -213,7 +213,7 @@ Enforced by: `W-catchword`
 
 ### 5.8 {{nop}} at a paragraph's foot
 
-A margin note that runs onto the next page keeps each half on its own page, as printed, and is joined for transclusion (owner 2026-11-30): the first half carries the rest in `<includeonly>` inside the same `{{outside …}}`, and the carried half on the next page is wrapped in `<noinclude>`, so a transcluded chapter shows one note. The generator does this for `SPLIT_NOTES` (one note in the data) and `CARRIED_NOTES` (the 1582 NT data keeps the rest as an unmarked note of its own); lint and the fidelity check read the page as the Page namespace shows it (`text.page_view`).
+A margin note that runs onto the next page keeps each half on its own page, as printed, and is joined for transclusion (owner 2026-11-30): the first half carries the rest in `<includeonly>` inside the same `{{outside …}}`, and the carried half on the next page is wrapped in `<noinclude>`, so a transcluded chapter shows one note. The generator does this for `SPLIT_NOTES` (one note in the data) and `CARRIED_NOTES` (2 John p. 718 and Jude p. 722, where the 1582 NT data keeps the rest as a note of its own); lint and the fidelity check read the page as the Page namespace shows it (`text.page_view`).
 
 When a paragraph ends at the foot of a page and the next page opens a new one, the page ends with `{{nop}}` on its own line (Help:Page breaks).
 
