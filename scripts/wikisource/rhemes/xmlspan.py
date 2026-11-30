@@ -5,6 +5,10 @@ inside <body> each top-level <div starts a section: a book div gets its book key
 the next book's key, any other section the previous key (`front` before the first book);
 `back` runs from </body> through </text> (both tags included, so an insertion of <back> has
 anchors), and exists even with no <back> element.
+A <group> of several <text>s (A11777.xml: the 1609 tome, then the 1610 tome) is cut per tome: each
+book stops at its own </body>; what lies between one </body> and the next tome's first <div> is
+`back-1` (to that tome's </text>) and `front-2` (the next tome's title, approbation, prefaces), and so on;
+the last tome's back matter is `back`.
 Neighbouring sections with the same key merge. Found on the raw text, never by parsing, so
 offsets are offsets into the file's own characters.
 """
@@ -93,9 +97,11 @@ def spans(xml):
         divs = _top_divs(xml, body_in, body_close)
     else:
         body_in, body_close = bodies[0].start(1), bodies[-1].end(1)
-        divs = []
+        divs, tomes = [], []
         for bm in bodies:
-            divs.extend(_book_divs_in(xml, bm.start(1), bm.end(1)))
+            ds = _book_divs_in(xml, bm.start(1), bm.end(1))
+            divs.extend(ds)
+            tomes.append((bm.end(1), ds[0][0] if ds else None))
     keys = []
     for i, (off, at) in enumerate(divs):
         if 'n' in at and at.get('type') in _BOOK_TYPES:
@@ -111,9 +117,19 @@ def spans(xml):
         else:
             keys.append(None)
     raw = [('front', a, divs[0][0] if divs else body_close)]
+    # tome k (1-based) ends at closes[k-1]; the next tome's first div is firsts[k]
+    closes = [c for c, _ in tomes] if len(bodies) > 1 else [body_close]
+    firsts = {f: k for k, (_, f) in enumerate(tomes) if f is not None and k} if len(bodies) > 1 else {}
     for i, (off, _) in enumerate(divs):
-        key = keys[i] or raw[-1][0]
-        stop = divs[i + 1][0] if i + 1 < len(divs) else body_close
+        if off in firsts:  # a new tome: the previous tome's back matter, then this tome's front matter
+            k = firsts[off]
+            close = closes[k - 1]
+            text_end = xml.index('</text>', close) + len('</text>')
+            raw.append((f'back-{k}', close, text_end))
+            raw.append((f'front-{k + 1}', text_end, off))
+        key = keys[i] or raw[-1][0]  # a non-book div opening a tome stays in its front-N
+        own_close = next(c for c in closes if c >= off)
+        stop = min(divs[i + 1][0] if i + 1 < len(divs) else body_close, own_close)
         raw.append((key, off, stop))
     raw.append(('back', body_close, b + len('</text>')))
     out = []

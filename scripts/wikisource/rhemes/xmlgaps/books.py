@@ -36,10 +36,10 @@ def parse_range(spec, slugs):
 def spans(raw):
     """slug -> (start, end, div name) for every book div in the XML whose name xmlspan knows."""
     hits = [(m.start(), m.group(1)) for m in DIV.finditer(raw)]
-    end_body = raw.find('</body>')
     out = {}
     for i, (a, name) in enumerate(hits):
-        b = hits[i + 1][0] if i + 1 < len(hits) else (end_body if end_body > a else len(raw))
+        end_body = raw.find('</body>', a)  # its own tome's </body>
+        b = min(hits[i + 1][0] if i + 1 < len(hits) else len(raw), end_body if end_body > a else len(raw))
         slug = _OT_BOOKN.get(name)
         if slug:
             out[slug] = (a, b, name)

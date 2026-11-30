@@ -18,7 +18,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from . import paths, sources, text as textmod
+from . import paths, sources, text as textmod, volume
 from .jsonfmt import write_like
 from .lock import data_lock, lock_path
 
@@ -542,6 +542,8 @@ def main(argv: list[str] | None = None) -> int:
         help="Add/update pages 774–800 in manifest.json with source: frozen",
     )
     args = ap.parse_args(argv)
+    if volume.load().name != "1582-rhemes-nt":  # it numbers pages from 774 by counting <pb>s: NT pp. 774–800 only
+        raise SystemExit("backmatter: only for the 1582 NT back matter (unset RHEMES_VOLUME)")
 
     out_resolved = args.out.resolve()
     pages_resolved = (WS_DIR / "pages").resolve()
