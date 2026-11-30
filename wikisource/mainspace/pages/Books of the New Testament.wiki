@@ -8,7 +8,7 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
-<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
 <pages index="1582 Rhemes New Testament.pdf" from=26 to=28 />
 </div>
 {{sidenotes end}}

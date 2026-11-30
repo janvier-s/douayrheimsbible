@@ -8,7 +8,7 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
-<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
 <pages index="1609 Doway Old Testament.pdf" from=21 to=26 fromsection="genesis-ch1" tosection="genesis-ch1" />
 </div>
 {{sidenotes end}}

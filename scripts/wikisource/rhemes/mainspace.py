@@ -195,7 +195,7 @@ def render_entry(e, prev, nxt) -> str:
             '}}\n'
             '__NOTOC__\n'
             # centred reading column with 9.5em gutters for {{outside L}}/{{outside R}} notes (Index CSS is scoped inside the transclusion and can't style this wrapper)
-            '{{sidenotes begin}}\n<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">\n' + _pages_tag(e) +
+            '{{sidenotes begin}}\n' + COLUMN + '\n' + _pages_tag(e) +
             '\n</div>\n{{sidenotes end}}\n')
 
 
@@ -216,17 +216,17 @@ def render_chapter(c, book, nxt_book) -> str:
             ' | notes    = \n'
             '}}\n'
             '__NOTOC__\n'
-            '{{sidenotes begin}}\n<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">\n' + _pages_tag(c) +
+            '{{sidenotes begin}}\n' + COLUMN + '\n' + _pages_tag(c) +
             '\n</div>\n{{sidenotes end}}\n')
 
 
-COLUMN = '<div style="max-width:511px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">'
+COLUMN = '<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">'
 
 
 def render_root(entries) -> str:
     """The root page: per volume in print order, its title page, then its front matter, its books in columns
     (an item printed between books, in italics, where the print has it) and its back matter, in the books'
-    511px reading column."""
+    456px reading column."""
     cfg = _cfg()
     vols = cfg['volumes']
     lines = [cfg['root_header'], '__NOTOC__', COLUMN]
