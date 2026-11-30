@@ -1,6 +1,7 @@
 {
 	"name": "1582-rhemes-nt",
 	"index_pdf": "1582_Rhemes_New_Testament.pdf",
+	"live_base": "c8cd1e03",
 	"page_offset": 28,
 	"xml_name": "A16049.xml",
 	"xml_path": "~/Documents/Bible-n-stuff/original-douay-rheims-nt/A16049.xml",

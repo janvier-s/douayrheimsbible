@@ -28,6 +28,7 @@ class Volume:
     rh_title_cap: bool = False
     vision_breaks: bool = False  # page breaks to the printed catchword (pagebreaks.refine)
     drop_word_sc: bool = False  # after a drop initial: a capital, then small caps ({{dropinitial|A}}N{{sc|d}})
+    live_base: str = ''  # a commit whose pages/ all equal live (rh.py status); move it after each post
 
     def render_running(self, wiki: int, *, printed: int, verso: str, recto: str, cha: str) -> str | None:
         """Return an overridden {{rh|…}} for `wiki` if configured in running_overrides, else None."""
@@ -61,6 +62,7 @@ def from_dict(d: dict) -> Volume:
         rh_title_cap=bool(d.get('rh_title_cap', False)),
         vision_breaks=bool(d.get('vision_breaks', False)),
         drop_word_sc=bool(d.get('drop_word_sc', False)),
+        live_base=str(d.get('live_base', '')),
     )
 
 

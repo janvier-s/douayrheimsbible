@@ -172,3 +172,35 @@ def test_status_write_holds_lock(tmp_path, monkeypatch):
     reconcile.main(['status'])  # read-only: works while the lock is held
     with pytest.raises(LockHeld, match='data lock held'):
         reconcile.main(['status', '--write'])
+
+
+def test_status_uses_the_volume_live_base(tmp_path, monkeypatch, capsys):
+    """rh.py status compares each volume's pages with that volume's live_base (volume.json), not a global commit."""
+    import json
+    vol, pages = tmp_path / 'vol', tmp_path / 'vol/pages'
+    pages.mkdir(parents=True)
+    subprocess.run(GIT + ['init', '-q', str(pages)], check=True)
+    (pages / '1.wiki').write_text(page('body one'))
+    (pages / '2.wiki').write_text(page('body two'))
+    subprocess.run(GIT + ['-C', str(pages), 'add', '.'], check=True)
+    subprocess.run(GIT + ['-C', str(pages), 'commit', '-qm', 'live'], check=True)
+    live = subprocess.run(['git', '-C', str(pages), 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
+    (pages / '2.wiki').write_text(page('body TWO'))
+    subprocess.run(GIT + ['-C', str(pages), 'commit', '-qam', 'later'], check=True)
+    (vol / 'manifest.json').write_text(json.dumps({'1': {'status': 'posted'}, '2': {'status': 'posted'}}))
+    monkeypatch.setattr(reconcile, 'MANIFEST', vol / 'manifest.json')
+    (vol / 'volume.json').write_text(json.dumps({'name': 'x', 'live_base': live}))
+    reconcile.cmd_status()
+    assert 'status changes: 2:changed' in capsys.readouterr().out
+    (vol / 'volume.json').write_text(json.dumps({'name': 'x'}))
+    with pytest.raises(SystemExit, match='no live_base'):
+        reconcile.cmd_status()
+
+
+@pytest.mark.parametrize('name', ['1582-rhemes-nt', '1609-douai-ot-vol1'])
+def test_each_volume_has_a_live_base_commit(name):
+    from rhemes import paths, volume
+    base = volume.load(paths.volume_dir(name)).live_base
+    assert base
+    r = subprocess.run(['git', '-C', str(paths.REPO), 'cat-file', '-e', f'{base}^{{commit}}'])
+    assert r.returncode == 0
