@@ -8,7 +8,8 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
-<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
 <pages index="1609 Doway Old Testament.pdf" from=353 to=355 fromsection="numbers-ch6" />
 </div>
 {{sidenotes end}}

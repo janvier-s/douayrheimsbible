@@ -9,7 +9,37 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
-<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
 <pages index="1609 Doway Old Testament.pdf" from=281 to=281 />
 </div>
 {{sidenotes end}}
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+* [[/Chapter 3|Chapter 3]]
+* [[/Chapter 4|Chapter 4]]
+* [[/Chapter 5|Chapter 5]]
+* [[/Chapter 6|Chapter 6]]
+* [[/Chapter 7|Chapter 7]]
+* [[/Chapter 8|Chapter 8]]
+* [[/Chapter 9|Chapter 9]]
+* [[/Chapter 10|Chapter 10]]
+* [[/Chapter 11|Chapter 11]]
+* [[/Chapter 12|Chapter 12]]
+* [[/Chapter 13|Chapter 13]]
+* [[/Chapter 14|Chapter 14]]
+* [[/Chapter 15|Chapter 15]]
+* [[/Chapter 16|Chapter 16]]
+* [[/Chapter 17|Chapter 17]]
+* [[/Chapter 18|Chapter 18]]
+* [[/Chapter 19|Chapter 19]]
+* [[/Chapter 20|Chapter 20]]
+* [[/Chapter 21|Chapter 21]]
+* [[/Chapter 22|Chapter 22]]
+* [[/Chapter 23|Chapter 23]]
+* [[/Chapter 24|Chapter 24]]
+* [[/Chapter 25|Chapter 25]]
+* [[/Chapter 26|Chapter 26]]
+* [[/Chapter 27|Chapter 27]]
+}}

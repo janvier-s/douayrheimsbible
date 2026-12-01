@@ -31,7 +31,8 @@ EXPECTED_MATTHEW = (
     '}}\n'
     '__NOTOC__\n'
     '{{sidenotes begin}}\n'
-    '<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">\n'
+    '<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />\n'
+    '<div class="dro-column">\n'
     '<pages index="1582 Rhemes New Testament.pdf" from=31 to=113 />\n'
     '</div>\n'
     '{{sidenotes end}}\n'
@@ -374,5 +375,8 @@ def test_genesis_has_chapter_subpages(tmp_path):
     assert (c50.last, c50.tosection) == (173, None)
     files = mainspace.build(tmp_path)
     assert '[[/Chapter 1|1]]' in files['Genesis']
+    # WS Export ignores the {{header}}: the chapters reach the EPUB through a hidden ws-summary list
+    toc = '{{hidden export TOC|\n' + ''.join(f'* [[/Chapter {n}|Chapter {n}]]\n' for n in range(1, 51)) + '}}\n'
+    assert toc in files['Genesis'] and 'hidden export TOC' not in files['Genesis/Chapter 1']
     assert ' | previous = [[../|Genesis]]\n' in files['Genesis/Chapter 1']
     assert ' | next     = [[../../Exodus|Exodus]]\n' in files['Genesis/Chapter 50']

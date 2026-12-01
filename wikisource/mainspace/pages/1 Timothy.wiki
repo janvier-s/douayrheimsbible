@@ -9,7 +9,8 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
-<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
 <pages index="1582 Rhemes New Testament.pdf" from=591 to=613 tosection="1-timothy" />
 </div>
 {{sidenotes end}}

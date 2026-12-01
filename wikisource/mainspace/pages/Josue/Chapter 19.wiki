@@ -8,7 +8,8 @@
 }}
 __NOTOC__
 {{sidenotes begin}}
-<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
 <pages index="1609 Doway Old Testament.pdf" from=523 to=526 fromsection="josue-ch19" tosection="josue-ch19" />
 </div>
 {{sidenotes end}}

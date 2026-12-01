@@ -197,9 +197,17 @@ def render_entry(e, prev, nxt) -> str:
             f' | notes    = {notes}\n'
             '}}\n'
             '__NOTOC__\n'
-            # centred reading column with 9.5em gutters for {{outside L}}/{{outside R}} notes (Index CSS is scoped inside the transclusion and can't style this wrapper)
+            # the centred reading column (COLUMN; Index CSS is scoped inside the transclusion and can't style it)
             '{{sidenotes begin}}\n' + COLUMN + '\n' + _pages_tag(e) +
-            '\n</div>\n{{sidenotes end}}\n')
+            '\n</div>\n{{sidenotes end}}\n' + _export_toc(e))
+
+
+def _export_toc(e) -> str:
+    """WS Export drops the {{header}}, chapter list included: a hidden ws-summary list takes the chapter
+    subpages into the EPUB/PDF (Help:Preparing for export)."""
+    if not e.subpages:
+        return ''
+    return '{{hidden export TOC|\n' + ''.join(f'* [[/Chapter {c.chapter}|Chapter {c.chapter}]]\n' for c in e.subpages) + '}}\n'
 
 
 def render_chapter(c, book, nxt_book) -> str:
@@ -223,7 +231,10 @@ def render_chapter(c, book, nxt_book) -> str:
             '\n</div>\n{{sidenotes end}}\n')
 
 
-COLUMN = '<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">'
+# the reading column: 456px of text with 9.5em gutters for the {{outside L}}/{{outside R}} notes, and on a narrow
+# screen or e-reader no gutters, the notes floating inside the column (Template:Bible (Douay-Rheims Original)/styles.css)
+STYLES = 'Bible (Douay-Rheims Original)/styles.css'
+COLUMN = f'<templatestyles src="{STYLES}" />\n<div class="dro-column">'
 
 
 def render_root(entries) -> str:
