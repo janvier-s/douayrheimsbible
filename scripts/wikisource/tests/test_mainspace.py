@@ -84,7 +84,13 @@ def test_job_and_ot_boundary():
     i = index_of(cfg, 'Job')
     page = render_entry(cfg[i], cfg[i - 1], mainspace.fallback('1610'))
     assert ' | next     = [[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]\n' in page
-    assert '<pages index="1609 Doway Old Testament.pdf" from=1079 to=1134 fromsection="job" />' in page
+    # chapter_pages: the book page keeps the Argument (p. 1079, where Esther ends) and chapter 42,
+    # which opens on 1128, runs to the volume's last page with no tosection
+    assert '<pages index="1609 Doway Old Testament.pdf" from=1079 to=1080 fromsection="job" />' in page
+    j = cfg[i]
+    assert [c.chapter for c in j.subpages] == list(range(1, 43))
+    last = j.subpages[-1]
+    assert (last.first, last.last, last.fromsection, last.tosection) == (1128, 1134, 'job-ch42', None)
     assert '{{other versions|Job (Bible)}}' in page
 
 

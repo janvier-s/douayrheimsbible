@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Job]], Chapter 14
+ | previous = [[../Chapter 13|Chapter 13]]
+ | next     = [[../Chapter 15|Chapter 15]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=1097 to=1098 fromsection="job-ch14" tosection="job-ch14" />
+</div>
+{{sidenotes end}}

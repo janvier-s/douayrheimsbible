@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Job]], Chapter 42
+ | previous = [[../Chapter 41|Chapter 41]]
+ | next     = [[../../To the Courteous Reader|To the Courteous Reader]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=1128 to=1134 fromsection="job-ch42" />
+</div>
+{{sidenotes end}}

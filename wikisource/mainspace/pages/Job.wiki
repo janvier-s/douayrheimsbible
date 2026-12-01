@@ -5,11 +5,11 @@
  | previous = [[../Esther|Esther]]
  | next     = [[../To the Courteous Reader|To the Courteous Reader]]
  | year     = 1609
- | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]] · [[#chapter_7|7]] · [[#chapter_8|8]] · [[#chapter_9|9]] · [[#chapter_10|10]] · [[#chapter_11|11]] · [[#chapter_12|12]] · [[#chapter_13|13]] · [[#chapter_14|14]] · [[#chapter_15|15]] · [[#chapter_16|16]] · [[#chapter_17|17]] · [[#chapter_18|18]] · [[#chapter_19|19]] · [[#chapter_20|20]] · [[#chapter_21|21]] · [[#chapter_22|22]] · [[#chapter_23|23]] · [[#chapter_24|24]] · [[#chapter_25|25]] · [[#chapter_26|26]] · [[#chapter_27|27]] · [[#chapter_28|28]] · [[#chapter_29|29]] · [[#chapter_30|30]] · [[#chapter_31|31]] · [[#chapter_32|32]] · [[#chapter_33|33]] · [[#chapter_34|34]] · [[#chapter_35|35]] · [[#chapter_36|36]] · [[#chapter_37|37]] · [[#chapter_38|38]] · [[#chapter_39|39]] · [[#chapter_40|40]] · [[#chapter_41|41]] · [[#chapter_42|42]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]] · [[/Chapter 11|11]] · [[/Chapter 12|12]] · [[/Chapter 13|13]] · [[/Chapter 14|14]] · [[/Chapter 15|15]] · [[/Chapter 16|16]] · [[/Chapter 17|17]] · [[/Chapter 18|18]] · [[/Chapter 19|19]] · [[/Chapter 20|20]] · [[/Chapter 21|21]] · [[/Chapter 22|22]] · [[/Chapter 23|23]] · [[/Chapter 24|24]] · [[/Chapter 25|25]] · [[/Chapter 26|26]] · [[/Chapter 27|27]] · [[/Chapter 28|28]] · [[/Chapter 29|29]] · [[/Chapter 30|30]] · [[/Chapter 31|31]] · [[/Chapter 32|32]] · [[/Chapter 33|33]] · [[/Chapter 34|34]] · [[/Chapter 35|35]] · [[/Chapter 36|36]] · [[/Chapter 37|37]] · [[/Chapter 38|38]] · [[/Chapter 39|39]] · [[/Chapter 40|40]] · [[/Chapter 41|41]] · [[/Chapter 42|42]]}}
 }}
 __NOTOC__
 {{sidenotes begin}}
 <div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
-<pages index="1609 Doway Old Testament.pdf" from=1079 to=1134 fromsection="job" />
+<pages index="1609 Doway Old Testament.pdf" from=1079 to=1080 fromsection="job" />
 </div>
 {{sidenotes end}}

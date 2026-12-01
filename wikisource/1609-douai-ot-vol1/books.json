@@ -673,6 +673,7 @@
 		"golden": false,
 		"ocr": "transkribus",
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [["xx-larger", "THE BOOKE OF IOB."]],
 		"running": ["THE BOOKE", "OF IOB."],
 		"running_topics": [[1080, 1134, ""]]
