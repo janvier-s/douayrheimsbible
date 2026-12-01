@@ -456,6 +456,7 @@
 		"golden": true,
 		"ocr": "transkribus",
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE FOVRT BOOKE OF KINGES:"],
 			["x-larger", "ACCORDING TO THE HEBREWES,"],

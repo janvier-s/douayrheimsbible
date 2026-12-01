@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|4 Kings]], Chapter 25
+ | previous = [[../Chapter 24|Chapter 24]]
+ | next     = [[../../1 Paralipomenon|1 Paralipomenon]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=835 to=837 fromsection="4-kings-ch25" tosection="4-kings-ch25" />
+</div>
+{{sidenotes end}}
