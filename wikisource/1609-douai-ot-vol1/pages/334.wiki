@@ -2,7 +2,7 @@
 
 <section end="leviticus-ch25" /><section begin="leviticus-ch26" />{{c|{{larger|{{sc|{{Chapter|26|Chap. XXVI.}}}}}}}}
 
-{{c|''With new prohibition of Idolatrie, and commandment to kepe the Sabbath'' 3. ''rewardes are promi{{ls}}ed to al that ob{{ls}}erue Gods precepts.'' 14. ''And manie mi{{ls}}erable punishments are threatned to al tran{{ls}}gre{{ls}}{{ls}}ors.''}}
+{{c|class=dro-summary|1=''With new prohibition of Idolatrie, and commandment to kepe the Sabbath'' 3. ''rewardes are promi{{ls}}ed to al that ob{{ls}}erue Gods precepts.'' 14. ''And manie mi{{ls}}erable punishments are threatned to al tran{{ls}}gre{{ls}}{{ls}}ors.''}}
 
 {{verse|chapter=26|verse=1|align=float}}{{outside L|∷ Heretikes holding their corrupt cour{{ls}}e, wil nedes <includeonly>haue an image of Chri{{ls}}t, or Sainct, to be the grauen thing, which is forbidden in holie Scriptures: & therfore fal{{ls}}ly tran{{ls}}late, Pe{{ls}}el a grauen image where in dede it {{ls}}ignifieth an image, picture or purtrature of an idol. that is, a grauen idol. So here as in other places, it is forbid to make an idol, or {{ls}}imilitude of anie idol.</includeonly>}}{{dropinitial|I}} T{{sc|he}} Lord your God: you shal not make to your {{ls}}elues an idol and {{sup|∷}} thing grauen, neither shal you erect titles, nor {{ls}}et a notorious {{ls}}tone in your land, for to adore it.<section end="leviticus-ch26" /><noinclude>{{continues|for}}
 {{sidenotes end}}</noinclude>

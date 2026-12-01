@@ -2,7 +2,7 @@
 
 <section end="leviticus-ch24" /><section begin="leviticus-ch25" />{{c|{{larger|{{sc|{{Chapter|25|Chap. XXV.}}}}}}}}
 
-{{c|''The law of the {{ls}}euenth yeare,'' 8. ''and fiftith yeare, which is the Iubilie.'' 13. ''when al enheritance {{ls}}old returneth to the former owner. (''24. ''as al{{ls}}o it may in the meane time be redeemed)'' 35. ''V{{ls}}urie prohibited,'' 39. ''and {{ls}}eruitude among the I{{ls}}raelites, only they may be hyred til the Iubilie yeare.'' 47. ''and may be redeemed from {{ls}}eruitude of {{ls}}trangers:'' 54. ''at lea{{ls}}t they shal be free in the yeare of Iubilie.''}}
+{{c|class=dro-summary|1=''The law of the {{ls}}euenth yeare,'' 8. ''and fiftith yeare, which is the Iubilie.'' 13. ''when al enheritance {{ls}}old returneth to the former owner. (''24. ''as al{{ls}}o it may in the meane time be redeemed)'' 35. ''V{{ls}}urie prohibited,'' 39. ''and {{ls}}eruitude among the I{{ls}}raelites, only they may be hyred til the Iubilie yeare.'' 47. ''and may be redeemed from {{ls}}eruitude of {{ls}}trangers:'' 54. ''at lea{{ls}}t they shal be free in the yeare of Iubilie.''}}
 
 {{verse|chapter=25|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} our Lord {{ls}}pake to Moy{{ls}}es in the mount Sinai, {{ls}}aying: {{verse|chapter=25|verse=2|align=float}}† Speake to the children of I{{ls}}rael, and thou shalt {{ls}}ay to them: When you shal be entred to the land which<section end="leviticus-ch25" /><noinclude>{{continues|I}}
 {{sidenotes end}}</noinclude>

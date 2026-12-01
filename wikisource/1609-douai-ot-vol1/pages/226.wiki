@@ -2,7 +2,7 @@
 
 <section end="exodus-ch15" /><section begin="exodus-ch16" />{{outside L|{{sc|The}} beginning of the fourth age.}}{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
-{{c|''The people murmuring for meate, and that they had left the flesh pottes of Ægypt,'' 4. ''God geueth them quailes and Manna.'' 16. ''Wherof they are commanded to gather for euerie day,'' 22. ''but the {{ls}}ixt day duble for the Sabbaoth,'' 32. ''and to kepe a mea{{ls}}ure of it in the tabernacle for a memorie.''}}
+{{c|class=dro-summary|1=''The people murmuring for meate, and that they had left the flesh pottes of Ægypt,'' 4. ''God geueth them quailes and Manna.'' 16. ''Wherof they are commanded to gather for euerie day,'' 22. ''but the {{ls}}ixt day duble for the Sabbaoth,'' 32. ''and to kepe a mea{{ls}}ure of it in the tabernacle for a memorie.''}}
 
 {{verse|chapter=16|verse=1|align=float}}{{outside L|The {{ls}}econd part of this book. How the I{{ls}}raelites were {{ls}}u{{ls}}tained in the de{{ls}}ert, and prepared to receive the Law.}}{{dropinitial|A}}N{{sc|d}} they {{ls}}ette forward from Elim, and al the multitude of the children of I{{ls}}rael came into the de{{ls}}ert Sin,<section end="exodus-ch16" /><noinclude>{{continues|which}}
 {{sidenotes end}}</noinclude>

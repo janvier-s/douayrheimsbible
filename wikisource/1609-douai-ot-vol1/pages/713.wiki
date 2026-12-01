@@ -2,6 +2,6 @@
 
 <section end="3-kings-ch2" /><section begin="3-kings-ch3" />{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
-{{c|''King Salomon marieth Pharaos {{ls}}i{{ls}}ter.'' 3. ''offereth Victims in high places.'' 5. ''admonished by God in his {{ls}}leepe to demand what he wil, he asketh wi{{ls}}dom''}}
+{{c|class=dro-summary|1=''King Salomon marieth Pharaos {{ls}}i{{ls}}ter.'' 3. ''offereth Victims in high places.'' 5. ''admonished by God in his {{ls}}leepe to demand what he wil, he asketh wi{{ls}}dom''}}
 {{nop}}<section end="3-kings-ch3" /><noinclude>{{continues|''to gouerne''}}
 {{sidenotes end}}</noinclude>

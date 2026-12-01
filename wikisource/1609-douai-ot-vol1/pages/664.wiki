@@ -2,7 +2,7 @@
 
 <section end="2-kings-ch4" /><section begin="2-kings-ch5" />{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
-{{c|''With general con{{ls}}ent Dauid is annointed king of al I{{ls}}rael.'' 7. ''He taketh the towre of Sion in Ieru{{ls}}alem, de{{ls}}troying the Iebu{{ls}}eites.'' 9. ''buildeth there a new hou{{ls}}e:'' 13. ''marieth more wiues, and hath more children.'' 17. ''The Phili{{ls}}tyms ri{{ls}}ing again{{ls}}t him are ouerthrowen:'' 22. ''al{{ls}}o the {{ls}}econd time.''}}
+{{c|class=dro-summary|1=''With general con{{ls}}ent Dauid is annointed king of al I{{ls}}rael.'' 7. ''He taketh the towre of Sion in Ieru{{ls}}alem, de{{ls}}troying the Iebu{{ls}}eites.'' 9. ''buildeth there a new hou{{ls}}e:'' 13. ''marieth more wiues, and hath more children.'' 17. ''The Phili{{ls}}tyms ri{{ls}}ing again{{ls}}t him are ouerthrowen:'' 22. ''al{{ls}}o the {{ls}}econd time.''}}
 
 {{verse|chapter=5|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} al the tribes of I{{ls}}rael came to Dauid in Hebron, {{ls}}aying: Behold we are thy bone and thy flesh. {{verse|chapter=5|verse=2|align=float}}† Yea and ye{{ls}}terday al{{ls}}o and the day before when Saul was king ouer vs,<section end="2-kings-ch5" /><noinclude>{{continues|thou}}
 {{sidenotes end}}</noinclude>

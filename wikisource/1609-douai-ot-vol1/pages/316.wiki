@@ -2,7 +2,7 @@
 
 <section end="leviticus-ch17" /><section begin="leviticus-ch18" />{{c|{{larger|{{sc|{{Chapter|18|Chap. XVIII.}}}}}}}}
 
-{{c|''Mariage prohibited in certaine degrees of con{{ls}}anguinitie and affinitie.'' 18. ''And diuers carnal, and execrable {{ls}}innes committed in other nations, are {{ls}}trictly forbidden.''}}
+{{c|class=dro-summary|1=''Mariage prohibited in certaine degrees of con{{ls}}anguinitie and affinitie.'' 18. ''And diuers carnal, and execrable {{ls}}innes committed in other nations, are {{ls}}trictly forbidden.''}}
 
 {{verse|chapter=18|verse=1|align=float|notext=1, 2}}{{dropinitial|A}}N{{sc|d}} our Lord {{ls}}pake to Moy{{ls}}es, {{ls}}aying: {{verse|chapter=18|verse=2|align=float|notext=}}† Speake to the children of I{{ls}}rael, and thou shalt {{ls}}ay to them: I the<section end="leviticus-ch18" /><noinclude>{{continues|Lord}}
 {{sidenotes end}}</noinclude>

@@ -2,7 +2,7 @@
 
 <section end="4-kings-ch5" /><section begin="4-kings-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|''Eli{{ls}}eus maketh iron to {{ls}}wimme vpon the water:'' 8. ''leadeth the king of Syria his men ({{ls}}ent to apprehend him) blindly into Samaria.'' 20. ''Where their eyes being opened, they are curtou{{ls}}ly intertained, and freely di{{ls}}mi{{ls}}{{ls}}ed.'' 24. ''The Syrians be{{ls}}iege Samaria.'' 26. ''For extreme famine a mother eateth her child.'' 31. ''And the king commandeth to kil Eli{{ls}}eus.''}}
+{{c|class=dro-summary|1=''Eli{{ls}}eus maketh iron to {{ls}}wimme vpon the water:'' 8. ''leadeth the king of Syria his men ({{ls}}ent to apprehend him) blindly into Samaria.'' 20. ''Where their eyes being opened, they are curtou{{ls}}ly intertained, and freely di{{ls}}mi{{ls}}{{ls}}ed.'' 24. ''The Syrians be{{ls}}iege Samaria.'' 26. ''For extreme famine a mother eateth her child.'' 31. ''And the king commandeth to kil Eli{{ls}}eus.''}}
 
 {{verse|chapter=6|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} the children of the prophetes {{ls}}ayd to Eli{{ls}}eus: Behold the place, wherin we dwel before thee is {{ls}}treite for vs. {{verse|chapter=6|verse=2|align=float}}† Let vs goe as far as Iordan, and take out of the wood euerie man {{ls}}ome timber, that we may build there a place to dwel in. Who {{ls}}aid: Goe. {{verse|chapter=6|verse=3|align=float}}† And one of them {{ls}}ayd: Come therfore thou al{{ls}}o with thy {{ls}}eruantes. He an{{ls}}wered: I wil<section end="4-kings-ch6" /><noinclude>{{continues|come.}}
 {{sidenotes end}}</noinclude>

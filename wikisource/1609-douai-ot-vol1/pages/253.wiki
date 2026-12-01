@@ -2,6 +2,6 @@
 
 <section end="exodus-ch27" /><section begin="exodus-ch28" />{{c|{{larger|{{sc|{{Chapter|28|Chap. XXVIII.}}}}}}}}
 
-{{c|''God commandeth Moy{{ls}}es to make diuers {{ls}}ortes of ve{{ls}}tures for Aaron and his {{ls}}onnes, pre{{ls}}cribing the matter, maner, and ornaments therof.''}}
+{{c|class=dro-summary|1=''God commandeth Moy{{ls}}es to make diuers {{ls}}ortes of ve{{ls}}tures for Aaron and his {{ls}}onnes, pre{{ls}}cribing the matter, maner, and ornaments therof.''}}
 {{nop}}<section end="exodus-ch28" /><noinclude>{{continues|TAKE}}
 {{sidenotes end}}</noinclude>

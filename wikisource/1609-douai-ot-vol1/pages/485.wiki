@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Ble{{ls}}{{ls}}ing of the tribes.|{{sc|Devteronomie.}}|465}}</noinclude><section begin="deuteronomy-ch32" />the children of I{{ls}}rael to obteyne, and die thou in the mount. {{verse|chapter=32|verse=50|align=float}}† Which going vp vnto thou shalt be ioyned to thy peoples, as Aaron thy brother died in mount Hor, and was layd to his people: {{verse|chapter=32|verse=51|align=float}}† becau{{ls}}e you did preuaricate again{{ls}}t me in the middes of the children of I{{ls}}rael at the Waters of contradiction in Cades of the de{{ls}}ert of Sin: and you did not {{ls}}anctifie me among the children of I{{ls}}rael. {{verse|chapter=32|verse=52|align=float}}† Ouer again{{ls}}t shalt thou {{ls}}ee the Land, and shalt not enter into it, which I wil geue to the children of I{{ls}}rael.
 
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. XXXII.}}}}
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. XXXII.}}}}
 
 18. ''Forgotten our Lord.''] Caluin{{outside R|Caluin contradicteth the holie Scripture.}} ''(li.'' 1. ''In{{ls}}tit. c.'' 11. ''parag.'' 9.) contending that it is idolatrie, to worship Chri{{ls}}t in his picture, {{ls}}aieth the idolatrie committed about the molten calfe ''(Exod.'' 32.) con{{ls}}i{{ls}}ted in worshipping the true God in that image of a calfe: affirming that ''the Iewes were not {{ls}}o incon{{ls}}iderate, as not to remember, that it was God which had brought them out of the Land of Ægypt''. Quite contrarie to this text, which {{ls}}aieth: God that begate thee thou ha{{ls}}t for{{ls}}aken, and ''ha{{ls}}t forgotten'' our Lord thy creator. Caluin therfore was either ignorant or forgetful, that the Holie Gho{{ls}}t here chargeth them, to haue for{{ls}}aken and forgotten God the Creator; or els (which is wor{{ls}}e) Knowing and remembring it, he was mo{{ls}}t impudent in auouching the contrarie.
 
@@ -8,7 +8,7 @@
 
 <section end="deuteronomy-ch32" /><section begin="deuteronomy-ch33" />{{c|{{larger|{{sc|{{Chapter|33|Chap. XXXIII.}}}}}}}}
 
-{{c|''Moy{{ls}}es ble{{ls}}{{ls}}ing the tribes of I{{ls}}rael (Simeon omitted) prophecyeth particularly of euerie one.'' 26. ''Againe exhorteth them, that as God hath cho{{ls}}en them his peculiar people, {{ls}}o they loue and honour him their onlie God.''}}
+{{c|class=dro-summary|1=''Moy{{ls}}es ble{{ls}}{{ls}}ing the tribes of I{{ls}}rael (Simeon omitted) prophecyeth particularly of euerie one.'' 26. ''Againe exhorteth them, that as God hath cho{{ls}}en them his peculiar people, {{ls}}o they loue and honour him their onlie God.''}}
 
 {{verse|chapter=33|verse=1|align=float}}{{dropinitial|T}}H{{sc|is}} is {{sup|∷}} {{outside R|∷ The ancient fathers expound the{{ls}}e ble{{ls}}{{ls}}inges rather of the Church of Chri{{ls}}t, then of the Iewes Synagogue. ''S. Aug. q.'' 56. ''Theod. q.'' 44. ''in Deut''.}} the ble{{ls}}{{ls}}ing, wherwith Moy{{ls}}es the man of God ble{{ls}}{{ls}}ed the children of I{{ls}}rael, before his death.
 

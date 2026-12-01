@@ -2,7 +2,7 @@
 
 <section end="numbers-ch2" /><section begin="numbers-ch3" />{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
-{{c|''The Leuites are a{{ls}}{{ls}}umed to the {{ls}}eruice of the Tabernacle,'' 14. ''numbered by their {{ls}}eueral families, and their offices di{{ls}}tinguished,'' 45. ''They are taken to God in place of the fir{{ls}}t borne of the children of I{{ls}}rael. The re{{ls}}idue of the fir{{ls}}t borne, aboue the number of Leuites, are redemed with price.''}}
+{{c|class=dro-summary|1=''The Leuites are a{{ls}}{{ls}}umed to the {{ls}}eruice of the Tabernacle,'' 14. ''numbered by their {{ls}}eueral families, and their offices di{{ls}}tinguished,'' 45. ''They are taken to God in place of the fir{{ls}}t borne of the children of I{{ls}}rael. The re{{ls}}idue of the fir{{ls}}t borne, aboue the number of Leuites, are redemed with price.''}}
 
 {{verse|chapter=3|verse=1|align=float}}{{dropinitial|T}}H{{sc|ese}} are the generations of Aaron and Moy{{ls}}es in the day that our Lord {{ls}}pake to Moy{{ls}}es in Mount Sinai. {{verse|chapter=3|verse=2|align=float}}† And the{{ls}}e be the names of the {{ls}}onnes of Aaron: his fir{{ls}}t begotten Nadab, then Abiu, and Eleazar, and Ithamar.<section end="numbers-ch3" /><noinclude>{{continues|The{{ls}}e}}
 {{sidenotes end}}</noinclude>

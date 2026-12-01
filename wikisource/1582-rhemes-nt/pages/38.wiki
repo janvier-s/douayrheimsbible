@@ -4,7 +4,7 @@
 
 {{verse|chapter=4|verse=23|align=float}}† And {{sc|Iesvs}} vvent round about all Galilee, teaching in their Synagogs, & preaching the Go{{ls}}pel of the Kingdom: and {{sup|‖}} healing euery maladie and euery infirmitie in the people. {{verse|chapter=4|verse=24|align=float}}† And the bruite of him vvent into al Syria, and they pre{{ls}}ented to him al that vvere il at ea{{ls}}e, diuer{{ls}}ly taken vvith di{{ls}}ea{{ls}}es and torments, and {{ls}}uch as vvere po{{ls}}{{ls}}e{{ls}}t, and lunatikes, and {{ls}}icke of the pal{{ls}}ey, and he cured them: {{verse|chapter=4|verse=25|align=float}}† And much people folovved him from Galilee and Decapolis, and Hieru{{ls}}alem, and from beyond Iordan.
 
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. IIII.}}}}
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. IIII.}}}}
 
 1. ''De{{ls}}ert.''] As Iohn the Bapti{{ls}}t, {{ls}}o our Sauiour by going into the de{{ls}}ert and there liuing in contemplation euen among brute bea{{ls}}ts, and {{ls}}ubiect to the a{{ls}}{{ls}}aults of the Diuel for our {{ls}}innes, geueth{{outside L|Eremites.}} a warrant and example to {{ls}}uch holy men as haue liued in wilderne{{ls}}{{ls}}e for penance and contemplation, called Eremites.
 

@@ -2,6 +2,6 @@
 
 <section end="2-kings-ch15" /><section begin="2-kings-ch16" />{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
-{{c|''Siba bringing victuals obtaineth (by fal{{ls}}e {{ls}}ugge{{ls}}tion) his mai{{ls}}ter Miphibo{{ls}}eths enheritance.'' 5. ''Semei cur{{ls}}eth, and throweth {{ls}}tones at the king, who neuertheles forbiddeth to kil him.'' 15. ''Ab{{ls}}alom entreth into Hieru{{ls}}alem,'' 16. ''intertayneth Chu{{ls}}ai,'' 20. ''and by Achitophels adui{{ls}}e lieth with his fathers concubines.''}}
+{{c|class=dro-summary|1=''Siba bringing victuals obtaineth (by fal{{ls}}e {{ls}}ugge{{ls}}tion) his mai{{ls}}ter Miphibo{{ls}}eths enheritance.'' 5. ''Semei cur{{ls}}eth, and throweth {{ls}}tones at the king, who neuertheles forbiddeth to kil him.'' 15. ''Ab{{ls}}alom entreth into Hieru{{ls}}alem,'' 16. ''intertayneth Chu{{ls}}ai,'' 20. ''and by Achitophels adui{{ls}}e lieth with his fathers concubines.''}}
 {{nop}}<section end="2-kings-ch16" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|142|{{sc|the gospel}}|{{sc|Cha. II.}}}}</noinclude><section begin="luke-ch2" />{{verse|chapter=2|verse=48|align=float}}† And {{ls}}eeing him, they vvondered. And his mother {{ls}}aid to him, Sonne, vvhy ha{{ls}}t thou {{ls}}o done to vs? behold thy father and I {{ls}}orovving did {{ls}}eeke thee. {{verse|chapter=2|verse=49|align=float}}† And he {{ls}}aid to them, VVhat is it that you {{ls}}ought me? did you not knovv, that I mu{{ls}}t be about tho{{ls}}e things, vvhich are my fathers? {{verse|chapter=2|verse=50|align=float}}† And they vnder{{ls}}tood not the vvord that he {{ls}}pake vnto them. {{verse|chapter=2|verse=51|align=float}}† And he vvent dovvne vvith them, and came to Nazareth: and vvas {{sup|‖}} {{ls}}ubiect to them. And his mother kept al the{{ls}}e vvordes in her hart. {{verse|chapter=2|verse=52|align=float}}† And {{sc|Iesvs}} proceeded in vvi{{ls}}edom and age, and grace vvith God and men.⊣
 
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. II.}}}}
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. II.}}}}
 
 14. ''Men of good wil.''] The{{outside L|Free wil.}} birth of Chri{{ls}}t giueth not peace of minde or {{ls}}aluation but to {{ls}}uch as be of good will, becau{{ls}}e he worketh not our good again{{ls}}t our willes, but our willes concurring. ''Aug. quæ{{ls}}t. ad Simplic. li.'' 1. ''q.'' 2. ''to.'' 4.
 
@@ -16,6 +16,6 @@
 
 <section end="luke-ch2" /><section begin="luke-ch3" />{{outside L|{{sc|The second}} part: The preparation that vvas made to the manife{{ls}}tation of CHRIST.}}{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
-{{c|''Iohn, to prepare al to Chri{{ls}}t (as E{{ls}}ay had prophecied of him) baptizeth them to penance;'' 7. ''in{{ls}}inuating their reprobation, and the Gentils vocation,'' 10. ''teaching al{{ls}}o and exhorting ech {{ls}}ort to doe their dutie.'' 15. ''That him {{ls}}elf is not Chri{{ls}}t, he {{ls}}heweth by the difference of their tvvo bapti{{ls}}mes:'' 17. ''and {{ls}}aith that Chri{{ls}}t vvil al{{ls}}o iudge his baptized.'' 19. ''Iohns impri{{ls}}onment.'' 21. ''Chri{{ls}}t being him {{ls}}elf al{{ls}}o baptized of Iohn, hath te{{ls}}timonie from heauen,'' 23. ''as he vvho{{ls}}e generation reduceth vs againe to God.''}}
+{{c|class=dro-summary|1=''Iohn, to prepare al to Chri{{ls}}t (as E{{ls}}ay had prophecied of him) baptizeth them to penance;'' 7. ''in{{ls}}inuating their reprobation, and the Gentils vocation,'' 10. ''teaching al{{ls}}o and exhorting ech {{ls}}ort to doe their dutie.'' 15. ''That him {{ls}}elf is not Chri{{ls}}t, he {{ls}}heweth by the difference of their tvvo bapti{{ls}}mes:'' 17. ''and {{ls}}aith that Chri{{ls}}t vvil al{{ls}}o iudge his baptized.'' 19. ''Iohns impri{{ls}}onment.'' 21. ''Chri{{ls}}t being him {{ls}}elf al{{ls}}o baptized of Iohn, hath te{{ls}}timonie from heauen,'' 23. ''as he vvho{{ls}}e generation reduceth vs againe to God.''}}
 {{nop}}<section end="luke-ch3" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

@@ -2,7 +2,7 @@
 
 <section end="1-kings-ch1" /><section begin="1-kings-ch2" />{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
-{{c|''Anna geueth thankes in a Canticle.'' 11. ''the {{ls}}onnes of Heli greuou{{ls}}ly {{ls}}inning are reprehended, but not duly corected, by their father.'' 21. ''Anna beareth three {{ls}}onnes more, and two daughters.'' 27. ''Heli is threatned,'' 34. ''and the death of his two {{ls}}onnes fortold.''}}
+{{c|class=dro-summary|1=''Anna geueth thankes in a Canticle.'' 11. ''the {{ls}}onnes of Heli greuou{{ls}}ly {{ls}}inning are reprehended, but not duly corected, by their father.'' 21. ''Anna beareth three {{ls}}onnes more, and two daughters.'' 27. ''Heli is threatned,'' 34. ''and the death of his two {{ls}}onnes fortold.''}}
 
 {{verse|chapter=2|verse=1|align=float}}{{dropinitial|M}}Y hart{{outside R|The Canticle at Laudes on wene{{ls}}day.}} hath reioy{{ls}}ed in our Lord, and my horne is exalted in my God: my mouth is dilated vpon myn enemies: becau{{ls}}e I haue ioyed in thy {{ls}}aluation.
 

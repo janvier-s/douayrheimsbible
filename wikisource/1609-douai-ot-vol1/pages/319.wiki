@@ -2,6 +2,6 @@
 
 <section end="leviticus-ch18" /><section begin="leviticus-ch19" />{{c|{{larger|{{sc|{{Chapter|19|Chap. XIX.}}}}}}}}
 
-{{c|''Diuers Moral, Ceremonial, and Iudicial precepts are briefly recited.''}}
+{{c|class=dro-summary|1=''Diuers Moral, Ceremonial, and Iudicial precepts are briefly recited.''}}
 {{nop}}<section end="leviticus-ch19" /><noinclude>{{continues|OVR}}
 {{sidenotes end}}</noinclude>

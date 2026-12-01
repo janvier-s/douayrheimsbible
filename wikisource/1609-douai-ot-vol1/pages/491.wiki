@@ -2,7 +2,7 @@
 
 <section end="josue-ch1" /><section begin="josue-ch2" />{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
-{{c|''Two di{{ls}}coueres {{ls}}ent into Hiericho are hid, and concealed by Rahab:'' 8. ''and vpon promi{{ls}}e of like {{ls}}afetie to her whole {{ls}}amilie,'' 21. ''she helpeth them {{ls}}ecretly away.''}}
+{{c|class=dro-summary|1=''Two di{{ls}}coueres {{ls}}ent into Hiericho are hid, and concealed by Rahab:'' 8. ''and vpon promi{{ls}}e of like {{ls}}afetie to her whole {{ls}}amilie,'' 21. ''she helpeth them {{ls}}ecretly away.''}}
 
 {{verse|chapter=2|verse=1|align=float}}{{dropinitial|T}}H{{sc|erfore}} Io{{ls}}ue the {{ls}}onne of Nun {{ls}}ent from Setim two men, to {{ls}}pie in {{ls}}ecrete: and {{ls}}aid to them: Goe, and view the Land, and the citie of Iericho. Who going entred into the hou{{ls}}e of a woman a harlot, named Rahab, and re{{ls}}ted with her. {{verse|chapter=2|verse=2|align=float}}† And it was told the king of Iericho, and {{ls}}aid: Behold there are men come in hither by night of the children<section end="josue-ch2" /><noinclude>{{continues|of}}
 {{sidenotes end}}</noinclude>

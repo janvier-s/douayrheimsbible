@@ -2,6 +2,6 @@
 
 <section end="exodus-ch21" /><section begin="exodus-ch22" />{{c|{{larger|{{sc|{{Chapter|22|Chap. XXII.}}}}}}}}
 
-{{c|''The punishment of theift,'' 5. ''and other tre{{ls}}pa{{ls}}{{ls}}es,'' 7. ''if a thing committed to cu{{ls}}todie or lent doth perish,'' 16. ''of deflowring a virgin,'' 18. ''of inchanting, be{{ls}}tialitie, and idolatrie,'' 21. ''of hurting {{ls}}trangers, widowes, and orphanes.'' 25. ''The law of lending without v{{ls}}urie,'' 26. ''of taking pleadge,'' 28. ''of reuerence to {{ls}}uperiors, and of paying tithes.''}}
+{{c|class=dro-summary|1=''The punishment of theift,'' 5. ''and other tre{{ls}}pa{{ls}}{{ls}}es,'' 7. ''if a thing committed to cu{{ls}}todie or lent doth perish,'' 16. ''of deflowring a virgin,'' 18. ''of inchanting, be{{ls}}tialitie, and idolatrie,'' 21. ''of hurting {{ls}}trangers, widowes, and orphanes.'' 25. ''The law of lending without v{{ls}}urie,'' 26. ''of taking pleadge,'' 28. ''of reuerence to {{ls}}uperiors, and of paying tithes.''}}
 {{nop}}<section end="exodus-ch22" /><noinclude>{{continues|IF}}
 {{sidenotes end}}</noinclude>

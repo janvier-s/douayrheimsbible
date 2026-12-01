@@ -2,6 +2,6 @@
 
 <section end="numbers-ch12" /><section begin="numbers-ch13" />{{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
-{{c|''From the de{{ls}}ert of Pharan Moy{{ls}}es {{ls}}endeth twelue men (of euerie tribe one) to view the Land of Chanaan.'' 17. ''changeth O{{ls}}ee his name into Io{{ls}}ue,'' 18. ''in{{ls}}tructeth them which way to goe, and what to note in the land:'' 22. ''which they performe:'' 26. ''and after fourtie dayes returne, bringing with them fruites, in token of the landes fertilitie.'' 29. ''but in other re{{ls}}pects (the re{{ls}}t be{{ls}}ides Caleb and Io{{ls}}ue) di{{ls}}coureging the people make them to murmur.''}}
+{{c|class=dro-summary|1=''From the de{{ls}}ert of Pharan Moy{{ls}}es {{ls}}endeth twelue men (of euerie tribe one) to view the Land of Chanaan.'' 17. ''changeth O{{ls}}ee his name into Io{{ls}}ue,'' 18. ''in{{ls}}tructeth them which way to goe, and what to note in the land:'' 22. ''which they performe:'' 26. ''and after fourtie dayes returne, bringing with them fruites, in token of the landes fertilitie.'' 29. ''but in other re{{ls}}pects (the re{{ls}}t be{{ls}}ides Caleb and Io{{ls}}ue) di{{ls}}coureging the people make them to murmur.''}}
 {{nop}}<section end="numbers-ch13" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

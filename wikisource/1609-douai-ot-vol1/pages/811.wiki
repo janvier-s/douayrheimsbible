@@ -2,6 +2,6 @@
 
 <section end="4-kings-ch14" /><section begin="4-kings-ch15" />{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
-{{c|''Azarias beginneth wel,'' 4. ''afterward (for offering incen{{ls}}e on the altar.'' 2, ''Paralip.'' 26.'') is {{ls}}trooken with lepro{{ls}}ie, ca{{ls}}t out of the temple, and from conuer{{ls}}ation with the people, his {{ls}}onne Ioathan ruling the kingdom.'' 8. ''Sellum''}}
+{{c|class=dro-summary|1=''Azarias beginneth wel,'' 4. ''afterward (for offering incen{{ls}}e on the altar.'' 2, ''Paralip.'' 26.'') is {{ls}}trooken with lepro{{ls}}ie, ca{{ls}}t out of the temple, and from conuer{{ls}}ation with the people, his {{ls}}onne Ioathan ruling the kingdom.'' 8. ''Sellum''}}
 {{nop}}<section end="4-kings-ch15" /><noinclude>{{continues|''killeth''}}
 {{sidenotes end}}</noinclude>

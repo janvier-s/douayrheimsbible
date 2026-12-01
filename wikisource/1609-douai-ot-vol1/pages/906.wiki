@@ -2,6 +2,6 @@
 
 <section end="2-paralipomenon-ch10" /><section begin="2-paralipomenon-ch11" />{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|''Roboam intending by force to reduce al I{{ls}}rael to his {{ls}}ubiection, is warned by a Prophet to cea{{ls}}e from that enterpri{{ls}}e.'' 5. ''He maketh walles about diuers cities,'' 11. ''furnisheth them with victuals, and munition,'' 13. ''Prie{{ls}}tes, Leuites, and manie others repaire to Ieru{{ls}}alem, becau{{ls}}e Ieroboam maketh a new religion, and new prie{{ls}}tes,'' 18. ''Roboam taketh manie wiues, and concubines.'' 22. ''preferreth Abias aboue al his other {{ls}}onnes.''}}
+{{c|class=dro-summary|1=''Roboam intending by force to reduce al I{{ls}}rael to his {{ls}}ubiection, is warned by a Prophet to cea{{ls}}e from that enterpri{{ls}}e.'' 5. ''He maketh walles about diuers cities,'' 11. ''furnisheth them with victuals, and munition,'' 13. ''Prie{{ls}}tes, Leuites, and manie others repaire to Ieru{{ls}}alem, becau{{ls}}e Ieroboam maketh a new religion, and new prie{{ls}}tes,'' 18. ''Roboam taketh manie wiues, and concubines.'' 22. ''preferreth Abias aboue al his other {{ls}}onnes.''}}
 {{nop}}<section end="2-paralipomenon-ch11" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

@@ -2,6 +2,6 @@
 
 <section end="judith-ch5" /><section begin="judith-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|''Holofernes in great rage {{ls}}endeth Achior to Bethulia, that he may there be {{ls}}laine with the I{{ls}}raelites.'' 8. ''He is leift bound to a tree,'' 10. ''from whence the I{{ls}}raelites taking him, he telleth them the cau{{ls}}e.'' 14. ''They entertaine him courteou{{ls}}ly and earne{{ls}}tly pray to God for helpe.''}}
+{{c|class=dro-summary|1=''Holofernes in great rage {{ls}}endeth Achior to Bethulia, that he may there be {{ls}}laine with the I{{ls}}raelites.'' 8. ''He is leift bound to a tree,'' 10. ''from whence the I{{ls}}raelites taking him, he telleth them the cau{{ls}}e.'' 14. ''They entertaine him courteou{{ls}}ly and earne{{ls}}tly pray to God for helpe.''}}
 {{nop}}<section end="judith-ch6" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

@@ -4,7 +4,7 @@ For{{outside L|1.}} this indeede infinitly excelleth Manna, containing al the fo
 
 <section end="exodus-ch16" /><section begin="exodus-ch17" />{{c|{{larger|{{sc|{{Chapter|17|Chap. XVII.}}}}}}}}
 
-{{c|''The people murmuring againe in Raphidim for want of drinck, our Lord giueth them water out of a rock.'' 8. ''Amalech fighteth with them. And Moy{{ls}}es lifting vp his hand in prayer, I{{ls}}rael ouercometh, otherwi{{ls}}e Amalech preuaileth.''}}
+{{c|class=dro-summary|1=''The people murmuring againe in Raphidim for want of drinck, our Lord giueth them water out of a rock.'' 8. ''Amalech fighteth with them. And Moy{{ls}}es lifting vp his hand in prayer, I{{ls}}rael ouercometh, otherwi{{ls}}e Amalech preuaileth.''}}
 
 {{verse|chapter=17|verse=1|align=float}}{{dropinitial|T}}H{{sc|erfore}} al the multitude of the children of I{{ls}}rael {{ls}}etting forward from the de{{ls}}ert Sin, by their man{{ls}}ions,<section end="exodus-ch17" /><noinclude>{{continues|according}}
 {{sidenotes end}}</noinclude>

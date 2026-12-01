@@ -2,6 +2,6 @@
 
 <section end="job-ch30" /><section begin="job-ch31" />{{c|{{larger|{{sc|{{Chapter|31|Chap. XXXI.}}}}}}}}
 
-{{c|''Holie Iob reciteth {{ls}}incerly his owne vertues, shewing therby that he is not punished {{ls}}o grieuou{{ls}}ly for his {{ls}}innes, but by Gods prouidence for {{ls}}ome other cau{{ls}}e.''}}
+{{c|class=dro-summary|1=''Holie Iob reciteth {{ls}}incerly his owne vertues, shewing therby that he is not punished {{ls}}o grieuou{{ls}}ly for his {{ls}}innes, but by Gods prouidence for {{ls}}ome other cau{{ls}}e.''}}
 {{nop}}<section end="job-ch31" /><noinclude>{{continues|I haue}}
 {{sidenotes end}}</noinclude>

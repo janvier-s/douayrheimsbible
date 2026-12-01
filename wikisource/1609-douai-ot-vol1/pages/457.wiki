@@ -2,7 +2,7 @@
 
 <section end="deuteronomy-ch19" /><section begin="deuteronomy-ch20" />{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
 
-{{c|''Lawful warres are to be vndertaken with corege and confidence.'' 5. ''Such as for {{ls}}pecial cau{{ls}}es may be di{{ls}}coreged, must be di{{ls}}mi{{ls}}{{ls}}ed from the field,'' 10. ''VVhat to be ob{{ls}}erued towardes the enimie.'' 19. ''VVhat trees may not be cut downe, and what {{ls}}orte may be, for the v{{ls}}e of warres.''}}
+{{c|class=dro-summary|1=''Lawful warres are to be vndertaken with corege and confidence.'' 5. ''Such as for {{ls}}pecial cau{{ls}}es may be di{{ls}}coreged, must be di{{ls}}mi{{ls}}{{ls}}ed from the field,'' 10. ''VVhat to be ob{{ls}}erued towardes the enimie.'' 19. ''VVhat trees may not be cut downe, and what {{ls}}orte may be, for the v{{ls}}e of warres.''}}
 
 {{verse|chapter=20|verse=1|align=float}}{{dropinitial|I}}F thou goe forth to warre again{{ls}}t thyne enemies, and {{ls}}ee the hor{{ls}}e men and chariottes, and the multitude of the aduer{{ls}}aries ho{{ls}}te greater then thou ha{{ls}}t, thou shalt not feare them: becau{{ls}}e the Lord thy God is with thee, which brought thee out of the Land of Ægypt. {{verse|chapter=20|verse=2|align=float}}† And when the battel is now at hand, the prie{{ls}}t shal {{ls}}tand before the armie, and shal {{ls}}peake to the people thus: {{verse|chapter=20|verse=3|align=float}}† Heare I{{ls}}rael, you this day ioyne battel again{{ls}}t your enemies, let not your hart feare, be not<section end="deuteronomy-ch20" /><noinclude>{{continues|affrayd,}}
 {{sidenotes end}}</noinclude>

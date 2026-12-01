@@ -2,6 +2,6 @@
 
 <section end="genesis-ch18" /><section begin="genesis-ch19" />{{c|{{larger|{{sc|{{Chapter|19|Chap. XIX.}}}}}}}}
 
-{{c|''Lot receiuing Angels in his hou{{ls}}e, is abu{{ls}}ed by the Sodomites.'' 12. ''He with his wife (''26. ''who for looking back is turned into a {{ls}}tatua of {{ls}}alt) and his two daughters are deliuered.'' 24. ''Sodome and Gomorre are burned.'' 31. ''Lot lieth vnwitting with both his daughters, begat of them Moab and Ammon, of whom came the Moabites and Ammonites.''}}
+{{c|class=dro-summary|1=''Lot receiuing Angels in his hou{{ls}}e, is abu{{ls}}ed by the Sodomites.'' 12. ''He with his wife (''26. ''who for looking back is turned into a {{ls}}tatua of {{ls}}alt) and his two daughters are deliuered.'' 24. ''Sodome and Gomorre are burned.'' 31. ''Lot lieth vnwitting with both his daughters, begat of them Moab and Ammon, of whom came the Moabites and Ammonites.''}}
 {{nop}}<section end="genesis-ch19" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

@@ -2,6 +2,6 @@
 
 <section end="job-ch3" /><section begin="job-ch4" />{{outside R|{{sc|The}} {{ls}}econd part. Diuers di{{ls}}cour{{ls}}es and di{{ls}}putes about the cau{{ls}}e of Iobs afflictions.}}{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
-{{c|''Eliphaz blameth Iob as guiltie of impatience, arguing thereupon that he was not {{ls}}o perfect in vertue as he {{ls}}emed.'' 7 ''and therfore is now punished by God, who (as Ehiphaz fal{{ls}}ly {{ls}}uppo{{ls}}eth) afflicteth not innocent men.'' 12. ''alleaging for proofe an imaginarie vi{{ls}}ion.''}}
+{{c|class=dro-summary|1=''Eliphaz blameth Iob as guiltie of impatience, arguing thereupon that he was not {{ls}}o perfect in vertue as he {{ls}}emed.'' 7 ''and therfore is now punished by God, who (as Ehiphaz fal{{ls}}ly {{ls}}uppo{{ls}}eth) afflicteth not innocent men.'' 12. ''alleaging for proofe an imaginarie vi{{ls}}ion.''}}
 {{nop}}<section end="job-ch4" /><noinclude>{{continues|BVT}}
 {{sidenotes end}}</noinclude>

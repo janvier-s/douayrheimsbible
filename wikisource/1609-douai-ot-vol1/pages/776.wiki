@@ -4,7 +4,7 @@
 
 <section end="3-kings-ch21" /><section begin="3-kings-ch22" />{{c|{{larger|{{sc|{{Chapter|22|Chap. XXII.}}}}}}}}
 
-{{c|''Achab King of I{{ls}}rael con{{ls}}ulting and beleuing fal{{ls}}e prophetes rather then Micheas a true prophet, accompanied with Io{{ls}}aphat king of Iuda, re{{ls}}olueth to fight again{{ls}}t the Syrians for Ramoth Galaad.'' 26. ''Committeth Micheas to pri{{ls}}on,'' 29. ''procedeth to the warre,'' 34. ''is {{ls}}laine, and Ochozias {{ls}}uccedeth.'' 41. ''Io{{ls}}aphat refu{{ls}}eth to traffike longer with Ochozias; dieth, and his {{ls}}onne Ioram reigneth.'' 52. ''Ochozias foloweth the euil {{ls}}teppes of his parents.''}}
+{{c|class=dro-summary|1=''Achab King of I{{ls}}rael con{{ls}}ulting and beleuing fal{{ls}}e prophetes rather then Micheas a true prophet, accompanied with Io{{ls}}aphat king of Iuda, re{{ls}}olueth to fight again{{ls}}t the Syrians for Ramoth Galaad.'' 26. ''Committeth Micheas to pri{{ls}}on,'' 29. ''procedeth to the warre,'' 34. ''is {{ls}}laine, and Ochozias {{ls}}uccedeth.'' 41. ''Io{{ls}}aphat refu{{ls}}eth to traffike longer with Ochozias; dieth, and his {{ls}}onne Ioram reigneth.'' 52. ''Ochozias foloweth the euil {{ls}}teppes of his parents.''}}
 
 {{verse|chapter=22|verse=1|align=float}}{{dropinitial|T}}H{{sc|ere}} pa{{ls}}{{ls}}ed therfore three yeares without warre betwen Syria aud I{{ls}}rael.
 

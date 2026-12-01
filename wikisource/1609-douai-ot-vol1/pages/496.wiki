@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|476|{{sc|Iosve.}}|Monument of}}</noinclude><section begin="josue-ch4" />{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
-{{c|''In memorie of their miraculous pa{{ls}}{{ls}}age, twelue chief men, of the twelue tribes, take {{ls}}o manie great {{ls}}tones from the middes of Iordan,'' 9. ''and put other twelue, where the prie{{ls}}tes {{ls}}tood with the arke.'' 18. ''The waters returne to their former cour{{ls}}e. And the twelue {{ls}}tones are erected for a monument.''}}
+{{c|class=dro-summary|1=''In memorie of their miraculous pa{{ls}}{{ls}}age, twelue chief men, of the twelue tribes, take {{ls}}o manie great {{ls}}tones from the middes of Iordan,'' 9. ''and put other twelue, where the prie{{ls}}tes {{ls}}tood with the arke.'' 18. ''The waters returne to their former cour{{ls}}e. And the twelue {{ls}}tones are erected for a monument.''}}
 
 {{verse|chapter=4|verse=1|align=float}}{{dropinitial|V}}V{{sc|h}}o being pa{{ls}}{{ls}}ed ouer, our Lord {{ls}}aid to Io{{ls}}ue:
 

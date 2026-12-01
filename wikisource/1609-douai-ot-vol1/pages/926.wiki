@@ -2,6 +2,6 @@
 
 <section end="2-paralipomenon-ch23" /><section begin="2-paralipomenon-ch24" />{{c|{{larger|{{sc|{{Chapter|24|Chap. XXIIII.}}}}}}}}
 
-{{c|''Ioas reigning piou{{ls}}ly, {{ls}}o long as Ioiada liueth, cau{{ls}}eth the Temple to be repayred,'' 14. ''and new {{ls}}acred ve{{ls}}{{ls}}els to be made.'' 15. ''Ioiada an hundred thirtie''}}
+{{c|class=dro-summary|1=''Ioas reigning piou{{ls}}ly, {{ls}}o long as Ioiada liueth, cau{{ls}}eth the Temple to be repayred,'' 14. ''and new {{ls}}acred ve{{ls}}{{ls}}els to be made.'' 15. ''Ioiada an hundred thirtie''}}
 {{nop}}<section end="2-paralipomenon-ch24" /><noinclude>{{continues|''yeares''}}
 {{sidenotes end}}</noinclude>

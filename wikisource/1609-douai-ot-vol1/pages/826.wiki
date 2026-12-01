@@ -2,7 +2,7 @@
 
 <section end="4-kings-ch20" /><section begin="4-kings-ch21" />{{c|{{larger|{{sc|{{Chapter|21|Chap. XXI.}}}}}}}}
 
-{{c|''For the enormious impietie of Mana{{ls}}{{ls}}es,'' 10. ''God threatneth de{{ls}}truction of the kingdom.'' 16. ''He {{ls}}pilleth innocent bloud,'' 18. ''dieth, and his {{ls}}onne Amon reigneth al{{ls}}o wickedly:'' 23. ''is {{ls}}laine by his {{ls}}eruantes, and his {{ls}}onne Io{{ls}}ias reigneth.''}}
+{{c|class=dro-summary|1=''For the enormious impietie of Mana{{ls}}{{ls}}es,'' 10. ''God threatneth de{{ls}}truction of the kingdom.'' 16. ''He {{ls}}pilleth innocent bloud,'' 18. ''dieth, and his {{ls}}onne Amon reigneth al{{ls}}o wickedly:'' 23. ''is {{ls}}laine by his {{ls}}eruantes, and his {{ls}}onne Io{{ls}}ias reigneth.''}}
 
 {{verse|chapter=21|verse=1|align=float}}{{dropinitial|T}}W{{sc|elve}} yeares old was Mana{{ls}}{{ls}}es, when he began to reigne, & he reigned fiue and fiftie yeares in Ieru{{ls}}alem: the name of his mother was haph{{ls}}iba. {{verse|chapter=21|verse=2|align=float}}† And he did euil in the {{ls}}ight of our Lord, acording to the idols of the Nations, which our Lord de{{ls}}troyed from the face of the children of I{{ls}}rael. {{verse|chapter=21|verse=3|align=float}}† And he was turned, and built the excel{{ls}}es, which Ezechias his father had de{{ls}}troyed: and he {{ls}}ette vp altars to Baal, and made groues, as Achab the king of I{{ls}}rael had done: and he adored al the ho{{ls}}t of heauen, and worshipped it.<section end="4-kings-ch21" /><noinclude>{{continues|And}}
 {{sidenotes end}}</noinclude>

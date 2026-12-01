@@ -2,7 +2,7 @@
 
 <section end="judges-ch20" /><section begin="judges-ch21" />{{c|{{larger|{{sc|{{Chapter|21|Chap. XXI.}}}}}}}}
 
-{{c|''The tribe of Beniamin is repayred,'' 8. ''by foure hundred virgins re{{ls}}erued in the {{ls}}laughter of Iabes Galaad.'' 19. ''and by other virgins taken, that come forth of Silo to daunce.''}}
+{{c|class=dro-summary|1=''The tribe of Beniamin is repayred,'' 8. ''by foure hundred virgins re{{ls}}erued in the {{ls}}laughter of Iabes Galaad.'' 19. ''and by other virgins taken, that come forth of Silo to daunce.''}}
 
 {{verse|chapter=21|verse=1|align=float}}{{dropinitial|T}}H{{sc|e}} children of I{{ls}}rael {{ls}}ware al{{ls}}o in Ma{{ls}}pha, and {{ls}}aid: None of vs shal geue of his daughters to the children of Beniamin to wife. {{verse|chapter=21|verse=2|align=float}}† And they came al to the hou{{ls}}e of God in Silo, and {{ls}}itting in his {{ls}}ight vntil euening, lifted vp their voice, and with great wayling beganne to weepe {{ls}}aying: {{verse|chapter=21|verse=3|align=float}}† Wherfore ô Lord God of I{{ls}}rael is this euil done in thy people, that this day one tribe {{ls}}hould be taken away out of vs? {{verse|chapter=21|verse=4|align=float}}† And on the morrow ri{{ls}}ing early, they built an altar: and offered there holocau{{ls}}tes, and pacifique victimes, and {{ls}}aid: {{verse|chapter=21|verse=5|align=float}}† Who hath not a{{ls}}cended in the ho{{ls}}te of our Lord of al the tribes of I{{ls}}rael? For they had bound them {{ls}}elues with a great othe, when they were in Ma{{ls}}pha, that they should be {{ls}}layne which had beene wanting. {{verse|chapter=21|verse=6|align=float}}† And the children of I{{ls}}rael being<section end="judges-ch21" /><noinclude>{{continues|moued}}
 {{sidenotes end}}</noinclude>

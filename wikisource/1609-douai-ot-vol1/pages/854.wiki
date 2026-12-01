@@ -2,7 +2,7 @@
 
 <section end="1-paralipomenon-ch8" /><section begin="1-paralipomenon-ch9" />{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
-{{c|''Who of I{{ls}}rael (after the captiuitie) fir{{ls}}t inhabited Ieru{{ls}}alem.'' 10. ''Who exerci{{ls}}ed the offices of Prie{{ls}}tes,'' 14. ''and Leuites,'' 35. ''with repetition of part of Sauls progenie.''}}
+{{c|class=dro-summary|1=''Who of I{{ls}}rael (after the captiuitie) fir{{ls}}t inhabited Ieru{{ls}}alem.'' 10. ''Who exerci{{ls}}ed the offices of Prie{{ls}}tes,'' 14. ''and Leuites,'' 35. ''with repetition of part of Sauls progenie.''}}
 
 {{verse|chapter=9|verse=1|align=float}}{{outside L|∷ The genealogies of al I{{ls}}rael being hitherto recited before their captiuitie, others are now added which fir{{ls}}t returned to Ieru{{ls}}alem after their relea{{ls}}e.}}{{dropinitial|A}}L I{{ls}}rael therfore {{sup|∷}} was numbred: and the {{ls}}umme of them was written in the Booke of the kinges of I{{ls}}rael, and Iuda: and they were tran{{ls}}ported into Babylon for their {{ls}}inne. {{verse|chapter=9|verse=2|align=float}}† And they that dwelt fir{{ls}}t in their po{{ls}}{{ls}}e{{ls}}{{ls}}ions and in their cities: I{{ls}}rael, and the Prie{{ls}}tes, and the Leuites, and the Nathineans. {{verse|chapter=9|verse=3|align=float}}† There dwelt in Ieru{{ls}}alem of the children of Iuda, and of the children of Beniamin, al{{ls}}o of the children of<section end="1-paralipomenon-ch9" /><noinclude>{{continues|Ephraim,}}
 {{sidenotes end}}</noinclude>

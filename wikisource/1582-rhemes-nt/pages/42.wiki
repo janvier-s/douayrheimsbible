@@ -20,7 +20,7 @@
 
 <section end="matthew-ch5" /><section begin="matthew-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|''In this {{ls}}econd chapter of his Sermon, he controwleth the Phari{{ls}}ees iu{{ls}}tice (that is, their almes, prayer, and fa{{ls}}ting) for the {{ls}}cope and intention therof, which was vaine glorie.'' 19 ''Their end al{{ls}}o was to be riche, but ours mu{{ls}}t not be {{ls}}o much as in nece{{ls}}{{ls}}aries.''}}
+{{c|class=dro-summary|1=''In this {{ls}}econd chapter of his Sermon, he controwleth the Phari{{ls}}ees iu{{ls}}tice (that is, their almes, prayer, and fa{{ls}}ting) for the {{ls}}cope and intention therof, which was vaine glorie.'' 19 ''Their end al{{ls}}o was to be riche, but ours mu{{ls}}t not be {{ls}}o much as in nece{{ls}}{{ls}}aries.''}}
 
 {{verse|chapter=6|verse=1|align=float}}{{dropinitial|T}}AKE good heede that you doe not your {{sup|‖}} iu{{ls}}tice before men, to be {{ls}}een of them: otherwi{{ls}}e reward you {{ls}}hall not haue with your father which is in heauen.
 

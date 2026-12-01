@@ -8,7 +8,7 @@
 
 <section end="matthew-ch10" /><section begin="matthew-ch11" />{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|''Iohn the Bapti{{ls}}t in pri{{ls}}on al{{ls}}o doing his diligence, {{ls}}endeth {{ls}}ome of his di{{ls}}ciples to Chri{{ls}}t: that as they heard, {{ls}}o they might al{{ls}}o {{ls}}ee his miracles vvith their eyes.'' 7. ''Afterward Chri{{ls}}t declareth hovv worthy of credite Iohns te{{ls}}timonie vvas:'' 16. ''and inueigheth agayn{{ls}}t the Ievves, who vvith neither of their maners of life could be wonne:'' 20. ''no nor with Chri{{ls}}tes infinite miracles:'' 25. ''pray{{ls}}ing Gods wi{{ls}}edom in this behalfe,'' 27. ''and calling to him {{ls}}elf al {{ls}}uch as feele their ovvne burdens.''}}
+{{c|class=dro-summary|1=''Iohn the Bapti{{ls}}t in pri{{ls}}on al{{ls}}o doing his diligence, {{ls}}endeth {{ls}}ome of his di{{ls}}ciples to Chri{{ls}}t: that as they heard, {{ls}}o they might al{{ls}}o {{ls}}ee his miracles vvith their eyes.'' 7. ''Afterward Chri{{ls}}t declareth hovv worthy of credite Iohns te{{ls}}timonie vvas:'' 16. ''and inueigheth agayn{{ls}}t the Ievves, who vvith neither of their maners of life could be wonne:'' 20. ''no nor with Chri{{ls}}tes infinite miracles:'' 25. ''pray{{ls}}ing Gods wi{{ls}}edom in this behalfe,'' 27. ''and calling to him {{ls}}elf al {{ls}}uch as feele their ovvne burdens.''}}
 
 {{verse|chapter=11|verse=1|align=float}}{{dropinitial|A}}ND it came to pa{{ls}}{{ls}}e: vvhen {{sc|Iesvs}} had done cōmaunding his tvvelue Di{{ls}}ciples, he pa{{ls}}{{ls}}ed from thence, to teach & preach in their cities.
 

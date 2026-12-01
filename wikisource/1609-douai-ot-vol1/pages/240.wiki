@@ -4,6 +4,6 @@
 
 <section end="exodus-ch20" /><section begin="exodus-ch21" />{{c|{{larger|{{sc|{{Chapter|21|Chap. XXI.}}}}}}}}
 
-{{c|''Iudicial precepts concerning bondmen and bondwemen.'' 12. ''Man{{ls}}laughter and {{ls}}triking: killing and cur{{ls}}ing of parents.'' 23. ''The law of like paine for a hurt,'' 28. ''of an oxe {{ls}}triking with his horne.''}}
+{{c|class=dro-summary|1=''Iudicial precepts concerning bondmen and bondwemen.'' 12. ''Man{{ls}}laughter and {{ls}}triking: killing and cur{{ls}}ing of parents.'' 23. ''The law of like paine for a hurt,'' 28. ''of an oxe {{ls}}triking with his horne.''}}
 {{nop}}<section end="exodus-ch21" /><noinclude>{{continues|THESE}}
 {{sidenotes end}}</noinclude>

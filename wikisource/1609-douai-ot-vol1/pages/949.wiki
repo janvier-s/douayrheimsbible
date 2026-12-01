@@ -2,6 +2,6 @@
 
 <section end="2-paralipomenon-ch34" /><section begin="2-paralipomenon-ch35" />{{c|{{larger|{{sc|{{Chapter|35|Chap. XXXV.}}}}}}}}
 
-{{c|''Io{{ls}}ias celebrateth a me{{ls}}t Solemne Pa{{ls}}ch.'' 20. ''Is {{ls}}laine by the king of Ægypt, al Iuda lamenting him,'' 25. ''mo{{ls}}t {{ls}}pecially Ieremias.''}}
+{{c|class=dro-summary|1=''Io{{ls}}ias celebrateth a me{{ls}}t Solemne Pa{{ls}}ch.'' 20. ''Is {{ls}}laine by the king of Ægypt, al Iuda lamenting him,'' 25. ''mo{{ls}}t {{ls}}pecially Ieremias.''}}
 {{nop}}<section end="2-paralipomenon-ch35" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

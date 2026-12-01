@@ -2,6 +2,6 @@
 
 <section end="2-paralipomenon-ch7" /><section begin="2-paralipomenon-ch8" />{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
-{{c|''Salomon buildeth diuers cities,'' 7. ''maketh the re{{ls}}idue of the Chananites tributarie.'' 12. ''offereth the ordinarie ho{{ls}}tes of {{ls}}acrifices in the {{ls}}olemne fea{{ls}}tes.''}}
+{{c|class=dro-summary|1=''Salomon buildeth diuers cities,'' 7. ''maketh the re{{ls}}idue of the Chananites tributarie.'' 12. ''offereth the ordinarie ho{{ls}}tes of {{ls}}acrifices in the {{ls}}olemne fea{{ls}}tes.''}}
 {{nop}}<section end="2-paralipomenon-ch8" /><noinclude>{{continues|14. ''Di{{ls}}-''}}
 {{sidenotes end}}</noinclude>

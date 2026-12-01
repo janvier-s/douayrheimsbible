@@ -2,6 +2,6 @@
 
 <section end="josue-ch18" /><section begin="josue-ch19" />{{c|{{larger|{{sc|{{Chapter|19|Chap. XIX.}}}}}}}}
 
-{{c|''The {{ls}}econd lotte falleth to the tribe of Simeon, the {{ls}}ituation of who{{ls}}e inheritance is de{{ls}}cribed, with the names of their principal cities.'' 10. ''The third''}}
+{{c|class=dro-summary|1=''The {{ls}}econd lotte falleth to the tribe of Simeon, the {{ls}}ituation of who{{ls}}e inheritance is de{{ls}}cribed, with the names of their principal cities.'' 10. ''The third''}}
 {{nop}}<section end="josue-ch19" /><noinclude>{{continues|''in like''}}
 {{sidenotes end}}</noinclude>

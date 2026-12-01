@@ -2,7 +2,7 @@
 
 <section end="2-paralipomenon-ch29" /><section begin="2-paralipomenon-ch30" />{{c|{{larger|{{sc|{{Chapter|30|Chap. XXX.}}}}}}}}
 
-{{c|''Ezechias by me{{ls}}{{ls}}engers and letters exhorteth the people both of Iuda and I{{ls}}rael, to make Pæ{{ls}}ch in Ieru{{ls}}alem.'' 11. ''Which {{ls}}ome of I{{ls}}rael, and al Iuda performe,'' 18. ''the fourtenth day of the {{ls}}econd moneth, though al could not be purified according to the law.'' 23. ''they make an other fea{{ls}}t of Azimes {{ls}}euen dayes more, the king and princes geuing ho{{ls}}tes to the people.''}}
+{{c|class=dro-summary|1=''Ezechias by me{{ls}}{{ls}}engers and letters exhorteth the people both of Iuda and I{{ls}}rael, to make Pæ{{ls}}ch in Ieru{{ls}}alem.'' 11. ''Which {{ls}}ome of I{{ls}}rael, and al Iuda performe,'' 18. ''the fourtenth day of the {{ls}}econd moneth, though al could not be purified according to the law.'' 23. ''they make an other fea{{ls}}t of Azimes {{ls}}euen dayes more, the king and princes geuing ho{{ls}}tes to the people.''}}
 
 {{verse|chapter=30|verse=1|align=float}}{{dropinitial|E}}Z{{sc|echias}} al{{ls}}o {{ls}}ent to al I{{ls}}rael and Iuda: and he wrote letters to Ephraim and Mana{{ls}}{{ls}}es, that they should come<section end="2-paralipomenon-ch30" /><noinclude>{{continues|to the}}
 {{sidenotes end}}</noinclude>

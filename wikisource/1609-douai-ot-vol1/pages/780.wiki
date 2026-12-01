@@ -9,7 +9,7 @@
 
 {{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
-{{c|''Ochozias King of I{{ls}}rael con{{ls}}ulting Beelzebub, for his {{ls}}icknes, is blamed by Elias, and fortold, that he shal die.'' 9. ''Fire from heauen deuoureth two capitaines with ech of them fiftie men.'' 13. ''The third by his more mode{{ls}}tie e{{ls}}capeth the like danger,'' 15. ''With him Elias cometh to the King.'' 17. ''The {{ls}}ame King dieth, and his brother Ioram {{ls}}uccedeth.''}}
+{{c|class=dro-summary|1=''Ochozias King of I{{ls}}rael con{{ls}}ulting Beelzebub, for his {{ls}}icknes, is blamed by Elias, and fortold, that he shal die.'' 9. ''Fire from heauen deuoureth two capitaines with ech of them fiftie men.'' 13. ''The third by his more mode{{ls}}tie e{{ls}}capeth the like danger,'' 15. ''With him Elias cometh to the King.'' 17. ''The {{ls}}ame King dieth, and his brother Ioram {{ls}}uccedeth.''}}
 
 {{verse|chapter=1|verse=1|align=float}}{{outside L|∷ The fir{{ls}}t part. Of thinges donne in both kingdomes, with the declination and ruine of I{{ls}}rael.}}{{dropinitial|A}}N{{sc|d}} {{sup|∷}} Moab moued warre agayn{{ls}}t I{{ls}}rael, after that Achab was dead. {{verse|chapter=1|verse=2|align=float}}† And Ochozias fel through the {{ls}}tanchions of his vpper chamber which he had in Samaria, and was {{ls}}icke: and he {{ls}}ent me{{ls}}{{ls}}engers, {{ls}}aying to them: Goe, con{{ls}}ult Beelzebub the god of Accaron, whether I may liue of this my infirmitie. {{verse|chapter=1|verse=3|align=float}}† And<section end="4-kings-ch1" /><noinclude>{{continues|an Angel}}
 {{sidenotes end}}</noinclude>

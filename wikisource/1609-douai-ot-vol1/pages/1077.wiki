@@ -4,6 +4,6 @@
 
 <section end="esther-ch15" /><section begin="esther-ch16" />{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
-{{c|''A copie of king Artaxerxes letters, which he {{ls}}ent for the {{ls}}aftie of the Iewes,'' 10. ''declaring the in{{ls}}olencie of Aman, and dutiful {{ls}}eruice of Mardocheus and E{{ls}}ther,'' 20. ''commanding al his princes to a{{ls}}{{ls}}i{{ls}}t the Iewes, and with them to celebrate the day which is changed from {{ls}}orow to ioy.''}}
+{{c|class=dro-summary|1=''A copie of king Artaxerxes letters, which he {{ls}}ent for the {{ls}}aftie of the Iewes,'' 10. ''declaring the in{{ls}}olencie of Aman, and dutiful {{ls}}eruice of Mardocheus and E{{ls}}ther,'' 20. ''commanding al his princes to a{{ls}}{{ls}}i{{ls}}t the Iewes, and with them to celebrate the day which is changed from {{ls}}orow to ioy.''}}
 {{nop}}<section end="esther-ch16" /><noinclude>{{continues|THE}}
 {{sidenotes end}}</noinclude>

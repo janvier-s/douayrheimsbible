@@ -2,7 +2,7 @@
 
 <section end="job-ch8" /><section begin="job-ch9" />{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
-{{c|''Iob approueth that no man auouching his owne iu{{ls}}tice before God is iu{{ls}}tified.'' 22. ''Teacheth that affliction of the innocent {{ls}}tandeth wel with Gods iu{{ls}}tice, wi{{ls}}dom, and powre.''}}
+{{c|class=dro-summary|1=''Iob approueth that no man auouching his owne iu{{ls}}tice before God is iu{{ls}}tified.'' 22. ''Teacheth that affliction of the innocent {{ls}}tandeth wel with Gods iu{{ls}}tice, wi{{ls}}dom, and powre.''}}
 
 {{verse|chapter=9|verse=1|align=float|notext=1, 2}}{{outside L|∷ Iob here granteth that which was truly {{ls}}aid by his aduer{{ls}}arie, & {{ls}}heweth how he did wrong aplie true doctrin again{{ls}}t him, and {{ls}}o {{ls}}til defendeth his owne innocencie, and iu{{ls}}t quarel}}{{dropinitial|A}}N{{sc|d}} Iob an{{ls}}wering, {{ls}}aid: {{verse|chapter=9|verse=2|align=float|notext=}}† {{sup|∷}} In deede I know it is {{ls}}o, & that man can not be iu{{ls}}tified compared with God {{verse|chapter=9|verse=3|align=float}}† If he wil contend with him, he can not an{{ls}}wer him one for a thou{{ls}}and. {{verse|chapter=9|verse=4|align=float}}† He is wi{{ls}}e of hart, and {{ls}}trong of force: who hath re{{ls}}i{{ls}}ted him, & hath had peace?
 

@@ -2,7 +2,7 @@
 
 <section end="genesis-ch10" /><section begin="genesis-ch11" />{{outside R|{{sc|The}} fourth part of this book. Of the divi{{ls}}ion of tongues and nations.}}{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|''God hindereth the vaine purpo{{ls}}e of building a hiegh towre,'' 7. ''by confounding mens tongues.'' 9. ''wherof it is called Babel.'' 10. ''The genealogie of Sem to Abram.''}}
+{{c|class=dro-summary|1=''God hindereth the vaine purpo{{ls}}e of building a hiegh towre,'' 7. ''by confounding mens tongues.'' 9. ''wherof it is called Babel.'' 10. ''The genealogie of Sem to Abram.''}}
 
 {{verse|chapter=11|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} the earth was of one tongue, and al one {{ls}}peach. {{verse|chapter=11|verse=2|align=float}}† And when they remoued from the ea{{ls}}t, they found a plaine in the land of Sennaar, and dwelt in it.
 

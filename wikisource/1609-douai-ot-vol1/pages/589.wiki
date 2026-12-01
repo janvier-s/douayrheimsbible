@@ -2,6 +2,6 @@
 
 <section end="ruth-ch3" /><section begin="ruth-ch4" />{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
-{{c|''Booz before the ancientes of the citie (the neerer kin{{ls}}man refu{{ls}}ing) po{{ls}}{{ls}}e{{ls}}{{ls}}eth the inheritance of Elimelech,'' 10. ''and marieth Ruth.'' 13. ''Hath by her a''}}
+{{c|class=dro-summary|1=''Booz before the ancientes of the citie (the neerer kin{{ls}}man refu{{ls}}ing) po{{ls}}{{ls}}e{{ls}}{{ls}}eth the inheritance of Elimelech,'' 10. ''and marieth Ruth.'' 13. ''Hath by her a''}}
 {{nop}}<section end="ruth-ch4" /><noinclude>{{continues|''{{ls}}onne,''}}
 {{sidenotes end}}</noinclude>

@@ -4,7 +4,7 @@
 
 {{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
-{{c|''Nabuchodone{{ls}}or king of A{{ls}}{{ls}}yrians ouercometh Arphaxad king of the Medes:'' 7. ''{{ls}}ummoneth manie other nations to {{ls}}ubmitte them{{ls}}elues to his Empyre:'' 11. ''which they refu{{ls}}ing he threatneth reuenge.''}}
+{{c|class=dro-summary|1=''Nabuchodone{{ls}}or king of A{{ls}}{{ls}}yrians ouercometh Arphaxad king of the Medes:'' 7. ''{{ls}}ummoneth manie other nations to {{ls}}ubmitte them{{ls}}elues to his Empyre:'' 11. ''which they refu{{ls}}ing he threatneth reuenge.''}}
 
 {{verse|chapter=1|verse=1|align=float}}{{dropinitial|A}}R{{sc|phaxad}} {{sup|∷}} {{outside R|This booke is read at Mattins the fourth weeke of September.}}{{outside R|The fir{{ls}}t part. The occa{{ls}}ion of the Iewes per{{ls}}ecution at this time.}}{{outside R|∷ The author being re{{ls}}olued to write this hi{{ls}}torie, ioyneth his narration to his internal purpo{{ls}}e, {{ls}}aying: ''Arphaxad therfore &c. S. Greg. ho.'' 2. ''in Ezech''.}} therfore king of the Medes had {{ls}}ubdued manie nations to his empire, & he built a mo{{ls}}t mightie citie, which he called Ecbatanis, {{verse|chapter=1|verse=2|align=float}}† Of {{ls}}tone {{ls}}quared and hewed: he made walles therof in height {{ls}}euentie cubites, and in breadth thirtie cubites, and the towers therof he made in height an hundred cubites. {{verse|chapter=1|verse=3|align=float}}† But each {{ls}}ide of them was in foure {{ls}}quare twentie foote long, and he made the gates therof according<section end="judith-ch1" /><noinclude>{{continues|to the}}
 {{sidenotes end}}</noinclude>

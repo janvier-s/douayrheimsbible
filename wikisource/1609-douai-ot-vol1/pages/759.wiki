@@ -4,6 +4,6 @@
 
 <section end="3-kings-ch14" /><section begin="3-kings-ch15" />{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
-{{c|''Abias reigneth wickedly in Iuda three yeares.'' 8. ''After him his {{ls}}onne A{{ls}}a {{ls}}ucceding de{{ls}}troyeth idolatrie, reigning fourtie one yeares.'' 16. ''VVho hauing''}}
+{{c|class=dro-summary|1=''Abias reigneth wickedly in Iuda three yeares.'' 8. ''After him his {{ls}}onne A{{ls}}a {{ls}}ucceding de{{ls}}troyeth idolatrie, reigning fourtie one yeares.'' 16. ''VVho hauing''}}
 {{nop}}<section end="3-kings-ch15" /><noinclude>{{continues|''warres''}}
 {{sidenotes end}}</noinclude>

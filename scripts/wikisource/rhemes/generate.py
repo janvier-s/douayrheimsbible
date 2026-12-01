@@ -816,16 +816,16 @@ def build_stream(book, ann, run=None):
                     before, (pfx, sfx, full) = sp
                     k = s.index(before + full) + len(before)
                     title = full.replace('ſ', 's')
-                    S += tokens_of(pre + "{{c|''" + finish(s[:k].rstrip(), run=run) + ' {{hws|' + to_ls(pfx) + '|' + to_ls(full)
+                    S += tokens_of(pre + SUMMARY_OPEN + "''" + finish(s[:k].rstrip(), run=run) + ' {{hws|' + to_ls(pfx) + '|' + to_ls(full)
                                    + '|title=' + title + "}}''}}", block=True, ch=ch, kind='summary')
-                    S += tokens_of("{{c|''{{hwe|" + to_ls(sfx) + '|' + to_ls(full) + '|title=' + title + '}}'
+                    S += tokens_of(SUMMARY_CONT_OPEN + "''{{hwe|" + to_ls(sfx) + '|' + to_ls(full) + '|title=' + title + '}}'
                                    + finish(s[k + len(full):], run=run) + "''}}", block=True, ch=ch, kind='summary_cont')
                 elif sp and sp in s:
                     k = s.index(sp) + len(sp)
-                    S += tokens_of(pre + "{{c|''" + finish(s[:k].rstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary')
-                    S += tokens_of("{{c|''" + finish(s[k:].lstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary_cont')
+                    S += tokens_of(pre + SUMMARY_OPEN + "''" + finish(s[:k].rstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary')
+                    S += tokens_of(SUMMARY_CONT_OPEN + "''" + finish(s[k:].lstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary_cont')
                 else:
-                    S += tokens_of(pre + "{{c|''" + finish(s, run=run) + "''}}", block=True, ch=ch, kind='summary')
+                    S += tokens_of(pre + SUMMARY_OPEN + "''" + finish(s, run=run) + "''}}", block=True, ch=ch, kind='summary')
         block_next = False
         for v in chap['verses']:
             if book_name == '2-peter' and ch == 1:
@@ -891,9 +891,9 @@ def build_stream(book, ann, run=None):
         anns = ann.get(ch, [])
         if anns:
             if book_name in ('philemon', '2-john', 'jude'):
-                S += tokens_of('{{c|{{larger|ANNOT.}}}}', block=True, ch=ch, kind='annhead')
+                S += tokens_of('{{c|{{larger|ANNOT.}}|class=dro-annot-head}}', block=True, ch=ch, kind='annhead')
             else:
-                S += tokens_of('{{c|{{larger|A N N O T A T I O N S}}}} {{c|{{sc|Chap. ' + to_roman(ch) + '.}}}}', block=True, ch=ch, kind='annhead')
+                S += tokens_of('{{c|{{larger|A N N O T A T I O N S}}}} {{c|class=dro-annot-head|{{sc|Chap. ' + to_roman(ch) + '.}}}}', block=True, ch=ch, kind='annhead')
             for ai, a in enumerate(anns):
                 at = tokens_of(finish(render_annotation(a, ch, ai, run=run), run=run), ch=ch, kind='ann', ann=ai)
                 at[0]['block'] = True
@@ -985,7 +985,7 @@ def build_stream(book, ann, run=None):
         head = SEC + '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n' + \
             (CHSEC if run is not None and run.cfg.chapter_pages else '') + chapter_head(1)
         if summary:
-            head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
+            head += "\n\n" + SUMMARY_OPEN + "''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
         tt_head[0]['block'] = True
         S += tt_head
@@ -1008,7 +1008,7 @@ def build_stream(book, ann, run=None):
         summary = ch1.get('summary', '')
         head = SEC + '{{c|{{xx-larger|THE SECOND EPISTLE OF}}}}\n{{c|{{x-larger|IOHN THE APOSTLE.}}}}'
         if summary:
-            head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
+            head += "\n\n" + SUMMARY_OPEN + "''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')
         tt_head[0]['block'] = True
         S += tt_head
@@ -1028,7 +1028,7 @@ def build_stream(book, ann, run=None):
         summary = ch1.get('summary', '')
         head = SEC + '{{c|{{xx-larger|THE THIRD EPISTLE}}}}\n{{c|{{x-larger|OF IOHN THE APOSTLE.}}}}'
         if summary:
-            head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
+            head += "\n\n" + SUMMARY_OPEN + "''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=1, kind='ann')
         tt_head[0]['block'] = True
         S += tt_head
@@ -1252,6 +1252,13 @@ def footer(catch, ital_carry=False):
         else:
             catch += "''"  # the catchword is cut from the next page's start, which may open an italic
     return '{{continues|' + text.unitalic_digits(catch) + '}}'
+
+
+# A chapter summary: a {{c}} block the Index stylesheets set justified with the print's hanging indent
+# (.dro-summary; .dro-summary-cont for its rest on the next page). The ANNOTATIONS heading's last line carries
+# .dro-annot-head, so the first annotation after it keeps its paragraph indent.
+SUMMARY_OPEN = '{{c|class=dro-summary|1='
+SUMMARY_CONT_OPEN = '{{c|class=dro-summary dro-summary-cont|1='
 
 
 def opens_para(S, i, paras):

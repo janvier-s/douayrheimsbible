@@ -2,7 +2,7 @@
 
 <section end="deuteronomy-ch14" /><section begin="deuteronomy-ch15" />{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
-{{c|''Remi{{ls}}{{ls}}ion of debtes in the {{ls}}euenth yeare to the I{{ls}}raelites, but not to {{ls}}trangers.'' 4. ''Albeit there wil alwayes be {{ls}}ome poore, yet they mu{{ls}}t {{ls}}o lend to their needie bretheren, that none be forced to begge.'' 12. ''A bought {{ls}}eruant that is an hebrew mu{{ls}}t be {{ls}}et free in the {{ls}}euenth yeare,'' 16. ''except he de{{ls}}ire to {{ls}}erue {{ls}}til.'' 19. ''The fir{{ls}}tborne in al cattel mu{{ls}}t be con{{ls}}ecrated to God, without making priuate profite therof.''}}
+{{c|class=dro-summary|1=''Remi{{ls}}{{ls}}ion of debtes in the {{ls}}euenth yeare to the I{{ls}}raelites, but not to {{ls}}trangers.'' 4. ''Albeit there wil alwayes be {{ls}}ome poore, yet they mu{{ls}}t {{ls}}o lend to their needie bretheren, that none be forced to begge.'' 12. ''A bought {{ls}}eruant that is an hebrew mu{{ls}}t be {{ls}}et free in the {{ls}}euenth yeare,'' 16. ''except he de{{ls}}ire to {{ls}}erue {{ls}}til.'' 19. ''The fir{{ls}}tborne in al cattel mu{{ls}}t be con{{ls}}ecrated to God, without making priuate profite therof.''}}
 
 {{verse|chapter=15|verse=1|align=float}}{{dropinitial|I}}N the {{ls}}euenth yeare thou shalt make a remi{{ls}}{{ls}}ion, {{verse|chapter=15|verse=2|align=float}}† which shal be celebrated in this order. He to whom any thing is owing of his freind or neighbour and brother, can not aske it againe, becau{{ls}}e it is the yeare of remi{{ls}}{{ls}}ion of our Lord. {{verse|chapter=15|verse=3|align=float}}† Of the {{ls}}eiourner and {{ls}}tranger thou shalt exact: of thy<section end="deuteronomy-ch15" /><noinclude>{{continues|countrie}}
 {{sidenotes end}}</noinclude>

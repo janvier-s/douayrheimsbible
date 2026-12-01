@@ -2,7 +2,7 @@
 
 <section end="esther-ch6" /><section begin="esther-ch7" />{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
-{{c|''E{{ls}}ther entertayning the king and Aman againe at a fea{{ls}}t, is promi{{ls}}ed to obtaine, what{{ls}}oeuer she wil aske.'' 3. ''she demandeth {{ls}}aftie for her {{ls}}elf, and al the people, again{{ls}}t Amans crueltie,'' 6. ''and Aman is hanged on the gallowes, which he had prepared for Mardocheus.''}}
+{{c|class=dro-summary|1=''E{{ls}}ther entertayning the king and Aman againe at a fea{{ls}}t, is promi{{ls}}ed to obtaine, what{{ls}}oeuer she wil aske.'' 3. ''she demandeth {{ls}}aftie for her {{ls}}elf, and al the people, again{{ls}}t Amans crueltie,'' 6. ''and Aman is hanged on the gallowes, which he had prepared for Mardocheus.''}}
 
 {{verse|chapter=7|verse=1|align=float}}{{dropinitial|T}}H{{sc|e}} king therfore and Aman went in, to drinke with the queene. {{verse|chapter=7|verse=2|align=float}}† And the king {{ls}}aid to her al{{ls}}o the {{ls}}econd day, after he was warme with wine: What is thy petition E{{ls}}ther, that it may be geuen thee? and what wilt thou haue done? although thou shalt aske the half part of my kingdome, thou shalt obteyne. {{verse|chapter=7|verse=3|align=float}}† To whom she an{{ls}}wered, {{sup|∷}} {{outside R|∷ After three dayes fa{{ls}}t of al the Iewes <includeonly>with prayers and other workes of penance, E{{ls}}ther asked and obtained the {{ls}}aftie of the whole people more precious to her then halfe of the kingdom.</includeonly>}} If I haue found grace in thyne eies ô king, and if it plea{{ls}}e thee,<section end="esther-ch7" /><noinclude>{{continues|geue}}
 {{sidenotes end}}</noinclude>

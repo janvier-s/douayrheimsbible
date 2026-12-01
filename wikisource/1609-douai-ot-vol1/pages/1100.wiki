@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|1080|{{sc|The Booke}}|}}</noinclude><section begin="job-ch16" />{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
-{{c|''Iob moued by his importune freindes,'' 4. ''expo{{ls}}tulateth their {{ls}}eueritie,'' 12. ''further de{{ls}}cribeth his afflictions, and appealeth to Gods iudgement, that he {{ls}}uffereth more then his {{ls}}innes de{{ls}}erue.''}}
+{{c|class=dro-summary|1=''Iob moued by his importune freindes,'' 4. ''expo{{ls}}tulateth their {{ls}}eueritie,'' 12. ''further de{{ls}}cribeth his afflictions, and appealeth to Gods iudgement, that he {{ls}}uffereth more then his {{ls}}innes de{{ls}}erue.''}}
 
 {{verse|chapter=16|verse=1|align=float}}{{dropinitial|B}}V{{sc|t}} Iob an{{ls}}wering {{ls}}ayd:
 

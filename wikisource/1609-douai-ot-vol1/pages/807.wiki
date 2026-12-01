@@ -2,6 +2,6 @@
 
 <section end="4-kings-ch12" /><section begin="4-kings-ch13" />{{c|{{larger|{{sc|{{Chapter|13|Chap. XIII.}}}}}}}}
 
-{{c|''Ioachaz King of I{{ls}}rael is afflicted by the Syrians,'' 4. ''and deliuered.'' 6. ''Yet de{{ls}}troyeth not idolatrie.'' 8. ''dieth, and his {{ls}}onne Ioas foloweth his euil {{ls}}teppes.'' 14. ''Eli{{ls}}eus being {{ls}}icke willeth the king to shoote,'' 18. ''and to {{ls}}trike the''}}
+{{c|class=dro-summary|1=''Ioachaz King of I{{ls}}rael is afflicted by the Syrians,'' 4. ''and deliuered.'' 6. ''Yet de{{ls}}troyeth not idolatrie.'' 8. ''dieth, and his {{ls}}onne Ioas foloweth his euil {{ls}}teppes.'' 14. ''Eli{{ls}}eus being {{ls}}icke willeth the king to shoote,'' 18. ''and to {{ls}}trike the''}}
 {{nop}}<section end="4-kings-ch13" /><noinclude>{{continues|''earth,''}}
 {{sidenotes end}}</noinclude>

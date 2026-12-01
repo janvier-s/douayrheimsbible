@@ -2,7 +2,7 @@
 
 <section end="exodus-ch23" /><section begin="exodus-ch24" />{{c|{{larger|{{sc|{{Chapter|24|Chap. XXIIII.}}}}}}}}
 
-{{c|''Moy{{ls}}es with others are commanded to a{{ls}}cend, he to the Lord, the re{{ls}}t a farre of'' 4. ''They offer Sacrifice.'' 8. ''Moy{{ls}}es {{ls}}princkleth the bloud of the Te{{ls}}tament vpon the people.'' 15. ''Then a{{ls}}cending to the mountaine, God couereth it with a firie cloude.''}}
+{{c|class=dro-summary|1=''Moy{{ls}}es with others are commanded to a{{ls}}cend, he to the Lord, the re{{ls}}t a farre of'' 4. ''They offer Sacrifice.'' 8. ''Moy{{ls}}es {{ls}}princkleth the bloud of the Te{{ls}}tament vpon the people.'' 15. ''Then a{{ls}}cending to the mountaine, God couereth it with a firie cloude.''}}
 
 {{verse|chapter=24|verse=1|align=float}}{{dropinitial|T}}O Moy{{ls}}es al{{ls}}o he {{ls}}aid: Goe vp to the Lord, thou, and Aaron, Nadab and Abiu, and {{ls}}euentie Ancientes of I{{ls}}rael, and you shal adore a farre of. {{verse|chapter=24|verse=2|align=float}}† And Moy{{ls}}es onlie shal a{{ls}}cend to the Lord, and they shal not approach: neither shal the people a{{ls}}cend with him. {{verse|chapter=24|verse=3|align=float}}† Moy{{ls}}es therfore came<section end="exodus-ch24" /><noinclude>{{continues|and}}
 {{sidenotes end}}</noinclude>

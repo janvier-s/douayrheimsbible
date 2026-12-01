@@ -4,6 +4,6 @@
 
 <section end="exodus-ch35" /><section begin="exodus-ch36" />{{c|{{larger|{{sc|{{Chapter|36|Chap. XXXVI.}}}}}}}}
 
-{{c|''More being geuen then was needeful.'' 6. ''Moy{{ls}}es made to be proclamed that no more should be offered.'' 8. ''So the curtines,'' 13. ''ringes,'' 18. ''buckles,'' 19. ''the couer,'' 20. ''bordes,'' 21. ''barres,'' 35. ''a veile,'' 36. ''pillers, and a hanging are made readie.''}}
+{{c|class=dro-summary|1=''More being geuen then was needeful.'' 6. ''Moy{{ls}}es made to be proclamed that no more should be offered.'' 8. ''So the curtines,'' 13. ''ringes,'' 18. ''buckles,'' 19. ''the couer,'' 20. ''bordes,'' 21. ''barres,'' 35. ''a veile,'' 36. ''pillers, and a hanging are made readie.''}}
 {{nop}}<section end="exodus-ch36" /><noinclude>{{continues|BESELEEL}}
 {{sidenotes end}}</noinclude>

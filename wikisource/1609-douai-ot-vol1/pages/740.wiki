@@ -2,7 +2,7 @@
 
 <section end="3-kings-ch7" /><section begin="3-kings-ch8" />{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
-{{c|''The arke is brought in, and the temple dedicated.'' 10. ''a glorious clowde replenisheth it,'' 14. ''Salomon prayeth long to God,'' 55. ''ble{{ls}}{{ls}}eth the people.'' 62. ''and manie victimes are offered in this {{ls}}olemne fe{{ls}}tiuitie.''}}
+{{c|class=dro-summary|1=''The arke is brought in, and the temple dedicated.'' 10. ''a glorious clowde replenisheth it,'' 14. ''Salomon prayeth long to God,'' 55. ''ble{{ls}}{{ls}}eth the people.'' 62. ''and manie victimes are offered in this {{ls}}olemne fe{{ls}}tiuitie.''}}
 
 {{verse|chapter=8|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} were gathered together al the ancientes of I{{ls}}rael with the princes of the tribes, and the heades of the families of the children of I{{ls}}rael to king Salomon into Ieru{{ls}}alem: that they might carrie the Arke of the couenant of our Lord out of the citie of Dauid, that is, out of Sion. {{verse|chapter=8|verse=2|align=float}}† And al I{{ls}}rael a{{ls}}{{ls}}embled to king Salomon in the moneth of Ethanim, on a {{ls}}olemne day, that is the {{ls}}euenth moneth. {{verse|chapter=8|verse=3|align=float}}† And al the ancientes of I{{ls}}rael came, and the prie{{ls}}tes tooke the arke, {{verse|chapter=8|verse=4|align=float}}† and caried the arke of our Lord, and the tabernacle of couenant, and al the ve{{ls}}{{ls}}els of the Sanctuarie, that were in the tabernacle: and the Prie{{ls}}tes and the Leuites caried them.<section end="3-kings-ch8" /><noinclude>{{continues|And}}
 {{sidenotes end}}</noinclude>

@@ -2,6 +2,6 @@
 
 <section end="exodus-ch36" /><section begin="exodus-ch37" />{{c|{{larger|{{sc|{{Chapter|37|Chap. XXXVII.}}}}}}}}
 
-{{c|''Be{{ls}}eleel maketh the Arke.'' 6. ''the Propitiatorie, with Cherubimes,'' 10. ''the Table, vvith ve{{ls}}{{ls}}el belonging therto,'' 17. ''the Candle{{ls}}ticke with bowles and branches.'' 23. ''{{ls}}euen lampes with {{ls}}nuffers,'' 25. ''the Altar of incen{{ls}}e,'' 29. ''and compoundeth the incen{{ls}}e.''}}
+{{c|class=dro-summary|1=''Be{{ls}}eleel maketh the Arke.'' 6. ''the Propitiatorie, with Cherubimes,'' 10. ''the Table, vvith ve{{ls}}{{ls}}el belonging therto,'' 17. ''the Candle{{ls}}ticke with bowles and branches.'' 23. ''{{ls}}euen lampes with {{ls}}nuffers,'' 25. ''the Altar of incen{{ls}}e,'' 29. ''and compoundeth the incen{{ls}}e.''}}
 {{nop}}<section end="exodus-ch37" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

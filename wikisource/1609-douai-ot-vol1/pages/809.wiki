@@ -2,6 +2,6 @@
 
 <section end="4-kings-ch13" /><section begin="4-kings-ch14" />{{c|{{larger|{{sc|{{Chapter|14|Chap. XIIII.}}}}}}}}
 
-{{c|''Ama{{ls}}ias king of Iuda killeth tho{{ls}}e that had {{ls}}laine his father;'' 7. ''and {{ls}}triketh Edom.'' 8. ''Prouoking Ioas king of I{{ls}}rael to warre, receiueth a contemptible an{{ls}}wer:'' 11. ''prouoking againe is beaten in battle, and Ieru{{ls}}alem is ran{{ls}}act.'' 15. ''Ioas dieth and his {{ls}}onne Ieroboam foloweth the bad {{ls}}teppes of the fir{{ls}}t Ieroboam; yet recouereth manie places lo{{ls}}t before. and dying his {{ls}}onne Zacharias reigneth.''}}
+{{c|class=dro-summary|1=''Ama{{ls}}ias king of Iuda killeth tho{{ls}}e that had {{ls}}laine his father;'' 7. ''and {{ls}}triketh Edom.'' 8. ''Prouoking Ioas king of I{{ls}}rael to warre, receiueth a contemptible an{{ls}}wer:'' 11. ''prouoking againe is beaten in battle, and Ieru{{ls}}alem is ran{{ls}}act.'' 15. ''Ioas dieth and his {{ls}}onne Ieroboam foloweth the bad {{ls}}teppes of the fir{{ls}}t Ieroboam; yet recouereth manie places lo{{ls}}t before. and dying his {{ls}}onne Zacharias reigneth.''}}
 {{nop}}<section end="4-kings-ch14" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

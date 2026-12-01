@@ -2,7 +2,7 @@
 
 <section end="numbers-ch34" /><section begin="numbers-ch35" />{{c|{{larger|{{sc|{{Chapter|35|Chap. XXXV.}}}}}}}}
 
-{{c|''Cities and {{ls}}uburbes are appointed for the Leuites, among the other tribes.'' 6. ''Of which {{ls}}ix shal be for refuge of {{ls}}uch as vnwittingly kil anie man,'' 22. ''where, keping them {{ls}}elues til the death of the high Prie{{ls}}t, they shal be {{ls}}afe.'' 30. ''VVilful murtherers conuicted ({{ls}}o it be by more then one witnes) must die forthwith.''}}
+{{c|class=dro-summary|1=''Cities and {{ls}}uburbes are appointed for the Leuites, among the other tribes.'' 6. ''Of which {{ls}}ix shal be for refuge of {{ls}}uch as vnwittingly kil anie man,'' 22. ''where, keping them {{ls}}elues til the death of the high Prie{{ls}}t, they shal be {{ls}}afe.'' 30. ''VVilful murtherers conuicted ({{ls}}o it be by more then one witnes) must die forthwith.''}}
 
 {{verse|chapter=35|verse=1|align=float}}{{dropinitial|T}}H{{sc|ese}} thinges al{{ls}}o {{ls}}pake our Lord to Moy{{ls}}es in the champion countries of Moab vpon Iordan, again{{ls}}t Iericho: {{verse|chapter=35|verse=2|align=float}}† Command the children of I{{ls}}rael that they geue vnto the Leuites of their po{{ls}}{{ls}}e{{ls}}{{ls}}ions {{verse|chapter=35|verse=3|align=float}}† cities to dwel in, and their {{ls}}uburbes round about: that them {{ls}}elues may abide in the townes, and the {{ls}}uburbes may be for their cattel and bea{{ls}}tes: {{verse|chapter=35|verse=4|align=float}}† which from the walles of the cities outward,<section end="numbers-ch35" /><noinclude>{{continues|round}}
 {{sidenotes end}}</noinclude>

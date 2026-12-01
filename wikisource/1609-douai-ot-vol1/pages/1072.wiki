@@ -4,7 +4,7 @@
 
 <section end="esther-ch10" /><section begin="esther-ch11" />{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|''An Appendix and conclu{{ls}}ion of this hi{{ls}}torie.'' 2. ''The dreame of Mardocheus.''}}
+{{c|class=dro-summary|1=''An Appendix and conclu{{ls}}ion of this hi{{ls}}torie.'' 2. ''The dreame of Mardocheus.''}}
 
 {{verse|chapter=11|verse=1|align=float}}{{outside L|The fir{{ls}}t part. The pre{{ls}}age, and occa{{ls}}ion of E{{ls}}thers aduancement and Amans per{{ls}}ecuting the Iewes.}}{{dropinitial|I}}N the fourth yeare when Ptolomee and Cleopatra reigned, Do{{ls}}itheus, which named him{{ls}}elf a Prie{{ls}}t, and of the Leuitical kinred, and Ptolomee his {{ls}}onne brought this epi{{ls}}tle of Phurim, which they {{ls}}ayd Ly{{ls}}imachus the {{ls}}onne of Ptolomee did interprete in Ieru{{ls}}alem.
 

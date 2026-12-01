@@ -2,7 +2,7 @@
 
 <section end="3-kings-ch10" /><section begin="3-kings-ch11" />{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|''Salomon louing and marying manie wemen of diuers nations, is drawen by them to idolatrie.'' 9. ''God therfore offended {{ls}}uffereth Adad an Idumean,'' 23. ''Razon king of Dama{{ls}}cus,'' 26. ''and Hieroboam his owne {{ls}}eruant to make warre against him.'' 29. ''Ahias the prophet fortelleth Hieroboam, that he shal reigne ouer tenne tribes, leauing but two to Salomons heyres,'' 38. ''with promi{{ls}}e to pro{{ls}}per, if he {{ls}}erue God.'' 42. ''Salomon dieth.''}}
+{{c|class=dro-summary|1=''Salomon louing and marying manie wemen of diuers nations, is drawen by them to idolatrie.'' 9. ''God therfore offended {{ls}}uffereth Adad an Idumean,'' 23. ''Razon king of Dama{{ls}}cus,'' 26. ''and Hieroboam his owne {{ls}}eruant to make warre against him.'' 29. ''Ahias the prophet fortelleth Hieroboam, that he shal reigne ouer tenne tribes, leauing but two to Salomons heyres,'' 38. ''with promi{{ls}}e to pro{{ls}}per, if he {{ls}}erue God.'' 42. ''Salomon dieth.''}}
 
 {{verse|chapter=11|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} king Salomon loued manie wemen {{ls}}trangers, the daughter al{{ls}}o of Pharao, and Moabites, and Ammonites, Idumeians, and Sidonians, and Hetheians: {{verse|chapter=11|verse=2|align=float}}† of the nations, wherof our Lord {{ls}}ayd to the children of I{{ls}}rael: You {{ls}}hal not goe in vnto them, neither shal anie of them come in<section end="3-kings-ch11" /><noinclude>{{continues|vnto}}
 {{sidenotes end}}</noinclude>

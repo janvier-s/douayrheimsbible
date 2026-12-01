@@ -4,7 +4,7 @@
 
 <section end="matthew-ch9" /><section begin="matthew-ch10" />{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
-{{c|''He giueth to the Twelue the povver of Miracles, and {{ls}}o {{ls}}endeth them to the lo{{ls}}t {{ls}}heepe of the Iewes,'' 5. ''vvith in{{ls}}tructions accordingly:'' 10. ''and by occa{{ls}}ion of the {{ls}}ending, foretelleth of the per{{ls}}ecutions after his A{{ls}}cen{{ls}}ion, arming them and al other again{{ls}}t the {{ls}}ame,'' 40. ''and al{{ls}}o exhorting the people to harbour his {{ls}}eruants in {{ls}}uch times of per{{ls}}ecution.''}}
+{{c|class=dro-summary|1=''He giueth to the Twelue the povver of Miracles, and {{ls}}o {{ls}}endeth them to the lo{{ls}}t {{ls}}heepe of the Iewes,'' 5. ''vvith in{{ls}}tructions accordingly:'' 10. ''and by occa{{ls}}ion of the {{ls}}ending, foretelleth of the per{{ls}}ecutions after his A{{ls}}cen{{ls}}ion, arming them and al other again{{ls}}t the {{ls}}ame,'' 40. ''and al{{ls}}o exhorting the people to harbour his {{ls}}eruants in {{ls}}uch times of per{{ls}}ecution.''}}
 
 {{verse|chapter=10|verse=1|align=float}}{{outside L|''Mr.'' 3, 13. 6, 7. ''Lu.'' 6, 13. 9, 1.}}{{dropinitial|A}}ND hauing called his tvvelue Di{{ls}}ciples together, * he gaue them {{sup|‖}} povver ouer vncleane {{ls}}pirites, that they {{ls}}hould ca{{ls}}t them out, and {{ls}}hould cure al maner of di{{ls}}ea{{ls}}e, and al maner of infirmitie.
 

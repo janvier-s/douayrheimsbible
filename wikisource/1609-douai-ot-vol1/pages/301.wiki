@@ -2,7 +2,7 @@
 
 <section end="leviticus-ch10" /><section begin="leviticus-ch11" />{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|''The di{{ls}}tinction of cleane and vncleane in bea{{ls}}tes, fish, birdes, and other things.'' 43. ''With commandment to be holie, and impolluted.''}}
+{{c|class=dro-summary|1=''The di{{ls}}tinction of cleane and vncleane in bea{{ls}}tes, fish, birdes, and other things.'' 43. ''With commandment to be holie, and impolluted.''}}
 
 {{verse|chapter=11|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} {{sup|∷}} {{outside R|∷ The third part Of things cleane and vncleane, with the maner of purifying: & other precepts moral & iudicial.}} our Lord {{ls}}pake to Moy{{ls}}es and {{sup|∷}} {{outside R|∷ Hitherto God reueled his Law to Moy{{ls}}es onlie, and by him to the people. Now al{{ls}}o to Aaron after he was con{{ls}}ecrated high Prie{{ls}}t: yet not alwayes, for Moy{{ls}}es was {{ls}}til {{ls}}uperior. ''chap.'' 12. 14. 16. 17. ''&c''.}} Aaron, {{ls}}aying:
 

@@ -2,7 +2,7 @@
 
 <section end="2-esdras-ch3" /><section begin="2-esdras-ch4" />{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
-{{c|''Notwith{{ls}}tanding the enimies rage and oppo{{ls}}e again{{ls}}t the building of walles,'' 4. ''the Iewes build with one hand, and hold their {{ls}}wordes in the other. Nehemias encorageth them, and the worke proceedeth.''}}
+{{c|class=dro-summary|1=''Notwith{{ls}}tanding the enimies rage and oppo{{ls}}e again{{ls}}t the building of walles,'' 4. ''the Iewes build with one hand, and hold their {{ls}}wordes in the other. Nehemias encorageth them, and the worke proceedeth.''}}
 
 {{verse|chapter=4|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} it came to pa{{ls}}{{ls}}e, when Sanaballat had heard that we builded the wal, he was very angrie: and being<section end="2-esdras-ch4" /><noinclude>{{continues|moued}}
 {{sidenotes end}}</noinclude>

@@ -2,6 +2,6 @@
 
 <section end="exodus-ch31" /><section begin="exodus-ch32" />{{c|{{larger|{{sc|{{Chapter|32|Chap. XXXII.}}}}}}}}
 
-{{c|''The people (Aaron con{{ls}}enting) make & adore the image of a calfe.'' 7. ''Which God reueiling to Moy{{ls}}es,'' 11. ''he praieth our Lord, for Abraham, I{{ls}}aac, and Iacobs {{ls}}ake to {{ls}}pare the people, and performe his promi{{ls}}e.''}}
+{{c|class=dro-summary|1=''The people (Aaron con{{ls}}enting) make & adore the image of a calfe.'' 7. ''Which God reueiling to Moy{{ls}}es,'' 11. ''he praieth our Lord, for Abraham, I{{ls}}aac, and Iacobs {{ls}}ake to {{ls}}pare the people, and performe his promi{{ls}}e.''}}
 {{nop}}<section end="exodus-ch32" /><noinclude>{{continues|14. ''VVher-''}}
 {{sidenotes end}}</noinclude>

@@ -2,7 +2,7 @@
 
 <section end="4-kings-ch15" /><section begin="4-kings-ch16" />{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
-{{c|''Achaz king of Iuda be{{ls}}ides other idolatrie, {{ls}}acrificeth his owne {{ls}}onne to idoles.'' 5 ''The kinges of I{{ls}}rael and Syria be{{ls}}iegeing Ieru{{ls}}alem, the A{{ls}}{{ls}}yrians are hyred to releue it.'' 10. ''Achaz cau{{ls}}eth Vrias to make an altar like to one in Dama{{ls}}cus,'' 14. ''in place of Gods altar:'' 17. ''remoueth diuers other things perteyning to diuine {{ls}}eruice,'' 19. ''dieth, and his {{ls}}onne Ezechias reigneth.''}}
+{{c|class=dro-summary|1=''Achaz king of Iuda be{{ls}}ides other idolatrie, {{ls}}acrificeth his owne {{ls}}onne to idoles.'' 5 ''The kinges of I{{ls}}rael and Syria be{{ls}}iegeing Ieru{{ls}}alem, the A{{ls}}{{ls}}yrians are hyred to releue it.'' 10. ''Achaz cau{{ls}}eth Vrias to make an altar like to one in Dama{{ls}}cus,'' 14. ''in place of Gods altar:'' 17. ''remoueth diuers other things perteyning to diuine {{ls}}eruice,'' 19. ''dieth, and his {{ls}}onne Ezechias reigneth.''}}
 
 {{verse|chapter=16|verse=1|align=float}}{{dropinitial|I}}N the {{ls}}euenteth yeare of Phacee the {{ls}}onne of Romelia reigned Achaz the {{ls}}onne of Ioatham king of Iuda. {{verse|chapter=16|verse=2|align=float}}† Twentie yeares old was Achaz when he began to reigne, and he reigned {{ls}}ixtene yeares in Ieru{{ls}}alem: he did not that which was plea{{ls}}ing in the {{ls}}ight of our Lord his God, as Dauid his father. {{verse|chapter=16|verse=3|align=float}}† But he walked in the way of the kings of I{{ls}}rael:
 

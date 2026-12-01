@@ -2,7 +2,7 @@
 
 <section end="deuteronomy-ch31" /><section begin="deuteronomy-ch32" />{{outside R|{{sc|The}} canticle at Laudes on Saturday.}}{{c|{{larger|{{sc|{{Chapter|32|Chap. XXXII.}}}}}}}}
 
-{{c|''A Canticle of the Law, wherein the people are exhorted to {{ls}}erue God, for his perfect goodnes, for his {{ls}}ingular benefites, for their former ingratitude, and for his mercie {{ls}}til mixed with his punishmentes.'' 44. ''Al which being earne{{ls}}tly commended to them to remember and teach their children,'' 48. ''Moy{{ls}}es is commanded to goe into a mountaine, whence he shal {{ls}}ee the promi{{ls}}ed land, but not enter into it.''}}
+{{c|class=dro-summary|1=''A Canticle of the Law, wherein the people are exhorted to {{ls}}erue God, for his perfect goodnes, for his {{ls}}ingular benefites, for their former ingratitude, and for his mercie {{ls}}til mixed with his punishmentes.'' 44. ''Al which being earne{{ls}}tly commended to them to remember and teach their children,'' 48. ''Moy{{ls}}es is commanded to goe into a mountaine, whence he shal {{ls}}ee the promi{{ls}}ed land, but not enter into it.''}}
 
 {{verse|chapter=32|verse=1|align=float}}{{dropinitial|H}}E{{sc|are}} ye {{sup|∷}} {{outside R|∷ Al thinges in heauen and in earth te{{ls}}tifie, that God dealeth wel with his people.}} heauens what thinges I {{ls}}peake, the earth heare the wordes of my mouth.
 

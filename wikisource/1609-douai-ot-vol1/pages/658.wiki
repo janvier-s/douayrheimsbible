@@ -2,6 +2,6 @@
 
 <section end="2-kings-ch1" /><section begin="2-kings-ch2" />{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
-{{c|''Dauid is receiued and annointed King of Iuda.'' 5. ''He commendeth tho{{ls}}e of Iabes Galaad, which buried Saul.'' 8. ''Isbo{{ls}}eth the {{ls}}onne of Saul reigneth ouer the re{{ls}}t of I{{ls}}rael.'' 12. ''whereby ri{{ls}}eth sharpe Warre betwen Abner and Ioab, chief captaines of the two kinges.'' 30. ''Manie more are {{ls}}laine of Abners partie then of Ioabs.''}}
+{{c|class=dro-summary|1=''Dauid is receiued and annointed King of Iuda.'' 5. ''He commendeth tho{{ls}}e of Iabes Galaad, which buried Saul.'' 8. ''Isbo{{ls}}eth the {{ls}}onne of Saul reigneth ouer the re{{ls}}t of I{{ls}}rael.'' 12. ''whereby ri{{ls}}eth sharpe Warre betwen Abner and Ioab, chief captaines of the two kinges.'' 30. ''Manie more are {{ls}}laine of Abners partie then of Ioabs.''}}
 {{nop}}<section end="2-kings-ch2" /><noinclude>{{continues|THHEREFORE}}
 {{sidenotes end}}</noinclude>

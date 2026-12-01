@@ -2,7 +2,7 @@
 
 <section end="tobias-ch2" /><section begin="tobias-ch3" />{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
-{{c|''The prayer of Tobias,'' 7. ''and Sara, in their {{ls}}eueral afflictions,'' 24. ''are heard by God, and the Angel Raphael is {{ls}}ent to releeue them.''}}
+{{c|class=dro-summary|1=''The prayer of Tobias,'' 7. ''and Sara, in their {{ls}}eueral afflictions,'' 24. ''are heard by God, and the Angel Raphael is {{ls}}ent to releeue them.''}}
 
 {{verse|chapter=3|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} Tobias lamented, and began to pray with teares,
 

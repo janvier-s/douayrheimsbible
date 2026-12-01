@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. XXI.}}|{{sc|according to s. matthew.}}|61 {{sc|Holy}} weeke.}}</noinclude><section begin="matthew-ch21" />to lay hands vpon him, they feared the multitudes: becau{{ls}}e they held him as a Prophet.⊣
 
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. XXI.}}}}
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. XXI.}}}}
 
 2. ''You {{ls}}hal finde.''] Chri{{ls}}t by diuine power both knewe where the{{ls}}e bea{{ls}}ts were, being ab{{ls}}ent, and commaunded them for his v{{ls}}e, being an other mans, and {{ls}}odenly made the colt fitte to be ridden on, neuer broken before.
 
@@ -22,6 +22,6 @@
 
 <section end="matthew-ch21" /><section begin="matthew-ch22" />{{c|{{larger|{{sc|{{Chapter|22|Chap. XXII.}}}}}}}}
 
-{{c|''Yet by one other parable he fore{{ls}}heweth the mo{{ls}}t de{{ls}}erued reprobation of the earthly and per{{ls}}ecuting Iewes, and the gratious vocation of the Gentils in their place.'' 15 ''Then he defeateth the {{ls}}nare of the Phari{{ls}}ees and Herodians about paying tribute to Cæ{{ls}}ar.'' 23 ''He an{{ls}}wereth al{{ls}}o the inuention of the Sadducees again{{ls}}t the Re{{ls}}urrection:'' 34 ''and a que{{ls}}tion that the Phari{{ls}}ees a{{ls}}ke to po{{ls}}e him: turning and po{{ls}}ing them againe, becau{{ls}}e they imagined that Chri{{ls}}t {{ls}}hould be no more then a man:'' 46 ''and {{ls}}o he putteth al the bu{{ls}}y Sectes to {{ls}}ilence.''}}
+{{c|class=dro-summary|1=''Yet by one other parable he fore{{ls}}heweth the mo{{ls}}t de{{ls}}erued reprobation of the earthly and per{{ls}}ecuting Iewes, and the gratious vocation of the Gentils in their place.'' 15 ''Then he defeateth the {{ls}}nare of the Phari{{ls}}ees and Herodians about paying tribute to Cæ{{ls}}ar.'' 23 ''He an{{ls}}wereth al{{ls}}o the inuention of the Sadducees again{{ls}}t the Re{{ls}}urrection:'' 34 ''and a que{{ls}}tion that the Phari{{ls}}ees a{{ls}}ke to po{{ls}}e him: turning and po{{ls}}ing them againe, becau{{ls}}e they imagined that Chri{{ls}}t {{ls}}hould be no more then a man:'' 46 ''and {{ls}}o he putteth al the bu{{ls}}y Sectes to {{ls}}ilence.''}}
 {{nop}}<section end="matthew-ch22" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

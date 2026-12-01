@@ -2,7 +2,7 @@
 
 <section end="judith-ch2" /><section begin="judith-ch3" />{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
-{{c|''Manie kinges and other princes {{ls}}ubmitte them {{ls}}elues to Holofernes.'' 8. ''He receiueth them, and taketh of their chief men to reinforce his armie,'' 11. ''neuertheles de{{ls}}troyeth their cities, and their goddes, that Nabuchodono{{ls}}or only might be called God.''}}
+{{c|class=dro-summary|1=''Manie kinges and other princes {{ls}}ubmitte them {{ls}}elues to Holofernes.'' 8. ''He receiueth them, and taketh of their chief men to reinforce his armie,'' 11. ''neuertheles de{{ls}}troyeth their cities, and their goddes, that Nabuchodono{{ls}}or only might be called God.''}}
 
 {{verse|chapter=3|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} the kinges and princes of al cities and prouinces; namely of Syria and Me{{ls}}opotamia, and Syria Sobal, and Libya, and Cilicia {{ls}}ent their emba{{ls}}{{ls}}adours, which coming to Holofernes, {{ls}}aid: {{verse|chapter=3|verse=2|align=float}}† Let thy indignation towarde vs cea{{ls}}e: For it is better that liuing we feare Nabuchodono{{ls}}or the great king, and be {{ls}}ubiect to thee, then dying, we should with our de{{ls}}truction {{ls}}uffer the damages of our {{ls}}eruitude. {{verse|chapter=3|verse=3|align=float}}† Euerie citie of ours, and al our po{{ls}}{{ls}}e{{ls}}{{ls}}ion, al mountaynes,<section end="judith-ch3" /><noinclude>{{continues|and}}
 {{sidenotes end}}</noinclude>

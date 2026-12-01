@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|100|{{sc|the gospel}}|{{sc|Cha. VI.}}}}</noinclude><section begin="mark-ch5" />{{hwe|vvith|forthvvith|title=forthvvith}} the wēche ro{{ls}}e vp, and walked. and {{ls}}he vvas twelue yeres old: and they vvere a{{ls}}tonied vvith great a{{ls}}toni{{ls}}hment. {{verse|chapter=5|verse=43|align=float}}† And he commaunded them earne{{ls}}tly that no body {{ls}}hould knovv it: and he bad that {{ls}}ome thing {{ls}}hould be giuen her to eate.
 
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. V.}}}}
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. V.}}}}
 
 3. ''Could bind him.''] We {{ls}}ee here that mad men which haue extraordinary {{ls}}trength, are many times po{{ls}}{{ls}}e{{ls}}{{ls}}ed of the diuel: as there is al{{ls}}o a deafe and a dumme diuel, and vncleane {{ls}}pirits, which worke the{{ls}}e effects in men, po{{ls}}{{ls}}e{{ls}}{{ls}}ing their bodies. Al{{outside L|Profane and natural men.}} which things infidels and carnal men folowing only nature and rea{{ls}}on, attribute to natural cau{{ls}}es: and the le{{ls}}{{ls}}e faith a man hath, the le{{ls}}{{ls}}e he beleeueth that the diuel worketh {{ls}}uch things.
 
@@ -14,7 +14,7 @@
 
 <section end="mark-ch5" /><section begin="mark-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|''In his owne countrey ({{ls}}ignifying the reprobate Iewes) he is contemned, and therfore worketh litle in re{{ls}}pect.'' 6 ''His Apo{{ls}}tles preache euery where and worke miracles, {{ls}}o that King Herode (who {{ls}}hamefully killed Iohn Bapti{{ls}}t) and others are {{ls}}triken with great admiration.'' 30 ''After Iohns death he goeth into the De{{ls}}ert, where great concur{{ls}}e being vnto him, he feedeth'' 5000 ''with fiue loaues.'' 46 ''And after he hath praied long in the mountaine, he walketh vpon the {{ls}}ea.'' 53 ''And with the very touche of his garments hemme he healeth innumerable.''}}
+{{c|class=dro-summary|1=''In his owne countrey ({{ls}}ignifying the reprobate Iewes) he is contemned, and therfore worketh litle in re{{ls}}pect.'' 6 ''His Apo{{ls}}tles preache euery where and worke miracles, {{ls}}o that King Herode (who {{ls}}hamefully killed Iohn Bapti{{ls}}t) and others are {{ls}}triken with great admiration.'' 30 ''After Iohns death he goeth into the De{{ls}}ert, where great concur{{ls}}e being vnto him, he feedeth'' 5000 ''with fiue loaues.'' 46 ''And after he hath praied long in the mountaine, he walketh vpon the {{ls}}ea.'' 53 ''And with the very touche of his garments hemme he healeth innumerable.''}}
 
 {{verse|chapter=6|verse=1|align=float}}{{dropinitial|A}}ND going out from thence, he vvent into his countrie: and his Di{{ls}}ciples folovved him.{{outside R|''Mt.'' 13, 54. ''Lu.'' 4, 16.}} {{verse|chapter=6|verse=2|align=float}}† and vvhen the Sabboth vvas come, he began to teach in the Synagogue: and many hearing him vvere in admiration at his doctrine, {{ls}}aying, How came this felovv by al the{{ls}}e things?<section end="mark-ch6" /><noinclude>{{continues|and}}
 {{sidenotes end}}</noinclude>

@@ -2,7 +2,7 @@
 
 <section end="tobias-ch8" /><section begin="tobias-ch9" />{{c|{{larger|{{sc|{{Chapter|9|Chap. IX.}}}}}}}}
 
-{{c|''The Angel Raphael goeth to Gabelus, receiueth the money, and bringeth him to the mariage.'' 8. ''They {{ls}}alute ech other, and Gabelus wisheth al pro{{ls}}peritie to yong Tobias, and his {{ls}}pou{{ls}}e.''}}
+{{c|class=dro-summary|1=''The Angel Raphael goeth to Gabelus, receiueth the money, and bringeth him to the mariage.'' 8. ''They {{ls}}alute ech other, and Gabelus wisheth al pro{{ls}}peritie to yong Tobias, and his {{ls}}pou{{ls}}e.''}}
 
 {{verse|chapter=9|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} Tobias called the Angel to him, whom he thought to be a man, and he {{ls}}ayd to him: Brother Azarias, I pray thee harken to my wordes: {{verse|chapter=9|verse=2|align=float}}† If I should deliuer my {{ls}}elf to be thy {{ls}}eruant I shal not de{{ls}}erue thy prouidence. {{verse|chapter=9|verse=3|align=float}}† Howbeit I be{{ls}}ech thee, that thou take vnto thee bea{{ls}}tes and {{ls}}eruantes, and goe to Gabelus into {{sup|∷}} {{outside R|∷ The Angel went to the citie it {{ls}}elfe called Rages, Tobias remaining in the territorie or prouince therof, with Raguel, which place is al{{ls}}o called Rages. ''c.'' 3. ''v.'' 7.}} Rages the citie of Medes: & render him his handwriting, and receiue of him the money, and de{{ls}}ire him to come to my mariage. {{verse|chapter=9|verse=4|align=float}}† For thy{{ls}}elf knowe{{ls}}t that my father numbreth the dayes: and if I {{ls}}lacke one day more, his {{ls}}oule is made {{ls}}orowful. {{verse|chapter=9|verse=5|align=float}}† And {{ls}}urely thou {{ls}}ee{{ls}}t how<section end="tobias-ch9" /><noinclude>{{continues|Raguel}}
 {{sidenotes end}}</noinclude>

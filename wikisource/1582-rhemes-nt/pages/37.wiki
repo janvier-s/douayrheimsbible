@@ -6,7 +6,7 @@
 
 <section end="matthew-ch3" /><section begin="matthew-ch4" />{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
-{{c|''Chri{{ls}}t going into the de{{ls}}ert to prepare him {{ls}}elf before his Manife{{ls}}tation, ouercometh the Deuils tentations.'' 12 ''Beginning in Galilee, as the Prophet {{ls}}aid he {{ls}}hould:'' 18 ''he calleth foure Di{{ls}}ciples: and with his preaching and miracles draweth vnto him innumerable folowers.''}}
+{{c|class=dro-summary|1=''Chri{{ls}}t going into the de{{ls}}ert to prepare him {{ls}}elf before his Manife{{ls}}tation, ouercometh the Deuils tentations.'' 12 ''Beginning in Galilee, as the Prophet {{ls}}aid he {{ls}}hould:'' 18 ''he calleth foure Di{{ls}}ciples: and with his preaching and miracles draweth vnto him innumerable folowers.''}}
 
 {{verse|chapter=4|verse=1|align=float}}{{outside L|''Mr.'' 1, 12. ''Lu.'' 4, 1.}}{{dropinitial|T}}HEN * {{outside R|The Go{{ls}}pel vpō the fir{{ls}}t Sunday in Lent.}}{{sc|Iesvs}} was ledde of the Spirit into the {{sup|‖}} de{{ls}}ert, to be tempted of the Deuil. {{verse|chapter=4|verse=2|align=float}}† And vvhen he had {{sup|‖}} fa{{ls}}ted fourtie daies and fourtie nightes, aftervvard he vvas hungrie. {{verse|chapter=4|verse=3|align=float}}† And the tempter approched & {{ls}}ayd to him, If thou be the {{ls}}onne of God, commaund that the{{ls}}e {{ls}}tones be made bread. {{verse|chapter=4|verse=4|align=float}}† VVho an{{ls}}vvered & {{ls}}aid, It is vvritten, ''Not in bread alone doth man liue, but in euery word that procedeth from the mouth of God''.{{outside L|''Deu.'' 8, 3.}}
 

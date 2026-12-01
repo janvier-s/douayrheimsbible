@@ -2,7 +2,7 @@
 
 <section end="genesis-ch39" /><section begin="genesis-ch40" />{{c|{{larger|{{sc|{{Chapter|40|Chap. XL.}}}}}}}}
 
-{{c|''Io{{ls}}eph interpreteth the dreames of two Eunuches pri{{ls}}oners'' 12. ''that the one should be re{{ls}}tored to his office,'' 16. ''the other be hanged,'' 20. ''The third day the euent declareth the interpretations to be true, but Io{{ls}}eph is forgotten.''}}
+{{c|class=dro-summary|1=''Io{{ls}}eph interpreteth the dreames of two Eunuches pri{{ls}}oners'' 12. ''that the one should be re{{ls}}tored to his office,'' 16. ''the other be hanged,'' 20. ''The third day the euent declareth the interpretations to be true, but Io{{ls}}eph is forgotten.''}}
 
 {{verse|chapter=40|verse=1|align=float}}{{dropinitial|T}}H{{sc|ese}} thinges being {{ls}}o done, it chanced that two Eunuches, the cupbearer of the king of Ægypt, and his baker, offended again{{ls}}t their lord. {{verse|chapter=40|verse=2|align=float}}† And Pharao being<section end="genesis-ch40" /><noinclude>{{continues|wrath}}
 {{sidenotes end}}</noinclude>

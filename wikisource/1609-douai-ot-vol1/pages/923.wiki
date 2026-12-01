@@ -2,6 +2,6 @@
 
 <section end="2-paralipomenon-ch21" /><section begin="2-paralipomenon-ch22" />{{c|{{larger|{{sc|{{Chapter|22|Chap. XXII.}}}}}}}}
 
-{{c|''Ochozias reigning one yeare,'' 13. ''is {{ls}}laine together with Ioram king of I{{ls}}rael, by king Iehu.'' 10. ''Athalia killeth the kinges children (onlie Ioas being {{ls}}aued by his aunt) and v{{ls}}urpeth the kirgdom {{ls}}ix yeares.''}}
+{{c|class=dro-summary|1=''Ochozias reigning one yeare,'' 13. ''is {{ls}}laine together with Ioram king of I{{ls}}rael, by king Iehu.'' 10. ''Athalia killeth the kinges children (onlie Ioas being {{ls}}aued by his aunt) and v{{ls}}urpeth the kirgdom {{ls}}ix yeares.''}}
 {{nop}}<section end="2-paralipomenon-ch22" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

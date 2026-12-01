@@ -2,7 +2,7 @@
 
 <section end="esther-ch14" /><section begin="esther-ch15" />{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
-{{c|''Mardocheus cau{{ls}}eth E{{ls}}ther to goe to the king and intreate for the people.'' 10. ''She is terrified by this countenance, but God turneth his hart, and he calleth her curteou{{ls}}ly to him.''}}
+{{c|class=dro-summary|1=''Mardocheus cau{{ls}}eth E{{ls}}ther to goe to the king and intreate for the people.'' 10. ''She is terrified by this countenance, but God turneth his hart, and he calleth her curteou{{ls}}ly to him.''}}
 
 ''This al{{ls}}o I found added in the common edition.''
 

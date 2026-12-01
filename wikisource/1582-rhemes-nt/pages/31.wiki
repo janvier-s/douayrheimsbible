@@ -4,7 +4,7 @@
 
 {{outside R|{{sc|The first}} part of this Go{{ls}}pel, of the Infancie of our Sauiour Chri{{ls}}t.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
-{{outside L|''Gen.'' 12. 22. 2. ''Reg.'' 7. ''P{{ls}}al.'' 131.}}{{c|''The pedegree of Ie{{ls}}us, to {{ls}}hew that he is Chri{{ls}}t, promi{{ls}}ed to * Abraham and * Dauid.'' 18. ''That he was conceiued and borne of a Virgin, as E{{ls}}ay prophecied of him.''}}
+{{outside L|''Gen.'' 12. 22. 2. ''Reg.'' 7. ''P{{ls}}al.'' 131.}}{{c|class=dro-summary|1=''The pedegree of Ie{{ls}}us, to {{ls}}hew that he is Chri{{ls}}t, promi{{ls}}ed to * Abraham and * Dauid.'' 18. ''That he was conceiued and borne of a Virgin, as E{{ls}}ay prophecied of him.''}}
 
 {{outside R|This Go{{ls}}pel is mo{{ls}}t {{ls}}olemly {{ls}}ung in holy Church at Mattins vpō Chri{{ls}}tmas day. As al{{ls}}o it is the Go{{ls}}pel of the ''Cōception'' and ''Natiuitie'' of our B. Lady: becau{{ls}}e here is declared the pedegree of her al{{ls}}o.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc.'' 3, 31.}}{{dropinitial|T}}HE booke of the * generation of {{sc|Iesvs}} Chri{{ls}}t, the {{ls}}onne of Dauid, the {{ls}}onne of Abraham.
 

@@ -2,7 +2,7 @@
 
 <section end="2-kings-ch13" /><section begin="2-kings-ch14" />{{c|{{larger|{{sc|{{Chapter|14|Chap. XIIII.}}}}}}}}
 
-{{c|''Ioab {{ls}}uborning a woman first to propo{{ls}}e the {{ls}}uite by a parable,'' 21. ''obtayneth pardon for Ab{{ls}}alom.'' 24. ''but {{ls}}o that he appeareth not in the kinges pre{{ls}}ence.'' 25. ''He is exceding fayre, hath three {{ls}}onnes and one daughter.'' 19. ''Ioab refusing to deale further for his free relea{{ls}}e, Ab{{ls}}alom burneth his corne.'' 31. ''Then Ioab procureth his acce{{ls}}{{ls}}e to the king.''}}
+{{c|class=dro-summary|1=''Ioab {{ls}}uborning a woman first to propo{{ls}}e the {{ls}}uite by a parable,'' 21. ''obtayneth pardon for Ab{{ls}}alom.'' 24. ''but {{ls}}o that he appeareth not in the kinges pre{{ls}}ence.'' 25. ''He is exceding fayre, hath three {{ls}}onnes and one daughter.'' 19. ''Ioab refusing to deale further for his free relea{{ls}}e, Ab{{ls}}alom burneth his corne.'' 31. ''Then Ioab procureth his acce{{ls}}{{ls}}e to the king.''}}
 
 {{verse|chapter=14|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} Ioab the {{ls}}onne of Saruia, vnder{{ls}}tanding that the kinges hart was turned to Ab{{ls}}alom, {{verse|chapter=14|verse=2|align=float}}† he {{ls}}ent to Thecua, and tooke thence a prudent woman: and he {{ls}}ayd to her: Feyn e that thou mourne{{ls}}t, and put on a mourning garment, and be not annoynted with oyle, that thou may{{ls}}t be as a woman now a long tyme mourning for one dead.<section end="2-kings-ch14" /><noinclude>{{continues|And}}
 {{sidenotes end}}</noinclude>

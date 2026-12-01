@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Salomon.|{{sc|Paralipomenon.}}|877}}</noinclude><section begin="2-paralipomenon-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|''Salomon ble{{ls}}{{ls}}eth the people.'' 4. ''prayeth to God, geuing thankes for benefites receiued,'' 16. ''and reque{{ls}}ting continual protection, and that God wil heare the prayers of the people,'' 32. ''yea al{{ls}}o of {{ls}}trangers that pray in the Temple.''}}
+{{c|class=dro-summary|1=''Salomon ble{{ls}}{{ls}}eth the people.'' 4. ''prayeth to God, geuing thankes for benefites receiued,'' 16. ''and reque{{ls}}ting continual protection, and that God wil heare the prayers of the people,'' 32. ''yea al{{ls}}o of {{ls}}trangers that pray in the Temple.''}}
 
 {{verse|chapter=6|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} Salomon {{ls}}ayd: Our Lord promi{{ls}}ed that he would dwel {{sup|∷}} {{outside R|∷ God {{ls}}hewed his pre{{ls}}ence by the darke cloud which repleni{{ls}}hed the Temple.}} in darkene{{ls}}{{ls}}e:
 

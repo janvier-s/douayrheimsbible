@@ -2,6 +2,6 @@
 
 <section end="leviticus-ch9" /><section begin="leviticus-ch10" />{{c|{{larger|{{sc|{{Chapter|10|Chap. X.}}}}}}}}
 
-{{c|''Nadab and Abiu the {{ls}}onnes of Aaron, for offering {{ls}}trange fire, are burnt to death, and ca{{ls}}t out of the campe.'' 6. ''for whom the people mourne, but not the Prie{{ls}}ts.'' 8. ''Prie{{ls}}ts are forbid to drinke wine, when they enter into the tabernacle,'' 12. ''and are commanded to eate the re{{ls}}idew of oblations in the holie place.'' 16. ''Which this time in part they omitted, and are excu{{ls}}ed, being {{ls}}orowful for that which happened to Nadab and Abiu.''}}
+{{c|class=dro-summary|1=''Nadab and Abiu the {{ls}}onnes of Aaron, for offering {{ls}}trange fire, are burnt to death, and ca{{ls}}t out of the campe.'' 6. ''for whom the people mourne, but not the Prie{{ls}}ts.'' 8. ''Prie{{ls}}ts are forbid to drinke wine, when they enter into the tabernacle,'' 12. ''and are commanded to eate the re{{ls}}idew of oblations in the holie place.'' 16. ''Which this time in part they omitted, and are excu{{ls}}ed, being {{ls}}orowful for that which happened to Nadab and Abiu.''}}
 {{nop}}<section end="leviticus-ch10" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

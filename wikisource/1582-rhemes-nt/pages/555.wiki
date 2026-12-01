@@ -2,6 +2,6 @@
 
 {{verse|chapter=1|verse=27|align=float}}† Only * {{outside L|''Eph.'' 4, 1.}} conuer{{ls}}e ye vvorthie of the Go{{ls}}pel of Chri{{ls}}t: that vvhether vvhen I come and {{ls}}ee you, or els be ab{{ls}}ent, I may heare of you that you {{ls}}tand in one Spirit, of one minde labouring together to the faith of the Go{{ls}}pel: {{verse|chapter=1|verse=28|align=float}}† And in nothing be ye terrified of the aduer{{ls}}aries, vvhich to them is {{sup|b}} {{outside R|''b {{lang|grc|ἔνδειξις}}'', A manife{{ls}}t proofe and euidence.}} cau{{ls}}e of perdition: but to you of {{ls}}aluation, & this of God: {{verse|chapter=1|verse=29|align=float}}† for to you {{sup|c}} {{outside L|c {{lang|grc|ἐχαρίσθη}}}} it is giuen for Chri{{ls}}t, not only that you beleeue in him, but al{{ls}}o that you {{ls}}uffer for him, {{verse|chapter=1|verse=30|align=float}}† hauing the {{ls}}ame combat like as you haue {{ls}}een in me, and novv {{outside L|''`doe heare''}}`haue heard' of me.
 
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. I.}}}}
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. I.}}}}
 {{nop}}<noinclude>{{continues|1. ''Bi{{ls}}hop.''}}
 {{sidenotes end}}</noinclude>

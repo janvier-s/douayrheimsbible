@@ -2,6 +2,6 @@
 
 <section end="2-esdras-ch10" /><section begin="2-esdras-ch11" />{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|''New inhabitantes of Ieru{{ls}}alem ar recited.'' 20. ''likwi{{ls}}e who dwelt in other cities of Iuda.''}}
+{{c|class=dro-summary|1=''New inhabitantes of Ieru{{ls}}alem ar recited.'' 20. ''likwi{{ls}}e who dwelt in other cities of Iuda.''}}
 {{nop}}<section end="2-esdras-ch11" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

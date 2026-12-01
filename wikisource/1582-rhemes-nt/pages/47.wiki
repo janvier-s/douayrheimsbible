@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|{{sc|Cha. VIII.}}|{{sc|according to s. matthew.}}|19}}</noinclude><section begin="matthew-ch7" />doctrine. {{verse|chapter=7|verse=29|align=float}}† For he vvas teaching them as hauing povver, and not as their Scribes and Phari{{ls}}ees.
 
-{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. VII.}}}}
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. VII.}}}}
 
 1. ''Iudge not.''] It is no Chri{{ls}}tian part to iudge il of mens actes which be in them {{ls}}elues good and may procede of good meaning, or of mans inward meanings and intentions which we can not {{ls}}ee: of which fault they mu{{ls}}t beware that are to {{ls}}u{{ls}}picious and giuen to deeme alwayes the wor{{ls}}t of other men. But to {{ls}}ay, that Iudas, or an Heretike euidently knowen to die ob{{ls}}tinatly in here{{ls}}ie, is damned, and in al other playne and manife{{ls}}t ca{{ls}}es to iudge, is not forbidden.
 
@@ -18,7 +18,7 @@
 
 <section end="matthew-ch7" /><section begin="matthew-ch8" />{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
-{{c|''Immediatly after his Sermon (to confirme his doctrine with a miracle) he cureth a Leper.'' 5. ''But aboue him and al other Iewes, he commendeth the faith of the Centurion, who was a Gentil: and foretelleth by that occa{{ls}}ion, the vocation of the Gentiles, and reprobation of the Iewes.'' 14. ''In Peters hou{{ls}}e he {{ls}}heweth great grace.'' 18. ''In the way to the {{ls}}ea he {{ls}}peaketh with two, of folowing him:'' 23. ''and vpon the {{ls}}ea commaundeth the tempe{{ls}}t:'' 28. ''and beyond the {{ls}}ea he manife{{ls}}teth the deuils malice agayn{{ls}}t man, in an heard of {{ls}}wine.''}}
+{{c|class=dro-summary|1=''Immediatly after his Sermon (to confirme his doctrine with a miracle) he cureth a Leper.'' 5. ''But aboue him and al other Iewes, he commendeth the faith of the Centurion, who was a Gentil: and foretelleth by that occa{{ls}}ion, the vocation of the Gentiles, and reprobation of the Iewes.'' 14. ''In Peters hou{{ls}}e he {{ls}}heweth great grace.'' 18. ''In the way to the {{ls}}ea he {{ls}}peaketh with two, of folowing him:'' 23. ''and vpon the {{ls}}ea commaundeth the tempe{{ls}}t:'' 28. ''and beyond the {{ls}}ea he manife{{ls}}teth the deuils malice agayn{{ls}}t man, in an heard of {{ls}}wine.''}}
 
 {{verse|chapter=8|verse=1|align=float}}{{outside L|''Mr.'' 1, 40. ''Lu.'' 5, 12.}}{{dropinitial|A}}ND vvhen{{outside R|The Go{{ls}}pel on the 3. Sunday after the Epiphanie.}} he vvas come dovvne from the mountaine, great multitudes folovved him: {{verse|chapter=8|verse=2|align=float}}† And * behold a leper came and adored him {{ls}}aying, Lord, if thou wilt, thou can{{ls}}t make me cleane. {{verse|chapter=8|verse=3|align=float}}† And {{sc|Iesvs}} {{ls}}tretching forth his hand, touched him, {{ls}}aying. I wil. be thou made cleane. And forthwith, his lepro{{ls}}y vvas made cleane. {{verse|chapter=8|verse=4|align=float}}† And {{sc|Iesvs}} {{ls}}ayth to<section end="matthew-ch8" /><noinclude>{{continues|him,}}
 {{sidenotes end}}</noinclude>

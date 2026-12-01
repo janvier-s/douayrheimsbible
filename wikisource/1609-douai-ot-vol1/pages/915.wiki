@@ -6,6 +6,6 @@
 
 <section end="2-paralipomenon-ch17" /><section begin="2-paralipomenon-ch18" />{{c|{{larger|{{sc|{{Chapter|18|Chap. XVIII.}}}}}}}}
 
-{{c|''Io{{ls}}aphat ioyned in affinitie with wicked Achab king of I{{ls}}rael, goeth with him again{{ls}}t Ramoth Galaad, four hundred fal{{ls}}e prophetes promi{{ls}}ing {{hws|victo|victorie.|title=victorie.}}''}}
+{{c|class=dro-summary|1=''Io{{ls}}aphat ioyned in affinitie with wicked Achab king of I{{ls}}rael, goeth with him again{{ls}}t Ramoth Galaad, four hundred fal{{ls}}e prophetes promi{{ls}}ing {{hws|victo|victorie.|title=victorie.}}''}}
 {{nop}}<section end="2-paralipomenon-ch18" /><noinclude>{{continues|''rie.'' 14.}}
 {{sidenotes end}}</noinclude>

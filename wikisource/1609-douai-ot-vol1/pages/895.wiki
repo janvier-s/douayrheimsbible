@@ -2,7 +2,7 @@
 
 <section end="2-paralipomenon-ch4" /><section begin="2-paralipomenon-ch5" />{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
-{{c|''Manie giftes are offered.'' 4. ''The Arke is brought with great {{ls}}olennitie into the Temple.'' 6. ''Innumerable ho{{ls}}tes are offered,'' 11. ''With excellent mu{{ls}}ick, & the Temple is replenished with the glorie of God.''}}
+{{c|class=dro-summary|1=''Manie giftes are offered.'' 4. ''The Arke is brought with great {{ls}}olennitie into the Temple.'' 6. ''Innumerable ho{{ls}}tes are offered,'' 11. ''With excellent mu{{ls}}ick, & the Temple is replenished with the glorie of God.''}}
 
 {{verse|chapter=5|verse=1|align=float}}{{dropinitial|S}}A{{sc|lomon}} therfore brought in al the thinges, that Dauid his father had vowed, the {{ls}}iluer, and gold, and al the ve{{ls}}{{ls}}els he put in the trea{{ls}}ures of the hou{{ls}}e of God. {{verse|chapter=5|verse=2|align=float}}† After{{outside L|3. ''Reg.'' 7.}} which thinges he gathered together al the ancientes of I{{ls}}tael, and al the princes of the tribes, and the heades of families, of the<section end="2-paralipomenon-ch5" /><noinclude>{{continues|children}}
 {{sidenotes end}}</noinclude>

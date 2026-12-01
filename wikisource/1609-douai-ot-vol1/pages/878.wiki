@@ -2,7 +2,7 @@
 
 <section end="1-paralipomenon-ch23" /><section begin="1-paralipomenon-ch24" />{{c|{{larger|{{sc|{{Chapter|24|Chap. XXIIII.}}}}}}}}
 
-{{c|''King Dauid di{{ls}}po{{ls}}eth {{ls}}ixtene families of Eleazar, and eight of Ithamar,'' 7. ''by lottes,'' 19. ''to {{ls}}erue in the Temple, according to their prie{{ls}}tlie function,'' 20. ''likewi{{ls}}e principal Leuites in their offices.''}}
+{{c|class=dro-summary|1=''King Dauid di{{ls}}po{{ls}}eth {{ls}}ixtene families of Eleazar, and eight of Ithamar,'' 7. ''by lottes,'' 19. ''to {{ls}}erue in the Temple, according to their prie{{ls}}tlie function,'' 20. ''likewi{{ls}}e principal Leuites in their offices.''}}
 
 {{verse|chapter=24|verse=1|align=float}}{{dropinitial|M}}O{{sc|reover}} to the {{ls}}onnes of Aaron the{{ls}}e were the partions: The {{ls}}onnes of Aaron: Nadab, and Abiu, and Eleazar, and Ithamar. {{verse|chapter=24|verse=2|align=float}}† But Nadab and Abiu died before their father without children: and Eleazar and Ithamar did the function of prie{{ls}}thood. {{verse|chapter=24|verse=3|align=float}}† And Dauid diuided them, that is, Sadoc of the {{ls}}onnes of Eleazar, and Ahimelech of the {{ls}}onnes of Ithamar, according to their cour{{ls}}es and mini{{ls}}terie. {{verse|chapter=24|verse=4|align=float}}† And there were found manie more children of Eleazar among the<section end="1-paralipomenon-ch24" /><noinclude>{{continues|principal}}
 {{sidenotes end}}</noinclude>

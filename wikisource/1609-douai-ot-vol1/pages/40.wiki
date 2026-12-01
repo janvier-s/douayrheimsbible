@@ -2,7 +2,7 @@
 
 <section end="genesis-ch5" /><section begin="genesis-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|''Mans {{ls}}innes cau{{ls}}e of the deluge.'' 4. ''Giants vvere then vpon the earth.'' 8. ''Noe being iu{{ls}}t vvas commanded to build the Arke,'' 18. ''vvherin he vvith {{ls}}euen per{{ls}}ons more, and the {{ls}}eede of other liuing things vvere {{ls}}aued.''}}
+{{c|class=dro-summary|1=''Mans {{ls}}innes cau{{ls}}e of the deluge.'' 4. ''Giants vvere then vpon the earth.'' 8. ''Noe being iu{{ls}}t vvas commanded to build the Arke,'' 18. ''vvherin he vvith {{ls}}euen per{{ls}}ons more, and the {{ls}}eede of other liuing things vvere {{ls}}aued.''}}
 
 {{verse|chapter=6|verse=1|align=float}}{{outside L|∷ The profe{{ls}}{{ls}}ors of true religion were called the {{ls}}onnes of God, the folowers of errors the {{ls}}onnes of men.}}{{dropinitial|A}}N{{sc|d}} after that men began to be multiplied vpon the earth, & had procreation of daughters: {{verse|chapter=6|verse=2|align=float}}† The {{sup|∷}} {{sup|‖}} {{ls}}onnes of God {{ls}}eing the daughters of men, that they were faire, tooke to them {{ls}}elues wiues out of al, which they had cho{{ls}}en. {{verse|chapter=6|verse=3|align=float}}† And God {{ls}}aid: My {{ls}}pirit shal not remaine in man for euer,<section end="genesis-ch6" /><noinclude>{{continues|becau{{ls}}e}}
 {{sidenotes end}}</noinclude>

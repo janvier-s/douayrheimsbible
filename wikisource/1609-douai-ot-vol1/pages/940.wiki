@@ -2,6 +2,6 @@
 
 <section end="2-paralipomenon-ch30" /><section begin="2-paralipomenon-ch31" />{{c|{{larger|{{sc|{{Chapter|31|Chap. XXXI.}}}}}}}}
 
-{{c|''Idoles being de{{ls}}troyed in al Iuda and part of I{{ls}}rael, Prie{{ls}}tes and Leuites freely execute their functions.'' 4. ''Tithes and fir{{ls}}t fruictes are payed in {{ls}}uch abundance,'' 15. ''that they are put in {{ls}}tore hou{{ls}}es, and di{{ls}}tributed by officers.''}}
+{{c|class=dro-summary|1=''Idoles being de{{ls}}troyed in al Iuda and part of I{{ls}}rael, Prie{{ls}}tes and Leuites freely execute their functions.'' 4. ''Tithes and fir{{ls}}t fruictes are payed in {{ls}}uch abundance,'' 15. ''that they are put in {{ls}}tore hou{{ls}}es, and di{{ls}}tributed by officers.''}}
 {{nop}}<section end="2-paralipomenon-ch31" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

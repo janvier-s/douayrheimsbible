@@ -2,7 +2,7 @@
 
 <section end="judith-ch13" /><section begin="judith-ch14" />{{c|{{larger|{{sc|{{Chapter|14|Chap. XIIII.}}}}}}}}
 
-{{c|''Holofernes head is hanged on the wall:'' 6. ''Achior is circumci{{ls}}ed,'' 7. ''The I{{ls}}raelites a{{ls}}{{ls}}ault the A{{ls}}{{ls}}yrians,'' 8. ''who going to awake their General,'' 14. ''finde him {{ls}}laine,'' 17, ''and are al confounded with feare.''}}
+{{c|class=dro-summary|1=''Holofernes head is hanged on the wall:'' 6. ''Achior is circumci{{ls}}ed,'' 7. ''The I{{ls}}raelites a{{ls}}{{ls}}ault the A{{ls}}{{ls}}yrians,'' 8. ''who going to awake their General,'' 14. ''finde him {{ls}}laine,'' 17, ''and are al confounded with feare.''}}
 
 {{verse|chapter=14|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} Iudith {{ls}}aid to al the people: Heare me brethren, hang ye this head vpon our walles: {{verse|chapter=14|verse=2|align=float}}† and it shal be, when the {{ls}}unne shal ri{{ls}}e, let euerie man take his armour, and y{{ls}}{{ls}}ue ye forth with violence, not that you goe downe<section end="judith-ch14" /><noinclude>{{continues|beneath,}}
 {{sidenotes end}}</noinclude>

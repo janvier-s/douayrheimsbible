@@ -4,7 +4,7 @@
 
 <section end="genesis-ch47" /><section begin="genesis-ch48" />{{c|{{larger|{{sc|{{Chapter|48|Chap. XLVIII.}}}}}}}}
 
-{{c|''Io{{ls}}eph vi{{ls}}iteth his father being {{ls}}ick.'' 5. ''Who adopteth his two {{ls}}onnes Mana{{ls}}{{ls}}es and Ephraim,'' 13. ''and ble{{ls}}{{ls}}eth them, preferring the younger before the elder, contrarie to Io{{ls}}ephs mind.'' 22. ''And geueth a portion of land to Io{{ls}}eph, aboue his brethren.''}}
+{{c|class=dro-summary|1=''Io{{ls}}eph vi{{ls}}iteth his father being {{ls}}ick.'' 5. ''Who adopteth his two {{ls}}onnes Mana{{ls}}{{ls}}es and Ephraim,'' 13. ''and ble{{ls}}{{ls}}eth them, preferring the younger before the elder, contrarie to Io{{ls}}ephs mind.'' 22. ''And geueth a portion of land to Io{{ls}}eph, aboue his brethren.''}}
 
 {{verse|chapter=48|verse=1|align=float}}{{dropinitial|T}}H{{sc|ese}} things being {{ls}}o done, it was told Io{{ls}}eph that his father was {{ls}}icke: who, taking his two {{ls}}onnes Mana{{ls}}{{ls}}es and Ephraim, went forward. {{verse|chapter=48|verse=2|align=float}}† And it was told the old man: Behold thy {{ls}}onne Io{{ls}}eph cometh to thee. Who being {{ls}}trengthned {{ls}}ate on his bed. {{verse|chapter=48|verse=3|align=float}}† And Io{{ls}}eph being entred in to him, he {{ls}}aid: God almightie appeared to me in Luza, which is in the Land of Chanaan: and He ble{{ls}}{{ls}}ed me, {{verse|chapter=48|verse=4|align=float}}† and {{ls}}ayd: I wil increa{{ls}}e, and multiplie thee, and make thee into {{hws|mul|multitudes|title=multitudes}}<section end="genesis-ch48" /><noinclude>{{continues|titudes}}
 {{sidenotes end}}</noinclude>

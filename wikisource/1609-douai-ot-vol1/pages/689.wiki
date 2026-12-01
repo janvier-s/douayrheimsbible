@@ -2,7 +2,7 @@
 
 <section end="2-kings-ch17" /><section begin="2-kings-ch18" />{{c|{{larger|{{sc|{{Chapter|18|Chap. XVIII.}}}}}}}}
 
-{{c|''King Dauid di{{ls}}po{{ls}}eth his armie in three partes, geuing {{ls}}pecial charge to {{ls}}aue Ab{{ls}}alom aliue.'' 9. ''VVhom neuertheles (hanging by the heares of his head in an oke) Ioab killeth:'' 16. ''and {{ls}}aueth the common people.'' 19. ''VVhich Dauid vnder{{ls}}tanding greatly bewayleth Ab{{ls}}alom.''}}
+{{c|class=dro-summary|1=''King Dauid di{{ls}}po{{ls}}eth his armie in three partes, geuing {{ls}}pecial charge to {{ls}}aue Ab{{ls}}alom aliue.'' 9. ''VVhom neuertheles (hanging by the heares of his head in an oke) Ioab killeth:'' 16. ''and {{ls}}aueth the common people.'' 19. ''VVhich Dauid vnder{{ls}}tanding greatly bewayleth Ab{{ls}}alom.''}}
 
 {{verse|chapter=18|verse=1|align=float}}{{dropinitial|D}}A{{sc|vid}} therfore hauing viewed his people, appointed ouer them tribunes & centurions, {{verse|chapter=18|verse=2|align=float}}† and gaue the third part of the people vnder the hand of Ioab, and the third part<section end="2-kings-ch18" /><noinclude>{{continues|vnder}}
 {{sidenotes end}}</noinclude>

@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|112|{{sc|Genesis.}}|Iacob.}}</noinclude><section begin="genesis-ch35" />{{c|{{larger|A N N O T A T I O N S}}}}{{c|{{sc|Chap. XXXV.}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|112|{{sc|Genesis.}}|Iacob.}}</noinclude><section begin="genesis-ch35" />{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. XXXV.}}}}
 
 2. ''Ca{{ls}}t away the {{ls}}trange goddes.''] Iacob{{outside L|Clen{{ls}}ing from {{ls}}inne is the fir{{ls}}t office of the {{ls}}eruants of God.}} preparing to performe his vow of building a hou{{ls}}e & altar to God, fir{{ls}}t extirpateth al Idolatrie from among{{ls}}t his people; and then by Sacrifice appea{{ls}}eth Gods wrath prouoked how {{ls}}oeuer and {{ls}}pecially by Simeon and Leui killing the Sichemites. Duly con{{ls}}idering that what people or per{{ls}}on de{{ls}}ireth Gods protection & ble{{ls}}{{ls}}ings, mu{{ls}}t fir{{ls}}t be pure in Religion, and clen{{ls}}ed from {{ls}}innes: ''Quia ei nulla nocebit adner{{ls}}itas, {{ls}}i nulla dominetur iniquitas'': becau{{ls}}e no aduer{{ls}}itie shal hurt him, if no iniquitie haue dominion ouer him. orat. fer. 6. po{{ls}}t cineres.
 
@@ -6,7 +6,7 @@
 
 <section end="genesis-ch35" /><section begin="genesis-ch36" />{{c|{{larger|{{sc|{{Chapter|36|Chap. XXXVI.}}}}}}}}
 
-{{c|''E{{ls}}au with his wiues and children parteth from Iacob.'' 9. ''His genealogie is recited, with their habitations.''}}
+{{c|class=dro-summary|1=''E{{ls}}au with his wiues and children parteth from Iacob.'' 9. ''His genealogie is recited, with their habitations.''}}
 
 {{verse|chapter=36|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} {{sup|‖}} the{{ls}}e are the generations of E{{ls}}au, the {{ls}}ame is Edom. {{verse|chapter=36|verse=2|align=float}}† E{{ls}}au tooke wiues of the daughters of Chanaan: {{sup|‖}} Ada the daughter of Elon the Hetheite, and Oolibama the daughter of Ana daughter of Sebeon the Heueite: {{verse|chapter=36|verse=3|align=float}}† Ba{{ls}}emath al{{ls}}o the daughter of I{{ls}}mael {{ls}}i{{ls}}ter of Nabaioth. {{verse|chapter=36|verse=4|align=float}}† And Ada bare Eliphaz: Ba{{ls}}emath bare Rahuel:<section end="genesis-ch36" /><noinclude>{{continues|Oolibama}}
 {{sidenotes end}}</noinclude>

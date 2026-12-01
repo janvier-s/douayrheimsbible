@@ -2,7 +2,7 @@
 
 <section end="deuteronomy-ch26" /><section begin="deuteronomy-ch27" />{{c|{{larger|{{sc|{{Chapter|27|Chap. XXVII.}}}}}}}}
 
-{{c|''Gods commandmentes mu{{ls}}t be written in pla{{ls}}tred {{ls}}tones. An Altar erected, and Sacrifices offered.'' 12. ''Ob{{ls}}eruers of the commandments mu{{ls}}t be ble{{ls}}{{ls}}ed, and tran{{ls}}gre{{ls}}{{ls}}ors cur{{ls}}ed.'' 14. ''With the forme of cur{{ls}}ing idolaters, and diuers other enormious {{ls}}inners.''}}
+{{c|class=dro-summary|1=''Gods commandmentes mu{{ls}}t be written in pla{{ls}}tred {{ls}}tones. An Altar erected, and Sacrifices offered.'' 12. ''Ob{{ls}}eruers of the commandments mu{{ls}}t be ble{{ls}}{{ls}}ed, and tran{{ls}}gre{{ls}}{{ls}}ors cur{{ls}}ed.'' 14. ''With the forme of cur{{ls}}ing idolaters, and diuers other enormious {{ls}}inners.''}}
 
 {{verse|chapter=27|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} Moy{{ls}}es{{outside R|The third part. Gods promi{{ls}}es & threats, for keeping or breaking his commandments.}} and the ancientes of I{{ls}}rael commanded the people, {{ls}}aying: Keepe euerie commandment that I command you this day. {{verse|chapter=27|verse=2|align=float}}† And when you are pa{{ls}}{{ls}}ed ouer Iordan into the Land, which our Lord thy God wil geue thee, thou shalt erect great {{ls}}tones, and shalt polish them with pla{{ls}}ter, {{verse|chapter=27|verse=3|align=float}}† that thou maye{{ls}}t write on them al the wordes of this law, when thou ha{{ls}}t pa{{ls}}{{ls}}ed ouer Iordan: that thou maye{{ls}}t enter into the Land, which our Lord thy God wil geue thee, a land flowing with milke and honie, as he {{ls}}ware to thy<section end="deuteronomy-ch27" /><noinclude>{{continues|fathers.}}
 {{sidenotes end}}</noinclude>

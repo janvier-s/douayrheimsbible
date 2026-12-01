@@ -2,7 +2,7 @@
 
 <section end="numbers-ch4" /><section begin="numbers-ch5" />{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
-{{c|''Lepers and al polluted per{{ls}}ons mu{{ls}}t be ca{{ls}}t out of the campe.'' 5. ''Confe{{ls}}{{ls}}ion of {{ls}}inne, and {{ls}}atisfaction for tre{{ls}}pa{{ls}}{{ls}}e.'' 9. ''Fir{{ls}}t fruites and oblations pertaine to the Prie{{ls}}tes.'' 11. ''The law of ielo{{ls}}ie.''}}
+{{c|class=dro-summary|1=''Lepers and al polluted per{{ls}}ons mu{{ls}}t be ca{{ls}}t out of the campe.'' 5. ''Confe{{ls}}{{ls}}ion of {{ls}}inne, and {{ls}}atisfaction for tre{{ls}}pa{{ls}}{{ls}}e.'' 9. ''Fir{{ls}}t fruites and oblations pertaine to the Prie{{ls}}tes.'' 11. ''The law of ielo{{ls}}ie.''}}
 
 {{verse|chapter=5|verse=1|align=float|notext=1, 2}}{{dropinitial|A}}N{{sc|d}} our Lord {{ls}}pake to Moy{{ls}}es, {{ls}}aying: {{verse|chapter=5|verse=2|align=float|notext=}}† Command the children of I{{ls}}rael, that they ca{{ls}}t out of the campe {{sup|∷}} {{outside R|∷ Stil by the le{{ls}}{{ls}}e ({{ls}}aieth Theodoret) God in{{ls}}tructeth in the <includeonly>greatter. ''q'' 8. ''in Nū''. If therfore lepers were ca{{ls}}t out of the campe, how much more iu{{ls}}tly are heretiques ca{{ls}}t out of the Church?</includeonly>}} euerie leper, and who{{ls}}oeuer hath a fluxe of {{ls}}eede, and is polluted vpon the dead: {{verse|chapter=5|verse=3|align=float}}† as wel man as woman ca{{ls}}t yee out of the campe, le{{ls}}t when they shal dwel with you, they<section end="numbers-ch5" /><noinclude>{{continues|contaminate}}
 {{sidenotes end}}</noinclude>

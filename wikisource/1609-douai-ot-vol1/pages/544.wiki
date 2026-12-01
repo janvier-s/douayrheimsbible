@@ -2,7 +2,7 @@
 
 <section end="judges-ch4" /><section begin="judges-ch5" />{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
-{{c|''The Canticle of Debbora and Barac geuing thankes after their victorie.''}}
+{{c|class=dro-summary|1=''The Canticle of Debbora and Barac geuing thankes after their victorie.''}}
 
 {{verse|chapter=5|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}} Debbora and Barac the {{ls}}onne of Abinoem {{ls}}ang in that day, {{ls}}aying:
 
