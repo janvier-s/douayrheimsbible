@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Corinthians]], Chapter 7
+ | previous = [[../Chapter 6|Chapter 6]]
+ | next     = [[../Chapter 8|Chapter 8]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=464 to=468 fromsection="1-corinthians-ch7" />
+</div>
+{{sidenotes end}}
