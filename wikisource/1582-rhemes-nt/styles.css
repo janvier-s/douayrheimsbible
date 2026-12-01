@@ -58,6 +58,11 @@ figure + p,
 .wst-sidenote {
 	text-indent: 0;
 }
+/* A paragraph the print sets flush though it follows another (<div class="dro-noindent">, by hand on a
+   frozen page: p. 402, the Summe of the Actes, "Specially the Gestes" continuing its heading). */
+.dro-noindent p {
+	text-indent: 0;
+}
 .wst-center.dro-annot-head + p,
 .wst-center.dro-annot-head + span + p,
 .wst-center.dro-annot-head + .wst-nop + p {
