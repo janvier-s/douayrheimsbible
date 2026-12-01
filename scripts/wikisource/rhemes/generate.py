@@ -1453,9 +1453,15 @@ def write_argument_pages(body, wiki, run=None):
             i = pages[-1].index(snippet)
             left_page = pages[-1][:i].rstrip(' ')
             right_page = pages[-1][i:]
+        # a break between paragraphs: ProofreadPage trims the page's trailing blank line, so the paragraph
+        # end is a {{nop}} (none before a heading, which is its own block: p. 1009, Tobias's Argument)
+        para_end = left_page.endswith('\n')
+        left_page = left_page.rstrip('\n')
         if left_page.count("''") % 2 != 0:
             left_page += "''"
             right_page = "''" + right_page
+        if para_end and not right_page.lstrip().startswith('{{c|'):
+            left_page += '\n{{nop}}'
         pages[-1:] = [left_page, right_page]
     for k, arg_text in enumerate(pages):
         pg = wiki + k
