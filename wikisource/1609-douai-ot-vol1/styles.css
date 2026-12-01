@@ -16,7 +16,8 @@ p {
 	white-space: nowrap;
 }
 .wst-verse-float sup {
-	margin-right: 0.4em;
+	/* a little more space before the text (owner 2026-12-01) */
+	margin-right: 0.6em;
 	/* the print sets verse numbers on the line at full size, not raised (owner 2026-12-01; as on the 1582 Index) */
 	vertical-align: baseline;
 	font-size: inherit;
