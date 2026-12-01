@@ -5,11 +5,11 @@
  | previous = [[../1 Esdras|1 Esdras]]
  | next     = [[../Tobias|Tobias]]
  | year     = 1609
- | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]] · [[#chapter_7|7]] · [[#chapter_8|8]] · [[#chapter_9|9]] · [[#chapter_10|10]] · [[#chapter_11|11]] · [[#chapter_12|12]] · [[#chapter_13|13]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]] · [[/Chapter 11|11]] · [[/Chapter 12|12]] · [[/Chapter 13|13]]}}
 }}
 __NOTOC__
 {{sidenotes begin}}
 <div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
-<pages index="1609 Doway Old Testament.pdf" from=982 to=1008 fromsection="2-esdras" />
+<pages index="1609 Doway Old Testament.pdf" from=982 to=982 fromsection="2-esdras" />
 </div>
 {{sidenotes end}}
