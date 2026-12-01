@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|John]], Chapter 20
+ | previous = [[../Chapter 19|Chapter 19]]
+ | next     = [[../Chapter 21|Chapter 21]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=301 to=305 fromsection="john-ch20" />
+</div>
+{{sidenotes end}}
