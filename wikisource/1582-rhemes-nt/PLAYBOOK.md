@@ -104,6 +104,20 @@ Then work through these, about five chapters per round:
 4. Post: `rh.py post <first>-<last> --post --summary "…"`, adding scoped `--allow-loss`/`--allow-shift FEATURE:SCOPE --reason "…"` only for a planned change. The default `--delay` is 12 s; keep it at 12 or more. `--create` also creates pages that don't exist yet. The credentials come from the macOS keychain.
 5. `rh.py post` writes each page's `sha1`, `status: posted` and `revid` into `manifest.json`. Set `LIVE_BASE` in `rhemes/reconcile.py` to the commit whose pages now equal live, and commit the manifest with it.
 
+## Transclude a book into the main namespace (owner only)
+
+`rh.py transclude` builds the main-namespace pages under `Bible (Douay-Rheims Original)` (WS:BIBLE) from `wikisource/mainspace/mainspace.json`, each volume's `books.json` and the generated pages. The pages in `wikisource/mainspace/pages` are generated: never edit them by hand. A book with `"chapter_pages": true` gets one subpage per chapter (`…/Genesis/Chapter 3`), because a whole book can pass the 2 MB post-expand include limit. Its book page keeps what comes before chapter 1 and links the chapters. Every book of both volumes uses it.
+
+1. **Baseline:** regenerate the book. The pages must equal the committed ones.
+2. Set `chapter_pages` in `books.json` and regenerate. The only change allowed is the chapter section labels and margin notes moving next to their word: with `<section …/>` stripped, the characters on each page are the same.
+3. `rh.py transclude build`, then check that the `<pages>` tags cover every verse of the book exactly once. A chapter that ends at a page end has no `tosection`.
+4. Tests and lint (below).
+5. Post the changed Page: pages (`rh.py post`, as above). Then do a dry run of `rh.py transclude post "<Book>" "<Book>/Chapter 1" … --summary "…"`, then run it again with `--post`. It refuses a page whose newest revision isn't ours or isn't the revid in `wikisource/mainspace/manifest.json`, unless the title is in `OVERWRITE_OK`.
+6. `rh.py transclude diff [NAME…]` checks live against local, read-only. It makes one request per page, and Wikisource answers 429 after about 150, so check a long list in batches of 50 titles per API query.
+7. Commit the book's pages, `books.json`, `wikisource/mainspace` and the manifests. Update the Transcluded column in [BOOKS.md](BOOKS.md).
+
+When every page of a volume is transcluded, set `Transclusion=yes` on its Index page (owner's approval).
+
 ## Before each commit
 
 - `python3 -m pytest -q scripts/wikisource/tests` (add `-m "slow or not slow"` after any generator or data change)
