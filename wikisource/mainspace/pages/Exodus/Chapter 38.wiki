@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Exodus]], Chapter 38
+ | previous = [[../Chapter 37|Chapter 37]]
+ | next     = [[../Chapter 39|Chapter 39]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=275 to=277 fromsection="exodus-ch38" tosection="exodus-ch38" />
+</div>
+{{sidenotes end}}

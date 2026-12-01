@@ -39,6 +39,7 @@
 		"ocr": "transkribus",
 		"argument_page": 174,
 		"first_head_cha": true,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE BOOKE OF"],
 			["x-larger", "EXODVS. IN HEBREW"],

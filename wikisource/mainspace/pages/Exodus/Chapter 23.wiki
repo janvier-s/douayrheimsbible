@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Exodus]], Chapter 23
+ | previous = [[../Chapter 22|Chapter 22]]
+ | next     = [[../Chapter 24|Chapter 24]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=244 to=246 fromsection="exodus-ch23" tosection="exodus-ch23" />
+</div>
+{{sidenotes end}}
