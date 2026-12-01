@@ -5,11 +5,11 @@
  | previous = [[../Deuteronomy|Deuteronomy]]
  | next     = [[../Judges|Judges]]
  | year     = 1609
- | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]] · [[#chapter_7|7]] · [[#chapter_8|8]] · [[#chapter_9|9]] · [[#chapter_10|10]] · [[#chapter_11|11]] · [[#chapter_12|12]] · [[#chapter_13|13]] · [[#chapter_14|14]] · [[#chapter_15|15]] · [[#chapter_16|16]] · [[#chapter_17|17]] · [[#chapter_18|18]] · [[#chapter_19|19]] · [[#chapter_20|20]] · [[#chapter_21|21]] · [[#chapter_22|22]] · [[#chapter_23|23]] · [[#chapter_24|24]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]] · [[/Chapter 11|11]] · [[/Chapter 12|12]] · [[/Chapter 13|13]] · [[/Chapter 14|14]] · [[/Chapter 15|15]] · [[/Chapter 16|16]] · [[/Chapter 17|17]] · [[/Chapter 18|18]] · [[/Chapter 19|19]] · [[/Chapter 20|20]] · [[/Chapter 21|21]] · [[/Chapter 22|22]] · [[/Chapter 23|23]] · [[/Chapter 24|24]]}}
 }}
 __NOTOC__
 {{sidenotes begin}}
 <div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
-<pages index="1609 Doway Old Testament.pdf" from=489 to=535 />
+<pages index="1609 Doway Old Testament.pdf" from=489 to=489 />
 </div>
 {{sidenotes end}}

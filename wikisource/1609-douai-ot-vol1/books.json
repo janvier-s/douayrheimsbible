@@ -237,6 +237,7 @@
 		"ocr": "transkribus",
 		"argument_page": 489,
 		"first_head_cha": true,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE BOOKE OF"],
 			["x-larger", "IOSVE, IN HEBREW"],
