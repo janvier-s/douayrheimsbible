@@ -184,6 +184,7 @@
 		"ocr": "transkribus",
 		"argument_page": 418,
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE BOOKE OF"],
 			["x-larger", "DEVTERONOMIE, IN"],

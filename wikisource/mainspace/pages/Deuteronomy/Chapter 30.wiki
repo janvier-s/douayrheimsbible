@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Deuteronomy]], Chapter 30
+ | previous = [[../Chapter 29|Chapter 29]]
+ | next     = [[../Chapter 31|Chapter 31]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=477 to=479 fromsection="deuteronomy-ch30" tosection="deuteronomy-ch30" />
+</div>
+{{sidenotes end}}
