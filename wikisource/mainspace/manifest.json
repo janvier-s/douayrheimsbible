@@ -454,6 +454,76 @@
   "sha1": "050ce09378962513f7d45a52a69783951929b6f3",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/2 Corinthians": {
+  "revid": 16507700,
+  "sha1": "0d9c56c06232bec000cdc2a48d0efa9f9e6a20f5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 1": {
+  "revid": 16507702,
+  "sha1": "8d7f4ec9f8acfe4995bb360c93e72ef86e137774",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 10": {
+  "revid": 16507717,
+  "sha1": "d909e512d1d50e2fa02f9d4524cb470a768ce38e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 11": {
+  "revid": 16507719,
+  "sha1": "1ee2a10c5451283973d7d47ca6f33029909a3bab",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 12": {
+  "revid": 16507720,
+  "sha1": "abff7ed3befc4b3af0b7226df2ded4a890583d84",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 13": {
+  "revid": 16507722,
+  "sha1": "994126a6872808fe0e37cbd33346cdc52cd3026c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 2": {
+  "revid": 16507703,
+  "sha1": "89c79ea4b0964258d9b89e4ce2431c6a399742c7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 3": {
+  "revid": 16507705,
+  "sha1": "a42ba220c249bcf96e1988600efed61abb51fc26",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 4": {
+  "revid": 16507707,
+  "sha1": "9ea53a2d5ff4d1477cfeffb9bbcd94cb39479534",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 5": {
+  "revid": 16507709,
+  "sha1": "a7e08cce022f65e670129f1082ba2f72cff66122",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 6": {
+  "revid": 16507711,
+  "sha1": "3abef6a9d35bb88aa5f95fa5750ff05c735fef79",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 7": {
+  "revid": 16507713,
+  "sha1": "67ab60a6221f0762ef03aa683681098657bfbe9f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 8": {
+  "revid": 16507715,
+  "sha1": "97d62c6c2ccc3d6500eb3bb6e403bdfa9dc83c9c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Corinthians/Chapter 9": {
+  "revid": 16507716,
+  "sha1": "6950b8ab69eb24ef2f212e77d39caef30ec2ae51",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/2 Esdras": {
   "revid": 16506440,
   "sha1": "c0d0eaa7c65ebfefb58db18d352bb2c2be4ba879",

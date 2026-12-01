@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Corinthians]], Chapter 8
+ | previous = [[../Chapter 7|Chapter 7]]
+ | next     = [[../Chapter 9|Chapter 9]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=512 to=513 fromsection="2-corinthians-ch8" tosection="2-corinthians-ch8" />
+</div>
+{{sidenotes end}}
