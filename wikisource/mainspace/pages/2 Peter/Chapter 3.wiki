@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Peter]], Chapter 3
+ | previous = [[../Chapter 2|Chapter 2]]
+ | next     = [[../../1 John|1 John]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=699 to=701 fromsection="2-peter-ch3" />
+</div>
+{{sidenotes end}}
