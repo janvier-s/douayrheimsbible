@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|James]], Chapter 5
+ | previous = [[../Chapter 4|Chapter 4]]
+ | next     = [[../../1 Peter|1 Peter]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=678 to=681 fromsection="james-ch5" />
+</div>
+{{sidenotes end}}
