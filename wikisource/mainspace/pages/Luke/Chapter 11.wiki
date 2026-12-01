@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Luke]], Chapter 11
+ | previous = [[../Chapter 10|Chapter 10]]
+ | next     = [[../Chapter 12|Chapter 12]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=197 to=201 fromsection="luke-ch11" tosection="luke-ch11" />
+</div>
+{{sidenotes end}}
