@@ -123,6 +123,7 @@
 		"ocr": "transkribus",
 		"argument_page": 340,
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [
 			["x-larger", "THE BOOKE"],
 			["xxx-larger", "NVMERI"],

@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Numbers]], Chapter 36
+ | previous = [[../Chapter 35|Chapter 35]]
+ | next     = [[../../Deuteronomy|Deuteronomy]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=416 to=417 fromsection="numbers-ch36" />
+</div>
+{{sidenotes end}}
