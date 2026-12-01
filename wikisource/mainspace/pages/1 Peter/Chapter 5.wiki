@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Peter]], Chapter 5
+ | previous = [[../Chapter 4|Chapter 4]]
+ | next     = [[../../2 Peter|2 Peter]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=691 to=694 fromsection="1-peter-ch5" tosection="1-peter-ch5" />
+</div>
+{{sidenotes end}}
