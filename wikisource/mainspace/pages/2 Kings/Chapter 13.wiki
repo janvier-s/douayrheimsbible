@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Kings]], Chapter 13
+ | previous = [[../Chapter 12|Chapter 12]]
+ | next     = [[../Chapter 14|Chapter 14]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=678 to=680 fromsection="2-kings-ch13" tosection="2-kings-ch13" />
+</div>
+{{sidenotes end}}

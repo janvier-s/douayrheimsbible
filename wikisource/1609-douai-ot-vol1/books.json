@@ -389,6 +389,7 @@
 		"golden": true,
 		"ocr": "transkribus",
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE SECOND BOOKE OF"],
 			["x-larger", "SAMVEL, WHICH WE CAL THE"],

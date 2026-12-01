@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Kings]], Chapter 17
+ | previous = [[../Chapter 16|Chapter 16]]
+ | next     = [[../Chapter 18|Chapter 18]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=687 to=689 fromsection="2-kings-ch17" tosection="2-kings-ch17" />
+</div>
+{{sidenotes end}}
