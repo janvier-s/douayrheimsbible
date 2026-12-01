@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Apocalypse]], Chapter 5
+ | previous = [[../Chapter 4|Chapter 4]]
+ | next     = [[../Chapter 6|Chapter 6]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=736 to=737 fromsection="apocalypse-ch5" tosection="apocalypse-ch5" />
+</div>
+{{sidenotes end}}
