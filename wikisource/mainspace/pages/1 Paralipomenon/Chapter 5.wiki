@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Paralipomenon]], Chapter 5
+ | previous = [[../Chapter 4|Chapter 4]]
+ | next     = [[../Chapter 6|Chapter 6]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=846 to=848 fromsection="1-paralipomenon-ch5" tosection="1-paralipomenon-ch5" />
+</div>
+{{sidenotes end}}
