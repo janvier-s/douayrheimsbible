@@ -648,6 +648,7 @@
 		"golden": false,
 		"ocr": "transkribus",
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [["xx-larger", "THE BOOKE OF IVDITH."]],
 		"running": ["IVDITH.", "IVDITH."],
 		"running_topics": [[1031, 1055, ""]]

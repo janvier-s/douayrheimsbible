@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Judith]], Chapter 3
+ | previous = [[../Chapter 2|Chapter 2]]
+ | next     = [[../Chapter 4|Chapter 4]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=1033 to=1034 fromsection="judith-ch3" tosection="judith-ch3" />
+</div>
+{{sidenotes end}}

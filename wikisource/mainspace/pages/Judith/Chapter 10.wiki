@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Judith]], Chapter 10
+ | previous = [[../Chapter 9|Chapter 9]]
+ | next     = [[../Chapter 11|Chapter 11]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=1044 to=1046 fromsection="judith-ch10" tosection="judith-ch10" />
+</div>
+{{sidenotes end}}
