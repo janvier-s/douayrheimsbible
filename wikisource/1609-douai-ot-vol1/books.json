@@ -328,6 +328,7 @@
 		"golden": true,
 		"ocr": "transkribus",
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [["xx-larger", "THE BOOKE OF RVTH."]],
 		"running": ["RVTH.", "RVTH."],
 		"running_topics": [

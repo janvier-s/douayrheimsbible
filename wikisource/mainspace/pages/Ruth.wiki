@@ -5,11 +5,11 @@
  | previous = [[../Judges|Judges]]
  | next     = [[../1 Kings|1 Kings]]
  | year     = 1609
- | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]]}}
 }}
 __NOTOC__
 {{sidenotes begin}}
 <div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
-<pages index="1609 Doway Old Testament.pdf" from=584 to=591 fromsection="ruth" tosection="ruth" />
+<pages index="1609 Doway Old Testament.pdf" from=584 to=584 fromsection="ruth" />
 </div>
 {{sidenotes end}}
