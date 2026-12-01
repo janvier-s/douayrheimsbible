@@ -10,7 +10,5 @@
 
 {{c|''The famine pre{{ls}}{{ls}}ing, the land, Iacob willith his {{ls}}onnes to goe againe int. Ægypt to bye more corne:'' 3. ''Who refu{{ls}}ing to goe without Beniamin.'' 11. ''he is {{ls}}ent with them, and pre{{ls}}ents and duble money, le{{ls}}t the former were brought back by error.'' 16. ''Io{{ls}}eph {{ls}}eing Beniamin,'' 23. ''deliuereth Simeon, and intertaineth them al at dinner.''}}
 
-{{verse|chapter=43|verse=1|align=float}}{{dropinitial|I}}N {{sc|the}} meane time the famine did oppre{{ls}}{{ls}}e al the land very {{ls}}ore. {{verse|chapter=43|verse=2|align=float}}† And the proui{{ls}}ion being {{ls}}pent, which they had bronght out of Ægypt, Iacob {{ls}}aid to his {{ls}}onnes: Goe againe, and by vs a little victual.
-
-{{verse|chapter=43|verse=3|align=float}}† Iudas an{{ls}}wered: That {{ls}}ame man denounced vnto vs vnder atte{{ls}}tation of an oath, {{ls}}aing: You shal not {{ls}}ee my face, vnle{{ls}}{{ls}}e you bring your<section end="genesis-ch43" /><noinclude>{{continues|younge{{ls}}t}}
+{{verse|chapter=43|verse=1|align=float}}{{dropinitial|I}}N {{sc|the}} meane time the famine did oppre{{ls}}{{ls}}e al the land very {{ls}}ore. {{verse|chapter=43|verse=2|align=float}}† And the proui{{ls}}ion being {{ls}}pent, which they had bronght out of Ægypt, Iacob {{ls}}aid to his {{ls}}onnes: Goe againe, and by vs a little victual. {{verse|chapter=43|verse=3|align=float}}† Iudas an{{ls}}wered: That {{ls}}ame man denounced vnto vs vnder atte{{ls}}tation of an oath, {{ls}}aing: You shal not {{ls}}ee my face, vnle{{ls}}{{ls}}e you bring your<section end="genesis-ch43" /><noinclude>{{continues|younge{{ls}}t}}
 {{sidenotes end}}</noinclude>

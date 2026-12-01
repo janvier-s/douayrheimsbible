@@ -112,6 +112,8 @@ def align(pages, S, run=None):
         matched = sum(b.size for b in blocks)
         quality.append(matched / max(1, len(W)))
         seen_lines = set()
+        # The OCR line and box of every matched stream word on this page
+        tok_at = {idx[lo + b.b + k]: (Wline[b.a + k], Wbox[b.a + k][1]) for b in blocks for k in range(b.size)}
         if os.environ.get('WS_DEBUG') == p['src']:
             for b in blocks:
                 print('block', b.a, b.size, 'lines', sorted({Wline[b.a + k] for k in range(b.size)}), W[b.a:b.a + b.size][:6])
@@ -129,7 +131,7 @@ def align(pages, S, run=None):
                         # words before this match on the same line
                         lead = sum(1 for x in range(ai) if Wline[x] == li)
                         est = idx[max(0, lo + b.b + k - lead)]
-                        sp = snap_para(S, est, ti)
+                        sp = snap_para(S, est, ti, ok=lambda j, li=li, est=est: line_start(S, tok_at, j, est, li, p['body']))
                         if os.environ.get('WS_DEBUG'):
                             print('indent', p['src'], ' '.join(p['body'][li]['words'])[:40], '| est', S[est].get('ch'), S[est].get('verse'), S[est].get('w'), '| ti', S[ti].get('verse'), S[ti].get('w'), '->', sp if sp < 0 else (S[sp].get('verse'), S[sp].get('w')))
                         if sp >= 0:
@@ -184,21 +186,46 @@ def align(pages, S, run=None):
     return starts, paras, quality
 
 
-def snap_para(S, est, ti):
+def line_start(S, tok_at, j, est, li, body):
+    """Stream word j can open OCR line li (of the page's lines body), whose first word is
+    estimated to be est. Not when the OCR matched j to another line, or to this one after a real
+    word (Leviticus 20:15, "middes of you. † He that"), nor when the words from j up to est end the
+    line above after a verse mark (Genesis 1:31: "… † And" / "God ſawe"). The OCR often drops a line's first words
+    ("† And there came", Matthew 19:3), so a word it did not match counts for nothing."""
+    line = body[li]
+    if j in tok_at:
+        lj, (x, _y, _w, _h) = tok_at[j]
+        if lj != li or any(b[0] < x and len(re.sub(r'[^A-Za-zſ]', '', w)) >= 3
+                           for w, b in zip(line['words'], line['boxes'])):
+            return False
+    if j < est and li:
+        lead = [S[k]['norm'] for k in range(j, est) if S[k]['norm']]
+        # after a verse mark (the † often read as ¢, + or t); a garbled word or a margin note's
+        # words may follow on the OCR line
+        ws = body[li - 1]['words']
+        for k in range(max(0, len(ws) - len(lead) - 3), len(ws) - len(lead) + 1):
+            if lead and [norm(w) for w in ws[k:k + len(lead)]] == lead and (
+                    not re.match(r'[A-Za-zſ]', ws[k]) or (k and re.fullmatch(r'[^A-Za-zſ]*|[tT]', ws[k - 1]))):
+                return False
+    return True
+
+
+def snap_para(S, est, ti, ok=lambda j: True):
     """A print paragraph opens at a † (verse start) or, rarely, at a sentence
     start inside a verse. Look around the estimated line start for the nearest
     verse start (within three words), else a sentence start (within one word of
-    the first matched word); otherwise drop it."""
+    the first matched word); otherwise drop it. ok(j): word j can open the
+    indented line."""
     def plain(t):
         return SENT.sub('', re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', t['text'])).strip()
     for d in (0, 1, -1, 2, -2, 3, -3):
         j = est + d
-        if 0 <= j < len(S) and S[j]['kind'] == 'verse' and S[j].get('w') == 0 and abs(j - ti) <= 10:
+        if 0 <= j < len(S) and S[j]['kind'] == 'verse' and S[j].get('w') == 0 and abs(j - ti) <= 10 and ok(j):
             return j
     for j in (est, ti):
-        if S[j]['kind'] != 'verse':
+        if S[j]['kind'] != 'verse' and ok(j):
             return j
-        if j and re.search(r'[.:?!⊣]["’]*$', plain(S[j - 1])):
+        if j and re.search(r'[.:?!⊣]["’]*$', plain(S[j - 1])) and ok(j):
             return j
     return -1
 

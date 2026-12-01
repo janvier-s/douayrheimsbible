@@ -825,12 +825,23 @@ MANUAL_PARAS = {('matthew', 1): [[2, 0]], ('matthew', 5): [[3, 0]], ('matthew', 
                 ('mark', 8): [[22, 0]], ('mark', 9): [[38, 0]], ('mark', 11): [[15, 5]],
                 ('mark', 12): [[13, 0], [35, 0], [41, 0]], ('mark', 13): [[32, 0]], ('mark', 15): [[33, 0]]}
 
+# 1609 canticles: the print sets every verse on its own indented line, which the ink indent
+# detector reads unreliably (2026-11-30, every page checked on the scans). Deut 32:1-43 (the song
+# ends at 43; 44 on is prose), Judges 5:1-32, 1 Kings 2:1-9 (10 runs on mid-line, 11 is prose),
+# 2 Kings 22:3-51 plus 22:2 'Our Lord is my rocke' (word 3; 'And he ſayd:' runs on after 'Saul.').
+MANUAL_PARAS.update({
+    ('deuteronomy', 32): [[v, 0] for v in range(1, 44)],
+    ('judges', 5): [[v, 0] for v in range(1, 33)],
+    ('1-kings', 2): [[v, 0] for v in range(1, 10)],
+    ('2-kings', 22): [[2, 3]] + [[v, 0] for v in range(3, 52)],
+})
+
 # Paragraph starts the OCR reports where the scan has none: 13:45 (64), 19:5 and 19:8 (81),
 # 22:16 (90, mid-line) are flush left; 26:2 (mid-line) and 26:3 (102) sit beside the drop cap.
 NO_PARAS = {('matthew', 13): [[45, 0]], ('matthew', 19): [[5, 0], [8, 0]], ('matthew', 22): [[16, 0]],
             ('matthew', 26): [[2, 0], [3, 0]], ('mark', 4): [[3, 0]], ('mark', 6): [[50, 7]],
             ('mark', 7): [[26, 0], [27, 0]], ('mark', 9): [[3, 0]], ('mark', 13): [[33, 0]], ('mark', 15): [[36, 0]],
-            ('ruth', 4): [[22, 0]], ('genesis', 1): [[31, 0]]}  # Gen 1:31 runs on (owner 2026-11-30)
+            ('ruth', 4): [[22, 0]]}
 
 # Chapter summaries split across a page break in the print: (book, chapter) -> substring ending page N.
 SPLIT_SUMMARIES = {
