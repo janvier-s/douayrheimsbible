@@ -5,12 +5,20 @@
  | previous = [[../2 Corinthians|2 Corinthians]]
  | next     = [[../Ephesians|Ephesians]]
  | year     = 1582
- | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]]}}
 }}
 __NOTOC__
 {{sidenotes begin}}
 <templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
 <div class="dro-column">
-<pages index="1582 Rhemes New Testament.pdf" from=522 to=539 />
+<pages index="1582 Rhemes New Testament.pdf" from=522 to=522 />
 </div>
 {{sidenotes end}}
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+* [[/Chapter 3|Chapter 3]]
+* [[/Chapter 4|Chapter 4]]
+* [[/Chapter 5|Chapter 5]]
+* [[/Chapter 6|Chapter 6]]
+}}
