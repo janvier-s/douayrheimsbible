@@ -80,6 +80,7 @@
 		"ocr": "transkribus",
 		"argument_page": 281,
 		"first_head_cha": true,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE BOOKE LE-"],
 			["x-larger", "VITICVS, IN HEBREW"],

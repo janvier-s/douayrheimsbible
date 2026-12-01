@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Leviticus]], Chapter 20
+ | previous = [[../Chapter 19|Chapter 19]]
+ | next     = [[../Chapter 21|Chapter 21]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=321 to=323 fromsection="leviticus-ch20" tosection="leviticus-ch20" />
+</div>
+{{sidenotes end}}

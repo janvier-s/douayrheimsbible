@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Leviticus]], Chapter 8
+ | previous = [[../Chapter 7|Chapter 7]]
+ | next     = [[../Chapter 9|Chapter 9]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=294 to=298 fromsection="leviticus-ch8" tosection="leviticus-ch8" />
+</div>
+{{sidenotes end}}
