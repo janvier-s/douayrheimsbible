@@ -345,6 +345,7 @@
 		"ocr": "transkribus",
 		"argument_page": 592,
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE FIRST BOOKE"],
 			["x-larger", "OF SAMVEL, WHICH WE"],

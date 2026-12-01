@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Kings]], Chapter 8
+ | previous = [[../Chapter 7|Chapter 7]]
+ | next     = [[../Chapter 9|Chapter 9]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=605 to=607 fromsection="1-kings-ch8" />
+</div>
+{{sidenotes end}}

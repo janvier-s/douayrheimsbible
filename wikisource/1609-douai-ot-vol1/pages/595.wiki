@@ -1,20 +1,24 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Heli. Samuel.|{{sc|Of Kinges.}}|575}}</noinclude>with her, after she had weaned him, with three calues, & three bushels of meale, and a flagon of wine, and she brought him to the hou{{ls}}e of our Lord in Silo. But the childe was yet a litle infant: {{verse|chapter=1|verse=25|align=float}}† and they immolated a calfe, and offered the childe to Heli. {{verse|chapter=1|verse=26|align=float}}† And Anna {{ls}}aid: I be{{ls}}ech thee my lord, thy {{ls}}oule liueth my lord: I am that woman, which {{ls}}toode before thee here praying our Lord. {{verse|chapter=1|verse=27|align=float}}† For this childe did I pray, and our Lord hath geuen me my petition, which I asked him. {{verse|chapter=1|verse=28|align=float}}† Therfore I al{{ls}}o haue geuen him to our Lord al the daies, which he shal liue, that he may be applied to our Lord. And they adored our Lord there. And Anna prayed, and {{ls}}ayd:
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|Heli. Samuel.|{{sc|Of Kinges.}}|575}}</noinclude><section begin="1-kings-ch1" />with her, after she had weaned him, with three calues, & three bushels of meale, and a flagon of wine, and she brought him to the hou{{ls}}e of our Lord in Silo. But the childe was yet a litle infant: {{verse|chapter=1|verse=25|align=float}}† and they immolated a calfe, and offered the childe to Heli. {{verse|chapter=1|verse=26|align=float}}† And Anna {{ls}}aid: I be{{ls}}ech thee my lord, thy {{ls}}oule liueth my lord: I am that woman, which {{ls}}toode before thee here praying our Lord. {{verse|chapter=1|verse=27|align=float}}† For this childe did I pray, and our Lord hath geuen me my petition, which I asked him. {{verse|chapter=1|verse=28|align=float}}† Therfore I al{{ls}}o haue geuen him to our Lord al the daies, which he shal liue, that he may be applied to our Lord. And they adored our Lord there. And Anna prayed, and {{ls}}ayd:
 
-{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
+<section end="1-kings-ch1" /><section begin="1-kings-ch2" />{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
 {{c|''Anna geueth thankes in a Canticle.'' 11. ''the {{ls}}onnes of Heli greuou{{ls}}ly {{ls}}inning are reprehended, but not duly corected, by their father.'' 21. ''Anna beareth three {{ls}}onnes more, and two daughters.'' 27. ''Heli is threatned,'' 34. ''and the death of his two {{ls}}onnes fortold.''}}
 
-{{verse|chapter=2|verse=1|align=float}}{{dropinitial|M}}Y {{outside R|The Canticle at Laudes on wene{{ls}}day.}}hart hath reioy{{ls}}ed in our Lord, and my horne is exalted in my God: my mouth is dilated vpon myn enemies: becau{{ls}}e I haue ioyed in thy {{ls}}aluation.
+{{verse|chapter=2|verse=1|align=float}}{{dropinitial|M}}Y hart{{outside R|The Canticle at Laudes on wene{{ls}}day.}} hath reioy{{ls}}ed in our Lord, and my horne is exalted in my God: my mouth is dilated vpon myn enemies: becau{{ls}}e I haue ioyed in thy {{ls}}aluation.
 
 {{verse|chapter=2|verse=2|align=float}}† There is none holie as our Lord is: for neither is there an other be{{ls}}ide thee, and there is none {{ls}}o {{ls}}trong as our God.
 
 {{verse|chapter=2|verse=3|align=float}}† Doe not multiplie to {{ls}}peake high thinges, boa{{ls}}ting: {{sup|∷}} {{outside R|∷ Leaue of to prai{{ls}}e idoles, as ye haue accu{{ls}}tomed to doe.}} let old matters depart from your mouth: becau{{ls}}e our Lord is a God of al knowlege, and to him cogitations are prepared.
 
-{{verse|chapter=2|verse=4|align=float}}† The bow of the {{ls}}trong men is ouercome, and the weake are girded with {{ls}}trength. {{verse|chapter=2|verse=5|align=float}}† They that before were filled haue hyred out them {{ls}}elues for bread: and the hungrie are filled, vntil {{sup|∷}} {{outside R|∷ The Church of Gentiles.}} the barren woman bare verie manie: and {{sup|∷}} {{outside R|∷ The Synagogue of the Iewes. ''S. Aug. li.'' 17. ''c.'' 4. ''ciuit''.}} she that had manie children, was weakened.
+{{verse|chapter=2|verse=4|align=float}}† The bow of the {{ls}}trong men is ouercome, and the weake are girded with {{ls}}trength.
+
+{{verse|chapter=2|verse=5|align=float}}† They that before were filled haue hyred out them {{ls}}elues for bread: and the hungrie are filled, vntil {{sup|∷}} {{outside R|∷ The Church of Gentiles.}} the barren woman bare verie manie: and {{sup|∷}} {{outside R|∷ The Synagogue of the Iewes. ''S. Aug. li.'' 17. ''c.'' 4. ''ciuit''.}} she that had manie children, was weakened.
 
 {{verse|chapter=2|verse=6|align=float}}† Our Lord mortifieth and quickeneth, bringeth downe to hel and fetcheth backe agayne.
 
-{{verse|chapter=2|verse=7|align=float}}† Our Lord maketh poore and enricheth, humbleth and lifteth vp. {{verse|chapter=2|verse=8|align=float}}† He ray{{ls}}eth the needie man from the du{{ls}}t, and from the dung he lifteth vp the poore: that he may {{ls}}itte with princes, and hold the throne of glorie. For the poles of the earth are our Lords, and vpon them he hath {{ls}}ette the world.
+{{verse|chapter=2|verse=7|align=float}}† Our Lord maketh poore and enricheth, humbleth and lifteth vp.
 
-{{verse|chapter=2|verse=9|align=float}}† The feete of his Saintes he wil keepe, and the impious shal be {{ls}}ilent in darknes: becau{{ls}}e in his owne force man shal<noinclude>{{continues|not be}}
+{{verse|chapter=2|verse=8|align=float}}† He ray{{ls}}eth the needie man from the du{{ls}}t, and from the dung he lifteth vp the poore: that he may {{ls}}itte with princes, and hold the throne of glorie. For the poles of the earth are our Lords, and vpon them he hath {{ls}}ette the world.
+
+{{verse|chapter=2|verse=9|align=float}}† The feete of his Saintes he wil keepe, and the impious shal be {{ls}}ilent in darknes: becau{{ls}}e in his owne force man shal<section end="1-kings-ch2" /><noinclude>{{continues|not be}}
 {{sidenotes end}}</noinclude>
