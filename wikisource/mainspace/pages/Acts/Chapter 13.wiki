@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Acts]], Chapter 13
+ | previous = [[../Chapter 12|Chapter 12]]
+ | next     = [[../Chapter 14|Chapter 14]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=354 to=358 fromsection="acts-ch13" tosection="acts-ch13" />
+</div>
+{{sidenotes end}}

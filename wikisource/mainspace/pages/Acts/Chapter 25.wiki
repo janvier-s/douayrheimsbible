@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Acts]], Chapter 25
+ | previous = [[../Chapter 24|Chapter 24]]
+ | next     = [[../Chapter 26|Chapter 26]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=391 to=393 fromsection="acts-ch25" tosection="acts-ch25" />
+</div>
+{{sidenotes end}}

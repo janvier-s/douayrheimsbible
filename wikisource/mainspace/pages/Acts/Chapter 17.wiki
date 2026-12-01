@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Acts]], Chapter 17
+ | previous = [[../Chapter 16|Chapter 16]]
+ | next     = [[../Chapter 18|Chapter 18]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=370 to=373 fromsection="acts-ch17" tosection="acts-ch17" />
+</div>
+{{sidenotes end}}

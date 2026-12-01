@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Acts]], Chapter 6
+ | previous = [[../Chapter 5|Chapter 5]]
+ | next     = [[../Chapter 7|Chapter 7]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=332 to=334 fromsection="acts-ch6" tosection="acts-ch6" />
+</div>
+{{sidenotes end}}
