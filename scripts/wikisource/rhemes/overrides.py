@@ -77,6 +77,16 @@ ARGUMENT_SPLIT = {'john': (3, 'beheaded')}
 # Argument notes printed in the INNER margin (read on pdf242: "Iren. li. 2. c. 39." beside chap. 5, 1).
 INNER_ARGUMENT_NOTES = {'Iren. li. 2. c. 39.'}
 
+# An Argument's margin letters (a, b, c) keyed to its margin citations: (book, intro) -> the letter and the
+# words after it, each found once in the intro. The letter is set as a superscript, and a margin note
+# carrying several letters gets a line per letter, as printed (owner 2026-12-01: John's Argument,
+# "the b ſonne of Zebedee"; "Hier. in Catal. / a Io. 21, 20. / b Mat. 4, 21. / c Act. 12, 2.").
+# The 'a's are the notes' (Io. 21, 20 "whom Jesus loved"; 13, 23 "leaning on his breast"; 13, 24 "Peter beckoned").
+ARGUMENT_LETTERS = {
+    ('john', 0): ('a whom IESVS', 'b ſonne of', 'b the brother', 'c whom Herod', 'a more loued', 'a lieth vpon',
+                  'a he deſireth', 'b but he came', 'c onely the virgin'),
+}
+
 # Marks in chapter summaries are not in the data yet: words to star, per chapter.
 # Matt 2-28 summaries were checked on the scans (round 10): they print no marks.
 SUMMARY_STARS = {('matthew', 1): ['Abraham', 'Dauid. 18']}

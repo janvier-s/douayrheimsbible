@@ -610,3 +610,14 @@ def test_unanchored_note_follows_its_word():
     body = 'Gospel. {{MOUTER|2.}}Secondly'
     assert generate.sidenotes_body(body, 'left', 'right') == 'Gospel. {{outside R|2.}}Secondly'
     assert generate.sidenotes_body(body, 'left', 'right', notes_after_word=True) == 'Gospel. Secondly{{outside R|2.}}'
+
+
+
+def test_argument_letters_sup_and_note_lines():
+    from rhemes.generate import argument_letters
+    intro = {'text': 'the b ſonne of Zebedee, a whom he loued',
+             'notes': [{'marker': '◦', 'text': 'Hier. in Catal. a Io. 21, 20. b Mat. 4, 21.'}]}
+    out = argument_letters(intro, ('b ſonne of', 'a whom he'))
+    assert out['text'] == 'the <sup>b</sup> ſonne of Zebedee, <sup>a</sup> whom he loued'
+    assert out['notes'][0]['text'] == 'Hier. in Catal.{{br}}a Io. 21, 20.{{br}}b Mat. 4, 21.'
+    assert intro['text'].startswith('the b ')  # the data is not changed

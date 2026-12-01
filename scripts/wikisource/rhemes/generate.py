@@ -14,7 +14,7 @@ from pathlib import Path
 
 from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
-from .overrides import (ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
+from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, NOTE_PARAGRAPHS, END_MATTERS)
 
@@ -1420,8 +1420,22 @@ def write_argument(book, wiki, run=None):
     write_argument_pages(body, wiki, run=run)
 
 
+def argument_letters(intro, places):
+    """ARGUMENT_LETTERS: each place's letter as a superscript in the text; a note with several
+    letters on a line per letter ("Hier. in Catal.{{br}}a Io. 21, 20.{{br}}b Mat. 4, 21.")."""
+    txt = intro['text']
+    for p in places:
+        pat = r'(?<![\wſ])' + re.escape(p[0]) + r'(?= ' + re.escape(p[2:]) + ')'
+        assert len(re.findall(pat, txt)) == 1, ('ARGUMENT_LETTERS', p)
+        txt = re.sub(pat, f'<sup>{p[0]}</sup>', txt)
+    notes = [dict(n, text=re.sub(r' (?=[a-d] [A-Z])', '{{br}}', n['text'])) for n in intro.get('notes', [])]
+    return dict(intro, text=txt, notes=notes)
+
+
 def argument_body(intro, ii, roman, run=None):
     book_name = run.book if run is not None else BOOK
+    if (book_name, ii) in ARGUMENT_LETTERS:
+        intro = argument_letters(intro, ARGUMENT_LETTERS[book_name, ii])
     notes = iter(n['text'] for n in intro.get('notes', []))  # in the order their markers appear in the text
 
     def mark(m):
