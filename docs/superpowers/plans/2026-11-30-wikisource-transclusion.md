@@ -42,7 +42,7 @@
 - Produces: `chapter_head(ch: int) -> str` in `generate.py`, returning `'{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|Chap. ' + to_roman(ch) + '.}}}}}}}}'`. Every body chapter heading is written through it. The annotation heading (`kind='annhead'`) is unchanged.
 - Produces: lint `E-chapter` when a page has a body heading `{{c|{{larger|{{sc|Chap. …}}}}}}` without `{{Chapter|`, or a `{{Chapter|N|…}}` whose N differs from the chapter of the next `{{verse|chapter=…}}` on the page (skip the check when no verse follows on the page).
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 ```python
 # test_generate_units.py
@@ -66,21 +66,21 @@ def test_lint_chapter_number_mismatch():
 
 Use the helpers the existing tests in each file already use to lint a string and build a stream; do not add new fixtures.
 
-- [ ] **Step 2: Run them to see them fail**
+- [x] **Step 2: Run them to see them fail**
 
 Run: `python3 -m pytest -q scripts/wikisource/tests/test_generate_units.py scripts/wikisource/tests/test_lint_conformance.py -k "chapter"`
 Expected: FAIL (`chapter_head` missing; no `E-chapter`).
 
-- [ ] **Step 3: Implement `chapter_head` and route every body chapter heading through it; add `E-chapter` to `lint.py` and its header list of codes**
+- [x] **Step 3: Implement `chapter_head` and route every body chapter heading through it; add `E-chapter` to `lint.py` and its header list of codes**
 
-- [ ] **Step 4: Regenerate every book of both volumes** with the commands in `wikisource/1582-rhemes-nt/PLAYBOOK.md` (generate per book, `RHEMES_VOLUME=wikisource/1609-douai-ot-vol1` for the OT), then check that the only change is the anchor:
+- [x] **Step 4: Regenerate every book of both volumes** with the commands in `wikisource/1582-rhemes-nt/PLAYBOOK.md` (generate per book, `RHEMES_VOLUME=wikisource/1609-douai-ot-vol1` for the OT), then check that the only change is the anchor:
 
 Run: `git diff --word-diff=porcelain -- wikisource/*/pages | grep '^[-+][^-+]' | sed 's/{{Chapter|[0-9]*|//' | sort | uniq -c | sort -rn | head`
 Expected: only `{{Chapter|N|` insertions (and their closing `}}`); about 428 NT and 617 OT pages changed; no frozen page changed.
 
-- [ ] **Step 5: Run tests and lint for both volumes** (Global Constraints). Expected: all pass, 0 errors, golden tests match the regenerated pages.
+- [x] **Step 5: Run tests and lint for both volumes** (Global Constraints). Expected: all pass, 0 errors, golden tests match the regenerated pages.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add scripts/wikisource wikisource/1582-rhemes-nt/pages wikisource/1609-douai-ot-vol1/pages
@@ -102,7 +102,7 @@ git commit -m "Wikisource: {{Chapter}} anchors on every chapter heading (WS:BIBL
 - Produces (for Task 3): `shared_pages(pages_dir: Path) -> dict[str, tuple[int, str]]` in `mainspace.py` is built on this markup: `{next_book: (page, prev_book)}` from every `<section begin="X" />` that is not at the very start of a body.
 - Lint `E-section`: every `<section begin="X" />` on a page has a matching `<section end="X" />` on the same page, in order, and labels are `books.json` keys.
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 ```python
 def test_wrap_sections_shared_page():
@@ -117,16 +117,16 @@ def test_lint_section_unbalanced():
     assert 'E-section' in codes(lint_text('<section begin="ruth" />text'))
 ```
 
-- [ ] **Step 2: Run them to see them fail.** Run: `python3 -m pytest -q scripts/wikisource/tests -k "section"`. Expected: FAIL.
+- [x] **Step 2: Run them to see them fail.** Run: `python3 -m pytest -q scripts/wikisource/tests -k "section"`. Expected: FAIL.
 
-- [ ] **Step 3: Implement `section_split`, `wrap_sections`, the token emits and `E-section`**
+- [x] **Step 3: Implement `section_split`, `wrap_sections`, the token emits and `E-section`**
 
-- [ ] **Step 4: Regenerate the books whose stream writes the next book's start** (every `TRAILING_ARGUMENTS` key, `1-peter`, `1-john`, `2-john`, in both volumes) and list the shared pages:
+- [x] **Step 4: Regenerate the books whose stream writes the next book's start** (every `TRAILING_ARGUMENTS` key, `1-peter`, `1-john`, `2-john`, in both volumes) and list the shared pages:
 
 Run: `grep -l '<section begin=' wikisource/*/pages/*.wiki`
 Expected: NT 496, 580, 613, 622, 629, 694, 716, 718; OT 584, 591, 656, 706, 837, 889, 982, 1030, 1055, 1079 — or a difference you can explain from the page's text (a page found in Recon that holds no next-book start, or one that was missed). Each listed page has exactly one split.
 
-- [ ] **Step 5: Tests and lint for both volumes; commit**
+- [x] **Step 5: Tests and lint for both volumes; commit**
 
 ```bash
 git commit -am "Wikisource: section labels where a book starts mid-page (for transclusion); pages regenerated, not posted"
@@ -195,7 +195,7 @@ __NOTOC__
 
 `fromsection`/`tosection` appear only when the first/last page is shared. Job's `next` is `[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]`; `Censure and Approbation`'s `previous` is the same link. The root page keeps its live header and license block (fetch it once into `mainspace.json` as `root_header` and `root_footer`) and gets a generated contents list in print order under "Tome 1 (1609)", "Tome 2 (1610)" (the Index link) and "The New Testament (1582)".
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 ```python
 def test_book_entry_shared_first_page():
@@ -228,15 +228,15 @@ def test_redirect():
     assert render_redirect() == '#REDIRECT [[Bible (Douay-Rheims Original)]]\n'
 ```
 
-- [ ] **Step 2: Run them to see them fail.** Run: `python3 -m pytest -q scripts/wikisource/tests/test_mainspace.py`. Expected: FAIL (module missing).
+- [x] **Step 2: Run them to see them fail.** Run: `python3 -m pytest -q scripts/wikisource/tests/test_mainspace.py`. Expected: FAIL (module missing).
 
-- [ ] **Step 3: Write `mainspace.json` and implement `mainspace.py` and the `transclude build` command**
+- [x] **Step 3: Write `mainspace.json` and implement `mainspace.py` and the `transclude build` command**
 
-- [ ] **Step 4: Run tests; then build.** Run: `python3 -I scripts/wikisource/rh.py transclude build && ls wikisource/mainspace/pages | wc -l`. Expected: tests pass; 20 OT books + 27 NT books + 15 front/back items + root + redirect = 64 files.
+- [x] **Step 4: Run tests; then build.** Run: `python3 -I scripts/wikisource/rh.py transclude build && ls wikisource/mainspace/pages | wc -l`. Expected: tests pass; 20 OT books + 27 NT books + 15 front/back items + root + redirect = 64 files.
 
-- [ ] **Step 5: Check the `other versions` targets exist** with one API query for all of them (`action=query&titles=…`, 50 per call). Expected: none missing; fix the map for any that are.
+- [x] **Step 5: Check the `other versions` targets exist** with one API query for all of them (`action=query&titles=…`, 50 per call). Expected: none missing; fix the map for any that are.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add scripts/wikisource/rhemes/mainspace.py scripts/wikisource/rh.py scripts/wikisource/tests/test_mainspace.py wikisource/mainspace
@@ -258,7 +258,7 @@ git commit -m "Wikisource: rh.py transclude build: main-namespace pages for the 
 - Produces: `rh.py transclude diff [TITLE…]` (live vs local, read-only) and `rh.py transclude post TITLE… --post --summary "…"`. Without `--post` it is a dry run.
 - Guard: a title is posted only if (a) it does not exist (create, `createonly`), or (b) its latest revision is ours (`Sokonok`) and its revid equals the manifest's, or (c) it is in `OVERWRITE_OK = {'Bible (Douay-Rheims Original)/Preface', 'The New Testament of Iesus Christ (1582)', 'Bible (Douay-Rheims Original)'}` (owner's decisions and the owner's own root page). Every edit passes `baserevid`, so a change made after the fetch fails the edit.
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 ```python
 def test_refuses_page_last_edited_by_someone_else():
@@ -274,32 +274,32 @@ def test_dry_run_posts_nothing():
     w = FakeWiki({}); mainspace.post(w, ['Jude'], summary='x', really=False); assert w.edits == []
 ```
 
-- [ ] **Step 2: Run to fail; Step 3: implement; Step 4: run to pass** (`python3 -m pytest -q scripts/wikisource/tests/test_mainspace.py scripts/wikisource/tests/test_wikipost_guard.py`).
+- [x] **Step 2: Run to fail; Step 3: implement; Step 4: run to pass** (`python3 -m pytest -q scripts/wikisource/tests/test_mainspace.py scripts/wikisource/tests/test_wikipost_guard.py`).
 
-- [ ] **Step 5: Commit** `"Wikisource: rh.py transclude diff/post for main-namespace pages"`.
+- [x] **Step 5: Commit** `"Wikisource: rh.py transclude diff/post for main-namespace pages"`.
 
 ---
 
 ### Task 5: Pilot — 2 John, 3 John, Jude (live; owner approval first)
 
-- [ ] **Step 1: Ask the owner to approve** reposting Page 716–723 and creating `/2 John`, `/3 John`, `/Jude`. Stop until they answer.
-- [ ] **Step 2: Repost the pages.** Run: `python3 -I scripts/wikisource/rh.py post 716-723 --post --summary "Chapter anchors ({{Chapter}}) and section labels for transclusion (WS:BIBLE)"`. Expected: 8 edits; manifest updated.
-- [ ] **Step 3: Post the three book pages.** Run: `python3 -I scripts/wikisource/rh.py transclude post "2 John" "3 John" Jude --post --summary "Transclude from Index:1582 Rhemes New Testament.pdf"`.
-- [ ] **Step 4: Check in the browser** (Orca browser): each page shows the full text once, side notes in the margins, 2 John ends and 3 John begins at the right words on p. 718; header previous/next work.
-- [ ] **Step 5: EPUB.** Download `https://ws-export.wmcloud.org/?lang=en&title=Bible_(Douay-Rheims_Original)/2_John&format=epub-3` into the scratchpad; unzip; check the text is complete, where the side notes land relative to their `*`, and that `{{ls}}` came out as `s`. Repeat for a multi-chapter book after Task 6's first batch to check the chapter list links.
-- [ ] **Step 6: Report to the owner** (screens/EPUB findings, whether marker→note links are worth doing). Commit the manifests. Stop for their go-ahead.
+- [x] **Step 1: Ask the owner to approve** reposting Page 716–723 and creating `/2 John`, `/3 John`, `/Jude`. Stop until they answer.
+- [x] **Step 2: Repost the pages.** Run: `python3 -I scripts/wikisource/rh.py post 716-723 --post --summary "Chapter anchors ({{Chapter}}) and section labels for transclusion (WS:BIBLE)"`. Expected: 8 edits; manifest updated.
+- [x] **Step 3: Post the three book pages.** Run: `python3 -I scripts/wikisource/rh.py transclude post "2 John" "3 John" Jude --post --summary "Transclude from Index:1582 Rhemes New Testament.pdf"`.
+- [x] **Step 4: Check in the browser** (Orca browser): each page shows the full text once, side notes in the margins, 2 John ends and 3 John begins at the right words on p. 718; header previous/next work.
+- [x] **Step 5: EPUB.** Download `https://ws-export.wmcloud.org/?lang=en&title=Bible_(Douay-Rheims_Original)/2_John&format=epub-3` into the scratchpad; unzip; check the text is complete, where the side notes land relative to their `*`, and that `{{ls}}` came out as `s`. Repeat for a multi-chapter book after Task 6's first batch to check the chapter list links.
+- [x] **Step 6: Report to the owner** (screens/EPUB findings, whether marker→note links are worth doing). Commit the manifests. Stop for their go-ahead.
 
 ---
 
 ### Task 6: The NT (live; owner approval per batch)
 
-- [ ] **Step 1:** Ask approval for the NT batch: repost every NT page changed in Tasks 1–2 (`git diff --name-only <task-0 commit> -- wikisource/1582-rhemes-nt/pages`), in runs of about 100 pages, with the summary from Task 5.
-- [ ] **Step 2:** Post the NT book pages and the NT front/back matter subpages, the `/Preface` overwrite, and the redirect `The New Testament of Iesus Christ (1582)`.
-- [ ] **Step 3:** `rh.py live-check 1-800` shows no differences; `rh.py transclude diff` shows none. Commit manifests.
+- [x] **Step 1:** Ask approval for the NT batch: repost every NT page changed in Tasks 1–2 (`git diff --name-only <task-0 commit> -- wikisource/1582-rhemes-nt/pages`), in runs of about 100 pages, with the summary from Task 5.
+- [x] **Step 2:** Post the NT book pages and the NT front/back matter subpages, the `/Preface` overwrite, and the redirect `The New Testament of Iesus Christ (1582)`.
+- [x] **Step 3:** `rh.py live-check 1-800` shows no differences; `rh.py transclude diff` shows none. Commit manifests.
 
 ### Task 7: The 1609 OT, root page, Index pages, docs (live; owner approval per batch)
 
 - [x] **Step 1:** As Task 6 for the OT (`RHEMES_VOLUME=wikisource/1609-douai-ot-vol1`), including the OT front matter and `To the Courteous Reader`.
 - [x] **Step 2:** Post the root page `Bible (Douay-Rheims Original)`.
-- [ ] **Step 3:** (1609 done 2026-12-01, rev 16506124; 1582 after Task 6) With approval, set `Transclusion=yes` on Index:1582 Rhemes New Testament.pdf and Index:1609 Doway Old Testament.pdf.
+- [x] **Step 3:** (1609 done 2026-12-01, rev 16506124; 1582 after Task 6) With approval, set `Transclusion=yes` on Index:1582 Rhemes New Testament.pdf and Index:1609 Doway Old Testament.pdf.
 - [x] **Step 4:** Docs: RULES.md (chapter headings carry `{{Chapter}}`; shared pages carry section labels; main-namespace pages are generated by `rh.py transclude`), PLAYBOOK.md (the transclude/post steps), BOOKS.md (a "Transcluded" column). Run `test_docs.py`. Commit.
