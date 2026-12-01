@@ -145,9 +145,12 @@ def load_config() -> list:
         ends = [p for p, prev in shared.values() if prev == key]
         if ends:
             e.last, e.tosection = ends[0], key
-        anchors = [int(n) for n in _ANCHOR.findall(_book_text(pages_dir, e, key))]
-        e.chapters = anchors if len(anchors) > 1 else []
         spans = chapter_spans(pages_dir, key, e.first, e.last)
+        if spans:  # chapter_pages: the chapter labels are the book's chapters (a shared page carries no book label)
+            anchors = sorted({int(label.rsplit('-ch', 1)[1]) for label in spans if '-ch' in label})
+        else:
+            anchors = [int(n) for n in _ANCHOR.findall(_book_text(pages_dir, e, key))]
+        e.chapters = anchors if len(anchors) > 1 else []
         if spans:  # chapter_pages: the book page keeps what comes before chapter 1, each chapter its own subpage
             intro = spans.get(f'{key}-intro')
             ch1 = spans[f'{key}-ch{anchors[0]}'][0]

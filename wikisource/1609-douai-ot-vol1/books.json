@@ -285,6 +285,7 @@
 		"ocr": "transkribus",
 		"argument_page": 536,
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [
 			["x-larger", "THE BOOKE OF"],
 			["xxx-larger", "IVDGES,"],

@@ -555,6 +555,25 @@ def test_chapter_sections_label_each_chapter():
         chapter_sections(CHSEC + 'no anchor', 'bk-ch3', 'bk')
 
 
+def test_chapter_shared_page_labels_both_books():
+    """chapter_pages on a book whose last page carries the next book's Argument: our part keeps the chapter
+    open at its top, the next book's part its own key, so each transclusion cuts at its own label."""
+    from rhemes.generate import CHSEC, SEC, chapter_shared_page
+    head = lambda n: CHSEC + '{{c|{{larger|{{sc|{{Chapter|' + str(n) + '|Chap. X.}}}}}}}}'
+    body, cur = chapter_shared_page('tail of cha 21' + SEC + "Ruth's Argument", 'judges-ch21', 'judges', 'ruth')
+    assert body == ('<section begin="judges-ch21" />tail of cha 21<section end="judges-ch21" />'
+                    '<section begin="ruth" />Ruth\'s Argument<section end="ruth" />')
+    assert cur == 'judges-ch21'
+    # a chapter heading on that page closes the chapter before it at the heading, then the page end
+    body, cur = chapter_shared_page('tail of 20' + head(21) + '\ntail of 21' + SEC + "Ruth's Argument",
+                                    'judges-ch20', 'judges', 'ruth')
+    assert body.startswith('<section begin="judges-ch20" />tail of 20'
+                           '<section end="judges-ch20" /><section begin="judges-ch21" />')
+    assert body.endswith('<section end="judges-ch21" /><section begin="ruth" />'
+                         "Ruth's Argument<section end=\"ruth\" />")
+    assert cur == 'judges-ch21'
+
+
 def test_lemma_on_the_drop_word_goes_after_it():
     """1609 Gen 1:1: a lemma at the start of a chapter's verse 1 is marked after the drop-initial word
     ("IN ‖ The beginning"), not before the verse (owner 2026-11-30)."""

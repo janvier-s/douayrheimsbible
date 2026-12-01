@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Judges]], Chapter 18
+ | previous = [[../Chapter 17|Chapter 17]]
+ | next     = [[../Chapter 19|Chapter 19]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=574 to=576 fromsection="judges-ch18" tosection="judges-ch18" />
+</div>
+{{sidenotes end}}

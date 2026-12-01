@@ -106,6 +106,19 @@ def chapter_sections(body: str, cur: str, book: str) -> tuple:
     return re.sub(r'^<section begin="([^"]+)" /><section end="\1" />', '', out), cur
 
 
+def chapter_shared_page(body: str, cur: str, book: str, nxt: str) -> tuple:
+    """A chapter_pages book's last page, where the next book (its Argument) begins: the labels before the
+    sentinel follow the chapters as usual; our part is closed with the chapter open at its top, the next
+    book's part labelled with its key, so each book's transclusion cuts at its own label."""
+    before, after = body.split(SEC, 1)
+    before, cur = chapter_sections(before, cur, book)
+    if not before.startswith('<section begin="'):
+        before = f'<section begin="{cur}" />' + before
+    if not before.endswith(f'<section end="{cur}" />'):
+        before += f'<section end="{cur}" />'
+    return f'{before}<section begin="{nxt}" />{after}<section end="{nxt}" />', cur
+
+
 def chapter_head(ch: int) -> str:
     """A body chapter heading with its {{Chapter}} anchor (#chapter_N, WS:BIBLE); the annotation heading has none."""
     return '{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|Chap. ' + to_roman(ch) + '.}}}}}}}}'
@@ -1643,10 +1656,12 @@ def main(argv):
         if sn:
             page_body, carried_note = split_margin_note(page_body, sn)
         if SEC in page_body:
+            nxt = next_in_stream(run.book)
             if run.cfg.chapter_pages:
-                raise SystemExit(f'{run.book}: chapter_pages on a book that shares a page with the next one is not supported yet')
-            page_body = wrap_sections(page_body.replace(SEC, section_split(run.book, next_in_stream(run.book)), 1))
-        if run.cfg.chapter_pages:
+                page_body, chapter_label = chapter_shared_page(page_body, chapter_label, run.book, nxt)
+            else:
+                page_body = wrap_sections(page_body.replace(SEC, section_split(run.book, nxt), 1))
+        elif run.cfg.chapter_pages:
             page_body, chapter_label = chapter_sections(page_body, chapter_label, run.book)
         page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
         (run.out / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header, title_cap=run.vol.rh_title_cap)) +

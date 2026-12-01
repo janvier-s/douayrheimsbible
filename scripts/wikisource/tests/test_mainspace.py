@@ -328,6 +328,35 @@ def test_chapter_spans_cut_by_the_labels(tmp_path):
     }
 
 
+def test_chapter_spans_on_a_page_that_starts_the_next_book(tmp_path):
+    """chapter_pages: the book's last page closes its last chapter at the next book's label, so the chapter's
+    transclusion ends there and the next book's book page starts at its own key."""
+    pages = {
+        1: '<section begin="bk-ch1" />one<section end="bk-ch1" />',
+        2: '<section begin="bk-ch1" />more<section end="bk-ch1" /><section begin="bk-ch2" />two',
+        3: ('<section begin="bk-ch2" />end of two<section end="bk-ch2" />'
+            '<section begin="nxt" />Argument<section end="nxt" />'),
+    }
+    for n, t in pages.items():
+        (tmp_path / f'{n}.wiki').write_text(t)
+    assert mainspace.chapter_spans(tmp_path, 'bk', 1, 3) == {
+        'bk-ch1': (1, 2, 'bk-ch1', 'bk-ch1'),
+        'bk-ch2': (2, 3, 'bk-ch2', 'bk-ch2'),
+    }
+
+
+def test_judges_ends_its_last_chapter_where_ruth_begins():
+    """chapter_pages on a book whose last page starts the next book: the last chapter's transclusion ends at its
+    own label on that page, and Ruth's (already live) book page still starts at "ruth" on the same page."""
+    j = by_title(load_config(), 'Judges')
+    assert (j.first, j.last) == (536, 536)
+    assert [c.chapter for c in j.subpages] == list(range(1, 22))
+    last = j.subpages[-1]
+    assert (last.first, last.last, last.fromsection, last.tosection) == (582, 584, 'judges-ch21', 'judges-ch21')
+    r = by_title(load_config(), 'Ruth')
+    assert (r.first, r.fromsection) == (584, 'ruth')
+
+
 def test_genesis_has_chapter_subpages(tmp_path):
     """Genesis (chapter_pages) is too large for one transclusion: its book page keeps the Argument, each chapter
     is a subpage (the book title opens Chapter 1), and the chapter subpages chain from the book page to Exodus."""
