@@ -197,6 +197,12 @@ def fidelity_vs_head(d, ov):
     return out
 
 
+# A frozen page may wrap a paragraph in a classed div defined in the volume stylesheet (p. 402's
+# flush "Specially the Gestes"): the wrapper is deliberate when it is balanced, unlike a tag leaked
+# from the OCR. Any other raw tag is still stray.
+_CLASSED_DIV = re.compile(r'<div class="dro-[a-z-]+">(.*?)</div>', re.S)
+
+
 def _check_structure(n, t, body, blocks, foot, out):
     if not t.startswith('<noinclude><pagequality '):
         out.append(('E-tag', n, 'does not start with <noinclude><pagequality …>'))
@@ -204,7 +210,7 @@ def _check_structure(n, t, body, blocks, foot, out):
         out.append(('E-tag', n, f'expected 2 <noinclude> blocks, found {t.count("<noinclude>")} open / {t.count("</noinclude>")} close'))
     if not t.rstrip().endswith('</noinclude>'):
         out.append(('E-tag', n, 'does not end with </noinclude>'))
-    for m in TAGS.finditer(body):
+    for m in TAGS.finditer(_CLASSED_DIV.sub(r'\1', body)):
         out.append(('E-tag', n, f'stray tag {m.group(0)!r}'))
     if '{{outside' in body or '{{sidenotes' in t:
         if len(blocks) != 2 or '{{sidenotes begin}}' not in blocks[0] or not blocks[1].rstrip().endswith('{{sidenotes end}}'):

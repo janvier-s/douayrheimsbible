@@ -79,6 +79,15 @@ def test_e_tag_forbids_leaked_data_tags(tmp_path):
     assert 'E-tag' in codes(tmp_path, '<col-left>1 Two</col-left>')
 
 
+def test_e_tag_allows_a_balanced_classed_div(tmp_path):
+    """A frozen page may wrap a paragraph in a classed div defined in the volume stylesheet (p. 402);
+    the wrapper has to be balanced and carry the dro- class, or it is still a stray tag."""
+    assert 'E-tag' not in codes(tmp_path, '<div class="dro-noindent">\ntext\n</div>')
+    assert 'E-tag' in codes(tmp_path, '<div class="dro-noindent">\ntext')
+    assert 'E-tag' in codes(tmp_path, '<div class="plain">text</div>')
+    assert 'E-tag' in codes(tmp_path, '</div>')
+
+
 def test_w_linebreak(tmp_path):
     assert 'W-linebreak' in codes(tmp_path, 'a line\nnext line')
     assert 'W-linebreak' not in codes(tmp_path, '{{c|A}}\n{{c|B}}')
