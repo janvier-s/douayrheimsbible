@@ -903,6 +903,11 @@ END_MATTERS = {
 
 # Verses the print begins without a † or a margin number (the data divides them as the Vulgate does):
 # (book, chapter, verse). The page keeps the verse anchor, without the †.
+# (book, chapter, verse) whose float number merges with the next verse's ("4, 5"): the two numbers fall on one
+# line of the main-namespace column (456px) and overlap, though the verse is longer than MERGE_VERSE_CHARS.
+# Found by rendering every chapter page and comparing the numbers' boxes (2026-12-01).
+FORCE_MERGE = set()
+
 UNMARKED_VERSES = {('judith', 4, 6)}  # p. 1014 (wiki 1034): no † or 6 before 'that they should take'; the margin goes 5, 7
 
 # A verse note the print sets as a paragraph of its own after the verse (or 'before' it), with other notes of

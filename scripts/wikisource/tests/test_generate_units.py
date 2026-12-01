@@ -612,6 +612,18 @@ def test_unanchored_note_follows_its_word():
     assert generate.sidenotes_body(body, 'left', 'right', notes_after_word=True) == 'Gospel. Secondly{{outside R|2.}}'
 
 
+def test_force_merge_overlapping_verse_numbers(monkeypatch):
+    from rhemes import generate
+    # Matt 5:4 is longer than MERGE_VERSE_CHARS, yet 4 and 5 share a line of the main-namespace column
+    v4 = "Bleſſed are the meeke: for they ſhal poſſeſſe the land. "
+    body = "{{verse|chapter=5|verse=4}} " + v4 + "{{verse|chapter=5|verse=5}} Bleſſed are they that mourne"
+    plain = generate.sidenotes_body(body, 'left', 'right', book='matthew')
+    assert '|notext=' not in plain
+    monkeypatch.setattr(generate, 'FORCE_MERGE', {('matthew', 5, 4)})
+    merged = generate.sidenotes_body(body, 'left', 'right', book='matthew')
+    assert '{{verse|chapter=5|verse=4|align=float|notext=4, 5}}' in merged
+    assert '{{verse|chapter=5|verse=5|align=float|notext=}}' in merged
+
 
 def test_argument_letters_sup_and_note_lines():
     from rhemes.generate import argument_letters

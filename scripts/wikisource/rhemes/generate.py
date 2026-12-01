@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, NOTE_PARAGRAPHS, END_MATTERS)
+                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -200,7 +200,7 @@ def sidenotes_body(body, side_inner, side_outer, book=None, notes_after_word=Fal
             if _positional(t, body, i):
                 body = body[:i + len(t)] + '1=' + body[i + len(t):]
     body = _drop_opening(body)
-    body = _merge_close_verses(body)
+    body = _merge_close_verses(body, book)
     if notes_after_word:
         body = _note_after_word(body)
     # a line opening with * or # would become a list
@@ -246,7 +246,7 @@ def _visible_len(seg):
     return len(' '.join(s.split()))
 
 
-def _merge_close_verses(body):
+def _merge_close_verses(body, book=None):
     """Combine consecutive float verse numbers in the same paragraph that would overlap on the
     same rendered line (e.g. '1, 2' beside a drop initial or '15, 16' on a short verse). Every
     verse keeps its {{verse}} anchor; absorbed verses pass notext= so only the combined label prints."""
@@ -264,7 +264,9 @@ def _merge_close_verses(body):
             while j + 1 < len(ms) and ms[j + 1].group(1) == ch:
                 seg = para[ms[j].end():ms[j + 1].start()]
                 seg_len = _visible_len(seg)
-                if j == i:
+                if (book, int(ch), int(ms[j].group(2))) in FORCE_MERGE:  # found overlapping on the rendered page
+                    cum += seg_len
+                elif j == i:
                     limit = MERGE_DROP_CHARS if '{{dropinitial|' in seg else MERGE_VERSE_CHARS
                     if seg_len > limit:
                         break
