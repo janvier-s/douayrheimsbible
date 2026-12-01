@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Paralipomenon]], Chapter 28
+ | previous = [[../Chapter 27|Chapter 27]]
+ | next     = [[../Chapter 29|Chapter 29]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=933 to=935 fromsection="2-paralipomenon-ch28" />
+</div>
+{{sidenotes end}}
