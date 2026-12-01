@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|3 Kings]], Chapter 9
+ | previous = [[../Chapter 8|Chapter 8]]
+ | next     = [[../Chapter 10|Chapter 10]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=745 to=747 fromsection="3-kings-ch9" tosection="3-kings-ch9" />
+</div>
+{{sidenotes end}}

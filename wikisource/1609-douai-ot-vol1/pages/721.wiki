@@ -6,7 +6,7 @@
 
 {{verse|chapter=6|verse=37|align=float}}† In the fourth yeare was the hou{{ls}}e of our Lord founded in the moneth of Zio:
 
-{{verse|chapter=6|verse=38|align=float}}† {{outside L|''Mat.'' 22.}}and in the eleuenth yeare in the moneth Bul (that is the eight moneth) the hou{{ls}}e was perfected in al the workes therof, and in al the implementes therof: and he was building it {{ls}}euen yeares.
+{{verse|chapter=6|verse=38|align=float}}† and{{outside L|''Mat.'' 22.}} in the eleuenth yeare in the moneth Bul (that is the eight moneth) the hou{{ls}}e was perfected in al the workes therof, and in al the implementes therof: and he was building it {{ls}}euen yeares.
 
 {{rule|80%}}
 
@@ -17,5 +17,5 @@
 
 {{dropinitial|V}}''V{{sc|e have}} {{ls}}enne already in the three fir{{ls}}t ages, or di{{ls}}tinct times of the world, the biginning, increa{{ls}}e, and continuance of the Church and Religion of God, without interruption. Now in this fourth age, in which God gaue his people a written Law, it is yet more euident, that the ''{{outside R|Articles of faith, other pointes of religion, & {{ls}}tate of the Church more expre{{ls}}{{ls}}ed in this fourth age then before.}}''{{ls}}ame faith and religion, not only continued but al{{ls}}o was more expre{{ls}}{{ls}}ed, and explicated; and the Church had more varietie of Sacrifices, Sacraments, and other holie Rites, & Ob{{ls}}eruances: & the two {{ls}}tates Eccle{{ls}}ia{{ls}}tical and Temporal more di{{ls}}tinguished, and ech of them, e{{ls}}pecially the Prie{{ls}}tlie and Leuitical Hierarchie, more di{{ls}}po{{ls}}ed in {{ls}}ubordination: the ciuil gouernment al{{ls}}o vnder Dukes Iudges, and Kinges, more di{{ls}}tributed among {{ls}}uperiour and inferiour officers then before.''
 
-''For first the principal point and ground of al religion,'' the beleefe in {{outside R|Beleefe in one God.}}one God, ''and his proper diuine worship, is aboue al mo{{ls}}t {{ls}}trictly commanded, often repeated, diligently ob{{ls}}erued by the good, and {{ls}}euerely punished in''<noinclude>{{continues|tran{{ls}}gre{{ls}}{{ls}}ours.}}
+''For first the principal point and ground of al religion,'' the beleefe in one{{outside R|Beleefe in one God.}} God, ''and his proper diuine worship, is aboue al mo{{ls}}t {{ls}}trictly commanded, often repeated, diligently ob{{ls}}erued by the good, and {{ls}}euerely punished in''<noinclude>{{continues|tran{{ls}}gre{{ls}}{{ls}}ours.}}
 {{sidenotes end}}</noinclude>

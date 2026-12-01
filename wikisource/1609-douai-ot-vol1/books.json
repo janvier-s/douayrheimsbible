@@ -408,6 +408,7 @@
 		"golden": true,
 		"ocr": "transkribus",
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [
 			["xx-larger", "THE THIRD BOOKE OF"],
 			["x-larger", "KINGES; ACCORDING TO THE"],
