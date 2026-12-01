@@ -1,12 +1,12 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|to philemon.}}|601}}</noinclude><section begin="philemon" />vvilt doe aboue that al{{ls}}o vvhich I do {{ls}}ay. {{verse|chapter=1|verse=22|align=float}}† And withal prouide me al{{ls}}o a lodging. for I hope by your praiers that I {{ls}}hal be giuen to you.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|to philemon.}}|601}}</noinclude><section begin="philemon-intro" />vvilt doe aboue that al{{ls}}o vvhich I do {{ls}}ay. {{verse|chapter=1|verse=22|align=float}}† And withal prouide me al{{ls}}o a lodging. for I hope by your praiers that I {{ls}}hal be giuen to you.
 
 {{verse|chapter=1|verse=23|align=float}}† There {{ls}}alute thee Epaphras my fellovv-pri{{ls}}oner in Chri{{ls}}t {{sc|Iesvs}}, {{verse|chapter=1|verse=24|align=float}}† Marke, Ari{{ls}}tarchus, Demas and Luke my coadiutors. {{verse|chapter=1|verse=25|align=float}}† The grace of our Lord {{sc|Iesvs}} Chri{{ls}}t be with your {{ls}}pirit. Amen,
 
-{{c|{{larger|ANNOT.}}}}
+{{c|{{larger|ANNOT.}}|class=dro-annot-head}}
 
-5. ''Tovvard al the {{ls}}ainctes.''] {{outside R|Faith and beleefe in Saincts.}}The Apo{{ls}}tle {{ls}}ticketh not to {{ls}}ay, Charitie and faith in Chri{{ls}}t and al his Saincts, vvhich our captious Aduer{{ls}}aries count in Catholike mens {{ls}}peaches and writings, very ab{{ls}}urd, feining that in al {{ls}}uch vve make no difference betvvixt the loue vve beare to Chri{{ls}}t, and the loue vve owe to our neighbours: betvvixt the tru{{ls}}t or beleefe vve haue in God, and that vvhich we haue in his holy Saincts. Malice and contention doth {{ls}}o blinde al Heretikes.
+5. ''Tovvard al the {{ls}}ainctes.''] The{{outside R|Faith and beleefe in Saincts.}} Apo{{ls}}tle {{ls}}ticketh not to {{ls}}ay, Charitie and faith in Chri{{ls}}t and al his Saincts, vvhich our captious Aduer{{ls}}aries count in Catholike mens {{ls}}peaches and writings, very ab{{ls}}urd, feining that in al {{ls}}uch vve make no difference betvvixt the loue vve beare to Chri{{ls}}t, and the loue vve owe to our neighbours: betvvixt the tru{{ls}}t or beleefe vve haue in God, and that vvhich we haue in his holy Saincts. Malice and contention doth {{ls}}o blinde al Heretikes.
 
-<section end="philemon" /><section begin="hebrews" />{{c|{{x-larger|THE ARGVMENT OF THE}}}}
+<section end="philemon-intro" /><section begin="hebrews" />{{c|{{x-larger|THE ARGVMENT OF THE}}}}
 {{c|{{larger|EPISTLE OF S. PAVL TO THE}}}}
 {{c|{{larger|HEBREVVES.}}}}
 
