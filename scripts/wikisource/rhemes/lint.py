@@ -525,7 +525,8 @@ def lint(d, ov=None):
         _check_spacing_quotes(n, body, body_lines, out)
         _check_orthography_artifacts(n, body, out)
     _check_cross_page_nop(bodies, out)
-    return out
+    # a warning read on the scan and found right (volume.json lint_ok); never an error
+    return [o for o in out if not (o[0].startswith('W-') and (o[0], o[1]) in vol.lint_ok and vol.lint_ok[o[0], o[1]] in o[2])]
 
 
 def main(argv=None):

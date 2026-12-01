@@ -620,7 +620,7 @@ CATCHWORDS = {
     ('2-paralipomenon', 924): 'CHAP.', ('2-paralipomenon', 926): "''yeares''",
               ('1-esdras', 964): 'lettes', ('1-esdras', 966): 'rub,', ('1-esdras', 968): 'CHAP.',
               ('1-esdras', 972): 'ment', ('1-esdras', 979): 'nations',
-              ('judges', 547): 'toward', ('2-esdras', 996): 'CHAP.', ('2-esdras', 982): 'THE', ('1-esdras', 956): 'mentes:', ('1-esdras', 958): 'Contrari-', ('1-esdras', 959): 'heauen', ('1-esdras', 961): 'red,',
+              ('judges', 547): 'toward', ('2-esdras', 996): 'CHAP.', ('2-esdras', 982): 'THE', ('1-esdras', 955): "3. ''Reg.''", ('1-esdras', 956): 'mentes:', ('1-esdras', 958): 'Contrari-', ('1-esdras', 959): 'heauen', ('1-esdras', 961): 'red,',
               ('1-esdras', 962): 'admonished',
               ('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the', ('john', 247): 'CHAP. II.', ('john', 249): 'to',
               ('john', 251): 'led.', ('john', 252): 'CHAP.', ('john', 253): 'band.', ('john', 254): 'haue', ('john', 256): 'AFTER', ('john', 259): 'that', ('john', 260): 'to',

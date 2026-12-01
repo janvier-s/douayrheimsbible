@@ -41,5 +41,15 @@
 	"render_articles": true,
 	"rh_title_cap": true,
 	"vision_breaks": true,
-	"drop_word_sc": true
+	"drop_word_sc": true,
+	"lint_ok": {
+		"W-modern-j": {
+			"693": "Benjamin",
+			"704": "Benjamin",
+			"754": "Benjamin"
+		},
+		"W-nop": {
+			"955": ""
+		}
+	}
 }

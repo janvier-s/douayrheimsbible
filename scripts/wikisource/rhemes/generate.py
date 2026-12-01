@@ -186,6 +186,8 @@ def sidenotes_body(body, side_inner, side_outer, book=None, notes_after_word=Fal
         c, v = (int(x) for x in re.findall(r'\d+', m.group(1)))
         return '{{verse|' + m.group(1) + '|align=float}}' + ('' if (book, c, v) in UNMARKED_VERSES else '† ')
     body = re.sub(r'\{\{verse\|(chapter=\d+\|verse=\d+)\}\}(?!\}) ?', _dagger, body)
+    # a verse whose text opens with a stop: the print sets "†." (2 Par 7:5, 14:3; Prov 27:12)
+    body = re.sub(r'(\{\{verse\|chapter=\d+\|verse=\d+\|align=float\}\}†) (?=[.,;:])', r'\1', body)
     tpl = {'left': '{{outside L|', 'right': '{{' + RIGHT_NOTE + '|'}
     body = body.replace('{{MINNER|', tpl[side_inner]).replace('{{MOUTER|', tpl[side_outer])
     for t in ('{{outside L|', '{{' + RIGHT_NOTE + '|'):

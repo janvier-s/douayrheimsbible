@@ -32,6 +32,8 @@ class Volume:
     vision_breaks: bool = False  # page breaks to the printed catchword (pagebreaks.refine)
     drop_word_sc: bool = False  # after a drop initial: a capital, then small caps ({{dropinitial|A}}N{{sc|d}})
     live_base: str = ''  # a commit whose pages/ all equal live (rh.py status); move it after each post
+    # warnings read on the scan and found right: (code, wiki page) -> text the warning names ('' = any)
+    lint_ok: dict[tuple[str, int], str] = field(default_factory=dict)
 
     def offset(self, wiki: int) -> int:
         """The page offset at wiki page `wiki`: page_offset, or the last page_offset_from entry at or before it."""
@@ -85,6 +87,7 @@ def from_dict(d: dict) -> Volume:
         vision_breaks=bool(d.get('vision_breaks', False)),
         drop_word_sc=bool(d.get('drop_word_sc', False)),
         live_base=str(d.get('live_base', '')),
+        lint_ok={(code, int(n)): str(txt) for code, pages in d.get('lint_ok', {}).items() for n, txt in pages.items()},
     )
 
 

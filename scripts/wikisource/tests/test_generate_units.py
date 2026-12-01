@@ -304,6 +304,15 @@ def test_sidenotes_body_unmarked_verse():
     assert generate.sidenotes_body(body, 'left', 'right', book='tobias').count('†') == 2
 
 
+def test_sidenotes_body_dagger_stop():
+    from rhemes import generate
+    # 2 Par 7:5 and 14:3 (pp. 900, 911): the print sets "†." with the stop against the dagger
+    mid = "and brake the ſtatues, and cut downe the groues, and al the altars of ſtrange ſeruice in the land. "
+    body = "excelſes, {{verse|chapter=14|verse=3}} . " + mid + "{{verse|chapter=14|verse=4}} And he"
+    assert generate.sidenotes_body(body, 'left', 'right', book='2-paralipomenon') == (
+        "excelſes, {{verse|chapter=14|verse=3|align=float}}†. " + mid + "{{verse|chapter=14|verse=4|align=float}}† And he")
+
+
 def test_merge_close_verses():
     from rhemes import generate
     # Short verse 1 beside drop cap merges 1 and 2 ("1, 2 OVR")

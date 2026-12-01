@@ -48,6 +48,18 @@ def test_w_nop(tmp_path):
     assert 'W-nop' in codes(tmp_path, 'end.', '{{MarginNote|margin=left|margin-width=65|text=x}}{{dropinitial|T}}HE')
 
 
+def test_lint_ok_drops_only_the_scan_checked_warning(tmp_path):
+    import json
+    pages = tmp_path / 'pages'
+    pages.mkdir()
+    for k, body in enumerate(['the tribe of Benjamin, and Iuda', 'the tribe of Benjamin, and Ioel'], 1):
+        (pages / f'{k}.wiki').write_text(PAGE.format(body=body, foot='', lvl='1', user=''))
+    # page 1's Benjamin was read on the scan; page 2's was not, and an error is never dropped
+    (tmp_path / 'volume.json').write_text(json.dumps({'lint_ok': {'W-modern-j': {'1': 'Benjamin'}}}))
+    got = {(c, n) for c, n, m in lint.lint(pages)}
+    assert ('W-modern-j', 1) not in got and ('W-modern-j', 2) in got
+
+
 def test_e_tpl_italic(tmp_path):
     assert 'E-tpl-italic' in codes(tmp_path, "''open {{sc|''x''}} close''")
     assert 'E-tpl-italic' in codes(tmp_path, "''open {{MarginNote|margin=left|margin-width=65|text=x}} close''")
