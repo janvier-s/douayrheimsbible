@@ -1,0 +1,14 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Esdras]], Chapter 1
+ | previous = [[../|1 Esdras]]
+ | next     = [[../Chapter 2|Chapter 2]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
+<pages index="1609 Doway Old Testament.pdf" from=964 to=965 fromsection="1-esdras-ch1" tosection="1-esdras-ch1" />
+</div>
+{{sidenotes end}}

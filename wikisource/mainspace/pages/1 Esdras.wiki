@@ -5,11 +5,11 @@
  | previous = [[../2 Paralipomenon|2 Paralipomenon]]
  | next     = [[../2 Esdras|2 Esdras]]
  | year     = 1609
- | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]] · [[#chapter_5|5]] · [[#chapter_6|6]] · [[#chapter_7|7]] · [[#chapter_8|8]] · [[#chapter_9|9]] · [[#chapter_10|10]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]]}}
 }}
 __NOTOC__
 {{sidenotes begin}}
 <div style="max-width:456px;margin:0 auto;padding:0 9.5em;text-align:justify;hyphens:auto">
-<pages index="1609 Doway Old Testament.pdf" from=954 to=982 tosection="1-esdras" />
+<pages index="1609 Doway Old Testament.pdf" from=954 to=963 />
 </div>
 {{sidenotes end}}
