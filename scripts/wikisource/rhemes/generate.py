@@ -107,15 +107,20 @@ def chapter_sections(body: str, cur: str, book: str) -> tuple:
 
 
 def chapter_shared_page(body: str, cur: str, book: str, nxt: str) -> tuple:
-    """A chapter_pages book's last page, where the next book (its Argument) begins: the labels before the
-    sentinel follow the chapters as usual; our part is closed with the chapter open at its top, the next
-    book's part labelled with its key, so each book's transclusion cuts at its own label."""
+    """A chapter_pages book's last page, where the next book (its Argument or its opening) begins: the labels
+    before the sentinel follow the chapters as usual; our part is closed with the chapter open at its top.
+    When the next book merely begins its Argument, its part is labelled with its key; when it opens a chapter
+    here (2 Peter 1 on 1 Peter's last page), its part carries that book's own chapter labels instead, so its
+    chapter 1 keeps its text and its book page keeps what precedes it (the title)."""
     before, after = body.split(SEC, 1)
     before, cur = chapter_sections(before, cur, book)
     if not before.startswith('<section begin="'):
         before = f'<section begin="{cur}" />' + before
     if not before.endswith(f'<section end="{cur}" />'):
         before += f'<section end="{cur}" />'
+    labelled, _ = chapter_sections(after, f'{nxt}-intro', nxt)
+    if labelled != after:
+        return f'{before}{labelled}', cur
     return f'{before}<section begin="{nxt}" />{after}<section end="{nxt}" />', cur
 
 
@@ -696,7 +701,9 @@ def build_stream(book, ann, run=None):
                         tt_p4[0]['block'] = True
                         S += tt_p4
                 # chapter_pages: the book title opens chapter 1's subpage, so its chapter label begins here
-                title_chsec = run is not None and run.cfg.chapter_pages
+                # (a one-chapter book keeps its title unlabelled: it has no chapter subpage, and its title
+                # stands in for the chapter heading, so there is no {{Chapter|N}} for the label to follow)
+                title_chsec = run is not None and run.cfg.chapter_pages and len(book['chapters']) > 1
                 tt = tokens_of((CHSEC if title_chsec else '') + title_wiki, block=True, ch=ch, kind='title')
                 if hp:  # the woodcut band above the book title, riding on the title's first word
                     tt[0]['text'] = f"{{{{c|[[File:{hp['file']}|{hp['width']}]]}}}}\n" + tt[0]['text']
@@ -975,7 +982,8 @@ def build_stream(book, ann, run=None):
         b2 = json.loads((data_dir / '2-peter.json').read_text())
         ch1 = b2['chapters'][0]
         summary = ch1.get('summary', '')
-        head = SEC + '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n' + chapter_head(1)
+        head = SEC + '{{c|{{xx-larger|THE SECOND}}}}\n{{c|{{x-larger|EPISTLE OF PETER}}}}\n{{c|{{larger|THE APOSTLE.}}}}\n\n' + \
+            (CHSEC if run is not None and run.cfg.chapter_pages else '') + chapter_head(1)
         if summary:
             head += "\n\n{{c|''" + finish(summary, run=run) + "''}}"
         tt_head = tokens_of(head, ch=5, kind='ann')

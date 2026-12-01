@@ -103,10 +103,12 @@ def test_no_signature_or_rh_footer(mark_pages):
 
 
 def test_nop_only_on_paragraph_end(mark_pages):
-    nops = [n for n, t in mark_pages.items() if body_of(t)[0].endswith('\n{{nop}}')]
+    # chapter_pages: a section end label closes the body after the {{nop}}
+    nob = lambda t: re.sub(r'<section [^>]*/>', '', body_of(t)[0])
+    nops = [n for n, t in mark_pages.items() if nob(t).endswith('\n{{nop}}')]
     assert nops and 160 not in nops
     for n in nops:  # the next page opens a paragraph, so it does not start mid-sentence
-        nxt = re.sub(r'^(\{\{MarginNote\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}\s*)+', '', body_of(mark_pages[n + 1])[0])
+        nxt = re.sub(r'^(\{\{MarginNote\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}\s*)+', '', nob(mark_pages[n + 1]))
         assert not re.match(r'[a-zſ]', nxt), (n, nxt[:40])
     assert sum(1 for t in mark_pages.values() if '{{nop}}' in t) == len(nops)
 

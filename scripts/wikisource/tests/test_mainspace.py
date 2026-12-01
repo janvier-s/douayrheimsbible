@@ -27,13 +27,28 @@ EXPECTED_MATTHEW = (
     ' | previous = [[../Sum of the New Testament|Sum of the New Testament]]\n'
     ' | next     = [[../Mark|Mark]]\n'
     ' | year     = 1582\n'
-    ' | notes    = {{c|{{sc|Chapters}}<br>' + ' · '.join(f'[[#chapter_{n}|{n}]]' for n in range(1, 29)) + '}}\n'
+    ' | notes    = {{c|{{sc|Chapters}}<br>' + ' · '.join(f'[[/Chapter {n}|{n}]]' for n in range(1, 29)) + '}}\n'
+    '}}\n'
+    '__NOTOC__\n'
+    # chapter 1 opens Matthew's title page, so nothing is left for the book page but the list
+    '{{hidden export TOC|\n' + ''.join(f'* [[/Chapter {n}|Chapter {n}]]\n' for n in range(1, 29)) +
+    '}}\n'
+)
+
+EXPECTED_TABLES = (
+    '{{header\n'
+    ' | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]\n'
+    ' | section  = Tables after the Acts\n'
+    ' | previous = [[../Acts|Acts]]\n'
+    ' | next     = [[../Romans|Romans]]\n'
+    ' | year     = 1582\n'
+    ' | notes    = \n'
     '}}\n'
     '__NOTOC__\n'
     '{{sidenotes begin}}\n'
     '<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />\n'
     '<div class="dro-column">\n'
-    '<pages index="1582 Rhemes New Testament.pdf" from=31 to=113 />\n'
+    '<pages index="1582 Rhemes New Testament.pdf" from=402 to=404 />\n'
     '</div>\n'
     '{{sidenotes end}}\n'
 )
@@ -46,13 +61,13 @@ def test_book_entry_shared_first_page():
 
 def test_book_entry_shared_last_page():
     e = by_title(load_config(), '2 John')
-    assert (e.first, e.fromsection, e.last, e.tosection) == (716, '2-john', 718, '2-john')
+    assert (e.first, e.fromsection, e.last, e.tosection) == (716, '2-john', 718, '2-john-intro')
 
 
 def test_book_ends_on_shared_page_before_its_books_json_last():
     # Philemon's books.json range runs to 630, but Hebrews' Argument begins on 629
     e = by_title(load_config(), 'Philemon')
-    assert (e.last, e.tosection) == (629, 'philemon')
+    assert (e.last, e.tosection) == (629, 'philemon-intro')
     h = by_title(load_config(), 'Hebrews')
     assert (h.first, h.fromsection) == (629, 'hebrews')
 
@@ -78,6 +93,22 @@ def test_matthew_page_exact():
     cfg = load_config()
     i = index_of(cfg, 'Matthew')
     assert render_entry(cfg[i], cfg[i - 1], cfg[i + 1]) == EXPECTED_MATTHEW
+
+
+def test_front_matter_page_exact():
+    """A front-matter item (no chapters) still renders the reading column and its <pages> tag."""
+    cfg = load_config()
+    i = index_of(cfg, 'Tables after the Acts')
+    assert render_entry(cfg[i], cfg[i - 1], cfg[i + 1]) == EXPECTED_TABLES
+
+
+def test_single_chapter_books_stay_on_their_book_page():
+    """chapter_pages on a one-chapter book adds no subpage: the book page still transcludes it whole."""
+    for t in ('Philemon', '2 John', '3 John', 'Jude'):
+        e = by_title(load_config(), t)
+        assert e.chapters == [] and e.subpages == [], t
+    j = by_title(load_config(), 'Jude')
+    assert (j.first, j.fromsection, j.last) == (720, None, 723)
 
 
 def test_job_and_ot_boundary():

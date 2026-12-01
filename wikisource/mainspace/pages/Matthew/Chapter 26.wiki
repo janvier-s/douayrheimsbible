@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Matthew]], Chapter 26
+ | previous = [[../Chapter 25|Chapter 25]]
+ | next     = [[../Chapter 27|Chapter 27]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=102 to=107 fromsection="matthew-ch26" />
+</div>
+{{sidenotes end}}

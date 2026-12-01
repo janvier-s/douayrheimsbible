@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||3}}</noinclude>{{c|{{xxx-larger|THE HOLY GOSPEL}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||3}}</noinclude><section begin="matthew-ch1" />{{c|{{xxx-larger|THE HOLY GOSPEL}}}}
 {{c|{{larger|OF IESVS CHRIST ACCOR-}}}}
 {{c|DING TO MATTHEW.}}
 
@@ -12,5 +12,5 @@
 
 And * {{outside L|2 ''Re.'' 12, 24.}} Dauid the King begat Salomon of her that was the vvife of Vrias. {{verse|chapter=1|verse=7|align=float}}† And * {{outside L|1 ''Par.'' 3, 10.}} Salomon begat Roboam. And Roboam begat Abia. And Abia begat A{{ls}}a. {{verse|chapter=1|verse=8|align=float}}† And A{{ls}}a begat Io{{ls}}aphat. And Io{{ls}}aphat begat Ioram. And Ioram begat Ozias. {{verse|chapter=1|verse=9|align=float}}† And Ozias begat Ioatham. And Ioatham begat Achaz. And Achaz begat Ezechias. {{verse|chapter=1|verse=10|align=float}}† And Ezechias begat Mana{{ls}}{{ls}}es. And Mana{{ls}}{{ls}}es begat Amon. And Amon begat Io{{ls}}ias. {{verse|chapter=1|verse=11|align=float}}† And Io{{ls}}ias begat Iechonias & his brethren * {{outside L|4 ''Reg.'' 24. 2. ''Par.'' 36.}} in the Tran{{ls}}migration of Babylon.
 
-{{verse|chapter=1|verse=12|align=float}}† And after the Tran{{ls}}migration of Babylon, * {{outside L|1 ''Par.'' 3.}} Iechonias begat Salathiel. * {{outside L|1 ''E{{ls}}d.'' 3.}} And Salathiel begat Zorobabel. {{verse|chapter=1|verse=13|align=float}}† And Zorobabel begat Abiud. And Abiud begat Eliacim. And Eliacim begat Azor. {{verse|chapter=1|verse=14|align=float}}† And Azor begat Sadoc. And Sadoc begat Achim. And Achim begat Eliud. {{verse|chapter=1|verse=15|align=float}}† And Eliud begat Eleazar. And Eleazar begat Mathan. And Mathan begat Iacob. {{verse|chapter=1|verse=16|align=float}}† And Iacob<noinclude>{{continues|begat}}
+{{verse|chapter=1|verse=12|align=float}}† And after the Tran{{ls}}migration of Babylon, * {{outside L|1 ''Par.'' 3.}} Iechonias begat Salathiel. * {{outside L|1 ''E{{ls}}d.'' 3.}} And Salathiel begat Zorobabel. {{verse|chapter=1|verse=13|align=float}}† And Zorobabel begat Abiud. And Abiud begat Eliacim. And Eliacim begat Azor. {{verse|chapter=1|verse=14|align=float}}† And Azor begat Sadoc. And Sadoc begat Achim. And Achim begat Eliud. {{verse|chapter=1|verse=15|align=float}}† And Eliud begat Eleazar. And Eleazar begat Mathan. And Mathan begat Iacob. {{verse|chapter=1|verse=16|align=float}}† And Iacob<section end="matthew-ch1" /><noinclude>{{continues|begat}}
 {{sidenotes end}}</noinclude>

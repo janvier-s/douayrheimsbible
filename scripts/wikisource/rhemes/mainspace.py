@@ -71,13 +71,20 @@ def volume_order(cfg=None) -> list:
     return cfg.get('order') or list(cfg['volumes'])
 
 
+def _book_of(label: str) -> str:
+    """The book a section label belongs to ("judges-ch21" -> "judges", "ruth" -> "ruth")."""
+    return re.sub(r'-(?:intro|ch\d+)$', '', label)
+
+
 def shared_pages(pages_dir: Path) -> dict:
-    """{next_book: (page, prev_book)} for every page that ends one book and starts the next."""
+    """{next_book: (page, prev_label, from_label)} for every page that ends one book and starts the next. The
+    split may carry the next book's key (its Argument begins) or its own chapter label (its chapter 1 does)."""
     out = {}
     for f in Path(pages_dir).glob('*.wiki'):
         for m in _SPLIT.finditer(f.read_text()):
-            if not _CHAPTER_LABEL.search(m.group(2)):
-                out[m.group(2)] = (int(f.stem), m.group(1))
+            prev, nxt = m.group(1), m.group(2)
+            if _book_of(prev) != _book_of(nxt):
+                out[_book_of(nxt)] = (int(f.stem), prev, nxt)
     return out
 
 
@@ -141,17 +148,17 @@ def load_config() -> list:
         e = Entry(name, first=item.get('first', b['first']), last=b['last'], other_versions=other + ' (Bible)', book=key,
                   **common)
         if key in shared:
-            e.first, e.fromsection = shared[key][0], key
-        ends = [p for p, prev in shared.values() if prev == key]
-        if ends:
-            e.last, e.tosection = ends[0], key
+            e.first, e.fromsection = shared[key][0], shared[key][2]
+        ends = [(p, prev) for nxt, (p, prev, _f) in shared.items() if _book_of(prev) == key]
+        if ends:  # the label that closes our part on that page (a chapter label when we are chapter_pages)
+            e.last, e.tosection = ends[0]
         spans = chapter_spans(pages_dir, key, e.first, e.last)
         if spans:  # chapter_pages: the chapter labels are the book's chapters (a shared page carries no book label)
             anchors = sorted({int(label.rsplit('-ch', 1)[1]) for label in spans if '-ch' in label})
         else:
             anchors = [int(n) for n in _ANCHOR.findall(_book_text(pages_dir, e, key))]
         e.chapters = anchors if len(anchors) > 1 else []
-        if spans:  # chapter_pages: the book page keeps what comes before chapter 1, each chapter its own subpage
+        if spans and len(anchors) > 1:  # a one-chapter book stays on its book page
             intro = spans.get(f'{key}-intro')
             ch1 = spans[f'{key}-ch{anchors[0]}'][0]
             e.last, e.tosection = (intro[1], intro[3]) if intro and intro[3] else (ch1 - 1, None)
@@ -187,6 +194,10 @@ def render_entry(e, prev, nxt) -> str:
         label = cfg.get('chapters_label', {}).get(e.book, 'Chapters')  # Psalms: "Psalms"
         target = '/Chapter {n}' if e.subpages else '#chapter_{n}'
         notes = '{{c|{{sc|' + label + '}}<br>' + ' · '.join(f'[[{target.format(n=n)}|{n}]]' for n in e.chapters) + '}}'
+    # a chapter_pages book whose chapter 1 opens its title page (Matthew) has nothing before chapter 1:
+    # the book page is then the header and the chapter list only
+    body = ('{{sidenotes begin}}\n' + COLUMN + '\n' + _pages_tag(e) +
+            '\n</div>\n{{sidenotes end}}\n') if e.last >= e.first else ''
     return ((f'{{{{other versions|{e.other_versions}}}}}\n' if e.other_versions else '') +
             '{{header\n'
             f' | title    = [[{cfg["root"]}|{cfg["root_link_text"]}]]\n'
@@ -196,10 +207,7 @@ def render_entry(e, prev, nxt) -> str:
             f' | year     = {e.year}\n'
             f' | notes    = {notes}\n'
             '}}\n'
-            '__NOTOC__\n'
-            # the centred reading column (COLUMN; Index CSS is scoped inside the transclusion and can't style it)
-            '{{sidenotes begin}}\n' + COLUMN + '\n' + _pages_tag(e) +
-            '\n</div>\n{{sidenotes end}}\n' + _export_toc(e))
+            '__NOTOC__\n' + body + _export_toc(e))
 
 
 def _export_toc(e) -> str:
