@@ -5,12 +5,18 @@
  | previous = [[../1 Timothy|1 Timothy]]
  | next     = [[../Titus|Titus]]
  | year     = 1582
- | notes    = {{c|{{sc|Chapters}}<br>[[#chapter_1|1]] · [[#chapter_2|2]] · [[#chapter_3|3]] · [[#chapter_4|4]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]]}}
 }}
 __NOTOC__
 {{sidenotes begin}}
 <templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
 <div class="dro-column">
-<pages index="1582 Rhemes New Testament.pdf" from=613 to=622 fromsection="2-timothy" tosection="2-timothy" />
+<pages index="1582 Rhemes New Testament.pdf" from=613 to=613 fromsection="2-timothy" />
 </div>
 {{sidenotes end}}
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+* [[/Chapter 3|Chapter 3]]
+* [[/Chapter 4|Chapter 4]]
+}}
