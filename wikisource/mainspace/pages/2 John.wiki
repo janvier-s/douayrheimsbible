@@ -11,6 +11,6 @@ __NOTOC__
 {{sidenotes begin}}
 <templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
 <div class="dro-column">
-<pages index="1582 Rhemes New Testament.pdf" from=716 to=718 fromsection="2-john" tosection="2-john" />
+<pages index="1582 Rhemes New Testament.pdf" from=716 to=718 fromsection="2-john" tosection="2-john-intro" />
 </div>
 {{sidenotes end}}
