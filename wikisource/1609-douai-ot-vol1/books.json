@@ -636,6 +636,7 @@
 		"argument_intros": [1, 0],
 		"argument_roman": [1, 0],
 		"first_head_cha": false,
+		"chapter_pages": true,
 		"title_lines": [["xx-larger", "THE BOOKE OF TOBIAS."]],
 		"running": ["THE BOOKE", "OF TOBIAS."],
 		"running_topics": [[1011, 1030, ""]]
