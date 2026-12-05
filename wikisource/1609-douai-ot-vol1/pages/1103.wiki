@@ -2,7 +2,7 @@
 
 <section end="job-ch19" /><section begin="job-ch20" />{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
 
-{{c|class=dro-summary|1=''Sophar auoucheth that {{ls}}ome wicked men florish for a time, but are afterwards iu{{ls}}tly plaged.'' 19. ''therupon condemneth Iob as an hypocrite.''}}
+{{c|class=dro-summary|1=''Sophar auoucheth that {{ls}}ome wicked men florish for a time, but are afterwards iu{{ls}}tly plaged.'' 29. ''therupon condemneth Iob as an hypocrite.''}}
 
 {{verse|chapter=20|verse=1|align=float|notext=1, 2}}{{dropinitial|B}}V{{sc|t}} Sophar{{outside R|The {{ls}}ixth conflict,}} the Naamathite an{{ls}}wering, {{ls}}ayd: {{verse|chapter=20|verse=2|align=float|notext=}}† Therfore my diuer{{ls}}e cogitations {{ls}}uccede one an other, and my minde is rapt into {{ls}}undrie things. {{verse|chapter=20|verse=3|align=float}}† The doctrine, wherwith thou reproue{{ls}}t me, I wil heare, and the {{ls}}pitit of my vnder{{ls}}tanding shal an{{ls}}wer me. {{verse|chapter=20|verse=4|align=float}}† This I know from the beginning,<section end="job-ch20" /><noinclude>{{continues|{{ls}}ince}}
 {{sidenotes end}}</noinclude>
