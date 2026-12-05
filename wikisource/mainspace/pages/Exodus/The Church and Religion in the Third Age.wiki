@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Exodus]], The Church and Religion in the Third Age
+ | previous = [[../Chapter 15|Chapter 15]]
+ | next     = [[../Chapter 16|Chapter 16]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=216 to=226 fromsection="exodus-essay16" tosection="exodus-essay16" />
+</div>
+{{sidenotes end}}

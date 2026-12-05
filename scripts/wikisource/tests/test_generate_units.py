@@ -408,6 +408,11 @@ def test_sidenotes_drop_opening():
     assert b.startswith("{{outside R|Lect.}}{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3.''}}"
                         "{{dropinitial|T}}HE of the * generation. x ")
     assert "x * {{outside L|''Late.''}} y\n\nz" in b  # far from the initial: stays by its anchor
+    # two left notes beside the initial: one {{outside L}}, so the initial is not pushed below the second
+    b = generate.sidenotes_body("{{dropinitial|I|fl={{verse|chapter=1|verse=1}}}}N {{MINNER|''Act.'' 14.}}"
+                                "{{MINNER|''Psal.'' 32.}}the beginning\n\nz", 'left', 'right')
+    assert b.startswith("{{verse|chapter=1|verse=1|align=float}}{{outside L|''Act.'' 14.{{br}}''Psal.'' 32.}}"
+                        "{{dropinitial|I}}N ")
 
 
 def test_split_margin_note():
@@ -566,6 +571,17 @@ def test_chapter_sections_label_each_chapter():
         chapter_sections(CHSEC + 'no anchor', 'bk-ch3', 'bk')
 
 
+def test_chapter_sections_label_an_essay_between_chapters():
+    """An essay printed before chapter N opens "<book>-essay<N>", closing the chapter before it."""
+    from rhemes.generate import ESSAY, chapter_sections
+    body, cur = chapter_sections('end of seven\n\n' + ESSAY + '{{c|ESSAY}}\ntext', 'bk-ch7', 'bk')
+    assert body == ('<section begin="bk-ch7" />end of seven\n\n<section end="bk-ch7" /><section begin="bk-essay8" />'
+                    '{{c|ESSAY}}\ntext<section end="bk-essay8" />')
+    assert cur == 'bk-essay8'
+    with pytest.raises(ValueError):
+        chapter_sections(ESSAY + 'x', 'bk-intro', 'bk')
+
+
 def test_chapter_shared_page_labels_both_books():
     """chapter_pages on a book whose last page carries the next book's Argument: our part keeps the chapter
     open at its top, the next book's part its own key, so each transclusion cuts at its own label."""
@@ -617,6 +633,7 @@ def test_force_merge_overlapping_verse_numbers(monkeypatch):
     # Matt 5:4 is longer than MERGE_VERSE_CHARS, yet 4 and 5 share a line of the main-namespace column
     v4 = "Bleſſed are the meeke: for they ſhal poſſeſſe the land. "
     body = "{{verse|chapter=5|verse=4}} " + v4 + "{{verse|chapter=5|verse=5}} Bleſſed are they that mourne"
+    monkeypatch.setattr(generate, 'FORCE_MERGE', set())
     plain = generate.sidenotes_body(body, 'left', 'right', book='matthew')
     assert '|notext=' not in plain
     monkeypatch.setattr(generate, 'FORCE_MERGE', {('matthew', 5, 4)})

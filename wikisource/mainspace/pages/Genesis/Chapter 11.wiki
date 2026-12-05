@@ -2,7 +2,7 @@
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|Genesis]], Chapter 11
  | previous = [[../Chapter 10|Chapter 10]]
- | next     = [[../Chapter 12|Chapter 12]]
+ | next     = [[../The Church and Religion in the Second Age|The Church and Religion in the Second Age]]
  | year     = 1609
  | notes    = 
 }}
@@ -10,6 +10,6 @@ __NOTOC__
 {{sidenotes begin}}
 <templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
 <div class="dro-column">
-<pages index="1609 Doway Old Testament.pdf" from=63 to=70 fromsection="genesis-ch11" />
+<pages index="1609 Doway Old Testament.pdf" from=63 to=66 fromsection="genesis-ch11" />
 </div>
 {{sidenotes end}}

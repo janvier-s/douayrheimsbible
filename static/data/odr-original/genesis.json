@@ -264,17 +264,17 @@
       "verses": [
         {
           "verse": 1,
-          "text": "IN <cr>[1]</cr> THE beginning <sc>God</sc> created heauen and earth.",
+          "text": "IN <cr>[1]</cr> <sc>the</sc> beginning <sc>God</sc> created heauen and earth.",
           "has_annotation": true,
           "lemmas": [
             [
               0,
-              67,
+              76,
               2
             ],
             [
               0,
-              29,
+              38,
               1
             ]
           ],

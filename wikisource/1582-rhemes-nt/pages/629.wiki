@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|to philemon.}}|601}}</noinclude><section begin="philemon-intro" />vvilt doe aboue that al{{ls}}o vvhich I do {{ls}}ay. {{verse|chapter=1|verse=22|align=float}}† And withal prouide me al{{ls}}o a lodging. for I hope by your praiers that I {{ls}}hal be giuen to you.
 
-{{verse|chapter=1|verse=23|align=float}}† There {{ls}}alute thee Epaphras my fellovv-pri{{ls}}oner in Chri{{ls}}t {{sc|Iesvs}}, {{verse|chapter=1|verse=24|align=float}}† Marke, Ari{{ls}}tarchus, Demas and Luke my coadiutors. {{verse|chapter=1|verse=25|align=float}}† The grace of our Lord {{sc|Iesvs}} Chri{{ls}}t be with your {{ls}}pirit. Amen,
+{{verse|chapter=1|verse=23|align=float|notext=23, 24}}† There {{ls}}alute thee Epaphras my fellovv-pri{{ls}}oner in Chri{{ls}}t {{sc|Iesvs}}, {{verse|chapter=1|verse=24|align=float|notext=}}† Marke, Ari{{ls}}tarchus, Demas and Luke my coadiutors. {{verse|chapter=1|verse=25|align=float}}† The grace of our Lord {{sc|Iesvs}} Chri{{ls}}t be with your {{ls}}pirit. Amen,
 
 {{c|{{larger|ANNOT.}}|class=dro-annot-head}}
 

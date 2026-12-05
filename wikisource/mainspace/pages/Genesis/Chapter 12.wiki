@@ -1,7 +1,7 @@
 {{header
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|Genesis]], Chapter 12
- | previous = [[../Chapter 11|Chapter 11]]
+ | previous = [[../The Church and Religion in the Second Age|The Church and Religion in the Second Age]]
  | next     = [[../Chapter 13|Chapter 13]]
  | year     = 1609
  | notes    = 

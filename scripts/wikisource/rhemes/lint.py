@@ -367,7 +367,7 @@ def _check_sections(n, body, keys, out):
     open_ = None
     for m in _SECTION.finditer(body):
         kind, label = m.groups()
-        book = re.sub(r'-(?:intro|ch\d+)$', '', label)  # chapter_pages labels: "<book>-intro", "<book>-ch<N>"
+        book = re.sub(r'-(?:intro|ch\d+|essay\d+)$', '', label)  # chapter_pages labels: "<book>-intro", "<book>-ch<N>", "<book>-essay<N>"
         if not re.fullmatch(r'[a-z0-9-]+', label) or (keys and label not in keys and book not in keys):
             out.append(('E-section', n, f'section label {label!r} is not a books.json key'))
         if kind == 'begin':

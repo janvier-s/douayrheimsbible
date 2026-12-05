@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS)
+                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -81,6 +81,11 @@ def wrap_sections(body: str) -> str:
 # becomes a chapter section label per page, so the main namespace can give each chapter its own subpage.
 CHSEC = ''
 _CHSEC_AT = re.compile(CHSEC + r'(?=.*?\{\{Chapter\|(\d+)\|)', re.S)
+# A titled article that stands between two chapters of a chapter_pages book (the 1609 OT's essays on the state
+# of the Church in each age): its sentinel opens a label "<book>-essay<N>" (N, the chapter it precedes), so the
+# essay gets its own main-namespace subpage instead of ending the chapter before it (owner 2026-12-05).
+ESSAY = '\ue006'
+_SENTINEL_AT = re.compile(ESSAY + '|' + _CHSEC_AT.pattern, re.S)
 
 
 def chapter_sections(body: str, cur: str, book: str) -> tuple:
@@ -91,13 +96,19 @@ def chapter_sections(body: str, cur: str, book: str) -> tuple:
 
     def one(m):
         nonlocal cur
+        if m.group(0) == ESSAY:
+            ch = re.fullmatch(re.escape(book) + r'-ch(\d+)', cur)
+            if not ch:
+                raise ValueError(f'{book}: essay sentinel outside a chapter ({cur})')
+            prev, cur = cur, f'{book}-essay{int(ch.group(1)) + 1}'
+            return section_split(prev, cur)
         if not m.group(1):
             raise ValueError(f'{book}: chapter sentinel without a {{{{Chapter|N|…}}}} after it')
         prev, cur = cur, f'{book}-ch{m.group(1)}'
         return section_split(prev, cur)
 
-    out = _CHSEC_AT.sub(one, body)
-    if CHSEC in out:
+    out = _SENTINEL_AT.sub(one, body)
+    if CHSEC in out or ESSAY in out:
         raise ValueError(f'{book}: chapter sentinel without a {{{{Chapter|N|…}}}} after it')
     if out == body:
         return body, cur
@@ -310,7 +321,11 @@ def _drop_opening(body):
             if len(' '.join(text.wiki_to_plain(head).split())) > DROP_SPAN:
                 break
             notes.append(n)
+        # two or more such notes go in one {{outside L}}, one under the other: the second float would clear
+        # below the first, and the initial, a later float, cannot rise above it (Genesis 1, owner 2026-12-05)
         kept = ''.join(n.group(0).rstrip() for n in notes)
+        if len(notes) > 1:
+            kept = '{{outside L|' + '{{br}}'.join(n.group(0).rstrip()[len('{{outside L|'):-2] for n in notes) + '}}'
         for n in reversed(notes):
             para = para[:n.start()] + para[n.end():]
         return (f'{{{{verse|{m.group(2)}|align=float}}}}{kept}{{{{dropinitial|{m.group(1)}}}}}', para, len(rest[:end]) if end >= 0 else len(rest))
@@ -739,7 +754,7 @@ def build_stream(book, ann, run=None):
                     tt_intro = tokens_of(ptext, ch=ch, kind='intro')
                     tt_intro[0]['block'] = True
                     S += tt_intro
-        def _emit_article(art, head_lines=None):
+        def _emit_article(art, head_lines=None, essay=False):
             if head_lines:  # an end matter's title, line by line as printed (END_MATTERS)
                 art_head = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' if size else f'{{{{c|{line}}}}}'
                                      for size, line in head_lines)
@@ -781,6 +796,8 @@ def build_stream(book, ann, run=None):
                     out.append(f'{{{{{side}|' + finish(t, run=run) + '}}')
                 return ''.join(out)
             art_paras = render_argument_paras(art, 0 if (book_name == '3-kings' and ch == 7) else 1, _art_mark, run=run)
+            if essay and art_head:
+                art_head = ESSAY + art_head
             if art_paras:
                 tt0 = tokens_of((art_head + '\n\n' if art_head else '') + art_paras[0], ch=ch, kind='ann')
                 tt0[0]['block'] = True
@@ -793,7 +810,8 @@ def build_stream(book, ann, run=None):
         arts = chap.get('articles', []) if (run is not None and run.vol.render_articles) else []
         for art in arts:
             if art.get('after_verse') is None:
-                _emit_article(art)
+                _emit_article(art, essay=(run.cfg.chapter_pages and ch > 1 and bool(art.get('title'))
+                                          and not art['title'].startswith('ANNOTATIONS')))
         if book_name != 'philemon' and not (book_name in ('2-peter', '2-john', '3-john', 'jude') and ch == 1):
             if (book_name == 'acts' or book_name == 'romans') and ch == 1:
                 side = (chap.get('summary_notes') or [{}, {}])[1].get('text', '') if book_name == 'acts' else ''
@@ -1059,7 +1077,14 @@ def render_verse(v, ch, run=None):
     book_name = run.book if run is not None else BOOK
     unstarred = run.vol.unstarred_refs if run is not None else False
     raw = v['text']
-    for start in sorted({l[0] for l in v.get('lemmas', [])}, reverse=True):
+    lemma_starts = sorted({l[0] for l in v.get('lemmas', [])}, reverse=True)
+    for w in SC_MIXED.get((book_name, ch, v.get('verse')), []):  # set as small caps though mixed case (sc_marks)
+        i = raw.find(f'<sc>{w}</sc>')
+        if i < 0:
+            continue
+        raw = raw[:i] + SC0 + w + SC1 + raw[i + len(f'<sc>{w}</sc>'):]
+        lemma_starts = [s - (len('<sc></sc>') - 2) if s > i else s for s in lemma_starts]
+    for start in lemma_starts:
         if 0 < start < len(raw) and raw[start - 1].isalpha() and raw[start].isalpha() and not os.environ.get('WS_OLD_LEMMAS'):
             raise ValueError(f'ch {ch} v {v.get("verse")}: lemma at {start} starts inside a word: {raw[max(0, start - 10):start + 10]!r}')
         if start == 0 and v.get('verse') == 1 and run is not None and run.vol.drop_word_sc:
@@ -1663,7 +1688,7 @@ def main(argv):
         body = body.replace('{{MINNER|', '{{MarginNote|margin=' + side_inner + '|margin-width=65|text=')
         body = body.replace('{{MOUTER|', '{{MarginNote|margin=' + side_outer + '|margin-width=65|text=')
         def _catch(k):
-            t = DROPI.sub(r'\1', SENT.sub('', S[k]['text']))
+            t = DROPI.sub(r'\1', SENT.sub('', S[k]['text'].replace(ESSAY, '')))
             # a chapter's opening word (A + N{{sc|d}}): the print's catchword is plain capitals, AND
             t = re.sub('([A-ZÆŒ])' + SC0 + '([^' + SC1 + ']+)' + SC1, lambda m: m.group(1) + m.group(2).upper(), t)
             return re.sub(r'\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\}|[‖∷*†' + SUP0 + SUP1 + ']', '', t).strip()

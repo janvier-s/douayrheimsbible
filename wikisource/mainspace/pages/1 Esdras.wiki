@@ -2,18 +2,12 @@
 {{header
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = 1 Esdras
- | previous = [[../2 Paralipomenon|2 Paralipomenon]]
+ | previous = [[../The Church and Religion in the Fifth Age|The Church and Religion in the Fifth Age]]
  | next     = [[../2 Esdras|2 Esdras]]
  | year     = 1609
  | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]]}}
 }}
 __NOTOC__
-{{sidenotes begin}}
-<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
-<div class="dro-column">
-<pages index="1609 Doway Old Testament.pdf" from=954 to=963 />
-</div>
-{{sidenotes end}}
 {{hidden export TOC|
 * [[/Chapter 1|Chapter 1]]
 * [[/Chapter 2|Chapter 2]]

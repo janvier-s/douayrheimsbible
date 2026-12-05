@@ -144,7 +144,7 @@ def test_print_order_and_coverage():
     titles = [e.title for e in cfg]
     assert titles[0] == 'Preface to the Old Testament' and titles[-1] == 'Errata (1582)'
     assert titles.index('Job') < titles.index('To the Courteous Reader') < titles.index('Censure and Approbation') < titles.index('Matthew')
-    assert len(cfg) == 20 + 27 + 16  # 5 OT + 11 NT front/back matter items (the plan table)
+    assert len(cfg) == 20 + 27 + 17  # 6 OT items (the fifth-age essay, between 2 Paralipomenon and 1 Esdras) + 11 NT
     for vol, total, title_pages in (('1609', 1135, {1, 2}), ('1582', 800, {1})):
         seen = {}
         for e in (x for b in cfg for x in (b, *b.subpages)):  # a chapter_pages book's chapters cover its pages
@@ -157,7 +157,7 @@ def test_print_order_and_coverage():
         pages = {n for n, _ in seen}
         assert pages == set(range(1, total + 1)) - title_pages, (vol, sorted(set(range(1, total + 1)) - title_pages - pages))
         # a page with a book label is shared by two books, split by its labels (a chapter label may open its page)
-        for n in {n for n, s in seen if s and not re.search(r'-(?:intro|ch\d+)$', s)}:
+        for n in {n for n, s in seen if s and not re.search(r'-(?:intro|ch\d+|essay\d+)$', s)}:
             assert sum(1 for m, _ in seen if m == n) >= 2, (vol, n)
 
 
@@ -189,7 +189,7 @@ def test_root_lists_every_entry_in_order():
 def test_build_writes_every_page(tmp_path):
     mainspace.build(tmp_path)
     files = sorted(p.name for p in tmp_path.glob('*.wiki'))
-    assert len(files) == 65
+    assert len(files) == 66
     assert '_root.wiki' in files and '_nt1582.wiki' in files and '2 John.wiki' in files
     assert mainspace.title_of('_root') == 'Bible (Douay-Rheims Original)'
     assert mainspace.title_of('_nt1582') == 'The New Testament of Iesus Christ (1582)'
@@ -400,14 +400,35 @@ def test_genesis_has_chapter_subpages(tmp_path):
     is a subpage (the book title opens Chapter 1), and the chapter subpages chain from the book page to Exodus."""
     g = by_title(load_config(), 'Genesis')
     assert (g.first, g.last, g.tosection) == (19, 20, None)
-    assert [c.chapter for c in g.subpages] == list(range(1, 51))
+    assert [c.chapter for c in g.subpages if c.chapter] == list(range(1, 51))
     c1, c50 = g.subpages[0], g.subpages[-1]
     assert (c1.title, c1.first, c1.fromsection) == ('Genesis/Chapter 1', 21, 'genesis-ch1')
     assert (c50.last, c50.tosection) == (173, None)
     files = mainspace.build(tmp_path)
     assert '[[/Chapter 1|1]]' in files['Genesis']
     # WS Export ignores the {{header}}: the chapters reach the EPUB through a hidden ws-summary list
-    toc = '{{hidden export TOC|\n' + ''.join(f'* [[/Chapter {n}|Chapter {n}]]\n' for n in range(1, 51)) + '}}\n'
+    essays = {8: 'The Church and Religion in the First Age', 12: 'The Church and Religion in the Second Age'}
+    slugs = [s for n in range(1, 51) for s in ([essays[n]] if n in essays else []) + [f'Chapter {n}']]
+    toc = '{{hidden export TOC|\n' + ''.join(f'* [[/{s}|{s}]]\n' for s in slugs) + '}}\n'
     assert toc in files['Genesis'] and 'hidden export TOC' not in files['Genesis/Chapter 1']
     assert ' | previous = [[../|Genesis]]\n' in files['Genesis/Chapter 1']
     assert ' | next     = [[../../Exodus|Exodus]]\n' in files['Genesis/Chapter 50']
+
+
+def test_essays_between_chapters_get_their_own_subpages(tmp_path):
+    """The 1609 OT's essays on the Church in each age ("<book>-essay<N>" labels) are subpages between the chapters
+    they stand between, linked in italics from the book page; the fifth, printed between two books, is an entry."""
+    g = by_title(load_config(), 'Genesis')
+    e1 = by_title(g.subpages, 'Genesis/The Church and Religion in the First Age')
+    assert (e1.first, e1.last, e1.fromsection, e1.chapter) == (49, 55, 'genesis-essay8', None)
+    c7 = by_title(g.subpages, 'Genesis/Chapter 7')
+    assert (c7.first, c7.last) == (46, 48)
+    files = mainspace.build(tmp_path)
+    page = files['Genesis/The Church and Religion in the First Age']
+    assert ' | previous = [[../Chapter 7|Chapter 7]]\n' in page and ' | next     = [[../Chapter 8|Chapter 8]]\n' in page
+    assert "''[[/The Church and Religion in the First Age|The Church and Religion in the First Age]]''" in files['Genesis']
+    k = by_title(load_config(), '3 Kings')
+    e4 = by_title(k.subpages, '3 Kings/The Church and Religion in the Fourth Age')
+    assert (e4.first, e4.last, e4.fromsection, e4.tosection) == (721, 737, '3-kings-essay7', '3-kings-essay7')
+    assert ' | previous = [[../The Church and Religion in the Fifth Age|The Church and Religion in the Fifth Age]]\n' \
+        in files['1 Esdras']

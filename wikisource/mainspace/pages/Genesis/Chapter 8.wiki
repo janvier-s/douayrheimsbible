@@ -1,7 +1,7 @@
 {{header
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|Genesis]], Chapter 8
- | previous = [[../Chapter 7|Chapter 7]]
+ | previous = [[../The Church and Religion in the First Age|The Church and Religion in the First Age]]
  | next     = [[../Chapter 9|Chapter 9]]
  | year     = 1609
  | notes    = 

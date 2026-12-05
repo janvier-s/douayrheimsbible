@@ -2,7 +2,7 @@
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|Exodus]], Chapter 15
  | previous = [[../Chapter 14|Chapter 14]]
- | next     = [[../Chapter 16|Chapter 16]]
+ | next     = [[../The Church and Religion in the Third Age|The Church and Religion in the Third Age]]
  | year     = 1609
  | notes    = 
 }}
@@ -10,6 +10,6 @@ __NOTOC__
 {{sidenotes begin}}
 <templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
 <div class="dro-column">
-<pages index="1609 Doway Old Testament.pdf" from=214 to=226 fromsection="exodus-ch15" tosection="exodus-ch15" />
+<pages index="1609 Doway Old Testament.pdf" from=214 to=215 fromsection="exodus-ch15" />
 </div>
 {{sidenotes end}}

@@ -5,7 +5,7 @@
  | previous = [[../2 Kings|2 Kings]]
  | next     = [[../4 Kings|4 Kings]]
  | year     = 1609
- | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]] · [[/Chapter 11|11]] · [[/Chapter 12|12]] · [[/Chapter 13|13]] · [[/Chapter 14|14]] · [[/Chapter 15|15]] · [[/Chapter 16|16]] · [[/Chapter 17|17]] · [[/Chapter 18|18]] · [[/Chapter 19|19]] · [[/Chapter 20|20]] · [[/Chapter 21|21]] · [[/Chapter 22|22]]}}
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]] · [[/Chapter 11|11]] · [[/Chapter 12|12]] · [[/Chapter 13|13]] · [[/Chapter 14|14]] · [[/Chapter 15|15]] · [[/Chapter 16|16]] · [[/Chapter 17|17]] · [[/Chapter 18|18]] · [[/Chapter 19|19]] · [[/Chapter 20|20]] · [[/Chapter 21|21]] · [[/Chapter 22|22]]<br>''[[/The Church and Religion in the Fourth Age|The Church and Religion in the Fourth Age]]''}}
 }}
 __NOTOC__
 {{sidenotes begin}}
@@ -21,6 +21,7 @@ __NOTOC__
 * [[/Chapter 4|Chapter 4]]
 * [[/Chapter 5|Chapter 5]]
 * [[/Chapter 6|Chapter 6]]
+* [[/The Church and Religion in the Fourth Age|The Church and Religion in the Fourth Age]]
 * [[/Chapter 7|Chapter 7]]
 * [[/Chapter 8|Chapter 8]]
 * [[/Chapter 9|Chapter 9]]

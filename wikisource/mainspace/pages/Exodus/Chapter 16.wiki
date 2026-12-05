@@ -1,7 +1,7 @@
 {{header
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|Exodus]], Chapter 16
- | previous = [[../Chapter 15|Chapter 15]]
+ | previous = [[../The Church and Religion in the Third Age|The Church and Religion in the Third Age]]
  | next     = [[../Chapter 17|Chapter 17]]
  | year     = 1609
  | notes    = 

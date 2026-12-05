@@ -107,6 +107,12 @@
 		"apocalypse": ["Apocalypse", "Revelation"]
 	},
 	"chapters_label": { "psalms": "Psalms" },
+	"essays": {
+		"genesis-essay8": "The Church and Religion in the First Age",
+		"genesis-essay12": "The Church and Religion in the Second Age",
+		"exodus-essay16": "The Church and Religion in the Third Age",
+		"3-kings-essay7": "The Church and Religion in the Fourth Age"
+	},
 	"entries": [
 		{
 			"title": "Preface to the Old Testament",
@@ -190,8 +196,15 @@
 			"volume": "1609"
 		},
 		{
+			"title": "The Church and Religion in the Fifth Age",
+			"volume": "1609",
+			"first": 954,
+			"last": 963
+		},
+		{
 			"book": "1-esdras",
-			"volume": "1609"
+			"volume": "1609",
+			"first": 964
 		},
 		{
 			"book": "2-esdras",

@@ -41,7 +41,7 @@ p {
 }
 
 /* A new paragraph is indented, as in the print. Not the first paragraph of a Page: page (it continues
-   the page before), the paragraph right after an image (a headpiece, then a drop initial: "Nos infrascripti"), the paragraph right after centred text (a chapter's drop-initial paragraph, after
+   the page before), the paragraph right after an image (a headpiece, then a drop initial: "Nos infrascripti"; in the main namespace an empty span comes between), the paragraph right after centred text (a chapter's drop-initial paragraph, after
    its summary; in the main namespace an empty span or a {{nop}} may come between), centred text or
    margin notes. The first annotation after its heading (.dro-annot-head, rh.py generate) is indented,
    as printed. */
@@ -50,6 +50,7 @@ p {
 }
 p:first-of-type,
 figure + p,
+figure + span + p,
 .wst-center + p,
 .wst-center + span + p,
 .wst-center + .wst-nop + p,
@@ -92,8 +93,10 @@ p {
 	line-height: 1.6;
 }
 p .dropinitial .dropinitial-mid .dropinitial-initial {
-	font-size: 3.2em;
-	line-height: 1;
-	/* 1px under: 51.2px is not a whole layout unit, and rounding up would let the float catch a third line */
-	margin-bottom: -1px;
+	/* the owner's values, set on the wiki 2026-12-02 */
+	font-size: 3.3em;
+	line-height: 0.9;
+	margin-bottom: -17px;
+	position: relative;
+	bottom: -7px;
 }

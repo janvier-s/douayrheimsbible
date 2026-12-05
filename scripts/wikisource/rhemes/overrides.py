@@ -901,10 +901,83 @@ END_MATTERS = {
                 close='{{rule|80%}}\n\n{{c|{{larger|THE END OF THE FIRST TOME.}}}}'),
 }
 
+# (book, chapter, verse): mixed-case words of the data's <sc> spans that the page sets in small capitals all the
+# same ({{sc|God}}: capital G, small-capital "od"); elsewhere a mixed-case word in <sc> stays roman (sc_marks).
+# Genesis 1:1, the owner's edit of p. 21 (rev 16510826, 2026-12-02).
+SC_MIXED = {('genesis', 1, 1): ['God']}
+
 # (book, chapter, verse) whose float number merges with the next verse's ("4, 5"): the two numbers fall on one
 # line of the main-namespace column (456px) and overlap, though the verse is longer than MERGE_VERSE_CHARS.
-# Found by rendering every chapter page and comparing the numbers' boxes (2026-12-01).
-FORCE_MERGE = set()
+# Found by rendering every 1609 chapter page in a browser and comparing the numbers' boxes (2026-12-05: 122, all
+# on one line) and every 1582 chapter page (116).
+FORCE_MERGE = {
+    ('genesis', 5, 21), ('genesis', 9, 8), ('genesis', 10, 23), ('genesis', 11, 1), ('genesis', 11, 12),
+    ('genesis', 15, 6), ('genesis', 19, 36), ('genesis', 24, 64), ('genesis', 29, 1), ('genesis', 29, 23),
+    ('genesis', 36, 1), ('genesis', 36, 4), ('genesis', 36, 32), ('genesis', 37, 6), ('genesis', 37, 24),
+    ('genesis', 43, 1), ('genesis', 44, 25), ('genesis', 46, 19), ('genesis', 49, 5), ('genesis', 49, 14),
+    ('genesis', 49, 16),
+    ('exodus', 12, 1), ('exodus', 12, 47), ('exodus', 13, 4), ('exodus', 14, 14), ('exodus', 15, 3),
+    ('exodus', 23, 32), ('exodus', 24, 15), ('exodus', 25, 21), ('exodus', 26, 27), ('exodus', 30, 1),
+    ('exodus', 34, 33), ('exodus', 36, 28), ('exodus', 39, 11),
+    ('leviticus', 4, 17), ('leviticus', 7, 1), ('leviticus', 7, 17), ('leviticus', 15, 20), ('leviticus', 16, 9),
+    ('leviticus', 25, 1),
+    ('numbers', 1, 27), ('numbers', 4, 36), ('numbers', 7, 26), ('numbers', 7, 56), ('numbers', 7, 80),
+    ('numbers', 9, 2), ('numbers', 13, 6), ('numbers', 14, 1), ('numbers', 15, 13), ('numbers', 21, 31),
+    ('numbers', 29, 4), ('numbers', 31, 38), ('numbers', 33, 39), ('numbers', 34, 26),
+    ('deuteronomy', 1, 2), ('deuteronomy', 15, 1), ('deuteronomy', 22, 11), ('deuteronomy', 28, 17),
+    ('deuteronomy', 31, 1),
+    ('josue', 12, 10), ('josue', 15, 43), ('josue', 16, 4),
+    ('judges', 11, 4),
+    ('ruth', 3, 5),
+    ('1-kings', 8, 17),
+    ('3-kings', 1, 22), ('3-kings', 6, 11), ('3-kings', 6, 14), ('3-kings', 14, 1), ('3-kings', 14, 30),
+    ('4-kings', 10, 20),
+    ('1-paralipomenon', 1, 14), ('1-paralipomenon', 3, 14), ('1-paralipomenon', 6, 2), ('1-paralipomenon', 6, 17),
+    ('1-paralipomenon', 6, 25), ('1-paralipomenon', 9, 5), ('1-paralipomenon', 11, 38),
+    ('1-paralipomenon', 11, 45), ('1-paralipomenon', 15, 4), ('1-paralipomenon', 16, 19),
+    ('1-paralipomenon', 21, 1), ('1-paralipomenon', 25, 12), ('1-paralipomenon', 25, 20),
+    ('2-paralipomenon', 9, 28), ('2-paralipomenon', 13, 1), ('2-paralipomenon', 25, 22),
+    ('2-paralipomenon', 34, 19),
+    ('1-esdras', 2, 12), ('1-esdras', 2, 17), ('1-esdras', 2, 28), ('1-esdras', 7, 3),
+    ('2-esdras', 7, 18), ('2-esdras', 7, 23), ('2-esdras', 11, 10), ('2-esdras', 12, 2),
+    ('tobias', 7, 1), ('tobias', 8, 1),
+    ('judith', 7, 21), ('judith', 9, 8), ('judith', 16, 19), ('judith', 16, 27),
+    ('esther', 7, 1), ('esther', 10, 4), ('esther', 13, 8), ('esther', 15, 12),
+    ('job', 3, 1), ('job', 6, 16), ('job', 13, 17), ('job', 13, 21), ('job', 19, 22), ('job', 20, 24),
+    ('job', 30, 9), ('job', 31, 11), ('job', 33, 1), ('job', 34, 1), ('job', 37, 1), ('job', 38, 1),
+    ('job', 39, 22), ('job', 40, 1), ('job', 41, 1), ('job', 41, 18),
+    ('matthew', 5, 4), ('matthew', 6, 21), ('matthew', 11, 14), ('matthew', 13, 1), ('matthew', 14, 1),
+    ('matthew', 15, 7), ('matthew', 15, 15), ('matthew', 21, 18), ('matthew', 22, 1), ('matthew', 22, 41),
+    ('matthew', 23, 1), ('matthew', 23, 11), ('matthew', 25, 7), ('matthew', 25, 12), ('matthew', 26, 9),
+    ('mark', 1, 1), ('mark', 1, 12), ('mark', 1, 18), ('mark', 1, 33), ('mark', 3, 33), ('mark', 4, 9),
+    ('mark', 5, 25), ('mark', 6, 40), ('mark', 9, 16), ('mark', 9, 48), ('mark', 10, 36), ('mark', 13, 10),
+    ('mark', 15, 3),
+    ('luke', 1, 54), ('luke', 7, 18), ('luke', 8, 9), ('luke', 8, 11), ('luke', 8, 53), ('luke', 11, 35),
+    ('luke', 13, 10), ('luke', 17, 5), ('luke', 18, 21), ('luke', 19, 34), ('luke', 20, 45), ('luke', 21, 29),
+    ('luke', 22, 63), ('luke', 23, 1), ('luke', 23, 52), ('luke', 24, 42),
+    ('john', 1, 35), ('john', 4, 19), ('john', 4, 31), ('john', 5, 8), ('john', 6, 67), ('john', 7, 9),
+    ('john', 8, 8), ('john', 8, 36), ('john', 9, 1), ('john', 9, 10), ('john', 9, 33), ('john', 10, 19),
+    ('john', 10, 22), ('john', 13, 13), ('john', 13, 17), ('john', 14, 8), ('john', 14, 14), ('john', 14, 25),
+    ('john', 15, 1), ('john', 15, 18), ('john', 16, 1), ('john', 18, 24), ('john', 19, 1), ('john', 19, 8),
+    ('john', 20, 10),
+    ('acts', 7, 18), ('acts', 7, 28), ('acts', 12, 24), ('acts', 18, 1), ('acts', 19, 11), ('acts', 20, 33),
+    ('acts', 21, 9), ('acts', 21, 15), ('acts', 27, 36),
+    ('romans', 3, 6), ('romans', 3, 14), ('romans', 3, 23), ('romans', 8, 33), ('romans', 9, 14),
+    ('romans', 12, 12), ('romans', 15, 10), ('romans', 16, 3),
+    ('1-corinthians', 10, 14), ('1-corinthians', 12, 4), ('1-corinthians', 14, 32),
+    ('2-corinthians', 3, 12), ('2-corinthians', 6, 11), ('2-corinthians', 10, 17), ('2-corinthians', 11, 5),
+    ('galatians', 2, 15), ('galatians', 5, 1), ('galatians', 5, 7),
+    ('ephesians', 2, 1), ('ephesians', 3, 1), ('ephesians', 3, 15), ('ephesians', 5, 1), ('ephesians', 5, 22),
+    ('ephesians', 6, 1),
+    ('colossians', 2, 4),
+    ('1-timothy', 4, 7), ('1-timothy', 5, 3), ('1-timothy', 5, 6), ('1-timothy', 5, 15), ('1-timothy', 6, 6),
+    ('2-timothy', 4, 19),
+    ('titus', 1, 8), ('titus', 2, 1), ('titus', 2, 11),
+    ('philemon', 1, 23),
+    ('james', 1, 9),
+    ('3-john', 1, 1),
+    ('jude', 1, 2),
+}
 
 # Verses the print begins without a † or a margin number (the data divides them as the Vulgate does):
 # (book, chapter, verse). The page keeps the verse anchor, without the †.

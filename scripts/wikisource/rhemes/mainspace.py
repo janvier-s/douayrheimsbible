@@ -9,7 +9,9 @@ item, the root page and the 1582 redirect, transcluded from the Page: namespace 
 
 A book with "chapter_pages" in its books.json (one too large for one transclusion: the 2 MB post-expand
 include limit) gets one subpage per chapter (…/Genesis/Chapter 3), cut by the chapter section labels on
-its pages; its book page keeps what comes before chapter 1 and links the chapters.
+its pages; its book page keeps what comes before chapter 1 and links the chapters. An essay printed between two
+of its chapters (the 1609 OT's state of the Church in each age, label "<key>-essay<N>") gets its own subpage,
+named in mainspace.json "essays", between those chapters.
 
 Posting refuses (before any edit) a page whose newest revision is not ours, or is ours but not the
 revision the manifest recorded, unless the owner decided to overwrite it (OVERWRITE_OK). Every edit
@@ -41,7 +43,7 @@ OVERWRITE_OK = {'Bible (Douay-Rheims Original)/Preface', 'The New Testament of I
 
 _SPLIT = re.compile(r'<section end="([^"]+)" /><section begin="([^"]+)" />')
 _ANCHOR = re.compile(r'\{\{Chapter\|(\d+)\|')
-_CHAPTER_LABEL = re.compile(r'-(?:intro|ch\d+)$')
+_CHAPTER_LABEL = re.compile(r'-(?:intro|ch\d+|essay\d+)$')
 
 
 @dataclass
@@ -58,6 +60,7 @@ class Entry:
     index: str = ''
     book: str | None = None
     chapter: int | None = None  # a chapter subpage (…/Genesis/Chapter 3) of a chapter_pages book
+    slug: str = ''  # a subpage's own name: "Chapter 3", or an essay's title
     subpages: list = field(default_factory=list)  # a chapter_pages book: its chapter Entries
 
 
@@ -73,7 +76,7 @@ def volume_order(cfg=None) -> list:
 
 def _book_of(label: str) -> str:
     """The book a section label belongs to ("judges-ch21" -> "judges", "ruth" -> "ruth")."""
-    return re.sub(r'-(?:intro|ch\d+)$', '', label)
+    return re.sub(r'-(?:intro|ch\d+|essay\d+)$', '', label)
 
 
 def shared_pages(pages_dir: Path) -> dict:
@@ -95,7 +98,7 @@ def chapter_spans(pages_dir: Path, key: str, first: int, last: int) -> dict:
     page (no empty section there); the last section runs to the book's last page."""
     begins, ends = {}, {}
     for n in range(first, last + 1):
-        for kind, label in re.findall(r'<section (begin|end)="(' + re.escape(key) + r'-(?:intro|ch\d+))" />',
+        for kind, label in re.findall(r'<section (begin|end)="(' + re.escape(key) + r'-(?:intro|ch\d+|essay\d+))" />',
                                       (Path(pages_dir) / f'{n}.wiki').read_text()):
             if kind == 'begin':
                 begins.setdefault(label, n)
@@ -162,10 +165,18 @@ def load_config() -> list:
             intro = spans.get(f'{key}-intro')
             ch1 = spans[f'{key}-ch{anchors[0]}'][0]
             e.last, e.tosection = (intro[1], intro[3]) if intro and intro[3] else (ch1 - 1, None)
+            essays = cfg.get('essays', {})
             for n in anchors:
+                if f'{key}-essay{n}' in spans:  # the essay printed before this chapter
+                    label = f'{key}-essay{n}'
+                    if label not in essays:
+                        raise ValueError(f'mainspace.json "essays" has no title for {label}')
+                    a, b, fs, ts = spans[label]
+                    e.subpages.append(Entry(f'{name}/{essays[label]}', first=a, last=b, fromsection=fs, tosection=ts,
+                                            book=key, slug=essays[label], **common))
                 a, b, fs, ts = spans[f'{key}-ch{n}']
                 e.subpages.append(Entry(f'{name}/Chapter {n}', first=a, last=b, fromsection=fs, tosection=ts,
-                                        book=key, chapter=n, **common))
+                                        book=key, chapter=n, slug=f'Chapter {n}', **common))
         out.append(e)
     return out
 
@@ -193,7 +204,9 @@ def render_entry(e, prev, nxt) -> str:
     if e.chapters:
         label = cfg.get('chapters_label', {}).get(e.book, 'Chapters')  # Psalms: "Psalms"
         target = '/Chapter {n}' if e.subpages else '#chapter_{n}'
-        notes = '{{c|{{sc|' + label + '}}<br>' + ' · '.join(f'[[{target.format(n=n)}|{n}]]' for n in e.chapters) + '}}'
+        essays = [s.slug for s in e.subpages if s.chapter is None]  # printed between chapters, in italics
+        notes = ('{{c|{{sc|' + label + '}}<br>' + ' · '.join(f'[[{target.format(n=n)}|{n}]]' for n in e.chapters) +
+                 ''.join(f"<br>''[[/{s}|{s}]]''" for s in essays) + '}}')
     # a chapter_pages book whose chapter 1 opens its title page (Matthew) has nothing before chapter 1:
     # the book page is then the header and the chapter list only
     body = ('{{sidenotes begin}}\n' + COLUMN + '\n' + _pages_tag(e) +
@@ -215,20 +228,20 @@ def _export_toc(e) -> str:
     subpages into the EPUB/PDF (Help:Preparing for export)."""
     if not e.subpages:
         return ''
-    return '{{hidden export TOC|\n' + ''.join(f'* [[/Chapter {c.chapter}|Chapter {c.chapter}]]\n' for c in e.subpages) + '}}\n'
+    return '{{hidden export TOC|\n' + ''.join(f'* [[/{c.slug}|{c.slug}]]\n' for c in e.subpages) + '}}\n'
 
 
 def render_chapter(c, book, nxt_book) -> str:
-    """A chapter subpage: …/Genesis/Chapter 3, between the chapters before and after it (the book page before
-    chapter 1, the next book after the last chapter)."""
+    """A chapter subpage: …/Genesis/Chapter 3, between the subpages before and after it (the book page before
+    chapter 1, the next book after the last chapter). An essay subpage is chained the same way."""
     cfg = _cfg()
-    chs = [s.chapter for s in book.subpages]
-    i = chs.index(c.chapter)
-    prev = f'[[../Chapter {chs[i - 1]}|Chapter {chs[i - 1]}]]' if i else f'[[../|{book.title}]]'
-    nxt = f'[[../Chapter {chs[i + 1]}|Chapter {chs[i + 1]}]]' if i + 1 < len(chs) else _link(nxt_book, up=2)
+    slugs = [s.slug for s in book.subpages]
+    i = slugs.index(c.slug)
+    prev = f'[[../{slugs[i - 1]}|{slugs[i - 1]}]]' if i else f'[[../|{book.title}]]'
+    nxt = f'[[../{slugs[i + 1]}|{slugs[i + 1]}]]' if i + 1 < len(slugs) else _link(nxt_book, up=2)
     return ('{{header\n'
             f' | title    = [[{cfg["root"]}|{cfg["root_link_text"]}]]\n'
-            f' | section  = [[../|{book.title}]], Chapter {c.chapter}\n'
+            f' | section  = [[../|{book.title}]], {c.slug}\n'
             f' | previous = {prev}\n'
             f' | next     = {nxt}\n'
             f' | year     = {c.year}\n'

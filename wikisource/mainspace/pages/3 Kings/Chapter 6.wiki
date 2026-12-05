@@ -2,7 +2,7 @@
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|3 Kings]], Chapter 6
  | previous = [[../Chapter 5|Chapter 5]]
- | next     = [[../Chapter 7|Chapter 7]]
+ | next     = [[../The Church and Religion in the Fourth Age|The Church and Religion in the Fourth Age]]
  | year     = 1609
  | notes    = 
 }}
@@ -10,6 +10,6 @@ __NOTOC__
 {{sidenotes begin}}
 <templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
 <div class="dro-column">
-<pages index="1609 Doway Old Testament.pdf" from=719 to=737 fromsection="3-kings-ch6" tosection="3-kings-ch6" />
+<pages index="1609 Doway Old Testament.pdf" from=719 to=721 fromsection="3-kings-ch6" tosection="3-kings-ch6" />
 </div>
 {{sidenotes end}}

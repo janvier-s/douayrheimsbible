@@ -2,7 +2,7 @@
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|Genesis]], Chapter 7
  | previous = [[../Chapter 6|Chapter 6]]
- | next     = [[../Chapter 8|Chapter 8]]
+ | next     = [[../The Church and Religion in the First Age|The Church and Religion in the First Age]]
  | year     = 1609
  | notes    = 
 }}
@@ -10,6 +10,6 @@ __NOTOC__
 {{sidenotes begin}}
 <templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
 <div class="dro-column">
-<pages index="1609 Doway Old Testament.pdf" from=46 to=55 fromsection="genesis-ch7" />
+<pages index="1609 Doway Old Testament.pdf" from=46 to=48 fromsection="genesis-ch7" />
 </div>
 {{sidenotes end}}

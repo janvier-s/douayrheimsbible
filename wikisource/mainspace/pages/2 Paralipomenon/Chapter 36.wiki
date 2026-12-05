@@ -2,7 +2,7 @@
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|2 Paralipomenon]], Chapter 36
  | previous = [[../Chapter 35|Chapter 35]]
- | next     = [[../../1 Esdras|1 Esdras]]
+ | next     = [[../../The Church and Religion in the Fifth Age|The Church and Religion in the Fifth Age]]
  | year     = 1609
  | notes    = 
 }}

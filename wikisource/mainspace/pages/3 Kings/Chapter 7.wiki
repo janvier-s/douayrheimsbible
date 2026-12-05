@@ -1,7 +1,7 @@
 {{header
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = [[../|3 Kings]], Chapter 7
- | previous = [[../Chapter 6|Chapter 6]]
+ | previous = [[../The Church and Religion in the Fourth Age|The Church and Religion in the Fourth Age]]
  | next     = [[../Chapter 8|Chapter 8]]
  | year     = 1609
  | notes    = 
