@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|364|{{sc|Nvmeri.}}|water of contra-}}</noinclude><section begin="numbers-ch19" />Euerie one that toucheth the waters of expiation, shal be vncleane vntil euen. {{verse|chapter=19|verse=22|align=float}}† What{{ls}}oeuer he toucheth that is vncleane, he shal make it vncleane: and the {{ls}}oule, that toucheth anie of the{{ls}}e thinges, shal be vncleane vntil euen.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|364|{{sc|Nvmeri.}}|water of contra-}}</noinclude><section begin="numbers-ch19" />Euerie one that toucheth the waters of expiation, shal be vncleane vntil euen. {{verse|chapter=19|verse=22|align=float}}† What{{ls}}oeuer he toucheth that is vncleane, he {{ls}}hal make it vncleane: and the {{ls}}oule, that toucheth anie of the{{ls}}e thinges, {{ls}}hal be vncleane vntil euen.
 
 <section end="numbers-ch19" /><section begin="numbers-ch20" />{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
 

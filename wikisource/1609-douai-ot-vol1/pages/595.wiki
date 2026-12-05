@@ -20,5 +20,5 @@
 
 {{verse|chapter=2|verse=8|align=float}}† He ray{{ls}}eth the needie man from the du{{ls}}t, and from the dung he lifteth vp the poore: that he may {{ls}}itte with princes, and hold the throne of glorie. For the poles of the earth are our Lords, and vpon them he hath {{ls}}ette the world.
 
-{{verse|chapter=2|verse=9|align=float}}† The feete of his Saintes he wil keepe, and the impious shal be {{ls}}ilent in darknes: becau{{ls}}e in his owne force man shal<section end="1-kings-ch2" /><noinclude>{{continues|not be}}
+{{verse|chapter=2|verse=9|align=float}}† The feete of his Saintes he wil keepe, and the impious shal be {{ls}}ilent in darknes: becau{{ls}}e in his owne force man {{ls}}hal<section end="1-kings-ch2" /><noinclude>{{continues|not be}}
 {{sidenotes end}}</noinclude>
