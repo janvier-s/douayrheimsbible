@@ -18,7 +18,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Luc. 9, 16.</i>"
+          "text": "<i>Luc.</i> 9, 16."
         },
         {
           "marker": 3,
@@ -26,7 +26,7 @@
         },
         {
           "marker": 4,
-          "text": "<i>Gen. 1, 22, 28</i>.",
+          "text": "<i>Gen.</i> 1, 22, 28.",
           "star": true
         }
       ]
@@ -42,7 +42,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Luc. 9.</i>"
+          "text": "<i>Luc.</i> 9."
         }
       ]
     },

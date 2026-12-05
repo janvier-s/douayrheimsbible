@@ -12,12 +12,12 @@
         },
         {
           "marker": 2,
-          "text": "<i>Euſeb. Ec. Hiſt. li. 1 c. 6. ex Ioſepho</i>.",
+          "text": "<i>Euſeb. Ec. Hiſt. li.</i> 1 <i>c.</i> 6. <i>ex Ioſepho</i>.",
           "star": true
         },
         {
           "marker": 3,
-          "text": "<i>Ezech. 7, 26.</i>"
+          "text": "<i>Ezech.</i> 7, 26."
         },
         {
           "marker": 4,
@@ -25,7 +25,7 @@
         },
         {
           "marker": 5,
-          "text": "<i>Io. 16, 13. Luc. 22 and 10</i>."
+          "text": "<i>Io.</i> 16, 13. <i>Luc.</i> 22 <i>and</i> 10."
         }
       ]
     },

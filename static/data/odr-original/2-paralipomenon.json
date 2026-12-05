@@ -15,7 +15,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>1. Par. 1.</i>"
+          "text": "1. <i>Par.</i> 1."
         },
         {
           "marker": 3,
@@ -34,7 +34,7 @@
           "notes": [
             {
               "label": "1",
-              "text": "The firſt part. Salomons reign in the whole Kingdom.",
+              "text": "The firſt part. Salomons reigne in the whole Kingdom.",
               "kind": "head"
             }
           ]
@@ -220,12 +220,12 @@
           "notes": [
             {
               "label": "a",
-              "text": "This mount <i>Moria</i>, ſignifying <i>viſion</i>, was ſo named by Abraham, who was there readie to ſacrifice his ſonne Iſaac <i>Gen. 22</i>.",
+              "text": "This mount <i>Moria</i>, ſignifying <i>viſion</i>, was ſo named by Abraham, who was there readie to ſacrifice his ſonne Iſaac <i>Gen.</i> 22.",
               "kind": "gloss"
             },
             {
               "label": "b",
-              "text": "And Dauid, by the appointment of an Angel, offered there ſacrifice. <i>2. Reg. 24. 1. Par. 21</i>.",
+              "text": "And Dauid, by the appointment of an Angel, offered there ſacrifice. 2. <i>Reg.</i> 24. 1. <i>Par.</i> 21.",
               "kind": "gloss"
             }
           ],
@@ -283,7 +283,7 @@
         },
         {
           "verse": 12,
-          "text": "In like maner the wing of the other cherub, had fiue cubites, and touched the wal: and his othet wing of fiue cubites, touched the wing of the other Cherub."
+          "text": "In like maner the wing of the other cherub, had fiue cubites, and touched the wal: and his other wing of fiue cubites, touched the wing of the other Cherub."
         },
         {
           "verse": 13,
@@ -396,7 +396,8 @@
             {
               "label": "1",
               "text": "<i>or pommels</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -452,7 +453,7 @@
         },
         {
           "verse": 2,
-          "text": "<cr>[1]</cr> After which thinges he gathered together al the ancientes of Iſtael, and al the princes of the tribes, and the heades of families, of the children of Iſrael into Ieruſalem, to bring <na>(a)</na> the Arke of the couenant of our Lord from the Citie of Dauid, which is Sion.",
+          "text": "<cr>[1]</cr> After which thinges he gathered together al the ancientes of Iſrael, and al the princes of the tribes, and the heades of families, of the children of Iſrael into Ieruſalem, to bring <na>(a)</na> the Arke of the couenant of our Lord from the Citie of Dauid, which is Sion.",
           "cross_refs": [
             {
               "text": "3. Reg. 7."
@@ -595,7 +596,8 @@
             {
               "label": "1",
               "text": "<i>* Baſilicæ.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -754,7 +756,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "As the Temple was the ſpecial place of prayer, choſen by God: <i>v. 12</i>. ſo ſpecial Hymmes Pſalmes and other ſet formes of bleſſing are more gratful to God, and more effectual to his ſeruantes.",
+              "text": "As the Temple was the ſpecial place of prayer, choſen by God: <i>v.</i> 12. ſo ſpecial Hymmes Pſalmes and other ſet formes of bleſſing are more gratful to God, and more effectual to his ſeruantes.",
               "kind": "gloss"
             }
           ]
@@ -875,7 +877,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Salomon was yet ſo farre from communicating with Infidels, that he ſuffered not his wife (an infidel) to be preſent where the Arke of God had bene placed. <i>1. Par. 15</i>.",
+              "text": "Salomon was yet ſo farre from communicating with Infidels, that he ſuffered not his wife (an infidel) to be preſent where the Arke of God had bene placed. 1. <i>Par.</i> 15.",
               "kind": "gloss"
             }
           ]
@@ -952,7 +954,7 @@
         },
         {
           "verse": 8,
-          "text": "Be the Lord thy God bleſſed, who would ordayne thee ouer his throne, king <na>(a)</na> of the Lord thy God. Becauſe God loueth Iſrael, and wil preſetue it for euer: therfore hath he ſette thee king ouer it, to doe iudgementes and iuſtice.",
+          "text": "Be the Lord thy God bleſſed, who would ordayne thee ouer his throne, king <na>(a)</na> of the Lord thy God. Becauſe God loueth Iſrael, and wil preſerue it for euer: therfore hath he ſette thee king ouer it, to doe iudgementes and iuſtice.",
           "notes": [
             {
               "label": "a",
@@ -1055,13 +1057,13 @@
           "notes": [
             {
               "label": "b",
-              "text": "His fall to luxurie and idolatrie is recorded. <i>3. Reg, 11</i>.",
+              "text": "His fall to luxurie and idolatrie is recorded. 3. <i>Reg,</i> 11.",
               "kind": "gloss"
             }
           ]
         }
       ],
-      "summary": "The Queene of Saba admireth Salomons wiſdom, 9. giueth, and receiueth presents. 13. Of the great ſtore of treaſure which is yearely brought in, 13. king Salomon maketh pretious armour, 17. a throne, 20. and plate. 24. Other kinges ſend him giftes, ſo he abundeth in glorie, and riches. 29. After fourtie yeares reigne he dieth, and his ſonne Roboam ſuccedeth."
+      "summary": "The Queene of Saba admireth Salomons wiſdom, 9. giueth, and receiueth preſents. 13. Of the great ſtore of treaſure which is yearely brought in, 13. king Salomon maketh pretious armour, 17. a throne, 20. and plate. 24. Other kinges ſend him giftes, ſo he abundeth in glorie, and riches. 29. After fourtie yeares reigne he dieth, and his ſonne Roboam ſuccedeth."
     },
     {
       "chapter": 10,
@@ -1077,7 +1079,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The ſecond part. Diviſion of the kingdom. Davids iſſue reigning only in two tribes, which alſo are carried captive into Babylon.",
+              "text": "The ſecond part. Diuiſion of the kingdom. Dauids iſſue reigning only in two tribes, which alſo are caried captiue into Babylon.",
               "kind": "head"
             }
           ]
@@ -1349,7 +1351,7 @@
         },
         {
           "verse": 2,
-          "text": "Thtee yeares reigned he in Ieruſalem, and his mothers name was Michaia, the daughter of Vriel of Gabaa: there was warre betwen Abias and Ieroboam."
+          "text": "Three yeares reigned he in Ieruſalem, and his mothers name was Michaia, the daughter of Vriel of Gabaa: there was warre betwen Abias and Ieroboam."
         },
         {
           "verse": 3,
@@ -1461,7 +1463,7 @@
         },
         {
           "verse": 3,
-          "text": ".and brake the ſtatues, and cut downe the groues."
+          "text": ". and brake the ſtatues, and cut downe the groues."
         },
         {
           "verse": 4,
@@ -1497,7 +1499,7 @@
         },
         {
           "verse": 12,
-          "text": "Our Lord therfore tertified the Æthiopians before Aſa and Iuda: and the Æthiopians fled."
+          "text": "Our Lord therfore terrified the Æthiopians before Aſa and Iuda: and the Æthiopians fled."
         },
         {
           "verse": 13,
@@ -1668,7 +1670,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Iuſt punishment with paine of his feete, for iniuriouſly putting Gods prophet in fetters. v. 10. So God punished him temporally, for that and other paſſionate ſinnes: and he died in good ſtate, for his hart was perfect al his dayes, <i>(Chap 15. v, 17</i>.) that is, moſt part of his life, eſpecially in his laſt dayes.",
+              "text": "Iuſt punishment with paine of his feete, for iniuriouſly putting Gods prophet in fetters. v. 10. So God punished him temporally, for that and other paſſionate ſinnes: and he died in good ſtate, for his hart was perfect al his dayes, <i>(Chap</i> 15. <i>v,</i> 17.) that is, moſt part of his life, eſpecially in his laſt dayes.",
               "kind": "gloss"
             }
           ]
@@ -1713,7 +1715,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Good, workes approued by new benefites from God, as a reward, therof do geue more hope & confidence to procede from vertue to vertue. <i>5. Tho. li. de regimine Regum</i>.",
+              "text": "Good, workes approued by new benefites from God, as a reward, therof do geue more hope & confidence to procede from vertue to vertue. 5. <i>Tho. li. de regimine Regum</i>.",
               "kind": "gloss"
             }
           ]
@@ -1790,7 +1792,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "For this he was iuſtly reprehended, but his ſimple intention diminished his fault, and ſo he was more eaſily pardoned, & for his good workes otherwiſe donne in Gods ſeruice. <i>ch. 19. 3</i>.",
+              "text": "For this he was iuſtly reprehended, but his ſimple intention diminished his fault, and ſo he was more eaſily pardoned, & for his good workes otherwiſe donne in Gods ſeruice. <i>ch.</i> 19. 3.",
               "kind": "gloss"
             }
           ]
@@ -1841,7 +1843,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "See Annotation. <i>3 Reg. 22. v. 15</i>.",
+              "text": "See Annotation. 3 <i>Reg.</i> 22. <i>v.</i> 15.",
               "kind": "gloss"
             }
           ]
@@ -1942,7 +1944,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Preciſian Donatiſtes holding it vnlauful to conuerſe with ſinners amongſt other Scriptures alleaged this reprehenſion of Ioſaphat for his ſocietie with Achab. To whom <i>s. Auguſtin</i> anſwereth, that he was not blamed for other conuerſation with Achab, but for ayding him, and ioyning with him in the act of ſinne, when he contemning Micheas the true prophete of God, and beleuing falſe prophetes went to battel wherin both kinges offended, but with difference; ſo one was ſlaine though he ſemed to be ſecure, the other was ſaued in great danger, and repenting was pardoned. <i>li. 2. c. 18. cont. epiſt Parmen</i>.",
+              "text": "Preciſian Donatiſtes holding it vnlauful to conuerſe with ſinners amongſt other Scriptures alleaged this reprehenſion of Ioſaphat for his ſocietie with Achab. To whom <i>s. Auguſtin</i> anſwereth, that he was not blamed for other conuerſation with Achab, but for ayding him, and ioyning with him in the act of ſinne, when he contemning Micheas the true prophete of God, and beleuing falſe prophetes went to battel wherin both kinges offended, but with difference; ſo one was ſlaine though he ſemed to be ſecure, the other was ſaued in great danger, and repenting was pardoned. <i>li.</i> 2. <i>c.</i> 18. <i>cont. epiſt Parmen</i>.",
               "kind": "gloss"
             }
           ]
@@ -1985,7 +1987,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "A moſt plaine diſtinction of ſpiritual and temporal authoritie and offices, not inſtituted by Ioſaphat, nor anie other king, but by God himſelf. <i>Deut. 17. Num. 27</i>.",
+              "text": "A moſt plaine diſtinction of ſpiritual and temporal authoritie and offices, not inſtituted by Ioſaphat, nor anie other king, but by God himſelf. <i>Deut.</i> 17. <i>Num.</i> 27.",
               "kind": "gloss"
             }
           ]
@@ -2021,7 +2023,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Example of pilgremage to holie places, becauſe it pleaſeth Go to heare the prayers of good people rather in one place then in another <i>ch. 6. 7. &c</i>.",
+              "text": "Example of pilgremage to holie places, becauſe it pleaſeth Go to heare the prayers of good people rather in one place then in another <i>ch.</i> 6. 7. <i>&c</i>.",
               "kind": "gloss"
             }
           ]
@@ -2092,7 +2094,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Faith is the fundation of al good workes. <i>Heb. 11</i>. but not ſufficient to ſaluation without other vertues, and therefore they not only beleued but alſo faſted and prayed, and where nede required fought with weapons, though at this time it pleaſed God to fight for them. <i>See Ioſue 23</i>.",
+              "text": "Faith is the fundation of al good workes. <i>Heb.</i> 11. but not ſufficient to ſaluation without other vertues, and therefore they not only beleued but alſo faſted and prayed, and where nede required fought with weapons, though at this time it pleaſed God to fight for them. <i>See Ioſue</i> 23.",
               "kind": "gloss"
             }
           ]
@@ -2238,7 +2240,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Elias was aſſumpted from ordinarie conuerſation with mortal men the eighttenth yeare of king Ioſaphat <i>4. Reg. 2.3</i>. who reigned twentie fiue yeares <i>3. Reg. 22. v. 42</i>. So he ſhewed this ſpecial care of Ioram and his kingdom, after his aſſumption ſeuen yeares.",
+              "text": "Elias was aſſumpted from ordinarie conuerſation with mortal men the eighttenth yeare of king Ioſaphat 4. <i>Reg.</i> 2.3. who reigned twentie fiue yeares 3. <i>Reg.</i> 22. <i>v.</i> 42. So he ſhewed this ſpecial care of Ioram and his kingdom, after his aſſumption ſeuen yeares.",
               "kind": "gloss"
             }
           ]
@@ -2292,11 +2294,11 @@
         },
         {
           "verse": 2,
-          "text": "Two and <na>(a)</na> fourrie yeares old was Ocohzias when he began to reigne, and he reigned one yeare in Ieruſalem, and the name of his mother was Athalia the daughter of Amri.",
+          "text": "Two and <na>(a)</na> fourtie yeares old was Ocohzias when he began to reigne, and he reigned one yeare in Ieruſalem, and the name of his mother was Athalia the daughter of Amri.",
           "notes": [
             {
               "label": "a",
-              "text": "To wit when he beganne to reigne alone: for he reigned together with his father at the age of 22. <i>4. Reg. 8. v. 26</i>. And after his fathers death but one <i>yeare</i>.",
+              "text": "To wit when he beganne to reigne alone: for he reigned together with his father at the age of 22. 4. <i>Reg.</i> 8. <i>v.</i> 26. And after his fathers death but one <i>yeare</i>.",
               "kind": "gloss"
             }
           ],
@@ -2321,7 +2323,7 @@
         },
         {
           "verse": 6,
-          "text": "Wbo returned to be cured into Iezrael: for he had taken manie woundes in the foreſayd battel. Therfore Ochozias the ſonne of Ioram king of Iuda, went downe te viſit Ioram the ſonne of Achab in Iezrael being ſicke."
+          "text": "Who returned to be cured into Iezrael: for he had taken manie woundes in the foreſayd battel. Therfore Ochozias the ſonne of Ioram king of Iuda, went downe te viſit Ioram the ſonne of Achab in Iezrael being ſicke."
         },
         {
           "verse": 7,
@@ -2333,11 +2335,11 @@
         },
         {
           "verse": 9,
-          "text": "Searching alſo for Ochozias himſelf, he tooke him lying hid in Samaria: and being brought vnto him, he killed him, and they buried him: becauſe he was the ſonne of Ioſaphat, who had ſought our Lord in al his hart <na>(b)</na> neither was rhere anie more hope that anie ſhould reigne of the ſtocke of Ochozias.",
+          "text": "Searching alſo for Ochozias himſelf, he tooke him lying hid in Samaria: and being brought vnto him, he killed him, and they buried him: becauſe he was the ſonne of Ioſaphat, who had ſought our Lord in al his hart <na>(b)</na> neither was there anie more hope that anie ſhould reigne of the ſtocke of Ochozias.",
           "notes": [
             {
               "label": "b",
-              "text": "Human hope failed, but Gods prouidence vſed meanes to conſerue ſome of Dauids iſſue to ſitte in his throne. yea to continue the <i>ſucceſſion til Chriſt. Mat. 1</i>.",
+              "text": "Human hope failed, but Gods prouidence vſed meanes to conſerue ſome of Dauids iſſue to ſitte in his throne. yea to continue the <i>ſucceſſion til Chriſt. Mat.</i> 1.",
               "kind": "gloss"
             }
           ]
@@ -2394,8 +2396,9 @@
           "notes": [
             {
               "label": "1",
-              "text": "<i>the weekelie watch</i>.",
-              "kind": "gloss"
+              "text": "<i>the vvekelie vvatch</i>.",
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -2413,7 +2416,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "In caſe of right and neceſſitie we ſee here what the high Pricſt could do and did by his authoritie: who otherwiſe intermedled not in the kings affayres. <i>ch. 19. v. 11</i>,",
+              "text": "In caſe of right and neceſſitie we ſee here what the high Prieſt could do and did by his authoritie: who otherwiſe intermedled not in the kings affayres. <i>ch.</i> 19. <i>v.</i> 11,",
               "kind": "gloss"
             }
           ]
@@ -2462,7 +2465,8 @@
             {
               "label": "1",
               "text": "<i>ſimulacra</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -2483,7 +2487,7 @@
           "text": "And al the people of the land reioyſed, & the citie was quiet: moreouer Athalia was ſlayne with the ſword."
         }
       ],
-      "summary": "Ioiada the Hiegh prieſt annoynteth and crowneth Ioas king. 12. cauſeth Athalia to be ſlaine, 16. idolatrie to be deſtroyed. 18. and Gods ſeruice adnanced."
+      "summary": "Ioiada the Hiegh prieſt annoynteth and crowneth Ioas king. 12. cauſeth Athalia to be ſlaine, 16. idolatrie to be deſtroyed. 18. and Gods ſeruice aduanced."
     },
     {
       "chapter": 24,
@@ -2514,7 +2518,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "By the law euerie one payed yearly halfe a ſicle, towards the repayring of the tabernacle and ſo afterwardes of the temple. <i>Ex,30</i>.",
+              "text": "By the law euerie one payed yearly halfe a ſicle, towards the repayring of the tabernacle and ſo afterwardes of the temple. <i>Ex,</i>30.",
               "kind": "gloss"
             }
           ]
@@ -2589,7 +2593,7 @@
         },
         {
           "verse": 22,
-          "text": "And Ioas the king did not remember the mercie, that Ioiada his fathet had done with him, but he killed his ſonne. Who when he died, ſayd: Our Lord ſee, and require it."
+          "text": "And Ioas the king did not remember the mercie, that Ioiada his father had done with him, but he killed his ſonne. Who when he died, ſayd: Our Lord ſee, and require it."
         },
         {
           "verse": 23,
@@ -2601,7 +2605,7 @@
         },
         {
           "verse": 25,
-          "text": "And departing they left him in great diſeaſes: and his ſetuantes roſe agaynſt him, <na>(b)</na> for reuenge of the bloud of the ſonne of Ioiada the prieſt, & they ſlewe him in his bed, & he dyed: and they buried him in the Citie of Dauid, but not in the kinges ſepulchres.",
+          "text": "And departing they left him in great diſeaſes: and his ſeruantes roſe agaynſt him, <na>(b)</na> for reuenge of the bloud of the ſonne of Ioiada the prieſt, & they ſlewe him in his bed, & he dyed: and they buried him in the Citie of Dauid, but not in the kinges ſepulchres.",
           "notes": [
             {
               "label": "b",
@@ -2786,7 +2790,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "So long as this king obſerued the ordinance of God to be directed by the high prieſt <i>Nu. 27. v. 21</i>. he proſpered in his affayres.",
+              "text": "So long as this king obſerued the ordinance of God to be directed by the high prieſt <i>Nu.</i> 27. <i>v.</i> 21. he proſpered in his affayres.",
               "kind": "gloss"
             }
           ]
@@ -2813,7 +2817,7 @@
         },
         {
           "verse": 11,
-          "text": "And the hoſt of his warriers, which went forth to battels, was vnder the hand of Ichiel the ſcribe, & Maaſias the doctor, and vnder the hand of Hananias, who was of the kinges dukes."
+          "text": "And the hoſt of his warriers, which went forth to battels, was vnder the hand of Iehiel the ſcribe, & Maaſias the doctor, and vnder the hand of Hananias, who was of the kinges dukes."
         },
         {
           "verse": 12,
@@ -2852,11 +2856,11 @@
         },
         {
           "verse": 19,
-          "text": "And Ozias being angrie, and holding in his hand the cenſar to burne incenſe, threatned the Prieſtes. And fotthwith there roſe a leproſie in his forehead before the Prieſtes, in the houſe of our Lord vpon the altar of incenſe."
+          "text": "And Ozias being angrie, and holding in his hand the cenſar to burne incenſe, threatned the Prieſtes. And forthwith there roſe a leproſie in his forehead before the Prieſtes, in the houſe of our Lord vpon the altar of incenſe."
         },
         {
           "verse": 20,
-          "text": "And when Azarias tne high Prieſt had beheld him, and al the reſt of the Prieſtes, they ſaw the leproſie in his forehead, and in haſt they thruſt him out. Yea and him ſelf being ſore afrayd, made haſt to goe out, becauſe he felt by and by the plague of our Lord."
+          "text": "And when Azarias the high Prieſt had beheld him, and al the reſt of the Prieſtes, they ſaw the leproſie in his forehead, and in haſt they thruſt him out. Yea and him ſelf being ſore afrayd, made haſt to goe out, becauſe he felt by and by the plague of our Lord."
         },
         {
           "verse": 21,
@@ -3036,7 +3040,7 @@
         },
         {
           "verse": 24,
-          "text": "Achaz therfore hauing ſpoyled al the veſſels of the houſe of God, and broken them shut the gates of the temple of God, and made him alrars in al the corners of Ieruſalem."
+          "text": "Achaz therfore hauing ſpoyled al the veſſels of the houſe of God, and broken them shut the gates of the temple of God, and made him altars in al the corners of Ieruſalem."
         },
         {
           "verse": 25,
@@ -3111,7 +3115,7 @@
         },
         {
           "verse": 13,
-          "text": "Bu of the children of Eliſaphan, Samri, and Iahiel. Alſo of the children of Aſaph, Zacharias, and Mathanias."
+          "text": "But of the children of Eliſaphan, Samri, and Iahiel. Alſo of the children of Aſaph, Zacharias, and Mathanias."
         },
         {
           "verse": 14,
@@ -3206,7 +3210,7 @@
           "text": "And Ezechias reioyſed, and al the people, becauſe the miniſterie of our Lord was accomplished. For it pleaſed them that the thing should be done of a ſoden."
         }
       ],
-      "summary": "Ezechias repayreth the Temple, and diuine ſeruiee 5. Zelouſly exhorteth offenders to repentance, 12. the Temple is purified in ſixtene daies. 18. the king and nobles offer hoſtes, which the Prieſtes immolate. 25. With ſolemne muſick (ordained by king Dauid) and great ioy of al the people."
+      "summary": "Ezechias repayreth the Temple, and diuine ſeruiee 5. zelouſly exhorteth offenders to repentance, 12. the Temple is purified in ſixtene daies. 18. the king and nobles offer hoſtes, which the Prieſtes immolate. 25. With ſolemne muſick (ordained by king Dauid) and great ioy of al the people."
     },
     {
       "chapter": 30,
@@ -3254,7 +3258,7 @@
         },
         {
           "verse": 10,
-          "text": "Therfore the poſtes went forward ſpedely from citie to citie, through the land of Ephraim, and of Manaſſes, as farre as Zabulon, they mocking and skorning them."
+          "text": "Therfore the poſtes went forward ſpedely from citie to citie, through the land of Ephraim, and of Manaſſes, as farre as Zabulon, they mocking and ſkorning them."
         },
         {
           "verse": 11,
@@ -3294,7 +3298,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Being penitent in hart for their ſinnes, Gods diſpenſation might be ſuppoſed for legal purification in caſe of neceſſitie, which otherwiſe was ſtrictly commanded <i>Leuit. 5. et ſeq. Deut. 27</i>. &c.",
+              "text": "Being penitēt in hart for their ſinnes, Gods diſpenſation might be ſuppoſed for legal purification in caſe of neceſitie, which otherwiſe was ſtrictly commanded <i>Leuit.</i> 5. <i>et ſeq. Deut.</i> 27. &c.",
               "kind": "gloss"
             }
           ]
@@ -3354,7 +3358,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Beſides confeſſion of ſinnes there is alſo confeſſion of Gods excellencie & goodnes",
+              "text": "Beſides confeſſion of ſinnes there is alſo cōfeſſion of Gods excellencie & goodnes",
               "kind": "gloss"
             }
           ]
@@ -3409,7 +3413,7 @@
         },
         {
           "verse": 15,
-          "text": "And vnder his charge Eden, and Beniamin, Ieſue, and Semeias, Amarias alſo, and Sechenias, in the cities of the Prieſtes, that they ſhould faithfnlly diſtribute to their brethren portions, to the leſſer and greater:"
+          "text": "And vnder his charge Eden, and Beniamin, Ieſue, and Semeias, Amarias alſo, and Sechenias, in the cities of the Prieſtes, that they ſhould faithfully diſtribute to their brethren portions, to the leſſer and greater:"
         },
         {
           "verse": 16,
@@ -3593,7 +3597,7 @@
           "text": "And Ezechias ſlept with his fathers, and they buried him in the chiefe ſepulchres of the children of Dauid: and al Iuda celebrated his funeralles, & al the inhabitantes of Ieruſalem: and Manaſſes his ſonne reigned for him."
         }
       ],
-      "summary": "Sennacherib king of Aſſyria inuading Iuda, king Ezechias encorageth the people, and prouideth to defend the countrie. 9. the Aſſyrians threaten the people, and blaſpheme God. 20. Ezechias and Iſaias pray. 21. An Angel deſtroyeth the Aſſyrians armie, ſo their king retiring home, is ſlayne in his idols temple, by his owne ſonnes. 22. Ezechias reigneth in peace, 24. falleth into deadlie ſicknes, but miraculouſly recouereth, offendeth in pryde, and repenteth. 27. is exceding rich, Which he imprudently sheweth to ſtrangers: 32. dieth, and Manaſſes ſuccedeth."
+      "summary": "Sennacherib king of Aſſyria inuading Iuda, king Ezechias encorageth the people, and prouideth to defend the countrie. 9. the Aſſyrians threaten the people, and blaſpheme God. 20. Ezechias and Iſaias pray. 21. An Angel deſtroyeth the Aſſyrians armie, ſo their king retiring home, is ſlayne in his idols temple, by his owne ſonnes. 22. Ezechias reigneth in peace, 24. falleth into deadlie ſicknes, but miraculouſly recouereth, offendeth in pryde, and repenteth. 27. is exceding rich, which he imprudently sheweth to ſtrangers: 32. dieth, and Manaſſes ſuccedeth."
     },
     {
       "chapter": 33,
@@ -3668,7 +3672,7 @@
         },
         {
           "verse": 15,
-          "text": "and he tooke away ſtrange goddes, and the idol out of the houſe of our Lord: the altars alſo which he had made in the mount of the houſe of our Lord, and in Ieruſclem, and he threw al without the citie."
+          "text": "and he tooke away ſtrange goddes, and the idol out of the houſe of our Lord: the altars alſo which he had made in the mount of the houſe of our Lord, and in Ieruſalem, and he threw al without the citie."
         },
         {
           "verse": 16,
@@ -3846,7 +3850,7 @@
         },
         {
           "verse": 27,
-          "text": "and thy bart is mollified, and thou art humbled in the ſight of our Lord for theſe thinges, which are ſpoken againſt this place, and the inhabitantes of Ieruſalem, and reuerencing my face, haſt rent thy garmentes, and wept before me; I alſo baue heard thee, ſayth our Lord."
+          "text": "and thy hart is mollified, and thou art humbled in the ſight of our Lord for theſe thinges, which are ſpoken againſt this place, and the inhabitantes of Ieruſalem, and reuerencing my face, haſt rent thy garmentes, and wept before me; I alſo haue heard thee, ſayth our Lord."
         },
         {
           "verse": 28,
@@ -3861,7 +3865,7 @@
         },
         {
           "verse": 29,
-          "text": "But he calling together al the ancienres of Iuda and Ieruſalem,"
+          "text": "But he calling together al the ancientes of Iuda and Ieruſalem,"
         },
         {
           "verse": 30,
@@ -3891,7 +3895,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "This Phaſe, or Paſch made by Ioſias is famous, partly for that this feaſt had bene omitted ſome yeares, but ſpecially for the great and extraordinarie ſolemnitie made at this time. · 4. Reg. 16.",
+              "text": "This Phaſe, or Paſch made by Ioſias is famous, partly for that this feaſt had bene omitted ſome yeares, but ſpecially for the great and extraordinarie ſolemnitie made at this time.",
               "kind": "gloss"
             },
             {
@@ -4020,7 +4024,7 @@
           "text": "his workes alſo the firſt and the laſt, are writen in the Booke of the kinges of Iuda and Iſrael."
         }
       ],
-      "summary": "Ioſias celebrateth a meſt Solemne Paſch. 20. Is ſlaine by the king of Ægypt, al Iuda lamenting him, 25. moſt ſpecially Ieremias."
+      "summary": "Ioſias celebrateth a moſt Solemne Paſch. 20. Is ſlaine by the king of Ægypt, al Iuda lamenting him, 25. moſt ſpecially Ieremias."
     },
     {
       "chapter": 36,
@@ -4117,7 +4121,7 @@
           "text": "<cr>[1]</cr> That the word of our Lord by the mouth of Ieremie might be accompliſhed, and the land might celebrate their Sabbathes: for al the daies of the deſolation she kept a Sabbath, til the ſeuentie yeares were expyred.",
           "cross_refs": [
             {
-              "text": "Jere. 25."
+              "text": "Iere. 25."
             }
           ],
           "xrefs": [
