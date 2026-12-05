@@ -14,9 +14,10 @@ def test_iter_locs_round_trip():
 
 
 def test_chapters_by_number_not_position():
-    # Tobias starts with a chapter 0 (the preface), so chapter N is not chapters[N - 1]
+    # A book may start with a chapter 0 (Tobias had a stray one until 2026-12-05), so chapter N is not chapters[N - 1]
     store = loc.load_store(paths.DATA, 'tobias')
-    assert store.bj['chapters'][0]['chapter'] == 0
+    store.bj['chapters'].insert(0, {'chapter': 0, 'verses': [{'verse': 1, 'text': 'A preface.'}]})
+    assert loc.resolve(store, '1:1')[0] is store.bj['chapters'][1]['verses'][0]
     for rest, cont, key in loc.iter_locs(store):
         c2, k2 = loc.resolve(store, rest)
         assert c2 is cont and k2 == key, rest
