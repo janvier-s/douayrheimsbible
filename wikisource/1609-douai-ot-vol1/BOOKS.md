@@ -84,8 +84,20 @@ Ledger hygiene: earlier whole-text entries that today's word fixes edit inside a
 - **Page 982:** `cōming` applied by hand (shared page, not regenerable).
 - **Index:** every chapter link now points at the page with the chapter's heading. From Judges on they were one page early, and 2 Paralipomenon 27–28 and Iob 17–18, 25–26 were missing. A second chapter on the same page links its chapter subpage, because an Index may list a page only once. The script is `scripts/wikisource/index_chapters_1609.py`; the text is in `index.wiki`.
 
+## Round 4 (2026-12-05)
+
+- **Candidates scanned:** 294 open words in essays, annotations and margin notes, plus the items the agy sessions had logged in `docs/audits/2026-11-29-ot-vol1-*-open.md`. 219 were boxed or anchored on the scans and read twice by agy (gemini-4-neon-medium). Uncertain readings got a second pair of runs with -high.
+- **Result:** 60 readings changed in `odr-original` (51141d41), mostly abbreviations and spellings the data had modernised (li., lib., Theod., Eccli., geue, ſaieth, maſter, Auguſtin.). Citation digits that are wrong in the data were also fixed in `odr` (Gen 6:3 mn3 22., Gen 37:35 mn3 17., 4 Kgs 5:19 Tit.). In 72 notes and 13 words the print agrees with the data and the XML is wrong.
+- **Joined notes:** 13 notes in Tome 1 joined two margin items with `·`. As the print sets them apart: Exod 24:12 now has its own lectionary note, Job 30:11 and 1 Par 1:24 have their own ∷ notes, and 2 Esd 9:17 has the cross reference `Num 14.` (both datasets). Duplicate citations were dropped from Josue 24:32, 2 Par 35:1, 2 Esd 8:9 and Judith 5:22. The rest are one note across a line or page and stay as they are.
+- **Logged open items closed:** Job 3:7 `not`, Judith 5:27 `vvho`, Tobias 13:22 `is` (data right), the 2 Paralipomenon Argument italics (page 889), Job 38:37 (already starred), and Gen 20:14 `il.` (the print's slip). Job 21:13 and the Job Argument's `cauſes` already matched.
+- **Genesis intros:** rebuilt in `odr-original` from the frozen pages (dd2602a8). The front-matter crops read ſ in Teſtament, laſt, leſt, Chriſtian, so 11 round-s words were set back to ſ in the data and by hand on frozen pages 16–18.
+- **XML edition:** 91 corrections are in `original-douay-rheims-ot` (8a40da4, not pushed).
+- **main:** `static/data/odr-original` is synced from this branch (83b850f9, data only).
+
 ## Open after the review
 
-- **Dataset only, no page:** Genesis intros 1–3 are modernised in the data, while the frozen pages 15–18 are right. Tobias chapter 0 (two verses) is a modernised duplicate of the end of the Tobias Argument, which `intros` holds correctly.
-- **The XML edition:** about 80 places where the scans showed A11777.xml wrong are not yet carried into `original-douay-rheims-ot`.
-- **Not checked specifically:** catchwords and running heads (beyond what lint checks), and annotation titles beyond the word alignment. About 235 open candidates in essays and notes have no OCR boxes.
+- **ſh or sh:** a sample of 12 `shal`/`shalt` on the scans read ſh in 5 and sh in 7, so the print mixes them, and the agy log's "the print always sets ſh" does not hold. Settling it word by word means a scan round of thousands of words. That needs the owner's go-ahead.
+- **Not settled on the crops:** 31 margin notes the band crops could not find (`?`), 4 pairs where the two runs disagree, and 75 candidates with no OCR box. Also from the logs: Tobias 10:3 note a (ſorow/ſorovv, wishing/vviſhing), Leviticus 23:36 note 1 ("of the peace"), 1 Par 6:28 Vaſſeni (ſſ or ſl), Job 8:9 inferre/inſerre, Lev 23:27/34/36 (the XML sets the feast numbers 5. 6. 7. as separate notes or leaves them out).
+- **Joined notes left as they are:** 2 Par 36:22 note b ends "· The end of the fifth age." (probably a trailer line, not the note). Judith 8:5 note a joins its ∷-separated parts with " · " where the print has ∷.
+- **The XML edition:** 27 rows were ambiguous and 39 were skipped by the guards (crop readings that were not single words). The XML-side typos in `2026-11-29-ot-vol1-margin-notes-open.md` (gloric, Hlias, Leutt, Fahiol, nouer, vetrues, …) are not carried over.
+- **Not checked specifically:** catchwords and running heads (beyond what lint checks), and annotation titles beyond the word alignment.
