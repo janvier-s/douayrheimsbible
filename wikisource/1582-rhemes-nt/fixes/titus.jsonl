@@ -30,7 +30,7 @@
 {"id":"titus-3-10a1-a","target":["odr-original"],"loc":"titus 3:10a1","old":"wilfully","new":"vvilfully","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24"}
 {"id":"titus-3-10a1-b","target":["odr-original"],"loc":"titus 3:10a1","old":"peruerſe) with no","new":"peruerſe) vvith no","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24"}
 {"id":"titus-3-10a1-c","target":["odr-original"],"loc":"titus 3:10a1","old":"new","new":"nevv","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24"}
-{"id":"titus-3-10a1-d","target":["odr-original"],"loc":"titus 3:10a1","old":"knowe what they","new":"knowe vvhat they","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24"}
+{"id":"titus-3-10a1-d","target":["odr-original"],"loc":"titus 3:10a1","old":"knowe what they","new":"knowe vvhat they","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24","superseded_by":"titus-3-10a1-knovv-ocr"}
 {"id":"titus-3-10a1-e","target":["odr-original"],"loc":"titus 3:10a1","old":"Church, which doth","new":"Church, vvhich doth","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24"}
 {"id":"titus-3-10a1-f","target":["odr-original"],"loc":"titus 3:10a1","old":"teacheth, when he","new":"teacheth, vvhen he","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24"}
 {"id":"titus-3-11a2-a","target":["odr-original"],"loc":"titus 3:11a2","old":"ſwelling with","new":"ſvvelling vvith","evidence":"detect wvv titus-findings.tsv","date":"2026-11-24"}
