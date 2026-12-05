@@ -153,6 +153,9 @@ def ocr_pages(book, source):
     """[(page id, body, margin)] for the book's argument then its pages. A book without a
     Transkribus split (Matthew) is read on the sancta scans instead: Apple Vision in the 'tk'
     slot, Tesseract in 'ts', page ids 'chapter/n'."""
+    vol_dir = O.volume.load().tk_dir
+    if vol_dir and not (vol_dir / book / 'manifest.json').exists():
+        return cut_ocr_pages(book, source, vol_dir / book)
     if not (O.TK / book / 'manifest.json').exists():
         return scan_ocr_pages(book, source)
     pages = []
@@ -166,6 +169,19 @@ def ocr_pages(book, source):
         tsv = O.TK / book / f"{m['id']}.tsv" if source == 'tk' else third_voter(O.TK / book, m['id'], O.SCAN / book)
         if tsv.exists():
             pages.append((m['id'],) + page_streams(tsv, source, m['id']))
+    return pages
+
+
+def cut_ocr_pages(book, source, bdir):
+    """ocr_pages on a volume's cut pages without a Transkribus manifest (the 1609 OT, volume.json
+    tk_dir): Apple Vision in the 'tk' slot, Tesseract in 'ts', in print order (sources._order_ot_tsvs),
+    page ids the page stems. Both carry Tesseract's TSV layout, so margins go by the column-edge rule."""
+    pages = []
+    for tess in O._order_ot_tsvs(book, bdir, sorted(bdir.glob('*.tess.tsv'))):
+        stem = tess.name[:-len('.tess.tsv')]
+        tsv = bdir / f'{stem}{O.VISION}' if source == 'tk' else tess
+        if tsv.exists():
+            pages.append((stem,) + page_streams(tsv, 'ts', stem))
     return pages
 
 

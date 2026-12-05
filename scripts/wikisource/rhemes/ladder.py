@@ -167,13 +167,19 @@ def xml_tokens(xml_text, book):
     """(main-text tokens, margin-note tokens) of the book's division in A16049.xml, together
     with the Argument divisions printed right before it."""
     root = ET.fromstring(xml_text)
-    name = BOOK_DIV[book]
+    name = BOOK_DIV.get(book)
     parent_of = {c: p for p in root.iter() for c in p}
     if book == 'philemon':
         div = next(d for d in root.iter() if _local(d.tag) == 'div' and d.get('type') == 'argument'
                    and 'PHILEMON' in ((d.find('{http://www.tei-c.org/ns/1.0}head') if d.find('{http://www.tei-c.org/ns/1.0}head') is not None else ET.Element('')).text or ''))
-    else:
+    elif name:
         div = next(d for d in root.iter() if _local(d.tag) == 'div' and d.get('n') == name)
+    else:  # another volume (the 1609 OT): the book key from xmlspan, as xmldiff.xml_chapters finds it
+        from . import xmlspan
+        div = next((d for d in root.iter() if _local(d.tag) == 'div' and d.get('type') in xmlspan._BOOK_TYPES
+                    and xmlspan.book_key(d.get('type', ''), d.get('n', '')) == book), None)
+        if div is None:
+            raise ValueError(f'Book {book} not found')
     sibs = list(parent_of[div])
     i = sibs.index(div)
     j = i

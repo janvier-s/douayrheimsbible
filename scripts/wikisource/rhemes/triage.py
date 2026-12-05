@@ -46,7 +46,8 @@ ROOT = paths.WS
 ACCEPTED = paths.HERE / 'triage-accepted.txt'
 MAC = '\x01'
 CHECKED = {'matthew', 'mark', 'luke', 'john'}  # BOOKS.md: checked against the scans
-BOOKS = list(X.BOOKN)
+_VOL_BOOKS = [b for b, c in sources.load_books().items() if isinstance(c, dict) and 'first' in c]
+BOOKS = _VOL_BOOKS if set(_VOL_BOOKS) - set(X.BOOKN) else list(X.BOOKN)  # the volume's books.json (1609 OT), else the NT
 
 fold_char = text.fold_chars
 
@@ -82,13 +83,21 @@ def fine_xml(raw):
 def xml_verses(ch):
     """{verse: (fine string, notes[(anchor, words, label)])} for one XML chapter, no folding."""
     st = X.Stream()
-    X.walk(ch, st, None)
-    cur, raw, notes = 0, {}, {}
+    has_label = any(X.ln(x) == 'label' and x.get('type') == 'milestone' for x in ch.iter())
+    X.walk(ch, st, None, skip_head=not has_label)
+    cur, raw, notes = (0, {}, {}) if has_label else (1, {1: []}, {1: []})
     for ev in st.ev:
         if ev[0] == 'verse':
             cur = int(re.sub(r'\D', '', ev[1]) or 0) or cur
             raw.setdefault(cur, [])
             notes.setdefault(cur, [])
+        elif ev[0] == 'raw' and not has_label and '†' in ev[1]:  # no verse labels (A11777.xml): † starts a verse
+            first, *rest = ev[1].split('†')
+            raw.setdefault(cur, []).append(first)
+            for seg in rest:
+                cur += 1
+                raw.setdefault(cur, []).append(seg)
+                notes.setdefault(cur, [])
         elif ev[0] == 'raw':
             raw.setdefault(cur, []).append(ev[1])
         elif ev[0] == 'stroke':
@@ -327,6 +336,9 @@ def ocr_key(s):
 
 def ocr_text(book):
     """One spaceless key per OCR file (Transkribus; Matthew only has the sancta-scan Tesseract)."""
+    vol_dir = sources.volume.load().tk_dir
+    if vol_dir:  # a volume's cut pages (the 1609 OT): the Apple Vision text
+        return [(p, ocr_key(sources.tsv_text(p))) for p in sorted((vol_dir / book).glob('*' + sources.VISION))]
     root = SCAN / book if book == 'matthew' else TK / book
     return [(p, ocr_key(p.read_text(errors='replace'))) for p in sorted(root.rglob('*.txt'))]
 
