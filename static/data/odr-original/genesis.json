@@ -4416,7 +4416,8 @@
             {
               "label": "1",
               "text": "<i>vvel of oath</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -5316,7 +5317,8 @@
             {
               "label": "1",
               "text": "The chanel where ſometimes a vehement ſtreame rūneth, ſometimes none at al.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -5327,7 +5329,8 @@
             {
               "label": "1",
               "text": "<i>VVrangling</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -5784,7 +5787,8 @@
             {
               "label": "1",
               "text": "<i>Houſe of God</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -5891,7 +5895,8 @@
             {
               "label": "1",
               "text": "<i>VVithout vvages</i>?",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -6877,7 +6882,8 @@
             {
               "label": "1",
               "text": "<i>An execrable tree</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -8118,7 +8124,8 @@
             {
               "label": "1",
               "text": "Obliuion.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -8129,7 +8136,8 @@
             {
               "label": "1",
               "text": "Fruitful or Grovving.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -8445,7 +8453,8 @@
             {
               "label": "1",
               "text": "<i>Calumniam</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

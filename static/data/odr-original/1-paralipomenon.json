@@ -513,7 +513,8 @@
             {
               "label": "1",
               "text": "<i>dwellings, or reſting places</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -3334,7 +3335,8 @@
             {
               "label": "1",
               "text": "<i>liitle cartes</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -4321,7 +4323,8 @@
             {
               "label": "1",
               "text": "<i>a kind of finne white ſtone</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

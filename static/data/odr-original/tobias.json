@@ -884,7 +884,8 @@
             {
               "label": "1",
               "text": "<i>and liuer. v.</i> 19.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -942,7 +943,8 @@
             {
               "label": "1",
               "text": "<i>and hart v.</i> 8.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

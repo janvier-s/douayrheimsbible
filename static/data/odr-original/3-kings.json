@@ -862,7 +862,8 @@
             {
               "label": "1",
               "text": "<i>Narovv vvithout & broad vvithin</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -1135,12 +1136,14 @@
             {
               "label": "1",
               "text": "<i>* Firmnes.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             },
             {
               "label": "2",
               "text": "<i>* in ſtrength.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -2103,7 +2106,8 @@
             {
               "label": "1",
               "text": "<i>dirtie, or diſpleaſing</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -4093,7 +4097,8 @@
             {
               "label": "1",
               "text": "<i>chap.</i> 22. <i>v.</i> 38.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

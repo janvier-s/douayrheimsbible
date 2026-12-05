@@ -396,7 +396,8 @@
             {
               "label": "1",
               "text": "<i>or pommels</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -595,7 +596,8 @@
             {
               "label": "1",
               "text": "<i>* Baſilicæ.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -2395,7 +2397,8 @@
             {
               "label": "1",
               "text": "<i>the vvekelie vvatch</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -2462,7 +2465,8 @@
             {
               "label": "1",
               "text": "<i>ſimulacra</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

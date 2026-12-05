@@ -1421,7 +1421,8 @@
             {
               "label": "1",
               "text": "<i>mightie Samſon</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -1451,7 +1452,8 @@
             {
               "label": "1",
               "text": "<i>gouernoures. S. Greg</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -3822,7 +3824,8 @@
             {
               "label": "1",
               "text": "<i>iadagh cognouit knevv</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

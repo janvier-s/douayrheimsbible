@@ -61,7 +61,8 @@
         },
         {
           "marker": 14,
-          "text": "<i>Gen.</i> 29. <i>v.</i> 27. <i>Iudic.</i> 14. <i>v.</i> 17."
+          "text": "<i>Gen.</i> 29. <i>v.</i> 27. <i>Iudic.</i> 14. <i>v.</i> 17.",
+          "star": true
         },
         {
           "marker": 15,
