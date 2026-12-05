@@ -63,6 +63,9 @@ def find_text(book_json, anns, loc, check_verse=True):
     if m:
         it = book_json['endMatters'][int(m.group(1))]
         return it, 'title' if m.group(2) else 'text'
+    m = re.fullmatch(r'(\d+)', loc)
+    if m:  # a whole chapter: "<book> N#verses" is a value entry on its verse list (adding or splitting a verse)
+        return _chapter(book_json, int(m.group(1))), 'verses'
     m = re.fullmatch(r'(\d+):sum(?:/n(.+))?', loc)
     if m:
         ch = _chapter(book_json, int(m.group(1)))

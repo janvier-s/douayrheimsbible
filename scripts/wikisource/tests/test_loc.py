@@ -62,3 +62,10 @@ def test_resolve_end_matter():
     assert loc.resolve(store, 'end:0#notes') == (em, 'notes')
     with pytest.raises(ValueError):
         loc.resolve(store, 'end:9')
+
+
+def test_resolve_chapter_verses():
+    # "<book> N#verses": a value entry on a chapter's verse list, for a verse the print adds or splits off
+    store = loc.load_store(paths.DATA, 'john')
+    cont, key = loc.resolve(store, '3#verses')
+    assert key == 'verses' and cont['chapter'] == 3 and cont[key][0]['verse'] == 1
