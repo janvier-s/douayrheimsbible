@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||289}}</noinclude><section begin="acts-ch1" />{{outside R|The {{sc|Church}} readeth this book at Matins from Low Sunday unto the 3. Sunday after Ea{{ls}}ter: even as in S. Augu{{ls}}tine's time. See {{ls}}erm. 83 & 93 de Diuer{{ls}}is. to. 10.}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||289}}</noinclude><section begin="acts-ch1" />{{outside R|The {{sc|Church}} readeth this booke at Mattins from Low Sunday unto the 3. Sunday after Ea{{ls}}ter: even as in S. Augu{{ls}}tine's time. See {{ls}}erm. 83 & 93 de Diuer{{ls}}is. to. 10.}}
 {{c|{{xx-larger|THE ACTES OF THE}}}}
 {{c|{{x-larger|APOSTLES.}}}}
 

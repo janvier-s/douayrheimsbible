@@ -6,7 +6,7 @@
 
 <section end="1-timothy-ch5" /><section begin="1-timothy-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|class=dro-summary|1=''Vvhat to teach {{ls}}eruants.'' 3 ''If any teach again{{ls}}t the doctrine of the Church ob{{ls}}tinately, he doth it of pride and for lucre.'' 11 ''But the Catholike Bi{{ls}}hop mu{{ls}}t follovv vertue, hauing his eie alvvaies to life euerla{{ls}}ting and to the comming of Chri{{ls}}t.'' 17 ''Vvhat to commaund the riche.'' 20 ''Finally, to keepe mo{{ls}}t carefully the Catholike Churches doctrine, vvithout mutation.''}}
+{{c|class=dro-summary|1=''Vvhat to teach {{ls}}eruants.'' 3 ''If any teach again{{ls}}t the doctrine of the Church ob{{ls}}tinately, he doth it of pride and for lucre.'' 11 ''But the Catholike Bi{{ls}}hop mu{{ls}}t folovv vertue, hauing his eie alvvaies to life euerla{{ls}}ting and to the comming of Chri{{ls}}t.'' 17 ''Vvhat to commaund the riche.'' 20 ''Finally, to keepe mo{{ls}}t carefully the Catholike Churches doctrine, vvithout mutation.''}}
 
 {{verse|chapter=6|verse=1|align=float}}{{dropinitial|W}}HOSOEVER are {{ls}}eruantes vnder yoke, let them counte their mai{{ls}}ters vvorthie of al honour: le{{ls}}t the name of our Lord and his doctrine be bla{{ls}}phemed. {{verse|chapter=6|verse=2|align=float}}† But they that haue faithful mai{{ls}}ters, let them not contemne them becau{{ls}}e they are brethren, but {{ls}}erue the rather, becau{{ls}}e they be faithful and beloued, vvhich are partakers of the benefite. The{{ls}}e things teache and exhort.
 

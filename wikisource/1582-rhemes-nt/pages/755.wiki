@@ -4,7 +4,7 @@
 
 <section end="apocalypse-ch15" /><section begin="apocalypse-ch16" />{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
-{{c|class=dro-summary|1=''Vpon the povvring out of the {{ls}}euen cuppes of Gods vvrath, on the land, the {{ls}}ea, the fountaines, the {{ls}}eat of the bea{{ls}}t, Euphrâtes and the aire: there ari{{ls}}e {{ls}}undrie plagues in the vvorld.''}}
+{{c|class=dro-summary|1=''Vpon the pouring out of the {{ls}}euen cuppes of Gods vvrath, on the land, the {{ls}}ea, the fountaines, the {{ls}}eat of the bea{{ls}}t, Euphrâtes and the aire: there ari{{ls}}e {{ls}}undrie plagues in the vvorld.''}}
 
 {{verse|chapter=16|verse=1|align=float}}{{dropinitial|A}}ND I heard a great voice out of the temple, {{ls}}aying to the {{ls}}euen Angels: Goe, and poure out the {{ls}}euen vials of the vvrath of God vpon the earth. {{verse|chapter=16|verse=2|align=float}}† And the fir{{ls}}t vvent, and poured out his vial vpon the earth, and there vvas made a cruel and very {{ls}}ore vvound vpon men that had the character of the bea{{ls}}t: and vpon them that adored the image thereof.
 
