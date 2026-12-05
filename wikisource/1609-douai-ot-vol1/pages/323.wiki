@@ -2,6 +2,6 @@
 
 <section end="leviticus-ch20" /><section begin="leviticus-ch21" />{{c|{{larger|{{sc|{{Chapter|21|Chap. XXI.}}}}}}}}
 
-{{c|class=dro-summary|1=''At what funerals Prie{{ls}}ts may not be pre{{ls}}ent.'' 7. ''VVhat women they may not marie,'' 9. ''a prie{{ls}}ts daughter committing fornication mu{{ls}}t be burned.'' 10. ''The high Priest shal not vncouer his head, nor rent his garment, nor be pre{{ls}}ent at anie funeral, nor at al goe forth of the holie place.'' 13. ''When he marieth he must take a virgin.'' 16. ''None that hath a blemish in his bodie (though he be of Aarons {{ls}}tock) shal mini{{ls}}ter in the Sanctuarie, nor approch to the Altar.''}}
+{{c|class=dro-summary|1=''At what funerals Prie{{ls}}ts may not be pre{{ls}}ent.'' 7. ''VVhat wemen they may not marie,'' 9. ''a prie{{ls}}ts daughter committing fornication mu{{ls}}t be burned.'' 10. ''The high Priest shal not vncouer his head, nor rent his garment, nor be pre{{ls}}ent at anie funeral, nor at al goe forth of the holie place.'' 13. ''When he marieth he must take a virgin.'' 16. ''None that hath a blemish in his bodie (though he be of Aarons {{ls}}tock) shal mini{{ls}}ter in the Sanctuarie, nor approch to the Altar.''}}
 {{nop}}<section end="leviticus-ch21" /><noinclude>{{continues|OVR}}
 {{sidenotes end}}</noinclude>
