@@ -2195,8 +2195,9 @@
             },
             {
               "label": "1",
-              "text": "A wonderful thing, that a Quene vpon fame of a mans wiſdom traueled ſo farre to heare him ſpeake, and to ſee his gouernment. but it was Gods inſpiration, to ſignifie by this figure, that the Church of Chriſt should be gathered of the Gentiles in al nations. Kinges, Quenes & moſt potent Princes alſo ſubmitting themſelues to Chriſt. <i>Iſaie.</i> 49.",
-              "kind": "gloss"
+              "text": "A wonderful thing, that a Quene vpon fame of a mans wiſdom traueled ſo farre to heare him ſpeake, and to ſee his gouernment, but it was Gods inſpiration, to ſignifie by this figure, that the Church of Chriſt ſhould be gathered of the Gentiles in al nations. Kiges, Quenes & moſt potent Princes alſo ſubmitting themſelues to Chriſt. <i>Iſaie.</i> 49.",
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

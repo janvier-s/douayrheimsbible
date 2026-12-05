@@ -1396,25 +1396,32 @@
           "text": "He hath <cr>[1]</cr> led me and brought me agayne ſafe, he <cr>[2]</cr> receiued the money of Gabelus, he <cr>[3]</cr> cauſed me to haue my wife, and the <cr>[4]</cr> euil ſpirit he chaſed from her, he <cr>[5]</cr> made ioy vnto her parentes, my ſelf he <cr>[6]</cr> deliuered from being deuoured of the fish, <cr>[7]</cr> thee alſo he hath made to ſee the light of heauen, and we are replenished with <na>(a)</na> al good things by him. What can we geue him worthie for theſe things?",
           "cross_refs": [
             {
-              "text": "1."
+              "text": "1",
+              "star": true
             },
             {
-              "text": "2."
+              "text": "2. 3",
+              "star": true
             },
             {
-              "text": "3."
+              "text": "",
+              "star": true
             },
             {
-              "text": "4."
+              "text": "4. 5",
+              "star": true
             },
             {
-              "text": "5."
+              "text": "",
+              "star": true
             },
             {
-              "text": "6."
+              "text": "6",
+              "star": true
             },
             {
-              "text": "7."
+              "text": "7",
+              "star": true
             }
           ],
           "notes": [
