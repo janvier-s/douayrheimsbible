@@ -1188,7 +1188,7 @@ def render_verse(v, ch, run=None):
 
 def star_text(t):
     """A starred note's margin text: the print repeats the * at its head ('* a peece of braſſe.',
-    '* A wonderful thing', '* Sandalia.'; owner 2026-12-05). Text that already has it is left alone."""
+    '* A wonderful thing', '* Sandalia.'; owner 2026-12-05; the 1582 NT too). Text that already has it is left alone."""
     return t if re.match(r'\s*(?:<i>)?\s*\*', t) else '* ' + t
 
 
@@ -1238,7 +1238,6 @@ def render_annotation(a, ch=None, ai=None, run=None):
     before = ''.join('{{MOUTER|' + n['text'] + '}}' for n in a.get('notes', []) if n.get('place') == 'before')
     mns = [(k, n) for k, n in enumerate(a.get('notes', [])) if n.get('place') != 'before']
 
-    ot = run is not None and run.vol.unstarred_refs  # the 1609 OT repeats a note's * in the margin; the 1582 NT does not
     def mn(m):
         k, n = mns.pop(0) if mns else (None, None)
         if not n:
@@ -1248,7 +1247,7 @@ def render_annotation(a, ch=None, ai=None, run=None):
         # or upright leading numerals ("1. <i>Cor.</i> 7.", "18, 1. 21, 36.")
         if (re.match(r'\s*(?:\* |[a-z] )?(?:\(?\d+[.,:;]?\s*)*<i>', n['text'])
                 or re.fullmatch(r'\s*(?:\* )?\d+,\s*\d[\d.,:;\s]*', n['text'])) and (book_name, ch, ai, k) not in OUTER_NOTES:
-            return f'⟦mn:{k}⟧' + '{{MINNER|' + (star_text(n['text']) if n.get('star') and ot else n['text']) + '}}' + ('* ' if n.get('star') else '')
+            return f'⟦mn:{k}⟧' + '{{MINNER|' + (star_text(n['text']) if n.get('star') else n['text']) + '}}' + ('* ' if n.get('star') else '')
         return f'⟦mn:{k}⟧' + '{{MOUTER|' + n['text'] + '}}'
 
     # the margin marker sits outside the text line: no space before it ahead of punctuation ("ground</i> <mn>[3]</mn>.")
