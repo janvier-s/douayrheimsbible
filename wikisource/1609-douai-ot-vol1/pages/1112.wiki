@@ -2,7 +2,7 @@
 
 <section end="job-ch28" /><section begin="job-ch29" />{{c|{{larger|{{sc|{{Chapter|29|Chap. XXIX.}}}}}}}}
 
-{{c|class=dro-summary|1=''Againe Iob recounteth Gods former benefites, as wel his grace, wherby he did good workes,'' 5. ''as temporal pro{{ls}}peritie.'' 9. ''and wi{{ls}}dome aboue other princes.''}}
+{{c|class=dro-summary|1=''Againe Iob recounteth Gods former benefites, as Wel his grace, wherby he did good workes,'' 5. ''as temporal pro{{ls}}peritie.'' 9. ''and wi{{ls}}dome aboue other princes.''}}
 
 {{verse|chapter=29|verse=1|align=float|notext=1, 2}}{{outside L|∷ Parables are not only {{ls}}imilitudes of thinges but al{{ls}}o pithie and profound {{ls}}entences {{ls}}uch as Iob, Salomon, and other wi{{ls}}e{{ls}}t men vttered.}}{{dropinitial|I}}O{{sc|b}} al{{ls}}o added, taking {{sup|∷}} his parable, and {{ls}}ayd: {{verse|chapter=29|verse=2|align=float|notext=}}† Who wil grant me, that I may be according to the former monethes, according to the daies in which God kept me?
 
