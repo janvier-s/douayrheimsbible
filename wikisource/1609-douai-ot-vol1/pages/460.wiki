@@ -2,6 +2,6 @@
 
 <section end="deuteronomy-ch21" /><section begin="deuteronomy-ch22" />{{c|{{larger|{{sc|{{Chapter|22|Chap. XXII.}}}}}}}}
 
-{{c|class=dro-summary|1=''Pietie towardes neighboures.'' 5. ''Neither {{ls}}exe may v{{ls}}e the apparel of the other.'' 6. ''Crueltie to be auoided euen towardes birdes,'' 8. ''batlement about the roofe af a hou{{ls}}e.'' 9. ''Things of diuers kindes not to be mixed.'' 12. ''cordes in the hemes of a cloke.'' 13. ''Trial and punishment of adulterie and of deflowring virgines.'' 30. ''the {{ls}}onne may not marie his {{ls}}tepmother.''}}
+{{c|class=dro-summary|1=''Pietie towardes neighboures.'' 5. ''neither {{ls}}exe may v{{ls}}e the apparel of the other.'' 6. ''crueltie to be auoided euen towardes birdes,'' 8. ''batlement about the roofe af a hou{{ls}}e.'' 9. ''Things of diuers kindes not to be mixed.'' 12. ''cordes in the hemes of a cloke.'' 13. ''Trial and punishment of adulterie and of deflowring virgines.'' 30. ''the {{ls}}onne may not marie his {{ls}}tepmother.''}}
 {{nop}}<section end="deuteronomy-ch22" /><noinclude>{{continues|THOV}}
 {{sidenotes end}}</noinclude>
