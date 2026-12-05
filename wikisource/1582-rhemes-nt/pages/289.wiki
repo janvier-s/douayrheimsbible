@@ -10,6 +10,6 @@
 
 <section end="john-ch14" /><section begin="john-ch15" />{{c|{{larger|{{sc|{{Chapter|15|Chap. XV.}}}}}}}}
 
-{{c|class=dro-summary|1=''He exhorteth them to abide in him (that is, his Church, being the true vine, and not the Synagogue of the Ievves any more)'' 9 ''and in his loue, louing one an other, and keeping his commaundements:'' 13 ''{{ls}}hewing hovv much he accounteth of them, by this that he dieth for them,'' 15 ''and reuealeth vnto them the {{ls}}ecretes of heauen,'' 17 ''and appointeth their fruite to be perpetual:'' 18 ''confirming them al{{ls}}o again{{ls}}t the per{{ls}}ecutions and hatred of the ob{{ls}}tinate Iewes.''}}
+{{c|class=dro-summary|1=''He exhorteth them to abide in him (that is, his Church, being the true vine, and not the Synagogue of the Ievves any more)'' 9 ''and in his loue, louing one an other, and keeping his commaundements:'' 13 ''{{ls}}hevving hovv much he accounteth of them, by this that he dieth for them,'' 15 ''and reuealeth vnto them the {{ls}}ecretes of heauen,'' 17 ''and appointeth their fruite to be perpetual:'' 18 ''confirming them al{{ls}}o again{{ls}}t the per{{ls}}ecutions and hatred of the ob{{ls}}tinate Iewes.''}}
 {{nop}}<section end="john-ch15" /><noinclude>{{continues|I AM}}
 {{sidenotes end}}</noinclude>
