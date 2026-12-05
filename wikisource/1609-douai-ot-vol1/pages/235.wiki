@@ -4,7 +4,7 @@
 
 1. ''This day.''] The{{outside R|Agreement of old and new my{{ls}}teries.}} fir{{ls}}t day of the third moneth the children of I{{ls}}rael came into the de{{ls}}ert of Sinai. So counting 16. dayes remaining of the fir{{ls}}t moneth when they parted from Ægypt, al the {{ls}}econd moneth of 30. dayes, this fir{{ls}}t day of the third moneth, and three dayes more, in which they were {{ls}}anctified by washing and other ceremonies (v. 10.) the Law was geuen the fifteth day, in figure of the Law of Chri{{ls}}t, promulgated on whit{{ls}}unday, the fifteth day after our Redemption. VVherby we {{ls}}ee meruelous corre{{ls}}pondence of diuine My{{ls}}teries, in the old and new Te{{ls}}tament. ''S. Augu{{ls}}tin Epi{{ls}}t.'' 119. ''c.'' 16.
 
-<section end="exodus-ch19" /><section begin="exodus-ch20" />{{outside R|{{sc|The}} third part of this book, containing Divine Laws, Moral, Ceremonial, & Iudicial.}}{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
+<section end="exodus-ch19" /><section begin="exodus-ch20" />{{outside R|{{sc|The}} third part of this booke, containing Diuine Lawes, Moral, Ceremonial, & Iudicial.}}{{c|{{larger|{{sc|{{Chapter|20|Chap. XX.}}}}}}}}
 
 {{c|class=dro-summary|1=''Moy{{ls}}es receiueth the Decologue or tenne commandments of God, for al the people.'' 23. ''With repetition that they shal not make fal{{ls}}e goddes, nor make Altares but of earth, or vnhewed {{ls}}tone, and without {{ls}}teppes.''}}
 {{nop}}<section end="exodus-ch20" /><noinclude>{{continues|AND}}

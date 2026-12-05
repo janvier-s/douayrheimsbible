@@ -1046,7 +1046,7 @@ SPLIT_NOTES = {
     ('genesis', 145): ('by Gods ', ('par', 'ticular', 'particular')),
     # 1609 Douai OT Vol. 1 — Exodus (verified on scans)
     ('exodus', 198): 'bea{{ls}}ts thought',
-    ('exodus', 244): 'being founded',
+    ('exodus', 244): 'being foūded',
     ('exodus', 256): ('The fir{{ls}}t ', ('pre', 'paration', 'preparation')),
     ('exodus', 263): 'Gods promi{{ls}}e,',
     ('exodus', 267): 'Bapti{{ls}}me be lo{{ls}}t,',
@@ -1071,7 +1071,7 @@ SPLIT_NOTES = {
     ('deuteronomy', 480): ('they were ', ('a', 'bundantly', 'abundantly')),
     # 1609 Douai OT Vol. 1 — Josue (verified on scans)
     ('josue', 493): 'that Io{{ls}}ue',
-    ('josue', 503): 'thou{{ls}}and were',
+    ('josue', 503): 'thou{{ls}}ād were',
     ('josue', 506): 'dore of the tabernacle,',
     # 1609 Douai OT Vol. 1 — Judges (verified on scans)
     ('judges', 539): 'lawfully offered in other',
