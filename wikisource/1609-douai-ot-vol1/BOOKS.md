@@ -98,6 +98,8 @@ Ledger hygiene: earlier whole-text entries that today's word fixes edit inside a
 
 ## Open after the review
 
+Everything that needs the scans, with page links for the owner, is in [docs/audits/2026-12-05-ot-vol1-scan-queue.md](../../docs/audits/2026-12-05-ot-vol1-scan-queue.md).
+
 - **ſh sweep, part 2:** about 2,070 words are not read yet (agy's quota ran out; it resets about 2026-12-10), among them all of Genesis and 3 Kings, plus 236 `?` and 7 split readings. Resume from `~/facsimiles/ot-review-2026-12/sh`: delete the empty `ask/run*.tsv`, rerun `one.sh` over the sheets (two runs), then `python3 -I ~/facsimiles/ot-review-2026-12/sh/mkfix.py ~/facsimiles/ot-review-2026-12/sh/ask ~/facsimiles/ot-review-2026-12/wb --write` from the repo. It skips words already done. Then `fix apply --write`, regenerate and post.
 - **Not settled on the crops:** about 50 of the round-4 candidates (list and boxes in `~/facsimiles/ot-review-2026-12/u/verdict2.tsv`, `OPEN` rows); from the logs, 1 Par 6:28 Vaſſeni (ſſ or ſl) and Job 8:9 inferre/inſerre.
 - **Joined notes left as they are:** 2 Par 36:22 note b ends "· The end of the fifth age." (probably a trailer line, not the note). Judith 8:5 note a joins its ∷-separated parts with " · " where the print has ∷.
