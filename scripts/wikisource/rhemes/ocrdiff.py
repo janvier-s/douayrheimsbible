@@ -22,7 +22,7 @@ without one (Matthew) votes Apple Vision against Tesseract on the sancta scans, 
 """
 from pathlib import Path
 from collections import Counter, defaultdict
-import difflib, json, re, sys
+import difflib, functools, json, re, sys
 
 from . import paths, sources as O
 from .transkribus import tag_margins, PAGE_W
@@ -90,6 +90,7 @@ def attested(w):
     return key(clean_ocr(w)) in _ATTESTED
 
 
+@functools.lru_cache(maxsize=1 << 18)
 def ratio(a, b):
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() if a and b else 0.0
 
