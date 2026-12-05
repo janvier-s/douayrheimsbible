@@ -45,3 +45,14 @@ State on 2026-11-21. Update it by hand when a book's state changes.
 The NT-wide passes fixed one class of error across the whole NT without reading each book in full: variant readings, lectionary notes (vpon → vpō), annotation margin notes, and a few one-offs.
 
 History: the per-book rounds for Matthew to John are in [docs/audits/2026-11-17-books-log.md](../../docs/audits/2026-11-17-books-log.md), and the reconciliation of all six books in [docs/audits/2026-11-21-phase1-reconcile.md](../../docs/audits/2026-11-21-phase1-reconcile.md). Open items are listed at the end of [RULES.md](RULES.md#open-items).
+
+## Review against the print (2026-12-05)
+
+The NT was reviewed the way the 1609 OT Vol. 1 was, with no scan reading beyond a spot-check. Everything that needs the scans, with page links, is in [docs/audits/2026-12-05-nt-scan-queue.md](../../docs/audits/2026-12-05-nt-scan-queue.md).
+
+- **The print's `*` notes** (37a307c2, e2e3f35a). In A16049.xml, `<note n="*">` marks a star at the head of the **margin note** (Mark 2:25 on the scan: the text has `ſo *` and the margin has no star; its XML note has no `n`). The data keeps a margin star in the note text (RULES §5.3), and 87 notes already had it. 34 more that were matched to exactly one data note got `* ` (Matthew 1, 2 and 7 citations, Luke 17:26, and annotation notes in John, Acts, 1 Cor, Col, 2 Thes, Hebrews). The NT `star: true` notes that c2c3046f gave a margin star are for the owner to check, because the XML and the Mark 2:25 scan suggest the margin has none.
+- **Joined notes** (2a2c2c45). 46 notes joined a citation (or a Greek word) to the gloss with `·`. In 42 of them the joined part was already the verse's cross reference or note, so the page printed it twice. The copy is dropped in odr-original (odr never had it). Apoc 18:7, 19:13 and 20:7 cross references follow the XML and both OCRs (`Eſ.`, `Eſ. 63`, `Ezec.`). Four are left for the scans.
+- **Margin headings.** 31 headings (the Holy Week days in Luke and John; Acts topics such as "Contrition.", "Theudas.") print as `∷` glosses, but the XML sets them with no mark. This is for the owner to decide on three pages (queue §1).
+- **Words** (e2e3f35a, aaabc87e). `rh.py diff ocr` was run on every book. Applied where the XML and both OCRs agree against the data: 108 words, mostly spellings that had been modernised in annotations, summaries and Arguments, and 1,022 w → vv in Luke, John, Acts, Romans, James and 1–2 Peter. Two readings that contradict earlier scan reads were left alone.
+- **ſh against sh:** every s before h in the data is ſ. The pixel test settles 3,438 words as ſ. The OT's round-s threshold does not hold here, so 1,573 crops wait for agy (queue §2).
+- Posted: 17 pages for the `*` round, then 254 pages for the joined notes and the words (2026-12-05).
