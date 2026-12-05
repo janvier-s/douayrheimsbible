@@ -69,16 +69,11 @@ Ledger hygiene: earlier whole-text entries that today's word fixes edit inside a
 
 - **Verse numbering follows the scan, not the Vulgate.** Exod 27 gets the print's verse 22 ("It shal be a perpetual obſeruance"), through a new value entry `exodus 27#verses`. In Lev 11, 46 now begins at "You shal be holie"; the † before "This is the lawe" has no number, like Lev 6:18. Both datasets.
 - **The print's `*` notes.** A11777.xml sets 225 margin notes `n="*"`, apart from its 2,655 `∷` notes. 56 of those in Tome 1 were placed on their data note and given `star: true`, so the page prints the `*` in the text and the note in the inner margin (4 Kings 18:4 `therof * Noheſtan.`, `* a peece of braſſe.`). Left out: the Esther letters (C, D, …), Tobias 12:3 (one note numbered 1–7), and 4 placements whose note text disagreed. About 10 more in Tome 1 could not be placed, mostly where the XML has an inline Latin or Hebrew gloss after the starred word; they are listed below for hand work.
-- **`*` notes still to place by hand** (A11777 `n="*"` in Tome 1 that the mapping could not tie to a data note; check each on a crop, then a `#star` value entry, or a new note where the data has none):
-  - "Vvorthie, or comparable in dignitie." at "in themſelues are not \* condigne to the glorie" (an essay or annotation; the data's wording differs, not found).
-  - "Pſal. 98. v. 6." at "prophete in function, a \* prieſt and in powre" (1 Kings annotation; not found).
-  - Exodus 21:2 "gratis" ("goe out free \* gratis, paying nothing"): the XML sets the Latin inline after the starred word; the data has no note.
-  - 3 Kings 7 article, margin note [94] "Iudic. 3." at "\* ſauiours": placed, but the note text disagreed.
-  - 3 Kings 10:11 "thyine trees": the XML's note there reads "A wonderful thing, that a Quene vpon fame…" (it belongs to 10:1); find the print's note on the crop.
-  - Judith 10:3 "\* ſandalia, pantofles": the gloss is inline in the XML; the data has no note.
-  - Tobias 12:3: one cross reference numbered 1–7 in the margin, starred seven times in the text.
-  - Esther: the lettered cross references to the Greek additions (B–M) and the notes "The Greke of the 72. Interpreters." and "Except the 72." (chapters 10–16).
-  - Job 17:13 "\* ſeol, infernus, hel": the gloss is inline in the XML; the data has no note.
+- **`*` notes placed by hand.** Since 2026-12-05 a starred note repeats its `*` at the head of the margin note, in the OT and the NT (`generate.star_text`; owner). From the owner's readings of the scans: Exodus 21:2 `* Paying nothing.`, Judith 10:3 `* Sandalia.`, Job 17:13 `* Seol Ἀδὴς Infernus.` (all were ∷ notes); 3 Kings 10:1 `* A wonderful thing…` (`gouernment, but`, `ſhould`, the misprint `Kiges` kept; the XML keys it at 10:12, the data's 10:1 anchor is kept); Tobias 12:3, seven `*` in the text and the margin numbers grouped by line, `1` / `2. 3` / `4. 5` / `6` / `7`. The "Vvorthie, or comparable in dignitie." note is on frozen page 12 already.
+- **`*` notes still to check on the scan:**
+  - Page 191 ([scan](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/191)), Exodus essay: "in function a \* Prieſt": the margin note "Pſal. 98. v. 6." is missing.
+  - Page 734 ([scan](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/734)), 3 Kings 7 article: "\* Sauiours" with the note "Iudic. 3.": is it starred?
+  - Esther, pages 1072–1078 ([1072](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1072), [1073](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1073), [1074](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1074), [1075](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1075), [1076](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1076), [1078](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1078)): the lettered references to the Greek additions (A–M, e.g. "\* B chap. 1. v. 1.", "\* D ch. 3. v. 1.", "\* F ch. 3. v. 14.", "\* H ch 13. v. 8.", "\* K ch. 5. v. 2.", "\* Lch. 16. v. 1."), "\* The Greke of the 72. Interpreters." (page 1072, missing), and "Except the 72." (1072 as ∷, 1074 as \*).
 - **Notes across pages** (4 Kings 18:4, Josue 9:14): the first page holds the whole note in `<includeonly>`, so the transclusion is joined. The next page shows the rest between `<noinclude>` tags.
 - **Josue 9:14/notea:** `tabernacle.` (owner's reading). 1 Kings 15:22 and 23:9 are kept as they are (owner).
 - **Page 982:** `cōming` applied by hand (shared page, not regenerable).
@@ -94,10 +89,17 @@ Ledger hygiene: earlier whole-text entries that today's word fixes edit inside a
 - **XML edition:** 91 corrections are in `original-douay-rheims-ot` (8a40da4, not pushed).
 - **main:** `static/data/odr-original` is synced from this branch (83b850f9, data only).
 
+## Round 5 (2026-12-05)
+
+- **Leviticus 23** (pages 327–329): each feast number 1.–7. stands centred over its ∷ note, as printed; they are `kind: head` notes now. 23:3's "1." was a citation mark and its note was lost: "The Sabbath in memorie that God created al things in ſix daies & reſted the ſeuenth." is back (both datasets). 23:36 reads "memorie of peace" as printed.
+- **Tobias 10:3 note a:** `ſorovv`, `vvishing`, roman `S.`.
+- **Open candidates:** the ~110 left after round 4 were boxed again on the scans (each item's own sentence as OCR context, both OCRs; essay notes through the essay words at their marker) and read twice by agy: 26 readings changed (9158b693), 19 confirm the data, about 50 still open (wrong box or no box).
+- **ſh sweep, part 1** (efa46f64, owner's go-ahead): a pixel test (the s glyph's top against the h's top) settles 3,594 round s; 4,665 other sh/ſh words went to agy, two runs each. 921 round s are the print's ſ and are changed (`odr-original`). agy's calls were checked on 35 random crops, 35 agree. 367 pages reposted.
+
 ## Open after the review
 
-- **ſh or sh:** a sample of 12 `shal`/`shalt` on the scans read ſh in 5 and sh in 7, so the print mixes them, and the agy log's "the print always sets ſh" does not hold. Settling it word by word means a scan round of thousands of words. That needs the owner's go-ahead.
-- **Not settled on the crops:** 31 margin notes the band crops could not find (`?`), 4 pairs where the two runs disagree, and 75 candidates with no OCR box. Also from the logs: Tobias 10:3 note a (ſorow/ſorovv, wishing/vviſhing), Leviticus 23:36 note 1 ("of the peace"), 1 Par 6:28 Vaſſeni (ſſ or ſl), Job 8:9 inferre/inſerre, Lev 23:27/34/36 (the XML sets the feast numbers 5. 6. 7. as separate notes or leaves them out).
+- **ſh sweep, part 2:** about 2,070 words are not read yet (agy's quota ran out; it resets about 2026-12-10), among them all of Genesis and 3 Kings, plus 236 `?` and 7 split readings. Resume from `~/facsimiles/ot-review-2026-12/sh`: delete the empty `ask/run*.tsv`, rerun `one.sh` over the sheets (two runs), then `python3 -I ~/facsimiles/ot-review-2026-12/sh/mkfix.py ~/facsimiles/ot-review-2026-12/sh/ask ~/facsimiles/ot-review-2026-12/wb --write` from the repo. It skips words already done. Then `fix apply --write`, regenerate and post.
+- **Not settled on the crops:** about 50 of the round-4 candidates (list and boxes in `~/facsimiles/ot-review-2026-12/u/verdict2.tsv`, `OPEN` rows); from the logs, 1 Par 6:28 Vaſſeni (ſſ or ſl) and Job 8:9 inferre/inſerre.
 - **Joined notes left as they are:** 2 Par 36:22 note b ends "· The end of the fifth age." (probably a trailer line, not the note). Judith 8:5 note a joins its ∷-separated parts with " · " where the print has ∷.
 - **The XML edition:** 27 rows were ambiguous and 39 were skipped by the guards (crop readings that were not single words). The XML-side typos in `2026-11-29-ot-vol1-margin-notes-open.md` (gloric, Hlias, Leutt, Fahiol, nouer, vetrues, …) are not carried over.
 - **Not checked specifically:** catchwords and running heads (beyond what lint checks), and annotation titles beyond the word alignment.
