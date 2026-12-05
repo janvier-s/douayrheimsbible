@@ -1137,7 +1137,7 @@ def render_verse(v, ch, run=None):
     def cr(m):
         i = int(m.group(1)) - 1
         # A blank citation is a bare * in the print with no margin note (Mark 12:38, 13:34): the star alone.
-        star = '' if unstarred else '* '
+        star = '' if unstarred and not (i < len(refs) and refs[i].get('star')) else '* '
         return f'⟦cr:{m.group(1)}⟧' + ('{{MINNER|' + f"''{refs[i]['text']}''" + '}}' if i < len(refs) and refs[i]['text'].strip() else '') + star
 
     np_ = NOTE_PARAGRAPHS.get((book_name, ch, v['verse']))
@@ -1156,7 +1156,7 @@ def render_verse(v, ch, run=None):
         # OT compound <na>(c)[1]</na> often pairs an outer gloss (c) with a numeric Scripture citation ([1])
         if unstarred and lbl.isdigit() and ITALIC_REF.match(n.get('text', '')):
             return tag + '{{MINNER|' + f"''{n['text']}''" + '}}'
-        if (book_name, ch, v['verse'], lbl) in STAR_NOTES:
+        if (book_name, ch, v['verse'], lbl) in STAR_NOTES or n.get('star'):  # the print's * in the text, note in the inner margin
             return tag + '{{MINNER|' + n['text'] + '}}* '
         side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):

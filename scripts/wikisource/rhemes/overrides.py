@@ -1072,7 +1072,7 @@ SPLIT_NOTES = {
     # 1609 Douai OT Vol. 1 — Josue (verified on scans)
     ('josue', 493): 'that Io{{ls}}ue',
     ('josue', 503): 'thou{{ls}}ād were',
-    ('josue', 506): 'dore of the tabernacle,',
+    ('josue', 506): 'dore of the tabernacle.',
     # 1609 Douai OT Vol. 1 — Judges (verified on scans)
     ('judges', 539): 'lawfully offered in other',
     ('judges', 544): 'ble{{ls}}{{ls}}e the le{{ls}}{{ls}}e,',
