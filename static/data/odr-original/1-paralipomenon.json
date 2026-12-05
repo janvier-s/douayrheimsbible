@@ -133,7 +133,14 @@
         },
         {
           "verse": 24,
-          "text": "Sem, Arphaxad, Sale,"
+          "text": "<na>(b)</na> Sem, Arphaxad, Sale,",
+          "notes": [
+            {
+              "label": "b",
+              "text": "As before the right line of Adam to Noe, ſo here from his ſonne Sem to Abram.",
+              "kind": "gloss"
+            }
+          ]
         },
         {
           "verse": 25,
@@ -145,11 +152,11 @@
         },
         {
           "verse": 27,
-          "text": "Abram, this is <na>(b)</na> Abraham.",
+          "text": "Abram, this is <na>(c)</na> Abraham.",
           "notes": [
             {
-              "label": "b",
-              "text": "As before the right line of Adam to Noe, ſo here from his ſonne Sem to Abram. · For myſterie ſake God changed his name to Abraham. <i>Gen.</i> 17.",
+              "label": "c",
+              "text": "For myſterie ſake God changed his name to Abraham. <i>Gen.</i> 17.",
               "kind": "gloss"
             }
           ]
