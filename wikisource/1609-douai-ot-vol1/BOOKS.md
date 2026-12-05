@@ -65,12 +65,17 @@ Every book was checked against A11777.xml and the two OCRs (Apple Vision, Tesser
 
 Ledger hygiene: earlier whole-text entries that today's word fixes edit inside are marked `superseded_by` with the later entry. Each one was checked first to make sure its own change is still in the data.
 
+## Round 3 (owner's answers, 2026-12-05)
+
+- **Verse numbering follows the scan, not the Vulgate.** Exod 27 gets the print's verse 22 ("It shal be a perpetual obſeruance"), through a new value entry `exodus 27#verses`. In Lev 11, 46 now begins at "You shal be holie"; the † before "This is the lawe" has no number, like Lev 6:18. Both datasets.
+- **The print's `*` notes.** A11777.xml sets 225 margin notes `n="*"`, apart from its 2,655 `∷` notes. 56 of those in Tome 1 were placed on their data note and given `star: true`, so the page prints the `*` in the text and the note in the inner margin (4 Kings 18:4 `therof * Noheſtan.`, `* a peece of braſſe.`). Left out: the Esther letters (C, D, …), Tobias 12:3 (one note numbered 1–7), and 4 placements whose note text disagreed. About 10 more in Tome 1 could not be placed, mostly where the XML has an inline Latin or Hebrew gloss after the starred word.
+- **Notes across pages** (4 Kings 18:4, Josue 9:14): the first page holds the whole note in `<includeonly>`, so the transclusion is joined. The next page shows the rest between `<noinclude>` tags.
+- **Josue 9:14/notea:** `tabernacle.` (owner's reading). 1 Kings 15:22 and 23:9 are kept as they are (owner).
+- **Page 982:** `cōming` applied by hand (shared page, not regenerable).
+- **Index:** every chapter link now points at the page with the chapter's heading. From Judges on they were one page early, and 2 Paralipomenon 27–28 and Iob 17–18, 25–26 were missing. A second chapter on the same page links its chapter subpage, because an Index may list a page only once. The script is `scripts/wikisource/index_chapters_1609.py`; the text is in `index.wiki`.
+
 ## Open after the review
 
-- **Verse numbering that differs from the Vulgate count.** The print has a † and a margin number here that the data lacks, so following the print would add a verse: Exod 27:21 (the print's 22 at "It shal be a perpetual obſeruance") and Lev 11:45–47 (the print's 46 at "You shal be holie"). Owner's decision.
-- **A † without its own number, data kept:** Lev 6:18 ("† It shal be"). 2 Kings 14:12–13 has two †s on the line numbered 13; the data follows the Vulgate.
-- **Verse starts the print does not mark, data kept (Vulgate):** Lev 17:4, Judith 4:6.
-- **Note citations not settled** (the note runs past the crop): 1 Kings 15:22/noted (15 or 25), 23:9/notea (28 or 18), 4 Kings 18:4/notea (14 or 4), Josue 9:14/notea (17 or 27).
-- **Page 982:** `cōming` in the 2 Esdras Argument waits for the shared-page generation.
-- **Dataset only, no page:** the Genesis intros 1–3 are modernised in the data (the frozen front pages 1–20 are right), and the Tobias 0:1 note never reaches a page.
+- **Dataset only, no page:** Genesis intros 1–3 are modernised in the data, while the frozen pages 15–18 are right. Tobias chapter 0 (two verses) is a modernised duplicate of the end of the Tobias Argument, which `intros` holds correctly.
+- **The XML edition:** about 80 places where the scans showed A11777.xml wrong are not yet carried into `original-douay-rheims-ot`.
 - **Not checked specifically:** catchwords and running heads (beyond what lint checks), and annotation titles beyond the word alignment. About 235 open candidates in essays and notes have no OCR boxes.
