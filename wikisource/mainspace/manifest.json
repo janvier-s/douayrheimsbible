@@ -1,7 +1,7 @@
 {
  "Bible (Douay-Rheims Original)": {
-  "revid": 16508476,
-  "sha1": "0ad510fd71c2c66163862893f76d202ccdee7493",
+  "revid": 16517079,
+  "sha1": "c4ce8b723a33e4c225e1b8dbc3fbac6beda9cd88",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/1 Corinthians": {
@@ -90,8 +90,8 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/1 Esdras": {
-  "revid": 16506325,
-  "sha1": "4bd4eacef956ea07e630e01ede7fe336caab9264",
+  "revid": 16517065,
+  "sha1": "d7c55e9f3eaf7b4e7dd63de769372f954396342f",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/1 Esdras/Chapter 1": {
@@ -850,8 +850,8 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/2 Paralipomenon": {
-  "revid": 16506489,
-  "sha1": "6e224dc7a91c131762f459445e9148698b68270f",
+  "revid": 16517066,
+  "sha1": "b1321e57f6da6f38cf0b17fa951ae923c7ecc09f",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/2 Paralipomenon/Chapter 1": {
@@ -1000,8 +1000,8 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/2 Paralipomenon/Chapter 36": {
-  "revid": 16506532,
-  "sha1": "b2dd0317778a5b09e0238ac58e034af3c114aafb",
+  "revid": 16517067,
+  "sha1": "d27d01887d0aa42963aa66e89a53d0b90cd0e956",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/2 Paralipomenon/Chapter 4": {
@@ -1105,8 +1105,8 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/3 Kings": {
-  "revid": 16506543,
-  "sha1": "5c90b63749395aa1b82585640bad8c35f9ff1e33",
+  "revid": 16517068,
+  "sha1": "4e19deb4b5d637a8c3881e48e8cdbd8b28ad8ec7",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/3 Kings/Chapter 1": {
@@ -1200,13 +1200,13 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/3 Kings/Chapter 6": {
-  "revid": 16506583,
-  "sha1": "f8c1d880c4c4e416f8a184f886c39739ba97ddba",
+  "revid": 16517069,
+  "sha1": "16a149e8e7c3f872f25bc6de0ce79464af97d7d5",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/3 Kings/Chapter 7": {
-  "revid": 16506587,
-  "sha1": "fe57b23d90d72e64c62fc870ecbc37bd8d22f202",
+  "revid": 16517070,
+  "sha1": "d61d784698872813bc650bb5e71a2f15c4d3d664",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/3 Kings/Chapter 8": {
@@ -1217,6 +1217,11 @@
  "Bible (Douay-Rheims Original)/3 Kings/Chapter 9": {
   "revid": 16506591,
   "sha1": "b2de30fb70d58ff0bd79375621f48b3932dc0136",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Kings/The Church and Religion in the Fourth Age": {
+  "revid": 16517080,
+  "sha1": "a9ac64236aae30fa85f263bbdf0379d1fdbdb58f",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/4 Kings": {
@@ -1945,8 +1950,8 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Exodus": {
-  "revid": 16506803,
-  "sha1": "524c9ccb5ff29a8966f8de7d8a6581da77c63c1b",
+  "revid": 16517071,
+  "sha1": "85d3e8ab22f547e89bbc5ec189be33bb6ecc47ee",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Exodus/Chapter 1": {
@@ -1980,13 +1985,13 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Exodus/Chapter 15": {
-  "revid": 16506817,
-  "sha1": "8f8c4eaf714f6fd406172d8bd85500355a70bfb7",
+  "revid": 16517072,
+  "sha1": "b42eb99612a76ca4d5130c94637978811ba820a2",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Exodus/Chapter 16": {
-  "revid": 16506818,
-  "sha1": "5f19adeac4bc3fddac588f753047bd9301ca75e4",
+  "revid": 16517073,
+  "sha1": "d5f14102a1a4bc094308a47c851d82c4bc648738",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Exodus/Chapter 17": {
@@ -2149,6 +2154,11 @@
   "sha1": "fc5460ef840a526b0e0e84d48e54abe214d61b26",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Exodus/The Church and Religion in the Third Age": {
+  "revid": 16517081,
+  "sha1": "e65811fb7dfaf94528238eee4a1542e56cd3d566",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Explication of Certain Words": {
   "revid": 16506878,
   "sha1": "0abc98ce578499b65660498d4c1e83546d02c0fb",
@@ -2190,8 +2200,8 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis": {
-  "revid": 16506882,
-  "sha1": "3445260da30ff3677afdd3a4d8a08e561b029558",
+  "revid": 16517074,
+  "sha1": "e9a1cce8edc3531c28873399961cca6905adba40",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis/Chapter 1": {
@@ -2205,13 +2215,13 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis/Chapter 11": {
-  "revid": 16506888,
-  "sha1": "9cdf07af70d9f36e04159ce4ed9dfe456d38022c",
+  "revid": 16517075,
+  "sha1": "bc15a243820adedef6765b2d2953db6240625d84",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis/Chapter 12": {
-  "revid": 16506890,
-  "sha1": "38da946cc51b77910b8043e8aad4b16d3917dd1b",
+  "revid": 16517076,
+  "sha1": "243ac73c52b9c2da6f962eb81d2a25c5f02c5809",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis/Chapter 13": {
@@ -2430,18 +2440,28 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis/Chapter 7": {
-  "revid": 16506978,
-  "sha1": "e757354ff20837d885e2ab1eddb409e70caa9300",
+  "revid": 16517077,
+  "sha1": "53740efd3f45a1d1629a926ee859f6ef45096676",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis/Chapter 8": {
-  "revid": 16506979,
-  "sha1": "fe2a166eb00a257133a6a20b9d537afb1b9aa0fb",
+  "revid": 16517078,
+  "sha1": "09c0b453cdb1eac0a5d08de85f160fad86b61fb2",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Genesis/Chapter 9": {
   "revid": 16506981,
   "sha1": "39c743c62d5773bb31292e909d7d2031ff125fe4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Genesis/The Church and Religion in the First Age": {
+  "revid": 16517082,
+  "sha1": "df3927ec009f04be29a3d3117d0cd95ac9c38c2d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Genesis/The Church and Religion in the Second Age": {
+  "revid": 16517083,
+  "sha1": "43a2738442a35d4918f2645e0a9480cc011999ef",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Hebrews": {
@@ -4067,6 +4087,11 @@
  "Bible (Douay-Rheims Original)/Tables after the Acts": {
   "revid": 16508455,
   "sha1": "c5326ba61f6d0e8b9805e579999fa2a42ff9187a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/The Church and Religion in the Fifth Age": {
+  "revid": 16517084,
+  "sha1": "098388657f4b62bf675e6e3f9b57856be150307b",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Titus": {
