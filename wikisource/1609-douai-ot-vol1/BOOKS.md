@@ -68,7 +68,17 @@ Ledger hygiene: earlier whole-text entries that today's word fixes edit inside a
 ## Round 3 (owner's answers, 2026-12-05)
 
 - **Verse numbering follows the scan, not the Vulgate.** Exod 27 gets the print's verse 22 ("It shal be a perpetual obſeruance"), through a new value entry `exodus 27#verses`. In Lev 11, 46 now begins at "You shal be holie"; the † before "This is the lawe" has no number, like Lev 6:18. Both datasets.
-- **The print's `*` notes.** A11777.xml sets 225 margin notes `n="*"`, apart from its 2,655 `∷` notes. 56 of those in Tome 1 were placed on their data note and given `star: true`, so the page prints the `*` in the text and the note in the inner margin (4 Kings 18:4 `therof * Noheſtan.`, `* a peece of braſſe.`). Left out: the Esther letters (C, D, …), Tobias 12:3 (one note numbered 1–7), and 4 placements whose note text disagreed. About 10 more in Tome 1 could not be placed, mostly where the XML has an inline Latin or Hebrew gloss after the starred word.
+- **The print's `*` notes.** A11777.xml sets 225 margin notes `n="*"`, apart from its 2,655 `∷` notes. 56 of those in Tome 1 were placed on their data note and given `star: true`, so the page prints the `*` in the text and the note in the inner margin (4 Kings 18:4 `therof * Noheſtan.`, `* a peece of braſſe.`). Left out: the Esther letters (C, D, …), Tobias 12:3 (one note numbered 1–7), and 4 placements whose note text disagreed. About 10 more in Tome 1 could not be placed, mostly where the XML has an inline Latin or Hebrew gloss after the starred word; they are listed below for hand work.
+- **`*` notes still to place by hand** (A11777 `n="*"` in Tome 1 that the mapping could not tie to a data note; check each on a crop, then a `#star` value entry, or a new note where the data has none):
+  - "Vvorthie, or comparable in dignitie." at "in themſelues are not \* condigne to the glorie" (an essay or annotation; the data's wording differs, not found).
+  - "Pſal. 98. v. 6." at "prophete in function, a \* prieſt and in powre" (1 Kings annotation; not found).
+  - Exodus 21:2 "gratis" ("goe out free \* gratis, paying nothing"): the XML sets the Latin inline after the starred word; the data has no note.
+  - 3 Kings 7 article, margin note [94] "Iudic. 3." at "\* ſauiours": placed, but the note text disagreed.
+  - 3 Kings 10:11 "thyine trees": the XML's note there reads "A wonderful thing, that a Quene vpon fame…" (it belongs to 10:1); find the print's note on the crop.
+  - Judith 10:3 "\* ſandalia, pantofles": the gloss is inline in the XML; the data has no note.
+  - Tobias 12:3: one cross reference numbered 1–7 in the margin, starred seven times in the text.
+  - Esther: the lettered cross references to the Greek additions (B–M) and the notes "The Greke of the 72. Interpreters." and "Except the 72." (chapters 10–16).
+  - Job 17:13 "\* ſeol, infernus, hel": the gloss is inline in the XML; the data has no note.
 - **Notes across pages** (4 Kings 18:4, Josue 9:14): the first page holds the whole note in `<includeonly>`, so the transclusion is joined. The next page shows the rest between `<noinclude>` tags.
 - **Josue 9:14/notea:** `tabernacle.` (owner's reading). 1 Kings 15:22 and 23:9 are kept as they are (owner).
 - **Page 982:** `cōming` applied by hand (shared page, not regenerable).
