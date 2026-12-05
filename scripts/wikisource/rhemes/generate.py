@@ -981,7 +981,7 @@ def build_stream(book, ann, run=None):
                      and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t))))
             tag = '{{MINNER|' if is_in else '{{MOUTER|'
             return tag + finish(t, run=run) + '}}' + ('* ' if t.startswith('*') else '')
-        arg_ital = (book_name in ('1-corinthians', 'judges', 'ruth', '1-kings', '2-kings', '4-kings'))  # italic trailing Arguments
+        arg_ital = (book_name in ('1-corinthians', 'judges', 'ruth', '1-kings', '2-kings', '4-kings', '1-paralipomenon'))  # italic trailing Arguments
         paras = render_argument_paras(intro, 0 if arg_ital else 1, mark, run=run)
         p0 = SEC + head + '\n\n' + paras[0]
         tt0 = tokens_of(p0, ch=ch_num, kind='ann')
