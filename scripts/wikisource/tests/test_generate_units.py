@@ -650,3 +650,18 @@ def test_argument_letters_sup_and_note_lines():
     assert out['text'] == 'the <sup>b</sup> ſonne of Zebedee, <sup>a</sup> whom he loued'
     assert out['notes'][0]['text'] == 'Hier. in Catal.{{br}}a Io. 21, 20.{{br}}b Mat. 4, 21.'
     assert intro['text'].startswith('the b ')  # the data is not changed
+
+
+def test_cross_page_merge(tmp_path):
+    """Verse v ends p. 1 and v+1 opens p. 2: each Page: keeps its number; transcluded, v+1 reads "v, v+1"."""
+    from rhemes.generate import cross_page_merge
+    from rhemes import text
+    (tmp_path / '1.wiki').write_text('<noinclude>h</noinclude>a {{verse|chapter=12|verse=2|align=float}}† b<noinclude>f</noinclude>')
+    (tmp_path / '2.wiki').write_text('<noinclude>h</noinclude>c {{verse|chapter=12|verse=3|align=float|notext=3, 4}}† d<noinclude>f</noinclude>')
+    cross_page_merge(tmp_path, range(1, 2), 12, 2)
+    a, b = (tmp_path / '1.wiki').read_text(), (tmp_path / '2.wiki').read_text()
+    assert '{{verse|chapter=12|verse=2|align=float<includeonly>|notext=</includeonly>}}' in a
+    assert '{{verse|chapter=12|verse=3|align=float|notext=<includeonly>2, </includeonly>3, 4}}' in b
+    assert '{{verse|chapter=12|verse=3|align=float|notext=3, 4}}' in text.page_view(b)
+    with pytest.raises(ValueError):
+        cross_page_merge(tmp_path, range(1, 2), 9, 9)

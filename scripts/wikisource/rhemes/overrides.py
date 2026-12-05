@@ -979,6 +979,13 @@ FORCE_MERGE = {
     ('jude', 1, 2),
 }
 
+# (book, chapter, verse) at the foot of a page whose float number overlaps the next verse's at the top of the
+# next page, once the two pages run together in the main namespace (one line of the 456px column). Each Page:
+# keeps its own number; transcluded, the first shows none and the second "v, v+1" (cross_page_merge).
+# Found by the same rendering as FORCE_MERGE (2026-12-05).
+CROSS_PAGE_MERGE = {('genesis', 24, 64), ('genesis', 36, 4), ('1-paralipomenon', 6, 25), ('2-esdras', 12, 2),
+                    ('job', 30, 9), ('mark', 1, 12), ('mark', 1, 33), ('1-timothy', 4, 7)}
+
 # Verses the print begins without a † or a margin number (the data divides them as the Vulgate does):
 # (book, chapter, verse). The page keeps the verse anchor, without the †.
 UNMARKED_VERSES = {('judith', 4, 6)}  # p. 1014 (wiki 1034): no † or 6 before 'that they should take'; the margin goes 5, 7

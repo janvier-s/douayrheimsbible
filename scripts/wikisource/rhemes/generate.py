@@ -16,7 +16,8 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED)
+                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED,
+                        CROSS_PAGE_MERGE)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -1353,6 +1354,36 @@ def join_carried_note(out, wiki, tail):
     f1.write_text(h1 + b1[:m1.start()] + '<noinclude>' + m1.group(0) + '</noinclude>' + b1[m1.end():] + t1)
 
 
+_PAGE_FLOAT = re.compile(r'\{\{verse\|chapter=(\d+)\|verse=(\d+)\|align=float(?:\|notext=([^{}]*))?\}\}')
+
+
+def cross_page_merge(out, wikis, ch, v):
+    """Verse v ends one page and v+1 opens the next, and their float numbers share a line once the pages are
+    transcluded together (CROSS_PAGE_MERGE). Each Page: keeps its own number; transcluded, v's is empty and
+    v+1's reads "v, v+1" (<includeonly>, as a carried note's rest)."""
+    for n in wikis:
+        a, b = Path(out) / f'{n}.wiki', Path(out) / f'{n + 1}.wiki'
+        if not (a.exists() and b.exists()):
+            continue
+        ta, tb = a.read_text(), b.read_text()
+        last = list(_PAGE_FLOAT.finditer(ta))
+        if not last or (last[-1].group(1), last[-1].group(2)) != (str(ch), str(v)):
+            continue
+        first = _PAGE_FLOAT.search(tb)
+        if not first or (first.group(1), first.group(2)) != (str(ch), str(v + 1)) or last[-1].group(3) is not None:
+            raise ValueError(f'CROSS_PAGE_MERGE {ch}:{v}: p. {n} must end with a plain float {ch}:{v} and p. {n + 1} '
+                             f'open with {ch}:{v + 1}')
+        m = last[-1]
+        ta = ta[:m.start()] + f'{{{{verse|chapter={ch}|verse={v}|align=float<includeonly>|notext=</includeonly>}}}}' + ta[m.end():]
+        label = first.group(3) if first.group(3) is not None else str(v + 1)
+        tb = (tb[:first.start()] + f'{{{{verse|chapter={ch}|verse={v + 1}|align=float|notext=<includeonly>{v}, </includeonly>{label}}}}}'
+              + tb[first.end():])
+        a.write_text(ta)
+        b.write_text(tb)
+        return
+    raise ValueError(f'CROSS_PAGE_MERGE {ch}:{v}: no page ends with that verse')
+
+
 def split_margin_note(page_body, spec):
     """Split a margin note that overflows onto page N+1 in the 1582 print (SPLIT_NOTES).
     Returns (updated_page_body, carried_remainder)."""
@@ -1754,6 +1785,9 @@ def main(argv):
     for (bk, wiki), tail in CARRIED_NOTES.items():
         if bk == run.book and run.first < wiki < run.first + len(pages):
             join_carried_note(run.out, wiki, tail)
+    for bk, ch, v in sorted(CROSS_PAGE_MERGE):
+        if bk == run.book:
+            cross_page_merge(run.out, range(run.first, run.first + len(pages)), ch, v)
     guard = page_guard(run, pages, shift_bodies, cfg_raw, maxp)
     if qa_warnings:
         report.append('\nQA warnings (check before proofing):')

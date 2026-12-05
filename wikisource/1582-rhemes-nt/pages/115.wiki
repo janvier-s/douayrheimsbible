@@ -10,5 +10,5 @@
 
 {{verse|chapter=1|verse=9|align=float}}† And it came to pa{{ls}}{{ls}}e: in tho{{ls}}e daies came {{sc|Iesvs}} from Nazareth of Galilee: and vvas {{sup|‖}} baptized of Iohn in Iordan. {{verse|chapter=1|verse=10|align=float}}† And forthvvith comming vp out of the vvater, he {{ls}}avv the heauens opened, and {{sup|‖}} the Spirit as a doue de{{ls}}cending, and remaining on him. {{verse|chapter=1|verse=11|align=float}}† And a voice vvas made from heauen, Thou art my beloued {{ls}}onne, in thee I am vvel plea{{ls}}ed.
 
-{{verse|chapter=1|verse=12|align=float}}† And forthvvith * {{outside L|''Mt.'' 4, 1. ''Lu.'' 4, 1.}} the Spirit droue him out into {{sup|‖}} the {{hws|de|de{{ls}}ert.|title=desert.}}<section end="mark-ch1" /><noinclude>{{continues|{{ls}}ert.}}
+{{verse|chapter=1|verse=12|align=float<includeonly>|notext=</includeonly>}}† And forthvvith * {{outside L|''Mt.'' 4, 1. ''Lu.'' 4, 1.}} the Spirit droue him out into {{sup|‖}} the {{hws|de|de{{ls}}ert.|title=desert.}}<section end="mark-ch1" /><noinclude>{{continues|{{ls}}ert.}}
 {{sidenotes end}}</noinclude>
