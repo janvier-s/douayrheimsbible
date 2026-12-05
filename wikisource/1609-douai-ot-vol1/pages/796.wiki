@@ -2,6 +2,6 @@
 
 <section end="4-kings-ch7" /><section begin="4-kings-ch8" />{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
-{{c|class=dro-summary|1=''After {{ls}}enen yeares famine fortold by Eli{{ls}}eus, the Sunamite woman returning home, recouereth her landes and reuenewes.'' 7. ''Eli{{ls}}eus forsheweth the death of Benadad king of Syria, and cruel reigne of Hazael.'' 16. ''Ioram reigning in Iuda, the Idumeans reuolt from him. al{{ls}}o Lobna.'' 23. ''He dieth, and his {{ls}}onne Ochozias {{ls}}ucceedeth.''}}
+{{c|class=dro-summary|1=''After {{ls}}euen yeares famine fortold by Eli{{ls}}eus, the Sunamite woman returning home, recouereth her landes and reuenewes.'' 7. ''Eli{{ls}}eus forsheweth the death of Benadad king of Syria, and cruel reigne of Hazael.'' 16. ''Ioram reigning in Iuda, the Idumeans reuolt from him. al{{ls}}o Lobna.'' 23. ''He dieth, and his {{ls}}onne Ochozias {{ls}}ucceedeth.''}}
 {{nop}}<section end="4-kings-ch8" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>
