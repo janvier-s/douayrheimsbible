@@ -2,7 +2,7 @@
 
 The second tome of the Douai Old Testament (Psalms to 4 Esdras), for [Index:1610 Douai Old Testament.pdf](https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf). The rules are the 1582 NT's ([RULES.md](../1582-rhemes-nt/RULES.md), [PLAYBOOK.md](../1582-rhemes-nt/PLAYBOOK.md)); select this volume with `RHEMES_VOLUME=1610-douai-ot-vol2`.
 
-Status (2026-11-30): set up only. `books.json` and `manifest.json` are empty, no page is generated and nothing is posted.
+Status (2026-11-30): set up only. `books.json` and `manifest.json` are empty, no page is generated and nothing is posted. Before starting a book, read [PLAYBOOK.md](PLAYBOOK.md): it puts every correction Vol. 1 needed after posting in front of the first post.
 
 ## Sources
 
