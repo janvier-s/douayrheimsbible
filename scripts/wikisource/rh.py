@@ -36,6 +36,7 @@ COMMANDS = {
     'agy': ('agyread', []),              # key | calibrate [--models M,…] [--prompts P,…] | read BOOK …         # stars|wvv|longs BOOK … [--out FILE] [--repo R]
     'backmatter': ('backmatter', []),
     'index-chapters': ('indexchapters', []),  # [--index FILE] [--write]: the Index's Chapters: links (1609)
+    'sh-sweep': ('shsweep', []),         # boxes BOOK…|measure|sheets [--round-min R] [--long-band B]|read RUN [--model M]|status|propose [--write] [--dir D]
     'xml-gaps': ('xmlgaps.cli', []),     # extract|align|vote|infer|crops|apply FILE|status --books FIRST..LAST    # [--xml PATH] [--out DIR] [--update-manifest]
 }
 
