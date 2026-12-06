@@ -26,10 +26,10 @@ _OT_BOOKN = {
     'Tobit (Tobias)': 'tobias', 'Judith': 'judith', 'Esther': 'esther', 'Job': 'job',
     'Psalms': 'psalms', 'Proverbs': 'proverbs', 'Ecclesiastes': 'ecclesiastes',
     'Song of Solomon (Canticles)': 'canticle-of-canticles', 'Wisdom': 'wisdom', 'Ecclesiasticus (Sirach)': 'ecclesiasticus',
-    'Isaiah': 'isaias', 'Jeremiah': 'jeremias', 'Lamentations': 'lamentations', 'Baruch': 'baruch',
+    'Isaiah': 'isaie', 'Jeremiah': 'jeremie', 'Lamentations': 'lamentations', 'Baruch': 'baruch',
     'Ezechiel': 'ezechiel', 'Daniel': 'daniel', 'Hosea': 'osee', 'Joel': 'joel', 'Amos': 'amos',
     'Obadiah': 'abdias', 'Jonah': 'jonas', 'Micah': 'micheas', 'Nahum': 'nahum', 'Habbakuk': 'habacuc',
-    'Zephaniah (Sophonias)': 'sophonias', 'Haggai': 'aggeus', 'Zechariah': 'zacharias', 'Malachi': 'malachias',
+    'Zephaniah (Sophonias)': 'sophonias', 'Haggai': 'aggeus', 'Zechariah': 'zacharias', 'Malachi': 'malachie',
     '1 Maccabees': '1-machabees', '2 Maccabees': '2-machabees',
     'Prayer of Manassses': 'prayer-of-manasses', '3 Esdras (1 Esdras)': '3-esdras', '4 Esdras (2 Esdras)': '4-esdras',
 }

@@ -43,13 +43,13 @@ These come from the XML `<pb n>` of each book span, and wiki = printed + offset.
 | canticle-of-canticles                  | 333–342   | 333–342         | mid             |
 | wisdom                                 | 342–372   | 342–372         | mid             |
 | ecclesiasticus                         | 372–451   | 372–451         | mid             |
-| isaias                                 | 451–546   | 451–546         | mid             |
-| jeremias                               | 547–649   | 547–649         |                 |
+| isaie                                  | 451–546   | 451–546         | mid             |
+| jeremie                                | 547–649   | 547–649         |                 |
 | lamentations                           | 650–660   | 650–660         |                 |
 | baruch                                 | 661–674   | 661–674         |                 |
 | ezechiel                               | 674–768   | 674–768         | mid             |
 | daniel                                 | 769–809   | 769–809         |                 |
-| osee … malachias                       | 809–891   | 809–891         | most mid        |
+| osee … malachie                        | 809–891   | 809–891         | most mid        |
 | 1-machabees                            | 893–946   | 893–946         |                 |
 | 2-machabees                            | 946–1004  | 946–1004        | mid             |
 | (Apocrypha divider)                    | –         | 1005            |                 |

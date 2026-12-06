@@ -8,7 +8,7 @@ Order of books (owner): Proverbs first, Psalms last.
 
 ## 0. Decided by the owner (2026-12-06)
 
-- **Book keys:** the data and the site use `isaie`, `jeremie`, `malachie`; renaming the data would break the site's URLs and 23 datasets, so the proposal is that the Wikisource tools (`xmlspan.py`, `mainspace.json`) follow the data instead. To be confirmed by the owner.
+- **Book keys:** the data and the site use `isaie`, `jeremie`, `malachie`, and the Wikisource tools now follow them (`xmlspan.py`, `mainspace.json`); renaming the data would have broken the site's URLs and 23 datasets. The Wikisource titles stay Isaias, Jeremias, Malachias.
 - **The 14 pages other editors made** (1, 2, 15, 331, 333–342; table in [README.md](README.md)) are **not frozen**: they are generated like any page. `rh.py post` still skips each one until it is named in `--adopt-others`, so before the post, diff our page against theirs, report the difference, and pass `--adopt-others` only with the owner's OK. Several are Validated; our post resets them to level 1.
 - **The Psalms preface** (printed pp. 3–14, in A11777's `front-2`, the data's `psalms` intro 0) is generated, not frozen. `xml-gaps --books psalms` does not see it, so check it against the XML `front-2` span by hand.
 - **The 1610 Index CSS:** the owner allows adding the 1609 rules (2-line drop initial, side notes). The file is `styles.css` here; post it with the first Vol. 2 pages, not before, because it also restyles the other editors' pages.
