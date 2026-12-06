@@ -6,14 +6,12 @@ Every command runs as `RHEMES_VOLUME=wikisource/1610-douai-ot-vol2 python3 -I sc
 
 Order of books (owner): Proverbs first, Psalms last.
 
-## 0. Decide once, before the first book (owner)
+## 0. Decided by the owner (2026-12-06)
 
-| Question                                                                                                                                                                                                                  | Why it blocks                                                                                   |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Book keys: the data files are `isaie`, `jeremie`, `malachie`; `rhemes/xmlspan.py` and `mainspace/mainspace.json` say `isaias`, `jeremias`, `malachias`. Rename the data or add an alias in `loc.load_store`?              | `loc.load_store` opens `<book>.json`; no alias exists.                                          |
-| The 14 pages other editors made (1, 2, 15, 331, 333–342; table in [README.md](README.md)) sit inside Psalms, Ecclesiastes, the whole Canticle of Canticles and the start of Wisdom. Keep them frozen and never post them? | Lint gives `E-gap` for a hole in a book's run, so they must be in `pages/` as `source: frozen`. |
-| The Psalms preface (printed pp. 3–14) is in A11777's `front-2`, not the Psalms div, but the data has it as `psalms` intro 0. Generate it or freeze it?                                                                    | `xml-gaps --books psalms` does not see it.                                                      |
-| The 1610 Index CSS (2-line drop initial, notes) belongs to other editors. May we add the 1609 rules?                                                                                                                      | The owner's free hand covers the 1582 Index only.                                               |
+- **Book keys:** the data and the site use `isaie`, `jeremie`, `malachie`; renaming the data would break the site's URLs and 23 datasets, so the proposal is that the Wikisource tools (`xmlspan.py`, `mainspace.json`) follow the data instead. To be confirmed by the owner.
+- **The 14 pages other editors made** (1, 2, 15, 331, 333–342; table in [README.md](README.md)) are **not frozen**: they are generated like any page. `rh.py post` still skips each one until it is named in `--adopt-others`, so before the post, diff our page against theirs, report the difference, and pass `--adopt-others` only with the owner's OK. Several are Validated; our post resets them to level 1.
+- **The Psalms preface** (printed pp. 3–14, in A11777's `front-2`, the data's `psalms` intro 0) is generated, not frozen. `xml-gaps --books psalms` does not see it, so check it against the XML `front-2` span by hand.
+- **The 1610 Index CSS:** the owner allows adding the 1609 rules (2-line drop initial, side notes). The file is `styles.css` here; post it with the first Vol. 2 pages, not before, because it also restyles the other editors' pages.
 
 Housekeeping that needs no decision:
 
