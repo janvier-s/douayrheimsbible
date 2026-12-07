@@ -248,32 +248,44 @@ def build_stream(book, ann):
     return S
 
 
+DROPPED_NOTES = []
+
+
 def render_verse(v, ch):
     raw = v['text']
     for start in sorted({l[0] for l in v.get('lemmas', [])}, reverse=True):
         raw = raw[:start] + '‖ ' + raw[start:]
     refs = [r for r in v.get('cross_refs', []) if r.get('source') != 'sancta']
-    notes = {n['label']: n for n in v.get('notes', [])}
+    notes = {str(n['label']): n for n in v.get('notes', [])}
     variants = set(re.findall(r'<na>\[(\d+)\]</na>\s*<alt>', raw))
+    used_refs = set()
+    used_notes = set()
 
     def cr(m):
         i = int(m.group(1)) - 1
+        used_refs.add(i)
         # A blank citation is a bare * in the print with no margin note (Mark 12:38, 13:34): the star alone.
         return f'⟦cr:{m.group(1)}⟧' + ('{{MINNER|' + f"''{refs[i]['text']}''" + '}}' if i < len(refs) and refs[i]['text'].strip() else '') + '* '
 
-    def na(m):
-        n = notes.get(m.group(1))
+    def emit_note(label):
+        n = notes.get(label)
         if not n:
             return ''
-        tag = f'⟦na:{m.group(1)}⟧'
+        used_notes.add(label)
+        tag = f'⟦na:{label}⟧'
         # A variant reading (the note anchored to an <alt> span) is set in the inner
         # margin with no mark: the print's ` ' around the words are the mark
         # (checked on the scans: 14:3, 19:4, 23:25).
-        if m.group(1) in variants:
+        if label in variants:
             return tag + '{{MINNER|' + n['text'] + '}}'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
             return tag + '{{MOUTER|' + n['text'] + '}}'
         return tag + '{{MOUTER|∷ ' + n['text'] + '}}∷ '
+
+    def na(m):
+        # Support <na>[1]</na>, <na>(a)</na>, and combined OT tags like <na>(a)[1]</na>.
+        labels = re.findall(r'[\[(]([^\])]+)[\])]', m.group(1))
+        return ''.join(emit_note(lbl) for lbl in labels)
 
     # Citations at the very end of the verse are printed in the margin with no * in the text
     # (Matt 15:4 has two).
@@ -282,7 +294,20 @@ def render_verse(v, ch):
                              for c in re.finditer(r'<cr>\[(\d+)\]</cr>', m.group(0)))
     raw = re.sub(r'(?:\s*<cr>\[\d+\]</cr>)+\s*$', crend, raw)
     raw = re.sub(r'<cr>\[(\d+)\]</cr>\s*', cr, raw)
-    raw = re.sub(r'<na>\[(\d+)\]</na>\s*', na, raw)
+    raw = re.sub(r'<na>((?:[\[(][^\])]+[\])])+)</na>\s*', na, raw)
+
+    # Never silently drop notes or cross-refs present in JSON but unanchored in text.
+    for lbl, n in notes.items():
+        if lbl not in used_notes:
+            msg = f'{ch}:{v["verse"]} unrendered note [{lbl}]: {n.get("text", "")[:80]!r}'
+            DROPPED_NOTES.append(msg)
+            print(f'WARNING: {msg}', file=sys.stderr)
+    for i, r in enumerate(refs):
+        if i not in used_refs and r.get('text', '').strip():
+            msg = f'{ch}:{v["verse"]} unrendered cross_ref [{i + 1}]: {r["text"][:80]!r}'
+            DROPPED_NOTES.append(msg)
+            print(f'WARNING: {msg}', file=sys.stderr)
+
     lead = f'{{{{verse|chapter={ch}|verse={v["verse"]}}}}} '
     return lead + raw
 
@@ -874,6 +899,10 @@ def main():
     report.append('\nMacron candidates (page, OCR, ours):')
     for i, raw, ours in MACRON:
         report.append(f'  {FIRST + i} ocr {raw!r}  ours …{ours!r}')
+    if DROPPED_NOTES:
+        report.append(f'\nUnrendered notes / cross_refs ({len(DROPPED_NOTES)}):')
+        for msg in DROPPED_NOTES:
+            report.append(f'  {msg}')
     (OUT / 'report.txt').write_text('\n'.join(report) + '\n')
     print('\n'.join(report[:40]))
 

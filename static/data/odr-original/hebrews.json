@@ -1218,7 +1218,7 @@
         },
         {
           "verse": 5,
-          "text": "that <cr>[1]</cr> ſerue the exampler & ſhadow of heauenly things. As it vvas anſvvered Moyſes, vvhen he finiſhed the tabernacle, <na>[2]</na> See (quod he) that thou make al things according to the exampler vvhich vvas ſhevved thee in the mount.",
+          "text": "that <na>[2]</na> ſerue the exampler & ſhadow of heauenly things. As it vvas anſvvered Moyſes, vvhen he finiſhed the tabernacle, <cr>[1]</cr> See (quod he) that thou make al things according to the exampler vvhich vvas ſhevved thee in the mount.",
           "has_annotation": true,
           "lemmas": [
             [
@@ -2441,7 +2441,7 @@
         },
         {
           "verse": 16,
-          "text": "Leſt there be any fornicator or prophane perſon <cr>[1]</cr> as Eſau: <na>[2]</na> vvho for one diſh of meate ſold his firſt-birth-rightes.",
+          "text": "Leſt there be any fornicator or prophane perſon <na>[2]</na> as Eſau: <cr>[1]</cr> vvho for one diſh of meate ſold his firſt-birth-rightes.",
           "cross_refs": [
             {
               "text": "Gen. 25, 33."
