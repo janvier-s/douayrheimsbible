@@ -10,6 +10,6 @@
 
 <section end="luke-ch15" /><section begin="luke-ch16" />{{c|{{larger|{{sc|{{Chapter|16|Chap. XVI.}}}}}}}}
 
-{{c|class=dro-summary|1=''He teacheth the riche to procure heauen with their riches.'' 14. ''And being therfore derided of the couetous Phari{{ls}}ees (vvho {{ls}}avv temporal riches promi{{ls}}ed in the letter of the Lavv) he {{ls}}hevveth that novv is come the preaching of the kingdom of God, howbeit the Lavv for al that in no iote {{ls}}hal be fru{{ls}}trat.'' 19. ''foretelling them al{{ls}}o, that the couetous Ievves {{ls}}hal be denied of their father Abraham, when poore Lazarus (the penitent Gentil) {{ls}}hal re{{ls}}t in his bo{{ls}}ome.''}}
+{{c|class=dro-summary|1=''He teacheth the riche to procure heauen vvith their riches.'' 14. ''And being therfore derided of the couetous Phari{{ls}}ees (vvho {{ls}}avv temporal riches promi{{ls}}ed in the letter of the Lavv) he {{ls}}hevveth that novv is come the preaching of the kingdom of God, howbeit the Lavv for al that in no iote {{ls}}hal be fru{{ls}}trat.'' 19. ''foretelling them al{{ls}}o, that the couetous Ievves {{ls}}hal be denied of their father Abraham, when poore Lazarus (the penitent Gentil) {{ls}}hal re{{ls}}t in his bo{{ls}}ome.''}}
 {{nop}}<section end="luke-ch16" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>
