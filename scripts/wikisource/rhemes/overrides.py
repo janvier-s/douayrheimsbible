@@ -853,6 +853,35 @@ NO_PARAS = {('matthew', 13): [[45, 0]], ('matthew', 19): [[5, 0], [8, 0]], ('mat
             ('mark', 7): [[26, 0], [27, 0]], ('mark', 9): [[3, 0]], ('mark', 13): [[33, 0]], ('mark', 15): [[36, 0]],
             ('ruth', 4): [[22, 0]]}
 
+# Paragraph audit 2026-12-10: the OCR's ink indent split a sentence at a verse
+# start (the line is flush, midline, or wrapped around a drop initial). Each was
+# checked against the OCR line; the print keeps the sentence together.
+# Pages are the 1609 OT wiki pages, or the 1582 NT ones for the last three.
+NO_PARAS.update({
+    ('genesis', 32): [[8, 0]],                       # 124
+    ('exodus', 3): [[17, 0]],                        # 180
+    ('leviticus', 11): [[2, 0]],                     # 301, drop-initial wrap
+    ('leviticus', 20): [[2, 0]],                     # 322, drop-initial wrap
+    ('numbers', 3): [[8, 0]],                        # 346
+    ('josue', 4): [[2, 0]],                          # 496, drop-initial wrap
+    ('1-kings', 1): [[11, 0]],                       # 594
+    ('2-kings', 23): [[28, 0]],                      # 703
+    ('3-kings', 6): [[38, 0]],                       # 721
+    ('4-kings', 6): [[20, 0]],                       # 793
+    ('4-kings', 14): [[4, 0]],                       # 810
+    ('1-paralipomenon', 11): [[38, 0], [44, 0]],      # 860
+    ('2-paralipomenon', 6): [[2, 0]],                # 897
+    ('2-paralipomenon', 14): [[14, 0]],              # 912
+    ('tobias', 1): [[17, 0]],                        # 1011
+    ('tobias', 3): [[2, 0]],                         # 1013, drop-initial wrap
+    ('judith', 16): [[2, 0]],                        # 1053, drop-initial wrap
+    ('job', 13): [[21, 0]],                          # 1097
+    ('job', 16): [[2, 0]],                           # 1100
+    ('acts', 20): [[3, 0]],                          # NT 379
+    ('colossians', 1): [[2, 0]],                     # NT 564
+    ('1-timothy', 1): [[11, 0]],                     # NT 592
+})
+
 # Chapter summaries split across a page break in the print: (book, chapter) -> substring ending page N.
 SPLIT_SUMMARIES = {
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on

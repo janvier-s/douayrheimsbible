@@ -4,7 +4,5 @@
 
 {{c|class=dro-summary|1=''The prayer of Tobias,'' 7. ''and Sara, in their {{ls}}eueral afflictions,'' 24. ''are heard by God, and the Angel Raphael is {{ls}}ent to releeue them.''}}
 
-{{verse|chapter=3|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} Tobias lamented, and began to pray with teares,
-
-{{verse|chapter=3|verse=2|align=float}}† {{ls}}aying: Thou art iu{{ls}}t ô Lord, & al thy iudgementes are iu{{ls}}t, and al thy waies, mercie, & truth, and iudgement. {{verse|chapter=3|verse=3|align=float}}† And now Lord be mindful of me, and take not reuenge of my {{ls}}innes, neither remember the {{ls}}innes of me, or of my parentes.<section end="tobias-ch3" /><noinclude>{{continues|Becau{{ls}}e}}
+{{verse|chapter=3|verse=1|align=float}}{{dropinitial|T}}H{{sc|en}} Tobias lamented, and began to pray with teares, {{verse|chapter=3|verse=2|align=float}}† {{ls}}aying: Thou art iu{{ls}}t ô Lord, & al thy iudgementes are iu{{ls}}t, and al thy waies, mercie, & truth, and iudgement. {{verse|chapter=3|verse=3|align=float}}† And now Lord be mindful of me, and take not reuenge of my {{ls}}innes, neither remember the {{ls}}innes of me, or of my parentes.<section end="tobias-ch3" /><noinclude>{{continues|Becau{{ls}}e}}
 {{sidenotes end}}</noinclude>
