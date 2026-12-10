@@ -6,6 +6,6 @@
 
 {{verse|chapter=32|verse=1|align=float}}{{dropinitial|H}}E{{sc|are}} ye {{sup|∷}} {{outside R|∷ Al thinges in heauen and in earth te{{ls}}tifie, that God dealeth wel with his people.}} heauens what thinges I {{ls}}peake, the earth heare the wordes of my mouth.
 
-{{verse|chapter=32|verse=2|align=float}}† My {{sup|∷}} {{outside R|∷ Doctrine doth fructifie in good {{ls}}oules as raine & dew in the ground.}} doctrine grow together as raine, my {{ls}}peach flow as the dew, as it were a shower vpon the herbe, and as it were droppes vpon the gra{{ls}}{{ls}}e.
+{{verse|chapter=32|verse=2|align=float}}† My {{sup|∷}} {{outside R|∷ Doctrine doth fructifie in good {{ls}}oules as raine & dew in the ground.}} doctrine grow together as raine, my {{ls}}peach flow as the dew, as it were a {{ls}}hower vpon the herbe, and as it were droppes vpon the gra{{ls}}{{ls}}e.
 {{nop}}<section end="deuteronomy-ch32" /><noinclude>{{continues|Becau{{ls}}e}}
 {{sidenotes end}}</noinclude>

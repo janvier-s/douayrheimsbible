@@ -2,7 +2,7 @@
 
 <section end="leviticus-ch5" /><section begin="leviticus-ch6" />{{c|{{larger|{{sc|{{Chapter|6|Chap. VI.}}}}}}}}
 
-{{c|class=dro-summary|1=''Oblation for {{ls}}inne wittingly committed.'' 8. ''The maner of offering holocaust.'' 12. ''Continual fire to be kept in the Altar.'' 14. ''The {{ls}}acrifices which Prie{{ls}}ts shal offer at their Con{{ls}}ecration.'' 24. ''In general of ho{{ls}}tes for {{ls}}inne, and who shal eate of the {{ls}}ame and where.''}}
+{{c|class=dro-summary|1=''Oblation for {{ls}}inne vvittingly committed.'' 8. ''The maner of offering holocaust.'' 12. ''Continual fire to be kept in the Altar.'' 14. ''The {{ls}}acrifices which Prie{{ls}}ts shal offer at their Con{{ls}}ecration.'' 24. ''In general of ho{{ls}}tes for {{ls}}inne, and who shal eate of the {{ls}}ame and where.''}}
 
 {{verse|chapter=6|verse=1|align=float|notext=1, 2}}{{dropinitial|O}}V{{sc|r}} Lord {{ls}}pake to Moy{{ls}}es, {{ls}}aying: {{verse|chapter=6|verse=2|align=float|notext=}}† The {{ls}}oule that shal {{ls}}inne, and contemning the Lord, shal denie vnto his neighbour the thing deliuered to his cu{{ls}}todie, which was committed to his credite, or shal by force extort anie thing, or do oppre{{ls}}{{ls}}ion, {{verse|chapter=6|verse=3|align=float}}† or shal finde a thing lo{{ls}}t, and denying it, be al{{ls}}o fore{{ls}}worne, and shal doe anie other thing of manie, wherin men are wount to {{ls}}inne, {{verse|chapter=6|verse=4|align=float|notext=4, 5}}† being conuicted of the offence, {{verse|chapter=6|verse=5|align=float|notext=}}† he shal render al thinges which by<section end="leviticus-ch6" /><noinclude>{{continues|fraude,}}
 {{sidenotes end}}</noinclude>
