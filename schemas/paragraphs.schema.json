@@ -1,0 +1,22 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"title": "Paragraph starts",
+	"description": "Chapter number -> [verse, word index] pairs at which a paragraph begins. Word index 0 is the verse start.",
+	"type": "object",
+	"patternProperties": {
+		"^[1-9][0-9]*$": {
+			"type": "array",
+			"items": {
+				"type": "array",
+				"prefixItems": [
+					{ "type": "integer", "minimum": 1 },
+					{ "type": "integer", "minimum": 0 }
+				],
+				"items": false,
+				"minItems": 2,
+				"maxItems": 2
+			}
+		}
+	},
+	"additionalProperties": false
+}

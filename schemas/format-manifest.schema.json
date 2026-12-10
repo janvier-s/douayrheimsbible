@@ -1,0 +1,11 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"title": "Reading-format manifest",
+	"description": "Translation id -> book slugs that have a format sidecar.",
+	"type": "object",
+	"additionalProperties": {
+		"type": "array",
+		"items": { "type": "string", "minLength": 1 },
+		"uniqueItems": true
+	}
+}
