@@ -1024,16 +1024,7 @@
         },
         {
           "verse": 37,
-          "text": "In the fourth year was the house of our Lord founded in the month of Zio:"
-        },
-        {
-          "verse": 38,
-          "text": "<cr>[1]</cr> and in the eleventh year in the month Bul (that is the eighth month) the house was perfected in all the works thereof, and in all the implements thereof: and he was building it seven years.",
-          "cross_refs": [
-            {
-              "text": "Mat. 22."
-            }
-          ],
+          "text": "In the fourth year was <na>[1]</na> the house of our Lord founded in the month of Zio:",
           "notes": [
             {
               "label": "1",
@@ -1041,6 +1032,10 @@
               "kind": "head"
             }
           ]
+        },
+        {
+          "verse": 38,
+          "text": "and in the eleventh year in the month Bul (that is the eighth month) the house was perfected in all the works thereof, and in all the implements thereof: and he was building it seven years."
         }
       ],
       "summary": "In the year four hundred and four score, after the Israelites came from Ægypt, Salomon, the fourth year of his reign, beginneth to build the Temple. 2. The principal parts with the greatness, form, and ornaments thereof are described. 38. It is in building seven years."
