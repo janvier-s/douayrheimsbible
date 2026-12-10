@@ -2503,10 +2503,10 @@
         },
         {
           "verse": 16,
-          "text": "But al <cr>[1]</cr> do not obey the Goſpel. For Eſay ſaith, Lord, vvho hath beleeued the hearing of vs?",
+          "text": "But al <na>[1]</na> do not obey the Goſpel. For Eſay ſaith, <cr>[1]</cr> <i>Lord, vvho hath beleeued the hearing of vs</i>?",
           "cross_refs": [
             {
-              "text": "Eſa. 53, 1."
+              "text": "Eſ. 53, 1."
             }
           ],
           "notes": [
@@ -2522,7 +2522,7 @@
         },
         {
           "verse": 17,
-          "text": "Faith then, is by hearing: and heating is by the vvord of Chriſt."
+          "text": "Faith then, is by hearing: and hearing is by the vvord of Chriſt."
         },
         {
           "verse": 18,
@@ -2909,7 +2909,7 @@
         },
         {
           "verse": 3,
-          "text": "for I ſay by the grace that is giuen me, to al that are among you, <cr>[1]</cr> not to be more vviſe then behoueth to be vviſe, but to be vviſe vnto ſobrietie, <na>[2]</na> to euery one as God hath deuided the meaſure of faith.",
+          "text": "for I ſay by the grace that is giuen me, to al that are among you, <na>[2]</na> not to be more vviſe then behoueth to be vviſe, but to be vviſe vnto ſobrietie, <cr>[1]</cr> to euery one as God hath deuided the meaſure of faith.",
           "cross_refs": [
             {
               "text": "1. Cor. 12, 11. Eph. 4, 7."

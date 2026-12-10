@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|336|{{sc|the actes}}|{{sc|Cha. XV.}}}}</noinclude>Paul cho{{ls}}ing Silas departed, being deliuered of the brethren to the grace of God.
 
-{{verse|chapter=15|verse=41|align=float}}† And he vvalked through Syria and Cilicia, confirming the Churches: * {{outside R|''Luc.'' 10, 11.}} commaunding them to keepe the præcepts of the Apo{{ls}}tles and the Auncients.
+{{verse|chapter=15|verse=41|align=float}}† And he vvalked through Syria and Cilicia, confirming the Churches: {{sup|∷}} {{outside L|∷ Not only the things cōmaunded by Chri{{ls}}tes expre{{ls}}{{ls}}e vvord, or vvritten in the Scriptures (as our Heretikes hold) but vvhat{{ls}}oeuer the Apo{{ls}}tles and Rulers of the Church commaund, is to be kept & obeied. See the{{ls}}e wordes repeated againe c. 16, 4. & that in the greeke, le{{ls}}t any man cauil, becau{{ls}}e here the greeke hath them not.}} commaunding them to keepe the præcepts of the Apo{{ls}}tles and the Auncients.
 
 {{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. XV.}}}}
 

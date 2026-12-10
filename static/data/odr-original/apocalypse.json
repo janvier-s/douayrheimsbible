@@ -2500,7 +2500,7 @@
         },
         {
           "verse": 19,
-          "text": "and <cr>[1]</cr> the great citie vvas made into three partes: and the cities of the Gentiles fel. And Babylon the great came into memorie before God, <na>[2]</na> to giue her the cuppe of vvine of the indignation of his vvrath.",
+          "text": "and <na>[2]</na> the great citie vvas made into three partes: and the cities of the Gentiles fel. And Babylon the great came into memorie before God, <cr>[1]</cr> to giue her the cuppe of vvine of the indignation of his vvrath.",
           "cross_refs": [
             {
               "text": "Ier. 25, 15."
@@ -3127,7 +3127,7 @@
         },
         {
           "verse": 7,
-          "text": "And vvhen the thouſand yeres ſhal be conſummate, Satan ſhal be looſed out of his priſon, and ſhal goe forth, and ſeduce <cr>[1]</cr> the nations that are vpon the foure corners of the earth, <na>[2]</na> Gog, and Magog, and ſhal gather them into battel, the number of vvhom is as the ſand of the ſea.",
+          "text": "And vvhen the thouſand yeres ſhal be conſummate, Satan ſhal be looſed out of his priſon, and ſhal goe forth, and ſeduce <na>[2]</na> the nations that are vpon the foure corners of the earth, <cr>[1]</cr> Gog, and Magog, and ſhal gather them into battel, the number of vvhom is as the ſand of the ſea.",
           "has_annotation": true,
           "lemmas": [
             [
@@ -3195,7 +3195,7 @@
         },
         {
           "verse": 12,
-          "text": "And I ſavv the dead, great and litle, ſtanding in the ſight of the throne, and <cr>[1]</cr> bookes vvere opened: and * <na>[2]</na> an other booke vvas opened, vvhich is of life: and the dead vvere iudged of thoſe thinges vvhich were vvritten in the bookes according to their vvorkes.",
+          "text": "And I ſavv the dead, great and litle, ſtanding in the ſight of the throne, and c <na>[2]</na> bookes vvere opened: and <cr>[1]</cr> an other booke vvas opened, vvhich is of life: and the dead vvere iudged of thoſe thinges vvhich were vvritten in the bookes according to their vvorkes.",
           "has_annotation": true,
           "lemmas": [
             [
@@ -3212,7 +3212,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "c The books of mens conſciences, where it ſhal plainly be read what euery mans life hath been.",
+              "text": "c The bookes of mens conſciences, where it ſhal plainely be read vvhat euery mans life hath been.",
               "kind": "gloss"
             }
           ]
@@ -3227,12 +3227,7 @@
         },
         {
           "verse": 15,
-          "text": "And <cr>[1]</cr> he that vvas not found vvritten in the booke of life, vvas caſt into the poole of fire.",
-          "cross_refs": [
-            {
-              "text": "Mat. 24. Lu. 18, 8."
-            }
-          ],
+          "text": "And <na>[1]</na> he that vvas not found vvritten in the booke of life, vvas caſt into the poole of fire.",
           "notes": [
             {
               "label": "1",
