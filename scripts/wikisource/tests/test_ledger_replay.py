@@ -64,11 +64,12 @@ def test_xml_ledger_replays_history(tmp_path):
                                 capture_output=True, check=True).stdout
     x1 = tmp_path / 'pre.xml'
     x1.write_bytes(base)
+    post_ids = {e.id for es in _all().values() for e in es if e.date >= XML_POST_BULK_DATE}
     pre_entries = []
     for e in all_xml:
         if e.date < XML_POST_BULK_DATE:
             d = {**e.to_dict(), 'target': ['xml']}
-            if d.get('superseded_by') == f'git {XML_POST_BULK}':
+            if d.get('superseded_by') == f'git {XML_POST_BULK}' or d.get('superseded_by') in post_ids:
                 d.pop('superseded_by', None)
             pre_entries.append(fixes.Entry.from_dict(d))
     rep1 = fixes.apply(pre_entries, fixes.Ctx(tmp_path, x1, lock=tmp_path / 'lock1'), write=True)

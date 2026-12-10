@@ -35,7 +35,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 1
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 4
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | He healeth one po{{ls}}se{{ls}}sed of a diuel, in the Synagogue.
+| style='vertical-align: top; padding: 3px 6px;' | He healeth one po{{ls}}{{ls}}e{{ls}}{{ls}}ed of a diuel, in the Synagogue.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 8
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 1
@@ -59,7 +59,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 5
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 8
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | He healeth tvvo po{{ls}}se{{ls}}sed of diuels in the countrie of the Gera{{ls}}ens, and permitteth the diuels to enter into {{ls}}vvine.
+| style='vertical-align: top; padding: 3px 6px;' | He healeth tvvo po{{ls}}{{ls}}e{{ls}}{{ls}}ed of diuels in the countrie of the Gera{{ls}}ens, and permitteth the diuels to enter into {{ls}}vvine.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 9
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 2

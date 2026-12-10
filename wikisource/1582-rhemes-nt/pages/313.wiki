@@ -47,7 +47,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 14.15
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 22.23
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 18.19
-| style='vertical-align: top; padding: 3px 6px;' | The {{ls}}torie of his Pa{{ls}}sion and burial, from thur{{ls}}day at night, til the next day at euentide.
+| style='vertical-align: top; padding: 3px 6px;' | The {{ls}}torie of his Pa{{ls}}{{ls}}ion and burial, from thur{{ls}}day at night, til the next day at euentide.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 28
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 16
@@ -107,6 +107,6 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 16
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 24
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | {{outside R|ASCENSION day.}}and {{ls}}o ble{{ls}}sing them, A{{ls}}cendeth into heauen.
+| style='vertical-align: top; padding: 3px 6px;' | {{outside R|ASCENSION day.}}and {{ls}}o ble{{ls}}{{ls}}ing them, A{{ls}}cendeth into heauen.
 |}<noinclude>{{continues|THE}}
 {{sidenotes end}}</noinclude>

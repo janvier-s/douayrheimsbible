@@ -101,7 +101,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 12
-| style='vertical-align: top; padding: 3px 6px;' | {{outside R|The 6 part, conteining the holy weeke of his Pa{{ls}}sion in Hieru{{ls}}alem.}}He healeth the lame and the blinde, and Gentiles de{{ls}}ire to {{ls}}ee him.
+| style='vertical-align: top; padding: 3px 6px;' | {{outside R|The 6 part, conteining the holy weeke of his Pa{{ls}}{{ls}}ion in Hieru{{ls}}alem.}}He healeth the lame and the blinde, and Gentiles de{{ls}}ire to {{ls}}ee him.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 21
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 11
@@ -131,7 +131,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 12
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 20
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | He an{{ls}}vvereth their que{{ls}}tion of paying tribute to Cae{{ls}}ar, and the Sadducees que{{ls}}tion of the Re{{ls}}urrection.
+| style='vertical-align: top; padding: 3px 6px;' | He an{{ls}}vvereth their que{{ls}}tion of paying tribute to Cæ{{ls}}ar, and the Sadducees que{{ls}}tion of the Re{{ls}}urrection.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 22
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 12

@@ -8,7 +8,7 @@
 {{hi|{{float right|Go{{ls}}p. 157.}}Friday Imber in September,}}
 {{hi|{{float right|Go{{ls}}p. 178.}}Saturday Imber in September, Ep. 621.}}
 {{hi|The 18 Sunday after Penteco{{ls}}t, Ep. 425. v. 4 vnto the 9. go{{ls}}p. 22.}}
-{{hi|The 19 {{ls}}unday, Ep. 519. ver{{ls}}. 23 vnto the 29. go{{ls}}p. 62.}}
+{{hi|The 19 Sunday, Ep. 519. ver{{ls}}. 23 vnto the 29. go{{ls}}p. 62.}}
 {{hi|{{float right|go{{ls}}p. 227.}}The 20 {{ls}}unday, Ep. 521.}}
 {{hi|{{float right|go{{ls}}p. 52.}}The 21 {{ls}}unday Ep. 524.}}
 {{hi|The 22 {{ls}}unday, Ep. 526, Go{{ls}}p. 62. ver{{ls}}. 15 to the 22.}}
@@ -22,7 +22,7 @@
 {{hi|S. Nicolas, Ep. 636. v. 7 to the 18. Go{{ls}}p. 72. v. 14 to the 24.}}
 {{hi|{{float right|Go{{ls}}p. 3.}}The {{sc|Conception}} of our Ladie,}}
 {{hi|{{float right|Go{{ls}}p. 275.}}S. Thomas the Apo{{ls}}t. Ep. 516.}}
-{{hi|{{float right|go{{ls}}p. 44.}}''In Cathedra S. Petri Romae,'' Ep 655.}}
+{{hi|{{float right|go{{ls}}p. 44.}}''In Cathedra S. Petri Romæ,'' Ep 655.}}
 {{hi|{{float right|Go{{ls}}p. 54.}}The Conuer{{ls}}ion of S. Paule, Ep. 315.}}
 {{hi|{{float right|Go{{ls}}p. 140.}}{{sc|Candlemas}} day,}}
 {{hi|{{float right|Go{{ls}}p. 29.}}S. Matthias, Ep. 290.}}

@@ -6,6 +6,6 @@
 
 <section end="apocalypse-ch10" /><section begin="apocalypse-ch11" />{{c|{{larger|{{sc|{{Chapter|11|Chap. XI.}}}}}}}}
 
-{{c|class=dro-summary|1=''S. Iohn mea{{ls}}uring the Temple,'' 3 ''heareth of two witne{{ls}}{{ls}}es that {{ls}}hal preache:'' 7 ''whom the bea{{ls}}t comming vp from the {{ls}}ea {{ls}}hal kil.'' 11 ''but they ri{{ls}}ing againe a{{ls}}cend into heauen,'' 13 ''and {{ls}}euen thousand per{{ls}}ons are {{ls}}laine vvith an earthquake:'' 15 ''and at the {{ls}}ound of the {{ls}}euenth Angel, the foure and twentie {{ls}}eniors giue prai{{ls}}e and thankes to God.''}}
+{{c|class=dro-summary|1=''S. Iohn mea{{ls}}uring the Temple,'' 3 ''heareth of two witne{{ls}}{{ls}}es that {{ls}}hal preache:'' 7 ''whom the bea{{ls}}t comming vp from the {{ls}}ea {{ls}}hal kil.'' 11 ''but they ri{{ls}}ing againe a{{ls}}cend into heauen,'' 13 ''and {{ls}}euen thou{{ls}}and per{{ls}}ons are {{ls}}laine vvith an earthquake:'' 15 ''and at the {{ls}}ound of the {{ls}}euenth Angel, the foure and twentie {{ls}}eniors giue prai{{ls}}e and thankes to God.''}}
 {{nop}}<section end="apocalypse-ch11" /><noinclude>{{continues|AND}}
 {{sidenotes end}}</noinclude>

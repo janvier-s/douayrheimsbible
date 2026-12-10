@@ -1,7 +1,7 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|374||}}</noinclude>''{{larger|{{sc|The Svmme of the Actes of the Apostles, Conteining}}}}''
 
 <div class="dro-noindent">
-''{{sc|Specially the Gestes of the Tvvo Principal}} Apo{{ls}}tles, SS. Peter and Paul, in {{ls}}uch order of time and yeres of the Emperours, and from Chri{{ls}}ts Natiuitie, and A{{ls}}cen{{ls}}ion, as they vvere done: {{ls}}o far as by holy Scriptures or Eccle{{ls}}ia{{ls}}tical vvriters may be gathered. Wherein though it be not po{{ls}}sible to {{ls}}et dovvne the preci{{ls}}e and vndoubted time or yere of euery thing, becau{{ls}}e neither S. Luke nor others do note particularly and orderly the moments of euery action of the {{ls}}aid Apo{{ls}}tles: yet vve folovv the mo{{ls}}t probable and plaine plat that vve finde in holy Scripture and auncient vvriters.''{{outside L|''See the annot.''{{br}}''Rom.'' 16, 15.{{br}}''Gal.'' 1.}} ''Whereby the {{ls}}tudious reader may ea{{ls}}ily di{{ls}}couer the foly of the Prote{{ls}}tants, that can finde no time vvhen * Peter might po{{ls}}sibly come to Rome, be Bi{{ls}}hop, and die there: diuers things in S. Paules actes being no le{{ls}}{{ls}}e hard to reconcile to the cour{{ls}}e of S. Lukes narration, then any thing touching the hi{{ls}}torie of S. Peter, namely his * three yeres preaching in Arabia: al vvhich mu{{ls}}t needes be true, vvhether vve hit the very iu{{ls}}t time or no, and hovv {{ls}}o euer authors differ about the {{ls}}ame.''
+''{{sc|Specially the Gestes of the Tvvo Principal}} Apo{{ls}}tles, SS. Peter and Paul, in {{ls}}uch order of time and yeres of the Emperours, and from Chri{{ls}}ts Natiuitie, and A{{ls}}cen{{ls}}ion, as they vvere done: {{ls}}o far as by holy Scriptures or Eccle{{ls}}ia{{ls}}tical vvriters may be gathered. Wherein though it be not po{{ls}}{{ls}}ible to {{ls}}et dovvne the preci{{ls}}e and vndoubted time or yere of euery thing, becau{{ls}}e neither S. Luke nor others do note particularly and orderly the moments of euery action of the {{ls}}aid Apo{{ls}}tles: yet vve folovv the mo{{ls}}t probable and plaine plat that vve finde in holy Scripture and auncient vvriters.''{{outside L|''See the annot.''{{br}}''Rom.'' 16, 15.{{br}}''Gal.'' 1.}} ''Whereby the {{ls}}tudious reader may ea{{ls}}ily di{{ls}}couer the folly of the Prote{{ls}}tants, that can finde no time When * Peter might po{{ls}}{{ls}}ibly come to Rome, be Bi{{ls}}hop, and die there: diuers things in S. Paules actes being no le{{ls}}{{ls}}e hard to reconcile to the cour{{ls}}e of S. Lukes narration, then any thing touching the hi{{ls}}torie of S. Peter, namely his * three yeres preaching in Arabia: al vvhich mu{{ls}}t needes be true, vvhether vve hit the very iu{{ls}}t time or no, and hovv {{ls}}o euer authors differ about the {{ls}}ame.''
 </div>
 
 {{c|{{x-larger|{{sc|A Table of S. Peter.}}}}}}
@@ -20,7 +20,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | Receiuing vvith the re{{ls}}t the gifts of the Holy Gho{{ls}}t on Whit{{ls}}unday, he made the fir{{ls}}t Sermon, and conuerted 3000. ''Act.'' 2.
+| style='vertical-align: top; padding: 3px 6px;' | Receiuing vvith the re{{ls}}t the gifts of the Holy Gho{{ls}}t on Vvhit-{{ls}}unday, he made the fir{{ls}}t Sermon, and conuerted 3000. ''Act.'' 2.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
@@ -45,7 +45,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 19
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 35
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 2
-| style='vertical-align: top; padding: 3px 6px;' | He healeth Aeneas at Lydda, and rai{{ls}}eth Tabitha from death at Ioppe. ''Act.'' 9.
+| style='vertical-align: top; padding: 3px 6px;' | He healeth Æneas at Lydda, and rai{{ls}}eth Tabitha from death at Ioppe. ''Act.'' 9.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |

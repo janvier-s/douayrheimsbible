@@ -2,7 +2,7 @@
 
 {{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Chap. IIII.}}}}
 
-8. ''Charitie couereth.''] Faith{{outside R|Not only faith.}} onely cannot iu{{ls}}tifie, {{ls}}eeing that charitie al{{ls}}o doth cau{{ls}}e remi{{ls}}sion of {{ls}}innes. And {{ls}}aying charitie, he meaneth loue and charitable vvorkes tovvard our neighbours, vnto vvhich vvorkes of{{outside R|Works of mercy.}} mercie the Scriptures do {{ls}}pecially attribute the force to extingui{{ls}}h al {{ls}}innes. See S. Augu{{ls}}tine ''c.'' 69 ''Enchiridij and tract.'' 1. ''in ep.'' 1. ''Io. c.'' 1. and venerable Bede ''vpon this place''. And in the like {{ls}}en{{ls}}e the holy Scriptures commonly commend vnto vs almes and deedes of mercie for redemption of our {{ls}}innes. ''Prouerb. c.'' 10. ''Eccle{{ls}}ia{{ls}}tici'' 12. ''v.'' 2. ''Danielis c.'' 4. ''v.'' 24.
+8. ''Charitie couereth.''] Faith{{outside R|Not only faith.}} onely cannot iu{{ls}}tifie, {{ls}}eeing that charitie al{{ls}}o doth cau{{ls}}e remi{{ls}}sion of {{ls}}innnes. And {{ls}}aying charitie, he meaneth loue and charitable vvorkes tovvard our neighbours, vnto vvhich vvorkes of{{outside R|Works of mercy.}} mercie the Scriptures do {{ls}}pecially attribute the force to extingui{{ls}}h al {{ls}}innes. See S. Augu{{ls}}tine ''c.'' 69 ''Enchiridij and tract.'' 1. ''in ep.'' 1. ''Io. c.'' 1. and venerable Bede ''vpon this place''. And in the like {{ls}}en{{ls}}e the holy Scriptures commonly commend vnto vs almes and deedes of mercie for redemption of our {{ls}}innes. ''Prouerb. c.'' 10. ''Eccle{{ls}}ia{{ls}}tici'' 12. ''v.'' 2. ''Danielis c.'' 4. ''v.'' 24.
 
 17. ''That iudgement begin.''] In{{outside R|The better men mo{{ls}}t afflicted in this life.}} this time of the new Te{{ls}}tament, the faithful and al tho{{ls}}e that meane to liue godly ({{ls}}pecially of the Clergie) mu{{ls}}t fir{{ls}}t and principally be {{ls}}ubiect to Gods cha{{ls}}ti{{ls}}ement and temporal afflictions, vvhich are here called iudgement. VVhich the Apo{{ls}}tle recordeth for the comfort and confirmation of the Catholike Chri{{ls}}tians, vvho vvere at the time of the vvriting hereof, excedingly per{{ls}}ecuted by the heathen Princes & people.
 
@@ -10,6 +10,6 @@
 
 <section end="1-peter-ch4" /><section begin="1-peter-ch5" />{{c|{{larger|{{sc|{{Chapter|5|Chap. V.}}}}}}}}
 
-{{c|class=dro-summary|1=''He exhorteth Prie{{ls}}tes to feede their flockes, onely for Gods {{ls}}ake and revvard of heauen, vvithout al lordlines.'' 5 ''the laie to obey: al to be humble one tovvards an other.'' 8 ''to be con{{ls}}tant in the Catho. faith, con{{ls}}idering it is not man, but that lion the Diuel that per{{ls}}ecuteth them,'' 9 ''as he doth the vvhole Church al{{ls}}o, & that God vvil after a vvhile make them {{ls}}ecure in heauen.''}}
+{{c|class=dro-summary|1=''He exhorteth Prie{{ls}}ts to feede their flockes, onely for Gods {{ls}}ake and revvard of heauen, vvithout al lordlines.'' 5 ''the laie to obey: al to be humble one toWards an other.'' 8 ''to be con{{ls}}tant in the Catho. faith, con{{ls}}idering it is not man, but that lion the Diuel that per{{ls}}ecuteth them,'' 9 ''as he doth the vvhole Church al{{ls}}o, & that God vvil after a vvhile make them {{ls}}ecure in heauen.''}}
 {{nop}}<section end="1-peter-ch5" /><noinclude>{{continues|THE}}
 {{sidenotes end}}</noinclude>

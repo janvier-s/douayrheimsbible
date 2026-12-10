@@ -1,6 +1,6 @@
-<noinclude><pagequality level="1" user="" />{{rh|||375}}</noinclude>{{sc|Foelix Eccle{{ls}}ia}}, ''cui totam doctrinam Apo{{ls}}toli cum {{ls}}uo {{ls}}anguine profuderunt: vbi'' {{sc|Petrvs}} ''Pa{{ls}}sioni Domini adaequatur, vbi'' {{sc|Pavlvs}} ''Ioannis (Bapti{{ls}}tae) exitu coronatur.'' Tertul. de Prae{{ls}}cript.
+<noinclude><pagequality level="1" user="" />{{rh|||375}}</noinclude>{{sc|Foelix Eccle{{ls}}ia}}, ''cui totam doctrinam Apo{{ls}}toli cum {{ls}}uo {{ls}}anguine profuderunt: vbi'' {{sc|Petrvs}} ''Pa{{ls}}sioni Domini adaequatur, vbi'' {{sc|Pavlvs}} ''Ioannis (Bapti{{ls}}tæ) exitu coronatur.'' Tertul. de Prae{{ls}}cript.
 
-{{sc|Non}} ''ita coelum {{ls}}plende{{ls}}cit, quando radios {{ls}}ol demittit, quemadmodum'' {{sc|Romanorvm Vrbs}} ''duas illas lampades vbique terrarum effundens.'' Chry{{ls}}. in ep. Ro. hom. 32 in moral.
+{{sc|Non}} ''ita cœlum {{ls}}plende{{ls}}cit, quando radios {{ls}}ol demittit, quemadmodum'' {{sc|Romanorvm Vrbs}} ''duas illas lampades vbique terrarum effundens.'' Chry{{ls}}. in ep. Ro. hom. 32 in moral.
 
 {| style='border-collapse: collapse; border: none; width: 100%;'
 |-
@@ -13,7 +13,7 @@
 :''Primam, recludit creditas''
 :''Aeternitatis ianuas.''
 | style='width: 50%; vertical-align: top;' |
-''Merita Petri & Pauli propter eundem Pa{{ls}}sionis diem celebrius & {{ls}}olenniter Roma commendat.'' S. Aug. de con{{ls}}. Evang. li. 1 c. 10.
+''Merita Petri & Pauli propter eundem Pa{{ls}}{{ls}}ionis diem celebrius & {{ls}}olenniter Roma commendat.'' S. Aug. de con{{ls}}. Evang. li. 1 c. 10.
 |}
 
 {{c|{{x-larger|{{sc|A Table of S. Pavl.}}}}}}
@@ -32,12 +32,12 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | Steuen the principal of them maketh a ble{{ls}}sed {{ls}}ermon, for vvhich he vvas {{ls}}toned to death, Saul (aftervvard Paul) con{{ls}}enting and aiding therevnto. ''Act.'' 7.
+| style='vertical-align: top; padding: 3px 6px;' | Steuen the principal of them maketh a ble{{ls}}{{ls}}ed {{ls}}ermon, for vvhich he vvas {{ls}}toned to death, Saul (aftervvard Paul) con{{ls}}enting and aiding therevnto. ''Act.'' 7.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 19
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 35
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 2
-| style='vertical-align: top; padding: 3px 6px;' | Saul by commi{{ls}}sion per{{ls}}ecuteth. ''Act.'' 9.
+| style='vertical-align: top; padding: 3px 6px;' | Saul by commi{{ls}}{{ls}}ion per{{ls}}ecuteth. ''Act.'' 9.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
@@ -57,7 +57,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | Thence he commeth to Hieru{{ls}}alem to {{ls}}ee Peter, ''Galat.'' 1. Vvhere being in danger of his life, the brethren conuey him out of the citie to Cae{{ls}}area, and thence to Tar{{ls}}us. ''Act.'' 9.
+| style='vertical-align: top; padding: 3px 6px;' | Thence he commeth to Hieru{{ls}}alem to {{ls}}ee Peter, ''Galat.'' 1. Vvhere being in danger of his life, the brethren conuey him out of the citie to Cæ{{ls}}area, and thence to Tar{{ls}}us. ''Act.'' 9.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
@@ -67,7 +67,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | He and Barnabas being {{ls}}euered from the re{{ls}}t of the Di{{ls}}ciples by the appointment of the holy Gho{{ls}}t, and after fa{{ls}}ting and praier, by impo{{ls}}ition of handes con{{ls}}ecrated Apo{{ls}}tles and Bi{{ls}}hops, they comme to Cypres, vvhere he conuerted the Procon{{ls}}ul. ''Act.'' 13.
+| style='vertical-align: top; padding: 3px 6px;' | He and Barnabas being {{ls}}euered from the re{{ls}}t of the Di{{ls}}ciples by the appointmēt of the holy Gho{{ls}}t, and after fa{{ls}}ting and praier, by impo{{ls}}ition of handes con{{ls}}ecrated Apo{{ls}}tles and Bi{{ls}}hops, they comme to Cypres, vvhere he conuerted the Procon{{ls}}ul. ''Act.'' 13.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
@@ -97,7 +97,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | He returneth from Macedonia by The{{ls}}salonica to Athens, vvhere he conuerteth many, namely S. Denys Areopagita. ''Act.'' 17.
+| style='vertical-align: top; padding: 3px 6px;' | He returneth from Macedonia by The{{ls}}{{ls}}alonica to Athens, vvhere he conuerteth many, namely S. Denys Areopagita. ''Act.'' 17.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
@@ -112,7 +112,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | Thence comming to Hieru{{ls}}alem he is taken, ''Act.'' 21: and from the Tribune Ly{{ls}}ias deliuered to Felix the Gouernour, ''Act.'' 23: and by him left to Fe{{ls}}tus, ''Act.'' 24. he appealeth to Cae{{ls}}ar, ''Act.'' 25: and {{ls}}o is {{sc|{{ls}}ent to Rome}}, ''Act.'' 27: vvhere he arriueth. ''Act.'' 28.
+| style='vertical-align: top; padding: 3px 6px;' | Thence comming to Hieru{{ls}}alem he is taken, ''Act.'' 21: and from the Tribune Ly{{ls}}ias deliuered to Felix the Gouernour, ''Act.'' 23: and by him left to Fe{{ls}}tus, ''Act.'' 24. he appealeth to Cæ{{ls}}ar, ''Act.'' 25: and {{ls}}o is {{sc|Sent to Rome}}, ''Act.'' 27: vvhere he arriueth. ''Act.'' 28.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | ''Neronis''
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | ''Natiuit.''
@@ -127,7 +127,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | After his deliuerie he preached in {{ls}}undrie countries of the vve{{ls}}t, namely in Spaine. ''Hiero. in Catalogo. Epiph. Haere{{ls}}.'' 27. Him {{ls}}elf vvriteth that he purpo{{ls}}ed {{ls}}o to doe. ''Ro.'' 15.
+| style='vertical-align: top; padding: 3px 6px;' | After his deliuerie he preached in {{ls}}undrie countries of the vve{{ls}}t, namely in Spaine. ''Hiero. in Catalogo. Epiph. Hære{{ls}}.'' 27. Him {{ls}}elf vvriteth that he purpo{{ls}}ed {{ls}}o to doe. ''Ro.'' 15.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |

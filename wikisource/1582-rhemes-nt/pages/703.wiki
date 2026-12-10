@@ -4,7 +4,7 @@
 
 {{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
-{{c|class=dro-summary|1=''Good cau{{ls}}e there is to beleeue the Apo{{ls}}tles preaching.'' 5 ''And this is one point of their preaching, that to haue participation vvith God, we mu{{ls}}t not onely beleeue, but al{{ls}}o ab{{ls}}taine from al mortal {{ls}}inne,'' 8 ''though we al {{ls}}inne venially.''}}
+{{c|class=dro-summary|1=''Good cau{{ls}}e there is to beleeue the Apo{{ls}}tles preaching.'' 5 ''And this is one point of their preaching, that to haue participation vvith God, vve mu{{ls}}t not onely beleeue, but al{{ls}}o ab{{ls}}taine from al mortal {{ls}}inne,'' 8 ''though vve al {{ls}}inne venially.''}}
 
 {{verse|chapter=1|verse=1|align=float}}{{dropinitial|T}}HAT vvhich vvas from the beginning, vvhich vve haue heard, vvhich vve haue {{ls}}een vvith our eies, vvhich vve haue looked vpon, and our handes haue handled of the vvord of life: {{verse|chapter=1|verse=2|align=float}}† (and the life vvas manife{{ls}}ted: and vve haue {{ls}}een, and do te{{ls}}tifie, and declare vnto you the life eternal vvhich vvas vvith the Father, and hath appeared to vs) {{verse|chapter=1|verse=3|align=float}}† that vvhich vve haue {{ls}}een and haue heard, vve declare vnto you, that {{sup|‖}} you al{{ls}}o may haue {{ls}}ocietie vvith vs, and our {{ls}}ocietie may be vvith the Father and vvith his Sonne {{sc|Iesvs}} Chri{{ls}}t. {{verse|chapter=1|verse=4|align=float}}† And the{{ls}}e things vve vvrite to you, that you may reioyce, and your ioy may be ful.
 

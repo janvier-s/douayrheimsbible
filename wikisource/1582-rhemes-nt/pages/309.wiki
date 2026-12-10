@@ -17,7 +17,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' | 1
-| style='vertical-align: top; padding: 3px 6px;' | {{outside R|THE 1 PART, conteining the Infancie of Chri{{ls}}t and the time that he liued ob{{ls}}curely.}}{{dropinitial|T}}HE preface mouing the Reader to receiue CHRIST, being the aeternal VVORD of God, the life and the light.
+| style='vertical-align: top; padding: 3px 6px;' | {{outside R|THE 1 PART, conteining the Infancie of Chri{{ls}}t and the time that he liued ob{{ls}}curely.}}{{dropinitial|T}}HE preface mouing the Reader to receiue CHRIST, being the æternal VVORD of God, the life and the light.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
@@ -71,7 +71,7 @@
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
-| style='vertical-align: top; padding: 3px 6px;' | Io{{ls}}eph vvith the childe and his mother, fleeth into Aegypt: and returneth to Nazareth.
+| style='vertical-align: top; padding: 3px 6px;' | Io{{ls}}eph vvith the childe and his mother, fleeth into Ægypt: and returneth to Nazareth.
 |-
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
 | style='border-right: 1px solid #888; text-align: right; vertical-align: top; padding: 3px 6px;' |
