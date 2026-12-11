@@ -1511,8 +1511,10 @@ def argument_body(intro, ii, roman, run=None):
         s = '\x02' if is_in else '\x01'  # outer / inner: the page's parity decides
         return margin(s, finish(t, run=run)) + ('* ' if t.startswith('*') and not re.match(r'\*\s*\d', t) else '')
 
-    paras = render_argument_paras(intro, roman, mark, run=run)
     lines = ARGUMENT_TITLES.get((book_name, ii))
+    if lines and intro['text'].startswith(lines[-1][1] + '\n\n'):  # a subtitle the data also keeps in its text
+        intro = dict(intro, text=intro['text'][len(lines[-1][1]) + 2:])
+    paras = render_argument_paras(intro, roman, mark, run=run)
     if not lines:
         t1, t2 = re.match(r'(.* OF) (.*)', intro['title']).groups()
         lines = [('x-larger', t1), ('larger', t2)]

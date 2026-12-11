@@ -2,7 +2,10 @@
 Plain per-book values are in books.json (config.py). Moved verbatim from generate.py."""
 
 # The title lines as printed, where the title does not split at its last ' OF'.
-ARGUMENT_TITLES = {('2-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE BOOKE'), ('larger', 'OF NEHEMIAS.')],
+ARGUMENT_TITLES = {('proverbs', 1): [('x-larger', 'THE THIRD PART'), ('larger', 'OF THE OLD TESTAMENT,'), ('larger', 'CONTEINING SAPIENTIAL'),
+                                     ('larger', 'BOOKES.'), ('', 'The argument of Sapiential Bookes.')],
+                   ('proverbs', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'PROVERBES.')],
+                   ('2-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE BOOKE'), ('larger', 'OF NEHEMIAS.')],
                    # 1609 pp. 989-990 (wiki 1009-1010): the essay on the deuterocanonical books, then Tobias's Argument
                    ('tobias', 1): [('x-larger', 'ANNOTATIONS.'), ('', "''Concerning the bookes of'' TOBIAS, IVDITH, WISDOM,"),
                                    ('', "ECCLESIASTICVS, ''and'' MACHABEES.")],
@@ -59,7 +62,8 @@ ARGUMENT_TITLES = {('2-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE BOOKE'), 
                                     ('larger', 'BOOKE OF KINGES.')]}
 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
-ARGUMENT_BREAKS = {'tobias': ['{{c|{{x-larger|THE ARGVMENT OF THE}}}}'],  # 1609 p. 990 opens with Tobias's Argument
+ARGUMENT_BREAKS = {'proverbs': ["''Al fiue''"],  # 1610 p. 268 opens a paragraph
+                   'tobias': ['{{c|{{x-larger|THE ARGVMENT OF THE}}}}'],  # 1609 p. 990 opens with Tobias's Argument
                    'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
                    'romans': ['beleeued him to be', 'any Catholike of this time.', 'Gal. 4. ſaying', 'may, and geuing no offence'],
                    'apocalypse': ['comming of Antichriſt: After al'],
@@ -83,6 +87,7 @@ INNER_ARGUMENT_NOTES = {'Iren. li. 2. c. 39.'}
 # "the b ſonne of Zebedee"; "Hier. in Catal. / a Io. 21, 20. / b Mat. 4, 21. / c Act. 12, 2.").
 # The 'a's are the notes' (Io. 21, 20 "whom Jesus loved"; 13, 23 "leaning on his breast"; 13, 24 "Peter beckoned").
 ARGUMENT_LETTERS = {
+    ('proverbs', 1): ('a <i>correcteth', 'b <i>teacheth', 'c <i>ioyneth'),
     ('john', 0): ('a whom IESVS', 'b ſonne of', 'b the brother', 'c whom Herod', 'a more loued', 'a lieth vpon',
                   'a he deſireth', 'b but he came', 'c onely the virgin'),
 }

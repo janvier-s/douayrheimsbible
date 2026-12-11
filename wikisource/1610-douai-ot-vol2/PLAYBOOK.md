@@ -15,7 +15,7 @@ Order of books (owner): Proverbs first, Psalms last.
 
 Housekeeping that needs no decision:
 
-- Move the tome-2 ledgers from `docs/fixes-ot/` (`psalms`, `canticle-of-canticles`, `ecclesiasticus`, `isaie`, `nahum`, `zacharias`) to `fixes/` here, so `fix apply` and `test_ledger_replay` see them.
+- Done 2026-12-11: the tome-2 ledgers are in `fixes/` here. `~/facsimiles/transkribus-ot/pages/{isaie,jeremie,malachie}` are symlinks to the OCR folders under the Latin names.
 - `live_base` in `volume.json` is empty, and after the mixed posts no single commit equals live. Until `rh.py status` compares each page with its manifest sha1, never run `status --write`.
 
 ## 1. Page ranges
@@ -39,6 +39,7 @@ Housekeeping that needs no decision:
 2. **Paragraphs:** `align.line_start` handles prose. Canticles indent every verse and defeat the ink test, so hand-mark them in `MANUAL_PARAS` before posting: the Canticle of Canticles, Isaias 12, 26, 38, Habacuc 3, Daniel 3, the Prayer of Manasses, and check Psalms (Vol. 1: 2600f244, 82 pages).
 3. `rh.py triage`, `rh.py diff xml`, `rh.py diff ocr` (Vision and Tesseract only: there is no Transkribus for tome 2). Apply words where the XML and both OCRs agree against the data.
 4. `rh.py detect wvv` (never w → vv by rule) and `rh.py sync-odr <book>`.
+   Then the Kraken read (all 1129 scans, `~/facsimiles/kraken-spike/ot2/alto`): `~/facsimiles/kraken-spike/my_tools/compare_book_ot2.sh BOOK FIRST LAST PAGES_DIR` writes `ot2/BOOK/triage.tsv`. Apply a finding only where A11777.xml has the print's reading too: agy confirmations of Kraken findings proved unreliable on Vol. 1.
 5. `fix apply --write`, regenerate, `pytest -q scripts/wikisource/tests`, `rh.py lint wikisource/1610-douai-ot-vol2/pages --quiet` with 0 errors.
 
 ## 4. Scan sweeps (agy reads, Claude spot-checks)

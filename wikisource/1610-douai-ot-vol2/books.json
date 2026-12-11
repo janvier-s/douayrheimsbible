@@ -1,1 +1,21 @@
-{}
+{
+	"proverbs": {
+		"first": 267,
+		"last": 316,
+		"argument_page": 267,
+		"argument_intros": [1, 0],
+		"argument_roman": [1, 0],
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"chapter_pages": true,
+		"title_lines": [
+			["xx-larger", "THE BOOKE OF PROVERBES,"],
+			["x-larger", "WHICH THE HEBREWES"],
+			["larger", "CAL MISLE."]
+		],
+		"running": ["THE BOOKE OF", "PROVERBES."],
+		"running_topics": [[267, 316, ""]]
+	}
+}
