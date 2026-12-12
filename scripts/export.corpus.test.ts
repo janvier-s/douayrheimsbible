@@ -168,7 +168,10 @@ describe('the corpus markup', () => {
 		// 2,229 before Mark 14:25's 'See Annot. in Mat. c. 26, 29.' became a gloss note (the print has
 		// a ∷ and a margin gloss there, not a citation; 2026-11-18).
 		// 2,228 before 1 Cor–Apocalypse 1582 scan audit restored 4 missing cross_refs (2026-11-24).
-		expect(crossRefs).toHaveLength(2232);
+		// 2,232 before the print-margin passes: +16 citations restored with their markers, -4 that
+		// the ledger shows were not citations or not in the print (3 Kings 6:38, Lev 23:3, Acts 15:41,
+		// Apoc 20:15), -5 on the Tobias chapter 0 removed in 045053b2 (2026-12).
+		expect(crossRefs).toHaveLength(2239);
 		// 43,797 before b2e0381c: +220 Sancta cross_refs and +1 title, less the 156
 		// annotation continuation parts it joined (1,677 to 1,521 annotations) and 3 notes.
 		// 43,877 before 13 chapters were re-divided to the 1609/1582 printing (net +6 verses;
@@ -190,7 +193,8 @@ describe('the corpus markup', () => {
 		// 43,945 before Mark 14:25's cross_ref became a gloss note (-1 block; 2026-11-18).
 		// 43,944 before 1 Cor–Apocalypse 1582 scan audit restored 4 missing cross_refs + 1 block (+5 blocks; 2026-11-24).
 		// 43,949 before the 1 Paralipomenon 1 ANNOTATIONS essay was added (+1 title, +1 text; 2026-11-28).
-		expect(blocks).toHaveLength(43951);
+		// 43,951 before those passes (+7 net cross_refs) and Tobias chapter 0 left (-1 verse).
+		expect(blocks).toHaveLength(43957);
 	});
 
 	it('names exactly one block per ref', () => {
@@ -281,7 +285,7 @@ describe('the corpus markup', () => {
 		expect([...declared].sort()).toEqual([...found].sort());
 	});
 
-	it('binds 13,779 of 13,795 markers', () => {
+	it('binds 13,797 of 13,813 markers', () => {
 		let bound = 0;
 		let unbound = 0;
 		for (const b of blocks) {
@@ -308,12 +312,13 @@ describe('the corpus markup', () => {
 		// 13,760 before the later-edition Mark 16:18 gloss (not in the 1582 print) was removed (2026-11-18).
 		// 13,759 before 1 Cor–Apocalypse audit & John 21:25 <na>[2] bound 4 more markers (2026-11-24).
 		// 13,763 before the 1 Paralipomenon 1 ANNOTATIONS essay added 16 bound margin notes (2026-11-28).
-		expect(bound).toBe(13779);
+		// 13,779 before the print-margin passes of Dec 2026 bound 18 more (net).
+		expect(bound).toBe(13797);
 		// 15 more unbound: the (†) editorial markers added for print corrections (2 Cor 5 summary resolved).
 		expect(unbound).toBe(16);
 		// 13,776 before 1 Cor–Apocalypse audit & John 21:25 <na>[2] (+4 bound, -1 unbound; 2026-11-24).
 		// 13,779 before the 1 Paralipomenon 1 ANNOTATIONS essay (+16 bound; 2026-11-28).
-		expect(bound + unbound).toBe(13795);
+		expect(bound + unbound).toBe(13813);
 	});
 
 	// BindResult cannot report a double-bind on its own: two markers claiming
@@ -331,13 +336,14 @@ describe('the corpus markup', () => {
 		expect(doubled).toEqual([]);
 	});
 
-	it('leaves exactly 21 notes unreferenced', () => {
+	it('leaves exactly 17 notes unreferenced', () => {
 		let unreferenced = 0;
 		for (const b of blocks)
 			unreferenced += bindMarkers(b.text, b.notes, b.block, b.ref).unreferenced.length;
 		// 26 before b2e0381c, which gave acts ann 8:38 and romans ann 8:38 their markers.
 		// 23 before James intro[0] note ◦ and John 21:25 note 2 were bound (2026-11-24).
-		expect(unreferenced).toBe(21);
+		// 21 before 3 Kings 6:38, Acts 15:41, Apoc 20:15 and Rom 10:16 got their markers (2026-12).
+		expect(unreferenced).toBe(17);
 	});
 
 	it('strips to prose with no angle bracket surviving', () => {
@@ -379,7 +385,7 @@ describe('the corpus markup', () => {
 	// checking each fragment's words landed in its \cd is what distinguishes
 	// "folded in" from "dropped".
 	it.each([false, true])(
-		'emits no \\v 0 and folds the remaining fragment into \\cd (annotations: %s)',
+		'emits no \\v 0 and finds no fragment left to fold (annotations: %s)',
 		(includeAnnotations) => {
 			let carriers = 0;
 			const missing: string[] = [];
@@ -423,51 +429,11 @@ describe('the corpus markup', () => {
 				}
 			}
 			expect(missing).toEqual([]);
-			// 48 before the other 47 fragments were folded into their chapters' summaries;
-			// only the Tobias preface (chapter 0) still numbers its text verse 0.
-			expect(carriers).toBe(1);
+			// 48 before 47 fragments were folded into their chapters' summaries and the last,
+			// the Tobias preface (chapter 0), was removed as a duplicate (045053b2).
+			expect(carriers).toBe(0);
 		}
 	);
-
-	// The Tobias preface fragment carries 5 cross-references; the fold must move the
-	// apparatus, not only the words. (The other fragments' 10 notes now live in
-	// summary_notes.)
-	it('keeps every verse-0 note and cross-reference in the bundle', () => {
-		let notes = 0;
-		let crossRefs = 0;
-		const lost: string[] = [];
-		for (const meta of ALL_BOOKS) {
-			const { data: book } = readJson<any>(join(ODR_DIR, `${meta.slug}.json`));
-			const usfm = renderUsfm(
-				meta.slug,
-				book,
-				readAnnotations(meta.slug),
-				{ includeAnnotations: false },
-				meta.odrName
-			);
-			for (const chapter of book.chapters) {
-				const zero = chapter.verses.find((v: any) => v.verse === 0);
-				if (!zero) continue;
-				for (const n of zero.notes ?? []) {
-					notes++;
-					if (!usfm.includes(n.text.replace(/\s+/g, ' '))) {
-						lost.push(`${meta.slug} ${chapter.chapter}:0 note`);
-					}
-				}
-				// Standalone \\xt, the one cross-reference form the \\cd content
-				// model admits; an \\x note there is a hard parse error.
-				for (const x of zero.cross_refs ?? []) {
-					crossRefs++;
-					if (!usfm.includes(`\\xt ${x.text}\\xt*`)) {
-						lost.push(`${meta.slug} ${chapter.chapter}:0 xref ${x.text}`);
-					}
-				}
-			}
-		}
-		expect(lost).toEqual([]);
-		expect(notes).toBe(0);
-		expect(crossRefs).toBe(5);
-	});
 
 	// renderUsfm throws on an unpinned repeat, so the whole-corpus render above
 	// already proves the set is no larger than the pin. This asserts it is no
@@ -574,42 +540,13 @@ describe('the verse-0 fold in the JSON trees', () => {
 		expect(offenders).toEqual([]);
 	});
 
-	it('records the one remaining fragment as a summary continuation', () => {
+	// 48 fragments before 47 were folded into `summary` in the data and the Tobias preface
+	// was removed (045053b2). A new one would need pins for its notes and cross-references.
+	it('has no summary continuation left to carry', () => {
 		const carriers = folded().flatMap(({ book }) =>
 			book.chapters.filter((c: any) => c.summary_continuation)
 		);
-		// 48 before the 47 summary overflows were folded into `summary` in the data.
-		expect(carriers).toHaveLength(1);
-	});
-
-	it('keeps the 5 cross-references the words came with', () => {
-		let notes = 0;
-		let crossRefs = 0;
-		for (const { book } of folded()) {
-			for (const chapter of book.chapters) {
-				const cont = chapter.summary_continuation;
-				if (!cont) continue;
-				notes += cont.notes?.length ?? 0;
-				crossRefs += cont.cross_refs?.length ?? 0;
-			}
-		}
-		expect(notes).toBe(0);
-		expect(crossRefs).toBe(5);
-	});
-
-	it('gives the summary-less chapter the summary the fragment holds', () => {
-		const gained: string[] = [];
-		for (const meta of ALL_BOOKS) {
-			const { data: raw } = readJson<any>(join(ODR_DIR, `${meta.slug}.json`));
-			const book = foldSummaryOverflow(raw);
-			for (const [i, chapter] of book.chapters.entries()) {
-				if (!raw.chapters[i].summary && chapter.summary)
-					gained.push(`${meta.slug} ${chapter.chapter}`);
-			}
-		}
-		// 12 before the summary-shift repair gave 10 of them their own argument;
-		// 2 before Ecclesiasticus 16 got its 1609 summary directly.
-		expect(gained).toEqual(['tobias 0']);
+		expect(carriers).toEqual([]);
 	});
 
 	it('holds the former overflow in the summary itself, with its notes as summary notes', () => {

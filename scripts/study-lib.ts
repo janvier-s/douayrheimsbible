@@ -184,7 +184,7 @@ export function markedInline(
 		}
 	}
 	assertRefsConsumed(refs, crIndex, ref);
-	// A note no marker points at (23 in the corpus, pinned in KNOWN_UNREFERENCED)
+	// A note no marker points at (17 in the corpus, pinned in KNOWN_UNREFERENCED)
 	// is kept as a footnote at the end of its text. The USFM export omits them;
 	// the study edition must not drop a note without saying so.
 	for (const i of bound.unreferenced) {
