@@ -63,6 +63,7 @@ ARGUMENT_TITLES = {('proverbs', 1): [('x-larger', 'THE THIRD PART'), ('larger', 
 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'proverbs': ["''Al fiue''"],  # 1610 p. 268 opens a paragraph
+                   'daniel': ['wordes: Wheras'],  # 1610 p. 770
                    'tobias': ['{{c|{{x-larger|THE ARGVMENT OF THE}}}}'],  # 1609 p. 990 opens with Tobias's Argument
                    'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
                    'romans': ['beleeued him to be', 'any Catholike of this time.', 'Gal. 4. ſaying', 'may, and geuing no offence'],
@@ -77,6 +78,39 @@ ARGUMENT_BREAKS = {'proverbs': ["''Al fiue''"],  # 1610 p. 268 opens a paragraph
 # John's Argument is two scan pages (pdf242-243), the word Pas-sion broken at the page end:
 # (letters before the break, the word that follows the broken one); the whole word is read from the data.
 ARGUMENT_SPLIT = {'john': (3, 'beheaded')}
+
+# Books whose Argument, title and chapter 1 share the first page (1610 p. 317, Ecclesiastes): the Argument is
+# set above the title on the first body page, labelled <book>-intro, and takes no page of its own.
+ARGUMENT_ON_TITLE_PAGE = {'ecclesiastes'}
+
+# A book whose title (and often its first verses) begins at the foot of the previous book's last page (1610: most
+# of the twelve lesser prophets, 2 Machabees, 3 and 4 Esdras): the previous book's stream ends with the next book's
+# own stream up to `cut`, the last words printed on that page (from the XML <pb>); the next book's pages carry the
+# rest, from the page after (books.json first). The general form of the 1582 NT's 1 -> 2 Peter and 1 -> 2 -> 3 John.
+TRAILING_OPENINGS = {
+    'joel': dict(next='amos', cut='graces in his Church.'),                        # p. 829
+    'abdias': dict(next='jonas', cut='and it is caulme.'),                         # p. 841
+    'jonas': dict(next='micheas', cut='conſumed vnder him: and the'),              # p. 845
+    'micheas': dict(next='nahum', cut='to al that wil beleue in him.'),            # p. 853
+    'nahum': dict(next='habacuc', cut='their faces a burning'),                    # p. 857
+    'habacuc': dict(next='sophonias', cut='by our Lord, and ſweare by'),           # p. 861
+    'sophonias': dict(next='aggeus', cut='ſaying: This people ſayth:'),            # p. 865
+    'aggeus': dict(next='zacharias', cut='whoſe firſt and'),                       # p. 868
+    'zacharias': dict(next='malachie', cut='before his laſt coming to iudge.'),    # p. 883
+    'prayer-of-manasses': dict(next='3-esdras', cut='according to your villages and'),  # p. 1002 (wiki 1006)
+    '3-esdras': dict(next='4-esdras', cut='two prouinces Tyre'),                    # p. 1028 (wiki 1032)
+}
+
+# Intros printed under a book's title, before chapter 1 (the lesser prophets' "THE PROPHECIE OF IOEL."), in roman:
+# book -> intro indexes.
+# (book, scan stem) that sources._order_ot_tsvs keeps in file order though its text best matches another scan's XML
+# page, or matches none: the book's last page, shared with the next book's opening, which the match gives too few of the
+# book's own words; or a page before the book's first <pb> in the XML.
+SCAN_KEEP = {('nahum', 'nahum-004'), ('3-esdras', '3-esdras-027'),
+             ('prayer-of-manasses', 'prayer-of-manasses-001')}  # p. 1005, before the XML's first <pb> of the book
+
+TITLE_INTROS = {**{b: [0] for b in ('osee', 'joel', 'amos', 'jonas', 'micheas', 'nahum', 'habacuc', 'sophonias',
+                                    'aggeus', 'zacharias', 'malachie', '3-esdras')}}
 
 # Argument notes printed in the INNER margin (read on pdf242: "Iren. li. 2. c. 39." beside chap. 5, 1).
 INNER_ARGUMENT_NOTES = {'Iren. li. 2. c. 39.'}
@@ -184,6 +218,9 @@ SHIFT_OK = {}
 # '@annhead' / '@chap': the page opens with the ANNOTATIONS or CHAP. heading; '@summary_cont': with the rest of a
 # split chapter summary; '~text': with the token whose wikitext contains text (a one-token heading).
 PAGE_STARTS = {
+    # 1610 OT Vol. 2 (2026-12-12): the printed catchword (Vision), page-breaks --strict; not yet checked on a crop
+    ('ecclesiasticus', 421): 'to him that seareth',
+    ('nahum', 856): 'to thee citie os',
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     # second round: rh.py page-breaks (the printed catchword), each checked on its crop
@@ -913,6 +950,16 @@ SPLIT_SUMMARIES = {
 # the next book opens with the rest above its title. `split_note`: a margin note that runs across the
 # page break, as in SPLIT_NOTES (the previous book's last page also needs that SPLIT_NOTES entry).
 TRAILING_ARGUMENTS = {
+    # 1610 (Vol. 2), the cut from the XML <pb>: `intro` is the next book's intro (default 0); cut None, the whole
+    # Argument stands on the previous book's last page and the next book opens with its title
+    'ecclesiastes': dict(next='canticle-of-canticles', cut='the twelue tribes', notes=4,           # pp. 333-334
+                         lines=[('x-larger', 'THE ARGVMENT OF THE CANTICLE'), ('larger', 'OF CANTICLES.')]),
+    'canticle-of-canticles': dict(next='wisdom', cut='exhortat. Martyrum', notes=1,                # pp. 342-343
+                                  lines=[('x-larger', 'THE ARGVMENT OF THE BOOKE'), ('larger', 'OF WISDOM.')]),
+    'wisdom': dict(next='ecclesiasticus', cut='It was written by', notes=1,                        # pp. 372-373
+                   lines=[('x-larger', 'THE ARGVMENT OF'), ('larger', 'ECCLESIASTICVS.')]),
+    'baruch': dict(next='ezechiel', cut=None, notes=8,                                             # p. 674
+                   lines=[('x-larger', 'THE ARGVMENT OF'), ('larger', 'EZECHIELS PROPHECIE.')]),
     # pp. 1010-1011: Tobias ends, the Argument of Judith begins under a double rule
     'tobias': dict(next='judith', cut='diuers whom', notes=3,
                    lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF IVDITH.')],

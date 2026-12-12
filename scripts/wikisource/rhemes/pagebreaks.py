@@ -263,6 +263,7 @@ def print_catch(printed, S, k, plain, ours, heading=False):
 def _wiki_words(path):
     s = Path(path).read_text()
     s = re.sub(r'(?s)<noinclude>.*?</noinclude>', '', s)
+    s = re.sub(r'<section [^>]*/>', '', s)  # chapter_pages labels stand before a page's opening heading
     s = re.sub(r'\{\{(?:outside [LR]|MarginNote)\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}', '', s)
     hws = re.search(r'\{\{hws\|', s)
     P = r'((?:[^{}|]|\{\{[^{}]*\}\})*)'

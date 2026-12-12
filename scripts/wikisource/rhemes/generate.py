@@ -8,7 +8,7 @@ at the page starts and opens a paragraph wherever the print indents a line.
 Also writes report.txt: alignment quality per page and macron candidates.
 """
 import unicodedata
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 import json, os, re, sys
 from pathlib import Path
 
@@ -16,7 +16,7 @@ from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
 from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
-                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED,
+                        SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, ARGUMENT_ON_TITLE_PAGE, TRAILING_OPENINGS, TITLE_INTROS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED,
                         CROSS_PAGE_MERGE)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
@@ -60,7 +60,8 @@ NEXT_IN_STREAM = {'1-corinthians': '2-corinthians', '1-thessalonians': '2-thessa
 
 def next_in_stream(book_name):
     """The book whose start this book's stream writes on its last page, or None."""
-    return NEXT_IN_STREAM.get(book_name) or TRAILING_ARGUMENTS.get(book_name, {}).get('next')
+    return (NEXT_IN_STREAM.get(book_name) or TRAILING_ARGUMENTS.get(book_name, {}).get('next')
+            or TRAILING_OPENINGS.get(book_name, {}).get('next'))
 
 
 def section_split(prev: str, nxt: str) -> str:
@@ -596,14 +597,15 @@ def trailing_argument(prev_book, data_dir, run=None):
     the carried end of the split margin note or '')."""
     ta = TRAILING_ARGUMENTS[prev_book]
     b2 = json.loads((data_dir / f"{ta['next']}.json").read_text())
-    src = b2['intros'][0]
-    cut = src['text'].index(ta['cut'])
+    src = b2['intros'][ta.get('intro', 0)]
+    cut = len(src['text']) if ta['cut'] is None else src['text'].index(ta['cut'])  # None: the whole Argument
     notes = src.get('notes', [])
     head_txt, tail_txt = src['text'][:cut].rstrip(), src['text'][cut:]
     if head_txt.count('<i>') > head_txt.count('</i>'):  # the cut falls inside an italic run: close and reopen it
         head_txt, tail_txt = head_txt + '</i>', '<i>' + tail_txt
-    first = {'text': head_txt, 'notes': notes[:ta['notes']]}
-    rest = {'text': tail_txt, 'notes': notes[ta['notes']:]}
+    n_first = len(notes) if ta['cut'] is None else ta['notes']
+    first = {'text': head_txt, 'notes': notes[:n_first]}
+    rest = {'text': tail_txt, 'notes': notes[n_first:]}
     carried = ''
     if ta.get('split_note'):
         before, (pfx, sfx, full) = ta['split_note']
@@ -619,6 +621,8 @@ def trailing_rest_paras(prev_book, data_dir, run=None):
     """The paragraphs of a TRAILING_ARGUMENTS Argument after the cut: above the next book's title, or
     on its own page when the next book has an argument_page (Job p. 1060, wiki 1080)."""
     _, _, rest, carried = trailing_argument(prev_book, data_dir, run=run)
+    if not rest['text'].strip():  # the whole Argument stood on the previous book's last page (cut None)
+        return []
     paras = render_argument_paras(rest, 1, argument_mark(rest['notes'], run=run), run=run)
     paras[0] = re.sub(r"^\{\{dropinitial\|([^}]*)\}\}('')?", r"\2\1", paras[0])  # no drop initial mid-Argument
     if carried:
@@ -640,7 +644,57 @@ def argument_mark(notes, run=None):
     return mark
 
 
-def build_stream(book, ann, run=None):
+def opening_cut(T, cut, where=''):
+    """Index in token list T just past the words of `cut` (matched by word key), which must occur once."""
+    keys = [norm(w) for w in cut.split()]
+    tk = [t['norm'] for t in T]
+    hits = [j + len(keys) for j in range(len(tk) - len(keys) + 1) if tk[j:j + len(keys)] == keys]
+    if not hits:  # the cut ends a token that is one template (a chapter summary): the token whose text ends with it
+        hits = [j + 1 for j, t in enumerate(T) if re.sub(r"(?:''|\}\})+$", '', t['text'].rstrip()).endswith(cut)]
+    if len(hits) != 1:
+        raise ValueError(f'TRAILING_OPENINGS {where}: cut {cut!r} found {len(hits)} times in the stream')
+    return hits[0]
+
+
+def load_book(data_dir, name):
+    """A book's data and its annotations by chapter, as main() reads them."""
+    book = json.loads((data_dir / f'{name}.json').read_text())
+    book['chapters'] = [c for c in book['chapters'] if c.get('chapter') != 0]
+    ann = {}
+    for f in sorted((data_dir / name / 'annotations').glob('*.json')):
+        a = json.loads(f.read_text()); ann[a['chapter']] = a['annotations']
+    return book, ann
+
+
+def opening_split(prev_book, run):
+    """TRAILING_OPENINGS: the next book's stream, cut where prev_book's last page ends: (the tokens printed on
+    that page, opened by the section sentinel; the rest, which the next book's own pages carry)."""
+    op = TRAILING_OPENINGS[prev_book]
+    nxt = op['next']
+    sub = replace(run, book=nxt, cfg=config.book(nxt, run.repo), markdiff=[], macron=[])
+    book, ann = load_book(run.data, nxt)
+    T = build_stream(book, ann, run=sub, openings=False)
+    head, rest = split_opening(T, op['cut'], f'{prev_book} -> {nxt}')
+    head[0]['text'] = SEC + head[0]['text']
+    return head, rest
+
+
+def split_opening(T, cut, where):
+    """T cut after `cut` into (head, rest), copies. chapter_pages: when the title's chapter-1 sentinel falls on the
+    head but the chapter heading does not, the sentinel moves to the heading, so chapter 1's label opens there
+    (the title and an intro before it stay with the book page)."""
+    i = opening_cut(T, cut, where)
+    head, rest = [dict(t) for t in T[:i]], [dict(t) for t in T[i:]]
+    if any(CHSEC in t['text'] for t in head) and not any('{{Chapter|' in t['text'] for t in head):
+        for t in head:
+            t['text'] = t['text'].replace(CHSEC, '')
+        k = next(k for k, t in enumerate(rest) if '{{Chapter|' in t['text'])
+        rest[k]['text'] = CHSEC + rest[k]['text']
+    return head, rest
+
+
+def build_stream(book, ann, run=None, openings=True):
+    """openings=False: leave out the next book's opening (TRAILING_OPENINGS) at the end of the stream."""
     book_name = run.book if run is not None else BOOK
     ornaments = run.ornaments if run is not None else ORNAMENTS
     cfg = run.cfg if run is not None else CFG
@@ -726,6 +780,12 @@ def build_stream(book, ann, run=None):
                 if hp:  # the woodcut band above the book title, riding on the title's first word
                     tt[0]['text'] = f"{{{{c|[[File:{hp['file']}|{hp['width']}]]}}}}\n" + tt[0]['text']
                 S += tt
+                for ii in TITLE_INTROS.get(book_name, ()):  # an intro printed under the title, before chapter 1
+                    t_intro = book['intros'][ii]
+                    for p_ in render_argument_paras(t_intro, 1, argument_mark(t_intro.get('notes', []), run=run), run=run):
+                        tt_p = tokens_of(p_, ch=ch, kind='intro')
+                        tt_p[0]['block'] = True
+                        S += tt_p
                 if book_name == 'hebrews':
                     intro = book['intros'][1]
                     notes = intro.get('notes', [])
@@ -1071,6 +1131,8 @@ def build_stream(book, ann, run=None):
     tp = ornaments.get('tailpiece', {}).get(book_name)
     if tp:  # the fleuron closing the book, after its last annotation
         S[-1]['text'] += f"\n\n{{{{c|[[File:{tp['file']}|{tp['width']}]]}}}}"
+    if openings and run is not None and book_name in TRAILING_OPENINGS:
+        S += opening_split(book_name, run)[0]
     return S
 
 
@@ -1469,10 +1531,11 @@ def export_paragraphs(S, paras, run=None):
                                       book_name=run.book if run is not None else BOOK)
 
 
-def write_argument(book, wiki, run=None):
+def write_argument(book, wiki, run=None, inline=False):
     """The Argument page before chapter 1 (mark 114), from the book's first intro. The print
     sets it in italic, with quotations in roman: the data's <i> spans are the roman ones.
-    Its margin notes stand in the outer margin; a note starting with '*' prints a '*' in the text."""
+    Its margin notes stand in the outer margin; a note starting with '*' prints a '*' in the text.
+    inline: the Argument shares its page with the book's title (ARGUMENT_ON_TITLE_PAGE): return its text."""
     cfg = run.cfg if run is not None else CFG
     book_name = run.book if run is not None else BOOK
     roman = cfg.argument_roman
@@ -1495,11 +1558,15 @@ def write_argument(book, wiki, run=None):
         body = '\n\n'.join(cont_paras) + '\n\n{{rule|80%}}\n\n' + argument_body(book['intros'][0], 0, roman, run=run)
     elif (prev := next((k for k, v in TRAILING_ARGUMENTS.items() if v['next'] == book_name), None)):
         body = '\n\n'.join(trailing_rest_paras(prev, run.data if run is not None else DATA, run=run))
+        for ii in cfg.argument_intros:  # a further intro on the Argument page (1610 p. 373: Ecclesiasticus's Prologue)
+            if ii != TRAILING_ARGUMENTS[prev].get('intro', 0):
+                r = (ii in roman) if isinstance(roman, tuple) else roman
+                body += '\n\n' + argument_body(book['intros'][ii], ii, r, run=run)
     else:
         for ii in cfg.argument_intros:
             r = (ii in roman) if isinstance(roman, tuple) else roman
             body += ('\n\n' if body else '') + argument_body(book['intros'][ii], ii, r, run=run)
-    write_argument_pages(body, wiki, run=run)
+    return write_argument_pages(body, wiki, run=run, inline=inline)
 
 
 def argument_letters(intro, places):
@@ -1541,7 +1608,7 @@ def argument_body(intro, ii, roman, run=None):
     return re.sub(r'<sup>([^<]*)</sup>', r'{{sup|\1}}', head + '\n\n' + '\n\n'.join(paras))
 
 
-def write_argument_pages(body, wiki, run=None):
+def write_argument_pages(body, wiki, run=None, inline=False):
     book_name = run.book if run is not None else BOOK
     out_dir = run.out if run is not None else OUT
     vol = run.vol if run is not None else volume.load()
@@ -1601,6 +1668,8 @@ def write_argument_pages(body, wiki, run=None):
             head = ov
         arg_text = re.sub(r'(?m)^(Who[sſ]e excellencie [^\n]*)$', r'{{c|{{larger|\1}}}}', arg_text)  # John: the print's centred heading
         arg_body = text.unitalic_digits(to_ls(sc_wiki(arg_text)))
+        if inline:  # the body page that follows on the same page carries the head, the foot and {{sidenotes …}}
+            return arg_body
         title_cap = run.vol.rh_title_cap if run is not None else False
         (out_dir / f'{pg}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + head_open + to_ls(rh_small_caps(head, title_cap=title_cap)) +
                                             '</noinclude>' + arg_body +
@@ -1650,9 +1719,13 @@ def main(argv):
     # A chapter 0 is not printed text: in Tobias it is a stray modern copy of the Argument (the print has
     # the Argument once, in intros). verify-ebooks.ts skips it the same way.
     book['chapters'] = [c for c in book['chapters'] if c.get('chapter') != 0]
+    arg_inline = ''  # an Argument set above the book's title on the same page (ARGUMENT_ON_TITLE_PAGE)
     if run.cfg.argument_page == run.first:
         run.out.mkdir(parents=True, exist_ok=True)
-        write_argument(book, run.first, run=run)
+        if run.book in ARGUMENT_ON_TITLE_PAGE:
+            arg_inline = write_argument(book, run.first, run=run, inline=True)
+        else:
+            write_argument(book, run.first, run=run)
         run.first += config.argument_pages(run.book, run.repo)
     if run.cfg.running is None:  # the Argument needs none; the scripture pages do
         sys.exit(f"books.json {run.book}: no 'running' ([verso, recto] running heads); add it before generating the scripture pages (PLAYBOOK 'Start a new book')")
@@ -1662,6 +1735,12 @@ def main(argv):
     for f in sorted((run.data / run.book / 'annotations').glob('*.json')):
         a = json.loads(f.read_text()); ann[a['chapter']] = a['annotations']
     S = build_stream(book, ann, run=run)
+    opened_by = next((k for k, v in TRAILING_OPENINGS.items() if v['next'] == run.book), None)
+    open_label = None
+    if opened_by:  # the previous book's last page printed our opening: our pages start after its cut
+        head, S = split_opening(S, TRAILING_OPENINGS[opened_by]['cut'], f'{opened_by} -> {run.book}')
+        chs = re.findall(r'\{\{Chapter\|(\d+)\|', ''.join(t['text'] for t in head))
+        open_label = f'{run.book}-ch{chs[-1]}' if chs and run.cfg.chapter_pages else None
     max_p = min(run.maxp, run.cfg.scripture_pages or 10 ** 6)
     pages = book_pages(run.book, os.environ.get('WS_OCR') or run.cfg.ocr)[:max_p]
     run.out.mkdir(parents=True, exist_ok=True)
@@ -1686,7 +1765,7 @@ def main(argv):
     verso_t, recto_t = run.cfg.running
     ital_carry = False
     carried_note = ''
-    chapter_label = f'{run.book}-intro'  # chapter_pages: the section label open at the top of the next page
+    chapter_label = open_label or f'{run.book}-intro'  # chapter_pages: the section label open at the top of the next page
     for n, p in enumerate(pages):
         wiki = run.first + n
         a, b = starts[n], (starts[n + 1] if n + 1 < len(starts) else len(S))
@@ -1706,7 +1785,7 @@ def main(argv):
         ov_head = run.vol.render_running(wiki, printed=printed, verso=verso_t, recto=recto_t, cha=cha)
         if ov_head is not None:
             header = ov_head
-        elif n == 0 and run.book not in ('2-peter', '2-john', '3-john', 'jude', 'apocalypse'):
+        elif n == 0 and run.book not in ('2-peter', '2-john', '3-john', 'jude', 'apocalypse') and not opened_by:
             fc = (cha if (run.book == 'mark' or run.cfg.running_topics is not None) else cha.replace('CHA.', 'CHAP.')) if run.cfg.first_head_cha else ''
             header = f'{{{{rh|{fc}||{printed}}}}}' if wiki % 2 else f'{{{{rh|{printed}||{fc}}}}}'
         body = ''
@@ -1786,6 +1865,10 @@ def main(argv):
         elif run.cfg.chapter_pages:
             page_body, chapter_label = chapter_sections(page_body, chapter_label, run.book)
         page_foot = text.unitalic_digits(to_ls(sc_wiki(foot)))
+        if arg_inline and n == 0:
+            label = f'{run.book}-intro'
+            page_body = (f'<section begin="{label}" />{arg_inline}<section end="{label}" />\n\n' if run.cfg.chapter_pages
+                         else arg_inline + '\n\n') + page_body
         (run.out / f'{wiki}.wiki').write_text(unicodedata.normalize('NFC', '<noinclude><pagequality level="1" user="" />' + to_ls(rh_small_caps(header, title_cap=run.vol.rh_title_cap)) +
                                               # the print's ‖, ∷ and margin letters (a–d) are raised marks in the body text
                                               '</noinclude>' + page_body + '<noinclude>' + page_foot + '</noinclude>\n'))

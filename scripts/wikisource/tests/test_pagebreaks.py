@@ -82,3 +82,10 @@ def test_no_catchword_no_answer():
 def test_split_word_keeps_long_s_and_macrons():
     assert pb.split_word('{{verse|chapter=1|verse=2}}cōmandment', len(pb.norm('cōmand'))) == ('cōmand', 'ment', 'cōmandment')
     assert pb.split_word("''neighboures,", len(pb.norm('neigh'))) == ('neigh', 'boures,', 'neighboures,')
+
+
+def test_wiki_words_sees_a_heading_after_a_section_label(tmp_path):
+    # chapter_pages: <section begin="jeremie-ch8" /> stands before the heading that opens the page (1610 p. 562)
+    p = tmp_path / '562.wiki'
+    p.write_text('<noinclude>{{rh|562||}}</noinclude><section begin="jeremie-ch8" />{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}\n\nThe Babylonians')
+    assert pb._wiki_words(p)[2]

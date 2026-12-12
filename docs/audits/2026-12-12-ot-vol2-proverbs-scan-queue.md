@@ -43,7 +43,7 @@ The data's 30:15 note `e` reads "Concupiſcence of the flesh, & of the eyes. · 
 ## 4. Not scan work, still open
 
 - **odr `arg:1` margin notes** (the Argument before Proverbs): the order is off against odr-original. n2 and n3 are swapped, "Why they are so called." has the marker `◦`, n7 and n8 are swapped, and the numbering stops at 13. Rebuild them from odr-original (modernised) and recheck `sync-odr`. The arg:0 and arg:1 text in odr also differs in content ("thirtieth chapter", the letters a–c).
-- **`page-breaks --strict`:** the two flags at 280|281 (catch "ANNO-") and 281|282 (catch "CHAP.") were judged checker false positives on 2026-12-11, but the strict gate stays red. Either teach `pagebreaks.py` about a heading catchword or confirm and record them.
+- ~~**`page-breaks --strict`:**~~ done 2026-12-12: the checker skips the `<section>` label before a page's opening heading, and Proverbs reports nothing.
 - **Generator warnings:** a long foot margin note on 278 and 314 (`SPLIT_NOTES`), and a word-count ratio of 0.77 on 313.
 - **ſh sweep:** not run yet (`rh.py sh-sweep`, agy).
 - **XML gaps:** 27 gap tokens are left for agy crops (`~/facsimiles/xml-gaps-ot/proverbs/crops`).

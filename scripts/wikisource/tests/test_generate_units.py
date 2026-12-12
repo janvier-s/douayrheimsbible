@@ -681,3 +681,41 @@ def test_unrendered_notes_and_citations_are_reported():
     assert generate.unrendered_marks({}, 'x <na>(a)[1]</na> y', [{'text': ' '}],
                                      {'a': {'text': 'g'}, '1': {'text': 'Gen. 1.'}}) == []
     generate.UNRENDERED.clear()
+
+
+def _toks(*texts):
+    from rhemes import generate
+    return [t for x in texts for t in generate.tokens_of(x)]
+
+
+def test_opening_cut_matches_words_once():
+    from rhemes import generate
+    T = _toks('THE PROPHECIE OF AMOS.', 'graces in his Church.', 'In the reigne of Iozias')
+    assert generate.opening_cut(T, 'graces in his Church.') == 8
+    with pytest.raises(ValueError):
+        generate.opening_cut(T, 'not there')
+
+
+def test_opening_cut_ends_a_one_template_summary():
+    from rhemes import generate
+    T = _toks("{{c|class=dro-summary|1=''is caſt into the ſea, 15. and it is caulme.''}}", 'AND the word')
+    assert generate.opening_cut(T, 'and it is caulme.') == 1
+
+
+def test_split_opening_moves_the_chapter_sentinel_to_the_heading():
+    # the title (with chapter 1's label sentinel) ends the previous book's page, the heading opens the next page
+    from rhemes import generate
+    C = generate.CHSEC
+    T = _toks(C + '{{c|{{x-larger|THE PROPHECIE OF AMOS.}}}}', 'Amos a herdſman.', '{{c|{{larger|{{Chapter|1|Chap. I.}}}}}}', 'In the reigne')
+    head, rest = generate.split_opening(T, 'a herdſman.', 'test')
+    assert not any(C in t['text'] for t in head)
+    assert rest[0]['text'].startswith(C + '{{c|{{larger|{{Chapter|1|')
+    assert C in T[0]['text']  # the input is not changed
+
+
+def test_split_opening_keeps_the_sentinel_with_its_heading():
+    from rhemes import generate
+    C = generate.CHSEC
+    T = _toks(C + '{{c|{{x-larger|THE SECOND BOOKE}}}}', '{{c|{{larger|{{Chapter|1|Chap. I.}}}}}}', 'The Iewes in Ieruſalem write')
+    head, rest = generate.split_opening(T, 'The Iewes in', 'test')
+    assert C in head[0]['text'] and not any(C in t['text'] for t in rest)

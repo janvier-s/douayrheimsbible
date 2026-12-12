@@ -101,8 +101,9 @@ def book(name, repo=None):
 
 def argument_pages(name, repo=None):
     """Wiki pages the book's Argument takes before chapter 1: 0 without one, 2 when one word is split
-    across its two pages (John), else one per page break in the print (Acts 3, Romans 5) or 1."""
-    from .overrides import ARGUMENT_BREAKS, ARGUMENT_SPLIT
-    if book(name, repo).argument_page is None:
+    across its two pages (John), else one per page break in the print (Acts 3, Romans 5) or 1; 0 when the
+    Argument shares its page with the book's title (ARGUMENT_ON_TITLE_PAGE)."""
+    from .overrides import ARGUMENT_BREAKS, ARGUMENT_SPLIT, ARGUMENT_ON_TITLE_PAGE
+    if book(name, repo).argument_page is None or name in ARGUMENT_ON_TITLE_PAGE:
         return 0
     return 2 if name in ARGUMENT_SPLIT else len(ARGUMENT_BREAKS.get(name, [])) + 1

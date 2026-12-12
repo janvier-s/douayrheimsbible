@@ -274,6 +274,8 @@ def _order_ot_tsvs(book, bdir, tsvs):
     # A scan that lost its slot to a neighbour but sits between two kept scans is a real page whose
     # <pb> the XML merged or duplicated (2 Paralipomenon scan 011): keep it, in file order.
     keep_extra = {i for i in lost if i - 1 in kept and i + 1 in kept and 0 < i < len(tsvs) - 1}
+    from .overrides import SCAN_KEEP  # a scan the matching drops though it is the page (a page shared with the next book)
+    keep_extra |= {i for i in range(len(tsvs)) if i not in kept and (book, tsvs[i].name[:-len('.tess.tsv')]) in SCAN_KEEP}
     dropped = sorted(set(lost) - keep_extra)
     if dropped:  # the page guard in generate.py fails the run if this shifts the pages
         import sys
