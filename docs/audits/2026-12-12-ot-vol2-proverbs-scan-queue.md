@@ -47,4 +47,4 @@ The data's 30:15 note `e` reads "Concupiſcence of the flesh, & of the eyes. · 
 - **Generator warnings:** a long foot margin note on 278 and 314 (`SPLIT_NOTES`), and a word-count ratio of 0.77 on 313.
 - **ſh sweep:** not run yet (`rh.py sh-sweep`, agy).
 - **XML gaps:** 27 gap tokens are left for agy crops (`~/facsimiles/xml-gaps-ot/proverbs/crops`).
-- **BOOKS.md:** Vol. 2 has no BOOKS.md row for Proverbs yet.
+- ~~**BOOKS.md:**~~ done: Proverbs has a row in [Vol. 2 BOOKS.md](../../wikisource/1610-douai-ot-vol2/BOOKS.md).
