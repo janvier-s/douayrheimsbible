@@ -247,6 +247,7 @@ PAGE_STARTS = {
     # 1610 OT Vol. 2 (2026-12-12): the printed catchword (Vision), page-breaks --strict; not yet checked on a crop
     ('ecclesiasticus', 421): 'to him that seareth',
     ('nahum', 856): 'to thee citie os',
+    ('3-esdras', 1023): 'then sisennes the',  # p. 1018 ends with the catchword THEN (Kraken)
     ('osee', 811): '@chap',  # p. 810 ends with the summary under the title (Vision on the Commons scan)
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
