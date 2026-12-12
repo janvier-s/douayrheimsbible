@@ -46,11 +46,11 @@ Columns:
 - Range 267–316 confirmed and in `books.json`; it starts mid-page on 267, after the end of Psalms.
 - 2026-12-11: pipeline set up, 74 print fixes (`748f7973`).
 - 2026-12-12: text-only pass, 26 Kraken+XML fixes, 2 from the chapter diff, 13 odr restorations (`1be152d6`).
-- Open before posting: everything in the scan queue doc above; the odr `arg:1` margin notes (no scan needed); ~~the two `page-breaks --strict` flags at 280–282~~ (fixed in the checker, 2026-12-12).
+- Open before posting: everything in the scan queue doc above; ~~the two `page-breaks --strict` flags at 280–282~~ (fixed in the checker, 2026-12-12).
 
 ### Proverbs: next steps, in order (2026-12-12)
 
-1. Rebuild the odr `arg:1` margin notes from odr-original (no scans).
+1. ~~Rebuild the odr `arg:1` margin notes from odr-original~~: done 2026-12-12.
 2. agy: the scan queue doc's reads (§1), the `n="*"` check and the stars at 24:16, 25:10, 25:20 (§2), `rh.py sh-sweep`, and the 27 XML-gap crops.
 3. Split the joined note at 30:15–16 once a scan places the second mark (relettering in both datasets).
 4. ~~Teach `pagebreaks.py` a heading catchword~~: done 2026-12-12 (a `<section>` label before the heading); `page-breaks --strict` is silent on Proverbs.
@@ -75,7 +75,8 @@ Their data essays were not the print's text (a modernised transcription, 13–17
 - **1 Machabees 889–946:** the essay on 889–891, with its subheading set with the title lines; title on 892 (`SCAN_KEEP` keeps the 892 scan the ordering dropped).
 - **2 Machabees 947–1004:** opened on 1 Machabees' last page (946, `TRAILING_OPENINGS`). The Continuance essay follows the last annotation on 988–1004: data `endMatters[0]`, given the rebuilt text (`2-machabees-end-0-*-xml`); `END_MATTERS` with `essay=True` gives it the label `2-machabees-essay16`, and `mainspace.py` now takes an essay after the last chapter (title in `mainspace.json`; not exercised until Vol. 2 has pages in mainspace). Its running heads are `running_overrides` in `volume.json`. Scans 989–1004 added from Commons and OCR'd (`2-machabees-044`…`059`). The 987/988 break splits _En-gliſh_ (`SPLIT_WORDS`, `CATCHWORDS`; the data had English).
 - **Scan queue for these:** the braced name lists on Osee 810 ("Iuda, Beniamin…" / "Ephraim, Ioſeph…"), in neither the XML nor the data; italics the old data had on names the XML leaves roman (1 Machabees: _S. Ieroms_, _S. Iames_, _S. Peter_…; Isaias: _leſt_); the 1 Machabees note "figures of the B virgin" (XML, no point; the old data had "B."); the Osee Argument title, set as "PROPHECIES." with Kraken (the XML has "PROPHECLES."); the data's Isaias p. 452 "yeares, and", where Kraken reads "yeares and".
-- **Open:** odr (modern) still has the old structure of these intros, so `sync-odr` is needed; the Argument pages have no running heads yet (as Ieremie, Proverbs); page break 523|524 (Isaias: the data's "he are me" for the print's catchword _HEARE_, a text-pass fix).
+- **Done 2026-12-12:** the odr intros were rebuilt from odr-original, and the Argument pages have their running heads (`volume.json` `running_overrides`, read from Kraken).
+- **Open:** page break 523|524 (Isaias: the data's "he are me" for the print's catchword _HEARE_, a text-pass fix).
 
 ### Psalms (2026-12-12): verses, commentary and page cuts as the print has them
 
@@ -86,7 +87,7 @@ Their data essays were not the print's text (a modernised transcription, 13–17
 - **Commentary:** a lettered gloss starts in the margin beside its verse and, when long, runs on in the column. A verse with any such gloss gets its lettered glosses in the column, each with ∷, **where the print has them**: under the verse, under the title, before the psalm, or after later verses (Psalm 28 sets them all after verse 11). `commentary.json` records that place from the Kraken word positions: `python3 -I scripts/wikisource/rhemes/commentary.py psalms 15 266`. Not checked on a scan. The print's smaller type is not reproduced.
 - **Page cuts:** checked against Kraken's foot and head lines; the wrong ones are fixed (PSALME catchwords, `PAGE_STARTS`). Word-count warnings remain on 18 pages; the ones sampled cut right.
 - **Open, data:** verses 21:28 and 41:9 each hold two verses of the print, so their commentary sits after the second (pp. 48, 84-85). Others may too. Splitting them is a data fix that needs a scan check.
-- **Also open:** 4 `E-longs` lint errors (data "iſ"), and what every set-up book needs (below).
+- **Also open:** what every set-up book needs (below). The 4 `E-longs` lint errors are gone.
 
 Every set-up book still needs the text pass (Kraken + XML vote, chapter diff, sync-odr, the intros' modern spellings), its scan queue, the ſh sweep and the XML gaps. Lint errors now are data (final ſ, modern J), for that pass.
 

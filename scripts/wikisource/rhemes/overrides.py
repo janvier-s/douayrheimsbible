@@ -920,6 +920,10 @@ MANUAL_PARAS.update({
     ('2-kings', 22): [[2, 3]] + [[v, 0] for v in range(3, 52)],
 })
 
+# 1610 Canticle of Canticles: every verse is set on its own indented line, as the 1609 canticles
+MANUAL_PARAS.update({('canticle-of-canticles', c): [[v, 0] for v in range(1, n + 1)]
+                     for c, n in {1: 16, 2: 17, 3: 11, 4: 16, 5: 17, 6: 12, 7: 13, 8: 14}.items()})
+
 # Paragraph starts the OCR reports where the scan has none: 13:45 (64), 19:5 and 19:8 (81),
 # 22:16 (90, mid-line) are flush left; 26:2 (mid-line) and 26:3 (102) sit beside the drop cap.
 NO_PARAS = {('matthew', 13): [[45, 0]], ('matthew', 19): [[5, 0], [8, 0]], ('matthew', 22): [[16, 0]],

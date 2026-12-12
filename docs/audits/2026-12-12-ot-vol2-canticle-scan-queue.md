@@ -10,7 +10,7 @@ The text pass used the Kraken read and A11777.xml only.
 
 ## Before posting
 
-- Every verse is indented in the print: mark the paragraphs in `MANUAL_PARAS`.
+- ~~Every verse is indented in the print: mark the paragraphs in `MANUAL_PARAS`.~~ Done 2026-12-12.
 
 ## Still to run
 
