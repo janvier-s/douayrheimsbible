@@ -1,4 +1,21 @@
 {
+	"psalms": {
+		"first": 3,
+		"last": 266,
+		"argument_page": 3,
+		"argument_intros": [1, 0],
+		"ornaments": false,
+		"golden": false,
+		"ocr": "kraken",
+		"first_head_cha": false,
+		"chapter_pages": true,
+		"title_lines": [
+			["xx-larger", "THE BOOKE OF"],
+			["xx-larger", "PSALMES."]
+		],
+		"running": ["THE BOOKE", "OF PSALMES."],
+		"running_topics": [[15, 266, ""]]
+	},
 	"proverbs": {
 		"first": 267,
 		"last": 316,

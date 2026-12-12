@@ -17,7 +17,7 @@ from . import align as alignmod, config, pagebreaks, paths, sources, text, volum
 from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, ARGUMENT_ON_TITLE_PAGE, TRAILING_OPENINGS, TITLE_INTROS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED,
-                        CROSS_PAGE_MERGE)
+                        CROSS_PAGE_MERGE, ANNOT_IN_VERSE)
 
 # Module-level defaults let unit tests call helpers directly (e.g., setting generate.BOOK).
 # main(argv) constructs an isolated BookRun per invocation with no shared mutable globals.
@@ -137,9 +137,14 @@ def chapter_shared_page(body: str, cur: str, book: str, nxt: str) -> tuple:
     return f'{before}<section begin="{nxt}" />{after}<section end="{nxt}" />', cur
 
 
-def chapter_head(ch: int) -> str:
+def chapter_word(book: str) -> str:
+    """The print's word for a chapter in its headings: PSALME I. in the Psalms, CHAP. I. elsewhere."""
+    return 'Psalme' if book == 'psalms' else 'Chap.'
+
+
+def chapter_head(ch: int, book: str = '') -> str:
     """A body chapter heading with its {{Chapter}} anchor (#chapter_N, WS:BIBLE); the annotation heading has none."""
-    return '{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|Chap. ' + to_roman(ch) + '.}}}}}}}}'
+    return '{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|' + chapter_word(book) + ' ' + to_roman(ch) + '.}}}}}}}}'
 
 
 def to_roman(n: int) -> str:
@@ -885,7 +890,7 @@ def build_stream(book, ann, run=None, openings=True):
                 head = '{{MOUTER|{{sc|' + m.group(1).capitalize() + '}}' + SIDE_SC.get((book_name, ch), lambda x: x)(m.group(2)) + '}}'
             chsec = run is not None and run.cfg.chapter_pages and not title_chsec  # else the title began the label
             title_chsec = False
-            S += tokens_of((CHSEC if chsec else '') + head + chapter_head(ch), block=True, ch=ch, kind='chap')
+            S += tokens_of((CHSEC if chsec else '') + head + chapter_head(ch, book_name), block=True, ch=ch, kind='chap')
             s = re.sub(r'<na>(?:\[\d+\]|\([a-z]\)(?:\[\d+\])?)</na>\s*', '', chap.get('summary', '')).strip()
             for w in SUMMARY_STARS.get((book_name, ch), []):
                 s = s.replace(w, '* ' + w, 1)
@@ -907,7 +912,24 @@ def build_stream(book, ann, run=None, openings=True):
                     S += tokens_of(SUMMARY_CONT_OPEN + "''" + finish(s[k:].lstrip(), run=run) + "''}}", block=True, ch=ch, kind='summary_cont')
                 else:
                     S += tokens_of(pre + SUMMARY_OPEN + "''" + finish(s, run=run) + "''}}", block=True, ch=ch, kind='summary')
+        anns = ann.get(ch, [])
+        anns_done = False
+
+        def _emit_annotations():
+            nonlocal S
+            if book_name in ('philemon', '2-john', 'jude'):
+                S += tokens_of('{{c|{{larger|ANNOT.}}|class=dro-annot-head}}', block=True, ch=ch, kind='annhead')
+            else:
+                S += tokens_of('{{c|{{larger|A N N O T A T I O N S}}}} {{c|class=dro-annot-head|{{sc|' + chapter_word(book_name) + ' ' + to_roman(ch) + '.}}}}', block=True, ch=ch, kind='annhead')
+            for ai, a in enumerate(anns):
+                at = tokens_of(finish(render_annotation(a, ch, ai, run=run), run=run), ch=ch, kind='ann', ann=ai)
+                at[0]['block'] = True
+                S += at
+
         block_next = False
+        for art in arts:  # after_verse 0: after the summary, before verse 1 (Psalm 118's general annotations)
+            if art.get('after_verse') == 0:
+                _emit_article(art)
         for v in chap['verses']:
             if book_name == '2-peter' and ch == 1:
                 if v['verse'] in (1, 2, 3):
@@ -959,6 +981,14 @@ def build_stream(book, ann, run=None, openings=True):
             if v['verse'] == 1:
                 for t in vt[:14]:
                     t['nopara'] = True
+            cut = ANNOT_IN_VERSE.get((book_name, ch, v['verse']))
+            if cut and anns:
+                k = next(i for i, t in enumerate(vt) if cut in t["text"])
+                S += vt[:k]
+                _emit_annotations()
+                anns_done = True
+                vt[k]['block'] = True
+                vt = vt[k:]
             S += vt
             np_text = note_paragraph(v, ch, run=run) if NOTE_PARAGRAPHS.get((book_name, ch, v['verse']), ('', [], 'after'))[2:3] != ('before',) else ''
             if np_text:
@@ -969,16 +999,8 @@ def build_stream(book, ann, run=None, openings=True):
             for art in arts:
                 if art.get('after_verse') == v['verse']:
                     _emit_article(art)
-        anns = ann.get(ch, [])
-        if anns:
-            if book_name in ('philemon', '2-john', 'jude'):
-                S += tokens_of('{{c|{{larger|ANNOT.}}|class=dro-annot-head}}', block=True, ch=ch, kind='annhead')
-            else:
-                S += tokens_of('{{c|{{larger|A N N O T A T I O N S}}}} {{c|class=dro-annot-head|{{sc|Chap. ' + to_roman(ch) + '.}}}}', block=True, ch=ch, kind='annhead')
-            for ai, a in enumerate(anns):
-                at = tokens_of(finish(render_annotation(a, ch, ai, run=run), run=run), ch=ch, kind='ann', ann=ai)
-                at[0]['block'] = True
-                S += at
+        if anns and not anns_done:
+            _emit_annotations()
         if book_name in END_MATTERS and chap is book['chapters'][-1]:
             em_cfg = END_MATTERS[book_name]
             for em, lines in zip(book.get('endMatters') or [], em_cfg['heads']):
@@ -1529,6 +1551,7 @@ def carry_chapter_sentinels(S, starts):
     bounds = list(starts) + [len(S)]
     for n in range(len(starts)):
         a, b = bounds[n], bounds[n + 1]
+        b = min(b, len(S))
         ks = [k for k in range(a, b) if CHSEC in S[k]['text']]
         if not ks:
             continue
@@ -1812,7 +1835,7 @@ def main(argv):
             fc = (cha if (run.book == 'mark' or run.cfg.running_topics is not None) else cha.replace('CHA.', 'CHAP.')) if run.cfg.first_head_cha else ''
             header = f'{{{{rh|{fc}||{printed}}}}}' if wiki % 2 else f'{{{{rh|{printed}||{fc}}}}}'
         body = ''
-        for i in range(a, b):
+        for i in range(a, min(b, len(S))):  # a mis-aligned book can run out of text: the page guard reports it
             t = S[i]
             sep = '' if i == a else ('\n\n' if opens_para(S, i, paras) else ' ')
             if t.get('block') and t['kind'] in ('title', 'annhead') and i > a and S[i - 1]['kind'] == t['kind']:

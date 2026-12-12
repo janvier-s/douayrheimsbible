@@ -2,7 +2,9 @@
 Plain per-book values are in books.json (config.py). Moved verbatim from generate.py."""
 
 # The title lines as printed, where the title does not split at its last ' OF'.
-ARGUMENT_TITLES = {('isaie', 1): [('x-larger', 'THE FOVRT PART'), ('larger', 'OF THE OLD TESTAMENT'), ('larger', 'CONTEINING PROPHETICAL'),
+ARGUMENT_TITLES = {('psalms', 1): [('x-larger', 'PROEMIAL ANNOTATIONS'), ('larger', 'vpon the Booke of Pſalmes.')],
+                   ('psalms', 0): [('larger', 'Concerning interpretation of holie Scriptures')],
+                   ('isaie', 1): [('x-larger', 'THE FOVRT PART'), ('larger', 'OF THE OLD TESTAMENT'), ('larger', 'CONTEINING PROPHETICAL'),
                                  ('larger', 'BOOKES.'), ('', 'The argument of Prophetical bookes in general.')],
                    ('isaie', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'PROPHECIE OF ISAIE.')],
                    ('1-machabees', 0): [('xx-larger', 'THE BOOKES OF'), ('xx-larger', 'MACHABEES'), ('larger', 'PERTEYNING TO THE HI-'),
@@ -70,6 +72,11 @@ ARGUMENT_TITLES = {('isaie', 1): [('x-larger', 'THE FOVRT PART'), ('larger', 'OF
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'proverbs': ["''Al fiue''"],  # 1610 p. 268 opens a paragraph
                    'daniel': ['wordes: Wheras'],  # 1610 p. 770
+                   # 1610 pp. 4-14, the Proemial Annotations (Kraken's first line of each page)
+                   'psalms': ['not diuers Authores, but', ('Catullus, and Cerenus,', 'Cerenus', 2), "he)'' al greatnes",
+                              'was none before, and prophecied', 'manie admirable and miraculous', 'application of ſome ſpecial part',
+                              'exactly tranſlated, yet the number', ('It conioyneth the whole', 'conioyneth', 3),
+                              'inſtruments praiſing God. Likewiſe', ('often alteration, yet', 'alteration', 6), 'forme (as S. Ierom'],
                    'isaie': ['and Sapiential precepts:', 'of holie Scriptures, and other godlie', 'and was cruelly'],  # pp. 450-452
                    '1-machabees': ['is alſo extant in Greke, and Latin', 'fact, and admonisheth'],  # pp. 890-891
                    'tobias': ['{{c|{{x-larger|THE ARGVMENT OF THE}}}}'],  # 1609 p. 990 opens with Tobias's Argument
@@ -1009,6 +1016,10 @@ END_MATTERS = {
 # (book, chapter, verse): mixed-case words of the data's <sc> spans that the page sets in small capitals all the
 # same ({{sc|God}}: capital G, small-capital "od"); elsewhere a mixed-case word in <sc> stays roman (sc_marks).
 # Genesis 1:1, the owner's edit of p. 21 (rev 16510826, 2026-12-02).
+# (book, chapter, verse): the word of the verse before which the print sets the chapter's Annotations, the verse
+# and the rest of the chapter running on after them (1610 p. 59: after the title of Psalm 28, before BRING).
+ANNOT_IN_VERSE = {('psalms', 28, 1): 'Bring'}
+
 SC_MIXED = {('genesis', 1, 1): ['God']}
 
 # (book, chapter, verse) whose float number merges with the next verse's ("4, 5"): the two numbers fall on one

@@ -331,6 +331,8 @@ def book_pages(book, source=None):
     import os
     if (source or os.environ.get('WS_OCR', 'tesseract')) == 'transkribus':
         return transkribus_pages(book)
+    if (source or os.environ.get('WS_OCR')) == 'kraken':  # written by rhemes/kraken_tsv.py
+        return transkribus_pages(book, Path.home() / 'facsimiles/kraken-spike/ot2/tsv')
     pages = []
     for ch, n, tsv, txt, also in scan_pages(book):
         words = read_tsv(tsv)

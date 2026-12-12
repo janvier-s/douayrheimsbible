@@ -9,40 +9,41 @@ Columns:
 - **ſh sweep / XML gaps:** `rh.py sh-sweep` and `rh.py xml-gaps`, both read by agy.
 - **Fixes:** entries in `fixes/<book>.jsonl` (`odr-original` and `odr` together).
 
-| Pages     | Book                  | Chapters | Verses | Text pass   | Scan queue                                                          | ſh sweep | XML gaps | Fixes | Posted |
-| --------- | --------------------- | -------: | -----: | ----------- | ------------------------------------------------------------------- | -------- | -------- | ----: | ------ |
-| 267–316   | Proverbs              |       31 |    917 | 2026-12-12  | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md) | not run  | 27 left  |   117 | no     |
-| 317–333   | Ecclesiastes          |       12 |    223 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 334–342   | Canticle of Canticles |        8 |    116 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 343–372   | Wisdom                |       19 |    439 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 373–448   | Ecclesiasticus        |       51 |   1589 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 449–546   | Isaias                |       66 |   1292 | set up only | —                                                                   | not run  | not run  |     5 | no     |
-| 547–649   | Ieremie               |       52 |   1363 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 650–660   | Lamentations          |        5 |    154 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 661–674   | Baruch                |        6 |    213 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 675–768   | Ezechiel              |       48 |   1272 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 769–809   | Daniel                |       14 |    531 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 810–823   | Osee                  |       14 |    198 | set up only | —                                                                   | not run  | not run  |     3 | no     |
-| 824–829   | Ioel                  |        3 |     73 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 830–839   | Amos                  |        9 |    147 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 840–841   | Abdias                |        1 |     21 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 842–845   | Ionas                 |        4 |     48 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 846–853   | Micheas               |        7 |    104 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 854–857   | Nahum                 |        3 |     47 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 858–861   | Habacuc               |        3 |     56 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 862–865   | Sophonias             |        3 |     53 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 866–868   | Aggeus                |        2 |     38 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 869–883   | Zacharias             |       14 |    211 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 884–888   | Malachie              |        4 |     55 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 889–946   | 1 Machabees           |       16 |    929 | set up only | —                                                                   | not run  | not run  |     7 | no     |
-| 947–1004  | 2 Machabees           |       15 |    558 | set up only | —                                                                   | not run  | not run  |     4 | no     |
-| 1005–1006 | Prayer of Manasses    |        1 |     15 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 1007–1032 | 3 Esdras              |        9 |    451 | set up only | —                                                                   | not run  | not run  |     0 | no     |
-| 1033–1075 | 4 Esdras              |       16 |    873 | set up only | —                                                                   | not run  | not run  |     0 | no     |
+| Pages     | Book                  | Chapters | Verses | Text pass      | Scan queue                                                          | ſh sweep | XML gaps | Fixes | Posted |
+| --------- | --------------------- | -------: | -----: | -------------- | ------------------------------------------------------------------- | -------- | -------- | ----: | ------ |
+| 3–266     | Psalms                |      150 |        | pp. 3–230 only | —                                                                   | not run  | not run  |     4 | no     |
+| 267–316   | Proverbs              |       31 |    917 | 2026-12-12     | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md) | not run  | 27 left  |   117 | no     |
+| 317–333   | Ecclesiastes          |       12 |    223 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 334–342   | Canticle of Canticles |        8 |    116 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 343–372   | Wisdom                |       19 |    439 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 373–448   | Ecclesiasticus        |       51 |   1589 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 449–546   | Isaias                |       66 |   1292 | set up only    | —                                                                   | not run  | not run  |     5 | no     |
+| 547–649   | Ieremie               |       52 |   1363 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 650–660   | Lamentations          |        5 |    154 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 661–674   | Baruch                |        6 |    213 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 675–768   | Ezechiel              |       48 |   1272 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 769–809   | Daniel                |       14 |    531 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 810–823   | Osee                  |       14 |    198 | set up only    | —                                                                   | not run  | not run  |     3 | no     |
+| 824–829   | Ioel                  |        3 |     73 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 830–839   | Amos                  |        9 |    147 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 840–841   | Abdias                |        1 |     21 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 842–845   | Ionas                 |        4 |     48 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 846–853   | Micheas               |        7 |    104 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 854–857   | Nahum                 |        3 |     47 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 858–861   | Habacuc               |        3 |     56 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 862–865   | Sophonias             |        3 |     53 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 866–868   | Aggeus                |        2 |     38 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 869–883   | Zacharias             |       14 |    211 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 884–888   | Malachie              |        4 |     55 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 889–946   | 1 Machabees           |       16 |    929 | set up only    | —                                                                   | not run  | not run  |     7 | no     |
+| 947–1004  | 2 Machabees           |       15 |    558 | set up only    | —                                                                   | not run  | not run  |     4 | no     |
+| 1005–1006 | Prayer of Manasses    |        1 |     15 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 1007–1032 | 3 Esdras              |        9 |    451 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
+| 1033–1075 | 4 Esdras              |       16 |    873 | set up only    | —                                                                   | not run  | not run  |     0 | no     |
 
 ## Proverbs
 
-- Range 267–316 confirmed and in `books.json`; it starts mid-page on 267, after the end of Psalms (Psalms is not in `books.json` yet).
+- Range 267–316 confirmed and in `books.json`; it starts mid-page on 267, after the end of Psalms.
 - 2026-12-11: pipeline set up, 74 print fixes (`748f7973`).
 - 2026-12-12: text-only pass, 26 Kraken+XML fixes, 2 from the chapter diff, 13 odr restorations (`1be152d6`).
 - Open before posting: everything in the scan queue doc above; the odr `arg:1` margin notes (no scan needed); ~~the two `page-breaks --strict` flags at 280–282~~ (fixed in the checker, 2026-12-12).
@@ -57,7 +58,7 @@ Columns:
 
 ## Setup of the other books (2026-12-12)
 
-Every book but Psalms has a `books.json` entry and generates with the page guard passing (pages not committed). "Set up only" means: the range is checked against the XML `<pb>` and the cut scans, the running heads and title lines come from the Kraken read (sizes provisional, to check on a scan), and no text fix is applied yet. What the generator needed:
+Every book has a `books.json` entry; all but Psalms generate with the page guard passing (pages not committed). "Set up only" means: the range is checked against the XML `<pb>` and the cut scans, the running heads and title lines come from the Kraken read (sizes provisional, to check on a scan), and no text fix is applied yet. What the generator needed:
 
 - **Shared pages.** Most books start on the previous book's last page. An Argument that starts there is a `TRAILING_ARGUMENTS` entry (Ecclesiastes → Canticle 333, Canticle → Wisdom 342, Wisdom → Ecclesiasticus 372, Baruch → Ezechiel 674, where the whole Argument fits). A title that starts there is a `TRAILING_OPENINGS` entry, new: the next book's own stream up to the last words of the page, from the XML `<pb>` (the lesser prophets from Ioel → Amos, Manasses → 3 Esdras → 4 Esdras). Each shared page is generated with the earlier book.
 - **Ecclesiastes 317:** Argument, title and chapter 1 on one page (`ARGUMENT_ON_TITLE_PAGE`).
@@ -76,6 +77,12 @@ Their data essays were not the print's text (a modernised transcription, 13–17
 - **Scan queue for these:** the braced name lists on Osee 810 ("Iuda, Beniamin…" / "Ephraim, Ioſeph…"), in neither the XML nor the data; italics the old data had on names the XML leaves roman (1 Machabees: _S. Ieroms_, _S. Iames_, _S. Peter_…; Isaias: _leſt_); the 1 Machabees note "figures of the B virgin" (XML, no point; the old data had "B."); the Osee Argument title, set as "PROPHECIES." with Kraken (the XML has "PROPHECLES."); the data's Isaias p. 452 "yeares, and", where Kraken reads "yeares and".
 - **Open:** odr (modern) still has the old structure of these intros, so `sync-odr` is needed; the Argument pages have no running heads yet (as Ieremie, Proverbs); page break 523|524 (Isaias: the data's "he are me" for the print's catchword _HEARE_, a text-pass fix).
 
-**Psalms** is last, as planned.
+### Psalms (2026-12-12): pp. 3–230 line up with the print, 231–266 do not
+
+- **Set up:** the Proemial Annotations on 3–14, PSALME headings, Psalm 118's general annotations before its verse 1 (`after_verse: 0`), Psalm 28's annotation inside verse 1 (`ANNOT_IN_VERSE`, p. 59).
+- **Modern-spelling pieces rebuilt** from the XML and Kraken: the articles of Psalms 118, 119 and 141 and the Psalm 150 end matter (`fixes/psalms.jsonl`, scan check pending).
+- **Layout comes from Kraken** (`"ocr": "kraken"`): the Tesseract split loses much of many pages. Write it first: `python3 -I scripts/wikisource/rhemes/kraken_tsv.py psalms 15 252`. The other Vol. 2 books still use the split; some of their pages have the same loss.
+- **Open, owner decision:** the print often sets long glosses in the text column as commentary under the verses; the generator puts them all in the margin. Up to p. 230 the pages still hold the right words. In Psalms 118–150 the commentary takes so much of the page that alignment fails: **do not post past p. 230**.
+- **Also open:** 2 `E-longs` lint errors (data "iſ"), and what every set-up book needs (below).
 
 Every set-up book still needs the text pass (Kraken + XML vote, chapter diff, sync-odr, the intros' modern spellings), its scan queue, the ſh sweep and the XML gaps. Lint errors now are data (final ſ, modern J), for that pass.
