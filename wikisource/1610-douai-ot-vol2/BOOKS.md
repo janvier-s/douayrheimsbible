@@ -16,11 +16,13 @@ Columns:
 | 334–342   | Canticle of Canticles |        8 |    116 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 343–372   | Wisdom                |       19 |    439 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 373–448   | Ecclesiasticus        |       51 |   1589 | set up only | —                                                                   | not run  | not run  |     0 | no     |
+| 449–546   | Isaias                |       66 |   1292 | set up only | —                                                                   | not run  | not run  |     5 | no     |
 | 547–649   | Ieremie               |       52 |   1363 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 650–660   | Lamentations          |        5 |    154 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 661–674   | Baruch                |        6 |    213 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 675–768   | Ezechiel              |       48 |   1272 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 769–809   | Daniel                |       14 |    531 | set up only | —                                                                   | not run  | not run  |     0 | no     |
+| 810–823   | Osee                  |       14 |    198 | set up only | —                                                                   | not run  | not run  |     3 | no     |
 | 824–829   | Ioel                  |        3 |     73 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 830–839   | Amos                  |        9 |    147 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 840–841   | Abdias                |        1 |     21 | set up only | —                                                                   | not run  | not run  |     0 | no     |
@@ -32,6 +34,7 @@ Columns:
 | 866–868   | Aggeus                |        2 |     38 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 869–883   | Zacharias             |       14 |    211 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 884–888   | Malachie              |        4 |     55 | set up only | —                                                                   | not run  | not run  |     0 | no     |
+| 889–946   | 1 Machabees           |       16 |    929 | set up only | —                                                                   | not run  | not run  |     6 | no     |
 | 1005–1006 | Prayer of Manasses    |        1 |     15 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 1007–1032 | 3 Esdras              |        9 |    451 | set up only | —                                                                   | not run  | not run  |     0 | no     |
 | 1033–1075 | 4 Esdras              |       16 |    873 | set up only | —                                                                   | not run  | not run  |     0 | no     |
@@ -53,7 +56,7 @@ Columns:
 
 ## Setup of the other books (2026-12-12)
 
-Every book but Psalms, Isaias, Osee and 1–2 Machabees has a `books.json` entry and generates with the page guard passing (pages not committed). "Set up only" means: the range is checked against the XML `<pb>` and the cut scans, the running heads and title lines come from the Kraken read (sizes provisional, to check on a scan), and no text fix is applied yet. What the generator needed:
+Every book but Psalms and 2 Machabees has a `books.json` entry and generates with the page guard passing (pages not committed). "Set up only" means: the range is checked against the XML `<pb>` and the cut scans, the running heads and title lines come from the Kraken read (sizes provisional, to check on a scan), and no text fix is applied yet. What the generator needed:
 
 - **Shared pages.** Most books start on the previous book's last page. An Argument that starts there is a `TRAILING_ARGUMENTS` entry (Ecclesiastes → Canticle 333, Canticle → Wisdom 342, Wisdom → Ecclesiasticus 372, Baruch → Ezechiel 674, where the whole Argument fits). A title that starts there is a `TRAILING_OPENINGS` entry, new: the next book's own stream up to the last words of the page, from the XML `<pb>` (the lesser prophets from Ioel → Amos, Manasses → 3 Esdras → 4 Esdras). Each shared page is generated with the earlier book.
 - **Ecclesiastes 317:** Argument, title and chapter 1 on one page (`ARGUMENT_ON_TITLE_PAGE`).
@@ -61,6 +64,16 @@ Every book but Psalms, Isaias, Osee and 1–2 Machabees has a `books.json` entry
 - **Scans:** Ezechiel lacked p. 749 (added from the Commons scan, OCR'd); the Prayer of Manasses had no folder (1005 from Commons, 1006 = the 3 Esdras scan 001); `SCAN_KEEP` keeps three scans the ordering dropped.
 - **Page breaks:** the strict check no longer flags a chapter heading after a `<section>` label (this cleared Proverbs' 280–282 flags too). Left: 432|433 (Ecclesiasticus, "O death" with a large initial) and 748|749 (catchword "chapters." read as a heading); two catchword page starts (421, 856) are in `PAGE_STARTS`, unchecked on a crop.
 
-Not set up yet, because their data text is not the print's: **Isaias** (the "fourth part" essay, pp. 449–451, matches the XML at 13%), **Osee** (the Argument of the twelve lesser prophets, pp. 809–810, modernised; Daniel's last page waits for it), **1 Machabees** (the Machabees essay, pp. 889–891, 17%) and **2 Machabees** (the "sixth age" Continuance essay printed after it, pp. 988–1004, which the data keeps as 1 Machabees intro 1). **Psalms** is last, as planned.
+### Isaias, Osee, 1 Machabees: essays rebuilt from the XML (2026-12-12)
+
+Their data essays were not the print's text (a modernised transcription, 13–17% match with the XML), so they were rebuilt without scans: the XML text, with the Kraken read deciding where the XML and the old data differ by a word or the XML has a gap; margin notes paired with the old data's by similarity, the ones the XML lacks kept in the print's spelling; æ/œ restored where the XML (TCP) expands them and Kraken shows the ligature. One ledger entry per field (`<book>-arg-N-{title,text,notes}-xml`), with `allow` for the expected fidelity shifts (long s now the print's; the old notes carried lemma text; italics follow the XML `<hi>`). The rebuilt essays: Isaias intro 1 (the fourth part, pp. 449–451), Osee intro 1 (the twelve lesser Prophets, pp. 809–810), 1 Machabees intro 0 (pp. 889–891) and intro 1 (the sixth-age Continuance, pp. 988–1004, which 2 Machabees will print).
+
+- **Isaias 449–546:** the fourth-part essay and Isaias's own Argument on 449–452 (`ARGUMENT_TITLES`, `ARGUMENT_BREAKS`), title on 453.
+- **Osee 810–823:** the Argument of the lesser prophets starts on Daniel's last page (`TRAILING_ARGUMENTS` daniel → osee, intro 1) and ends on 810 with Osee's title and summary; chapter 1 opens 811 (`PAGE_STARTS` `@chap`; the generator now carries the chapter label to the next page's heading, `carry_chapter_sentinels`). The cut scans lacked 810: added from the Commons scan and OCR'd (`osee-000a`).
+- **1 Machabees 889–946:** the essay on 889–891, with its subheading set with the title lines; title on 892 (`SCAN_KEEP` keeps the 892 scan the ordering dropped).
+- **Scan queue for these:** the braced name lists on Osee 810 ("Iuda, Beniamin…" / "Ephraim, Ioſeph…"), in neither the XML nor the data; italics the old data had on names the XML leaves roman (1 Machabees: _S. Ieroms_, _S. Iames_, _S. Peter_…; Isaias: _leſt_); the 1 Machabees note "figures of the B virgin" (XML, no point; the old data had "B."); the Osee Argument title, set as "PROPHECIES." with Kraken (the XML has "PROPHECLES."); the data's Isaias p. 452 "yeares, and", where Kraken reads "yeares and".
+- **Open:** odr (modern) still has the old structure of these intros, so `sync-odr` is needed; the Argument pages have no running heads yet (as Ieremie, Proverbs); page break 523|524 (Isaias: the data's "he are me" for the print's catchword _HEARE_, a text-pass fix).
+
+**2 Machabees** waits for generator support to print 1 Machabees intro 1 (the Continuance, 988–1004) at its end, and scans for 988–1004 (the cut scans stop near 989). **Psalms** is last, as planned.
 
 Every set-up book still needs the text pass (Kraken + XML vote, chapter diff, sync-odr, the intros' modern spellings), its scan queue, the ſh sweep and the XML gaps. Lint errors now are data (final ſ, modern J), for that pass.

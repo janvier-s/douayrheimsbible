@@ -2,7 +2,13 @@
 Plain per-book values are in books.json (config.py). Moved verbatim from generate.py."""
 
 # The title lines as printed, where the title does not split at its last ' OF'.
-ARGUMENT_TITLES = {('proverbs', 1): [('x-larger', 'THE THIRD PART'), ('larger', 'OF THE OLD TESTAMENT,'), ('larger', 'CONTEINING SAPIENTIAL'),
+ARGUMENT_TITLES = {('isaie', 1): [('x-larger', 'THE FOVRT PART'), ('larger', 'OF THE OLD TESTAMENT'), ('larger', 'CONTEINING PROPHETICAL'),
+                                 ('larger', 'BOOKES.'), ('', 'The argument of Prophetical bookes in general.')],
+                   ('isaie', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'PROPHECIE OF ISAIE.')],
+                   ('1-machabees', 0): [('xx-larger', 'THE BOOKES OF'), ('xx-larger', 'MACHABEES'), ('larger', 'PERTEYNING TO THE HI-'),
+                                        ('larger', 'STORICAL PART OF THE'), ('larger', 'OLD TESTAMENT.'),
+                                        ('', 'The argument of the bookes of Machabees,'), ('', 'with other proœmial Annotations.')],
+                   ('proverbs', 1): [('x-larger', 'THE THIRD PART'), ('larger', 'OF THE OLD TESTAMENT,'), ('larger', 'CONTEINING SAPIENTIAL'),
                                      ('larger', 'BOOKES.'), ('', 'The argument of Sapiential Bookes.')],
                    ('proverbs', 0): [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'PROVERBES.')],
                    ('2-esdras', 0): [('x-larger', 'THE ARGVMENT OF THE BOOKE'), ('larger', 'OF NEHEMIAS.')],
@@ -64,6 +70,8 @@ ARGUMENT_TITLES = {('proverbs', 1): [('x-larger', 'THE THIRD PART'), ('larger', 
 # Multi-page Arguments: the text that opens each following page (read on the scans, pdf314-316, pdf405-409).
 ARGUMENT_BREAKS = {'proverbs': ["''Al fiue''"],  # 1610 p. 268 opens a paragraph
                    'daniel': ['wordes: Wheras'],  # 1610 p. 770
+                   'isaie': ['and Sapiential precepts:', 'of holie Scriptures, and other godlie', 'and was cruelly'],  # pp. 450-452
+                   '1-machabees': ['is alſo extant in Greke, and Latin', 'fact, and admonisheth'],  # pp. 890-891
                    'tobias': ['{{c|{{x-larger|THE ARGVMENT OF THE}}}}'],  # 1609 p. 990 opens with Tobias's Argument
                    'acts': ['Gentiles, by the miniſterie', 'Ievves, and conſequently'],
                    'romans': ['beleeued him to be', 'any Catholike of this time.', 'Gal. 4. ſaying', 'may, and geuing no offence'],
@@ -107,7 +115,9 @@ TRAILING_OPENINGS = {
 # page, or matches none: the book's last page, shared with the next book's opening, which the match gives too few of the
 # book's own words; or a page before the book's first <pb> in the XML.
 SCAN_KEEP = {('nahum', 'nahum-004'), ('3-esdras', '3-esdras-027'),
-             ('prayer-of-manasses', 'prayer-of-manasses-001')}  # p. 1005, before the XML's first <pb> of the book
+             ('prayer-of-manasses', 'prayer-of-manasses-001'),  # p. 1005, before the XML's first <pb> of the book
+             ('1-machabees', '1-machabees-001'),  # p. 892, the title page (its text best matches p. 893)
+             ('osee', 'osee-000a')}  # p. 810 (Commons scan; the cut scans lack it): Argument end, title, summary
 
 TITLE_INTROS = {**{b: [0] for b in ('osee', 'joel', 'amos', 'jonas', 'micheas', 'nahum', 'habacuc', 'sophonias',
                                     'aggeus', 'zacharias', 'malachie', '3-esdras')}}
@@ -221,6 +231,7 @@ PAGE_STARTS = {
     # 1610 OT Vol. 2 (2026-12-12): the printed catchword (Vision), page-breaks --strict; not yet checked on a crop
     ('ecclesiasticus', 421): 'to him that seareth',
     ('nahum', 856): 'to thee citie os',
+    ('osee', 811): '@chap',  # p. 810 ends with the summary under the title (Vision on the Commons scan)
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     # second round: rh.py page-breaks (the printed catchword), each checked on its crop
@@ -616,6 +627,8 @@ PAGE_STARTS = {
 # Catchwords before a heading that the OCR garbles, checked on the scan.
 # The book's last page has no next token: its catchword (the next book's first word) goes here too.
 CATCHWORDS = {
+    # 1610 OT Vol. 2: Vision reads CHAF. on the Commons scan of p. 810 (Kraken: the page ends under the summary)
+    ('osee', 810): 'CHAP.',
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     ('1-paralipomenon', 840): 'ſume',
@@ -960,6 +973,9 @@ TRAILING_ARGUMENTS = {
                    lines=[('x-larger', 'THE ARGVMENT OF'), ('larger', 'ECCLESIASTICVS.')]),
     'baruch': dict(next='ezechiel', cut=None, notes=8,                                             # p. 674
                    lines=[('x-larger', 'THE ARGVMENT OF'), ('larger', 'EZECHIELS PROPHECIE.')]),
+    # pp. 809-810: Daniel ends, the Argument of the twelve lesser Prophets (Osee's intro 1) begins under a rule
+    'daniel': dict(next='osee', intro=1, cut='Here vve may note', notes=7,
+                   lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'TWELVE LESSE PROPHECIES.')]),
     # pp. 1010-1011: Tobias ends, the Argument of Judith begins under a double rule
     'tobias': dict(next='judith', cut='diuers whom', notes=3,
                    lines=[('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'BOOKE OF IVDITH.')],

@@ -80,6 +80,21 @@
 		"running": ["THE BOOKE OF", "ECCLESIASTICVS."],
 		"running_topics": [[373, 448, ""]]
 	},
+	"isaie": {
+		"first": 449,
+		"last": 546,
+		"argument_page": 449,
+		"argument_intros": [1, 0],
+		"argument_roman": [1, 0],
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"chapter_pages": true,
+		"title_lines": [["x-larger", "THE PROPHECIE OF ISAIE"]],
+		"running": ["THE PROPHECIE", "OF ISAIE."],
+		"running_topics": [[449, 546, ""]]
+	},
 	"jeremie": {
 		"first": 547,
 		"last": 649,
@@ -148,6 +163,18 @@
 		"title_lines": [["xx-larger", "THE PROPHECIE OF DANIEL."]],
 		"running": ["THE PROPHECIE", "OF DANIEL."],
 		"running_topics": [[769, 809, ""]]
+	},
+	"osee": {
+		"first": 810,
+		"last": 823,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"chapter_pages": true,
+		"title_lines": [["x-larger", "THE PROPHECIE OF OSEE."]],
+		"running": ["THE PROPHECIE", "OF OSEE."],
+		"running_topics": [[810, 823, ""]]
 	},
 	"joel": {
 		"first": 824,
@@ -280,6 +307,24 @@
 		"title_lines": [["x-larger", "THE PROPHECIE OF MALACHIE."]],
 		"running": ["THE PROPHECIE", "OF MALACHIAS."],
 		"running_topics": [[884, 888, ""]]
+	},
+	"1-machabees": {
+		"first": 889,
+		"last": 946,
+		"argument_page": 889,
+		"argument_intros": [0],
+		"argument_roman": [0],
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"chapter_pages": true,
+		"title_lines": [
+			["xx-larger", "THE FIRST BOOKE"],
+			["x-larger", "OF MACABEES."]
+		],
+		"running": ["THE FIRST BOOKE", "OF MACHABEES."],
+		"running_topics": [[889, 946, ""]]
 	},
 	"prayer-of-manasses": {
 		"first": 1005,

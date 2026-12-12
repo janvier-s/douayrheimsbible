@@ -1521,6 +1521,25 @@ def _auto_split(sp, S, k):
     return sp if plain.startswith(sp[2]) else None
 
 
+def carry_chapter_sentinels(S, starts):
+    """A page that breaks between a book title and its CHAP. I (Osee p. 810): the chapter sentinel moves to the
+    {{Chapter|…}} that opens the next page, so the title stays in the section open above it."""
+    bounds = list(starts) + [len(S)]
+    for n in range(len(starts)):
+        a, b = bounds[n], bounds[n + 1]
+        ks = [k for k in range(a, b) if CHSEC in S[k]['text']]
+        if not ks:
+            continue
+        k = ks[-1]
+        if '{{Chapter|' in S[k]['text'].split(CHSEC)[-1] or any('{{Chapter|' in S[j]['text'] for j in range(k + 1, b)):
+            continue
+        nxt = next((j for j in range(b, bounds[n + 2] if n + 2 < len(bounds) else len(S)) if '{{Chapter|' in S[j]['text']), None)
+        if nxt is None:
+            continue
+        S[k]['text'] = S[k]['text'].replace(CHSEC, '')
+        S[nxt]['text'] = CHSEC + S[nxt]['text']
+
+
 def apply_page_starts(S, starts, run=None):
     return alignmod.apply_page_starts(S, starts, book_name=run.book if run is not None else BOOK,
                                       first=run.first if run is not None else FIRST)
@@ -1752,6 +1771,8 @@ def main(argv):
         vis_edges = [pagebreaks.edges(pagebreaks.vision_tsv(p['src'], sources._tk_dir())) for p in pages]
         auto_split = {run.first + k: v for k, v in auto.items()}
     apply_page_starts(S, starts, run=run)
+    if run.cfg.chapter_pages:
+        carry_chapter_sentinels(S, starts)
     (run.out / 'tokens.json').write_text(json.dumps(
         [dict(ch=t.get('ch'), verse=t.get('verse'), w=t.get('w'), ann=t.get('ann'), kind=t['kind'], text=SENT.sub('', t['text']),
               tags=re.findall(r'⟦([^⟧]*)⟧', t['text']), ocr=t.get('ocr'), box=t.get('box'))

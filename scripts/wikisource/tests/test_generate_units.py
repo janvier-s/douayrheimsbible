@@ -719,3 +719,23 @@ def test_split_opening_keeps_the_sentinel_with_its_heading():
     T = _toks(C + '{{c|{{x-larger|THE SECOND BOOKE}}}}', '{{c|{{larger|{{Chapter|1|Chap. I.}}}}}}', 'The Iewes in Ieruſalem write')
     head, rest = generate.split_opening(T, 'The Iewes in', 'test')
     assert C in head[0]['text'] and not any(C in t['text'] for t in rest)
+
+
+def test_carry_chapter_sentinels_moves_the_sentinel_to_the_next_page_heading():
+    # Osee p. 810: the title and its summary end the page, CHAP. I opens p. 811
+    from rhemes import generate
+    C = generate.CHSEC
+    S = _toks('Argument end.', C + '{{c|{{x-larger|THE PROPHECIE OF OSEE.}}}}', 'Oſee prophecied',
+              '{{c|{{larger|{{Chapter|1|Chap. I.}}}}}}', 'The word')
+    h = next(i for i, t in enumerate(S) if '{{Chapter|' in t['text'])
+    generate.carry_chapter_sentinels(S, [0, h])
+    assert not any(C in t['text'] for t in S[:h])
+    assert S[h]['text'].startswith(C + '{{c|{{larger|{{Chapter|1|')
+
+
+def test_carry_chapter_sentinels_leaves_a_heading_on_the_same_page():
+    from rhemes import generate
+    C = generate.CHSEC
+    S = _toks(C + '{{c|{{x-larger|THE PROPHECIE OF AMOS.}}}}', '{{c|{{larger|{{Chapter|1|Chap. I.}}}}}}', 'In the reigne', 'next page')
+    generate.carry_chapter_sentinels(S, [0, len(S) - 2])
+    assert S[0]['text'].startswith(C) and not any(C in t['text'] for t in S[1:])
