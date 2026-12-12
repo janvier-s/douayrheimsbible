@@ -39,7 +39,7 @@ Columns:
 | 947–1004  | 2 Machabees           |       15 |    558 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-machabees-scan-queue.md)       | not run  | not run  |    73 | no     |
 | 1005–1006 | Prayer of Manasses    |        1 |     15 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-manasses-scan-queue.md)        | not run  | not run  |    22 | no     |
 | 1007–1032 | 3 Esdras              |        9 |    451 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-3-esdras-scan-queue.md)        | not run  | not run  |    18 | no     |
-| 1033–1075 | 4 Esdras              |       16 |    873 | set up only                  | —                                                                          | not run  | not run  |     0 | no     |
+| 1033–1075 | 4 Esdras              |       16 |    873 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-4-esdras-scan-queue.md)        | not run  | not run  |    56 | no     |
 
 ## Proverbs
 
