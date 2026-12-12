@@ -20,7 +20,7 @@ Columns:
 | 449–546   | Isaias                |       66 |   1292 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-isaie-scan-queue.md)          | not run  | not run  |   150 | no     |
 | 547–649   | Ieremie               |       52 |   1363 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-jeremie-scan-queue.md)        | not run  | not run  |   110 | no     |
 | 650–660   | Lamentations          |        5 |    154 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-lamentations-scan-queue.md)   | not run  | not run  |    13 | no     |
-| 661–674   | Baruch                |        6 |    213 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-baruch-scan-queue.md)         | not run  | not run  |    11 | no     |
+| 661–674   | Baruch                |        6 |    213 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-baruch-scan-queue.md)         | not run  | not run  |    12 | no     |
 | 675–768   | Ezechiel              |       48 |   1272 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ezechiel-scan-queue.md)       | not run  | not run  |   209 | no     |
 | 769–809   | Daniel                |       14 |    531 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
 | 810–823   | Osee                  |       14 |    198 | set up only                  | —                                                                         | not run  | not run  |     3 | no     |

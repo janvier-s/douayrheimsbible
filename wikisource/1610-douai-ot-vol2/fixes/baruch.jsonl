@@ -9,3 +9,4 @@
 {"id": "baruch-6-6-noted-kr1", "target": ["odr-original"], "loc": "baruch 6:6/noted", "old": "prophet shew how", "new": "prophet ſhew how", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
 {"id": "baruch-6-71-kr1", "target": ["odr-original"], "loc": "baruch 6:71", "old": "you shal know", "new": "you ſhal know", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
 {"id":"baruch-6-sum-al","target":["odr-original"],"loc":"baruch 6:sum","old":"them, at that time","new":"them, al that time","evidence":"print: A11777.xml and the Kraken read","date":"2026-12-12"}
+{"id": "baruch-odr-6-53-not", "target": ["odr"], "loc": "baruch 6:53", "old": "can do nothing", "new": "can not do nothing", "evidence": "print (A11777.xml); owner: keep the print's oddities and mistakes", "date": "2026-12-12"}
