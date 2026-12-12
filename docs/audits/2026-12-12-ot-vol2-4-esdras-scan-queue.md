@@ -10,6 +10,15 @@ The text pass used the Kraken read and A11777.xml only.
 - The modern text keeps the print's oddities (`kloud`, `teap`, `receuie`, `inquities`, `chilrden` and the like).
 - sh/ſh: the data's `sh` kept.
 
-## Still to run
+## XML gaps (run 2026-12-12)
 
-`rh.py sh-sweep`, `rh.py xml-gaps`.
+36 gaps, 21 filled (A11777 4b0a783, d30331f), 15 left. Waiting on agy quota:
+
+- `~/facsimiles/xml-gaps-ot/4-esdras/crops/` (2 sheets, todo.tsv: 13 rows);
+- 2:17 `t●ee`: not placed on a scan.
+
+## ſh sweep
+
+626 words boxed, 21 sheets in `~/facsimiles/sh-sweep/4-esdras-ot2/ask/`, none read yet (agy quota).
+Calibrate, then `rh.py sh-sweep read 1`, `read 2`, `propose --write`. The first scan (4-esdras-001)
+was dropped from the boxing, so 1:8 and 1:9 are not on a sheet.
