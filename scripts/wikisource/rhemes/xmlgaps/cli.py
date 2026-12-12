@@ -8,7 +8,7 @@ apply each stage's rows before running the next.
   align                a. each note aligned with its own odr-original JSON note (whole-note diff), then
                           --by-anchor for the short notes it refused -> DIR/a-align.tsv;
                           whole-word replacements (strong alignment, misread XML letters) -> DIR/a-align-whole.tsv
-  vote                 b. JSON word confirmed by Transkribus or Vision OCR -> DIR/b-vote.tsv (DIR/vote.json)
+  vote                 b. JSON word confirmed by Transkribus, Vision or Kraken OCR -> DIR/b-vote.tsv (DIR/vote.json)
   infer                c. the only corpus word that fits, where the JSON agrees -> DIR/c-infer.tsv
   crops                d. scan crops for what is left: full-width bands anchored by the body words before
                           the note mark, else whole-note tiles; word tiles for body gaps -> DIR/crops/

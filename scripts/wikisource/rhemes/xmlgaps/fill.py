@@ -1,7 +1,9 @@
-"""Fill each XML gap from the JSON word that fits it; vote the fill against Transkribus and Vision OCR.
+"""Fill each XML gap from the JSON word that fits it; vote the fill against Transkribus, Vision and Kraken OCR.
 
 vote(rows) sets, on each gap row from gaps.extract: cand (list of distinct fills at the top score), score,
-letters (per gap element), src, votes {tk, vision, tess: True/False/'case'/None per candidate}, verdict.
+letters (per gap element), src, votes {tk, vision, tess, kraken: True/False/'case'/None per candidate}, verdict.
+Kraken (volume.json kraken_alto, krakenocr.py) votes like Transkribus and Vision, but its boxes are on another
+image than the cut pages, so they never place a crop.
 Only verdict 'fill' is safe to apply without a scan. rows_for(rows) turns those into wordfix rows.
 Each row gains: cand (list of distinct fills at the top score), score, fill (chosen window text),
 letters (per gap element), src, ocr {tk, vision, tess: True/False/None}, verdict.
@@ -14,11 +16,13 @@ import os
 import re
 import unicodedata
 
+from .. import krakenocr
 from .paths import BOOKS_JSON, DATA, OCR, PAGE_OFFSET, PAGEMAPS, TK, VOLUME
 
 with open(BOOKS_JSON, encoding='utf-8') as _f:
     BOOKS = json.load(_f)
 MK = '●⁂'
+VOTERS = ('tk', 'vision', 'kraken')  # an OCR that alone confirms a JSON fill ('tess' only reports)
 
 
 def strip_tags(s):
@@ -182,8 +186,15 @@ def fileno(book, pdf):
 
 def files(book, pb, eng):
     b = BOOKS.get(book, {})
-    n = fileno(book, VOLUME.wiki_for(pb, b.get('first'), b.get('last')) or pb + PAGE_OFFSET)
+    wiki = VOLUME.wiki_for(pb, b.get('first'), b.get('last')) or pb + PAGE_OFFSET
     out = []
+    if eng == 'kraken':  # one ALTO per wiki page, no per-book numbering
+        for k in (0, -1, 1, -2, 2):
+            p = krakenocr.tsv_for(wiki + k, VOLUME)
+            if p is not None:
+                out.append(str(p))
+        return out
+    n = fileno(book, wiki)
     for k in (0, -1, 1, -2, 2):
         m = n + k
         if eng == 'tk':
@@ -308,15 +319,15 @@ def vote(gaps):
         votes = []
         for ci, c in enumerate(g['cand']):
             o = {}
-            for eng in ('tk', 'vision', 'tess'):
+            for eng in ('tk', 'vision', 'tess', 'kraken'):
                 ok, p, rows = ocr_agrees(b, g['pb'], c, eng)
                 o[eng] = ok
-                if ok and eng != 'tess' and ci not in g.setdefault('boxes', {}):
+                if ok and eng in ('tk', 'vision') and ci not in g.setdefault('boxes', {}):
                     g['boxes'][ci] = [p, [[int(x) for x in r[6:10]] for r in rows]]
             votes.append(o)
         g['votes'] = votes
-        agree = [ci for ci, o in enumerate(votes) if o['tk'] is True or o['vision'] is True]
-        if any(o['tk'] == 'case' or o['vision'] == 'case' for o in votes):
+        agree = [ci for ci, o in enumerate(votes) if any(o[e] is True for e in VOTERS)]
+        if any(o[e] == 'case' for o in votes for e in VOTERS):
             agree = []
             g['casediff'] = True
         g['ocr'] = votes[0] if votes else {}
@@ -375,6 +386,6 @@ def rows_for(gaps, verdicts=('fill',)):
             continue
         c = g['cand'][g['pick']]
         o, n = widen(g, g['tok'], filled(g['tok'], c[1]))
-        eng = '+'.join(k for k in ('tk', 'vision') if g['votes'][g['pick']].get(k) is True)
+        eng = '+'.join(k for k in VOTERS if g['votes'][g['pick']].get(k) is True)
         out.append((g['book'], g['pb'], o, n, f'vote: JSON {c[2]} + {eng}'))
     return out

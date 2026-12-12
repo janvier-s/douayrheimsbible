@@ -37,7 +37,7 @@ Housekeeping that needs no decision:
 
 1. `rh.py generate`, then `rh.py page-breaks <book> --pages <out> --sheet DIR --strict` (`vision_breaks` is on). Read each flagged crop; a short right-aligned line under the foot is the catchword. Vol. 1 reposted 385 pages for page breaks (003ca508).
 2. **Paragraphs:** `align.line_start` handles prose. Canticles indent every verse and defeat the ink test, so hand-mark them in `MANUAL_PARAS` before posting: the Canticle of Canticles, Isaias 12, 26, 38, Habacuc 3, Daniel 3, the Prayer of Manasses, and check Psalms (Vol. 1: 2600f244, 82 pages).
-3. `rh.py triage`, `rh.py diff xml`, `rh.py diff ocr` (Vision and Tesseract only: there is no Transkribus for tome 2). Apply words where the XML and both OCRs agree against the data.
+3. `rh.py triage`, `rh.py diff xml`, `rh.py diff ocr` (Vision and Kraken: there is no Transkribus for tome 2, and `kraken_alto` in `volume.json` puts Kraken in place of Tesseract). Apply words where the XML and both OCRs agree against the data. `xml-gaps vote` takes Kraken too: on Proverbs it confirmed 18 fills where Vision, blind to most margin notes, confirmed none.
 4. `rh.py detect wvv` (never w → vv by rule) and `rh.py sync-odr <book>`.
    Then the Kraken read (all 1129 scans, `~/facsimiles/kraken-spike/ot2/alto`): `~/facsimiles/kraken-spike/my_tools/compare_book_ot2.sh BOOK FIRST LAST PAGES_DIR` writes `ot2/BOOK/triage.tsv`. Apply a finding only where A11777.xml has the print's reading too: agy confirmations of Kraken findings proved unreliable on Vol. 1.
 5. `fix apply --write`, regenerate, `pytest -q scripts/wikisource/tests`, `rh.py lint wikisource/1610-douai-ot-vol2/pages --quiet` with 0 errors.

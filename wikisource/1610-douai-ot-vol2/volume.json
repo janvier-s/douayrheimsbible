@@ -11,6 +11,7 @@
 	"tk_dir": "~/facsimiles/transkribus-ot/pages",
 	"tk_split": "~/facsimiles/transkribus-ot/split",
 	"xml_gaps_work": "~/facsimiles/xml-gaps-ot",
+	"kraken_alto": "~/facsimiles/kraken-spike/ot2/alto/ot2-{wiki}.xml",
 	"midpage_starts": {},
 	"midpage_resets": [],
 	"running_overrides": {},

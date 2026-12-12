@@ -22,6 +22,7 @@ class Volume:
     tk_dir: Path | None = None  # per-page OCR: <book>/<book>-NNN.{jpg,vision.tsv,tess.tsv}
     tk_split: Path | None = None  # per-page Transkribus split (rh.py ocr-split), read by xml-gaps
     xml_gaps_work: Path | None = None  # parent of the rh.py xml-gaps work dirs
+    kraken_alto: str = ''  # Kraken ALTO per wiki page, a path pattern with {wiki} (krakenocr.py)
     midpage_starts: dict[int, tuple[int, int]] = field(default_factory=dict)
     midpage_resets: frozenset[int] = field(default_factory=frozenset)
     running_overrides: dict[int, str] = field(default_factory=dict)
@@ -77,6 +78,7 @@ def from_dict(d: dict) -> Volume:
         tk_dir=Path(tk).expanduser() if tk else None,
         tk_split=Path(d['tk_split']).expanduser() if d.get('tk_split') else None,
         xml_gaps_work=Path(d['xml_gaps_work']).expanduser() if d.get('xml_gaps_work') else None,
+        kraken_alto=str(d.get('kraken_alto', '')),
         midpage_starts={int(k): (int(v[0]), int(v[1])) for k, v in d.get('midpage_starts', {}).items()},
         midpage_resets=frozenset(int(x) for x in d.get('midpage_resets', [])),
         running_overrides={int(k): str(v) for k, v in d.get('running_overrides', {}).items()},
