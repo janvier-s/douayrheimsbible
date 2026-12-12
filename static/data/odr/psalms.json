@@ -18611,11 +18611,7 @@
         },
         {
           "verse": 36,
-          "text": "Once I have sworn in my holy, if I lie to David:"
-        },
-        {
-          "verse": 37,
-          "text": "his seed shall continue for ever. <na>[1]</na>",
+          "text": "Once I have sworn in my holy, <na>[1]</na> if I lie to David:",
           "notes": [
             {
               "label": "1",
@@ -18623,6 +18619,10 @@
               "kind": "gloss"
             }
           ]
+        },
+        {
+          "verse": 37,
+          "text": "his seed shall continue for ever."
         },
         {
           "verse": 38,
@@ -18840,7 +18840,7 @@
         },
         {
           "verse": 8,
-          "text": "Thou hast put <na>(i)</na> our iniquities in thy sight: our age in the light of thy countenance. <na>[1]</na>",
+          "text": "Thou hast put <na>(i)</na> our iniquities in thy sight: our <na>[1]</na> age in the light of thy countenance.",
           "notes": [
             {
               "label": "i",
@@ -26338,7 +26338,7 @@
             },
             {
               "label": "1",
-              "text": "Why the 15 Psalms following are called Gradual Canticles. Here follow in order fifteen Psalms entitle Gradual Canticles.",
+              "text": "<i>eloquium.</i>",
               "kind": "gloss"
             }
           ]

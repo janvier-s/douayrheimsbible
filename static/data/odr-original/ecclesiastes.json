@@ -855,7 +855,8 @@
             {
               "label": "1",
               "text": "<i>The preacher</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -887,7 +888,8 @@
             {
               "label": "1",
               "text": "<i>The obſcure thing</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         }
@@ -978,7 +980,8 @@
             {
               "label": "1",
               "text": "<i>Buſie ſearching</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -1334,7 +1337,8 @@
             {
               "label": "1",
               "text": "<i>The preacher</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -1372,7 +1376,8 @@
             {
               "label": "1",
               "text": "<i>Hidden, or obſcure thing</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         }

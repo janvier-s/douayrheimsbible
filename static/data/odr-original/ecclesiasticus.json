@@ -264,7 +264,8 @@
             {
               "label": "1",
               "text": "<i>* Couering.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -838,7 +839,8 @@
             {
               "label": "1",
               "text": "<i>* Couering, or death. Prov.</i> 10. <i>v.</i> 4.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -8776,7 +8778,8 @@
             {
               "label": "1",
               "text": "<i>Libatione</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

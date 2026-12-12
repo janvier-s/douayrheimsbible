@@ -24,7 +24,8 @@
         },
         {
           "marker": 5,
-          "text": "<i>In purgatorie</i>."
+          "text": "<i>In purgatorie</i>.",
+          "star": true
         }
       ]
     }

@@ -1757,7 +1757,8 @@
             {
               "label": "1",
               "text": "<i>* in danger of the ſword.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

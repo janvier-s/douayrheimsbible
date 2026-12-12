@@ -122,7 +122,8 @@
             {
               "label": "1",
               "text": "<i>* The god of the Ammonites.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         }
@@ -189,7 +190,8 @@
             {
               "label": "1",
               "text": "<i>* puellam.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -356,7 +358,8 @@
             {
               "label": "1",
               "text": "<i>places of Armenia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -790,7 +793,8 @@
             {
               "label": "1",
               "text": "<i>by education</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

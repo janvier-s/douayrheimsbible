@@ -437,7 +437,8 @@
             {
               "label": "1",
               "text": "<i>See. S. Ierom. in Iſa.</i> 56. <i>v.</i> 4.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

@@ -11101,7 +11101,8 @@
             {
               "label": "1",
               "text": "<i>* or pray</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -16165,7 +16166,8 @@
             {
               "label": "1",
               "text": "<i>* Coenomyiam.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -16332,7 +16334,8 @@
             {
               "label": "1",
               "text": "<i>* Sculptilibus.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -18611,18 +18614,19 @@
         },
         {
           "verse": 36,
-          "text": "Once I haue ſworne in my holie, if I lie to Dauid:"
-        },
-        {
-          "verse": 37,
-          "text": "his ſeede shal continewe for euer. <na>[1]</na>",
+          "text": "Once I haue ſworne in my holie, <na>[1]</na> if I lie to Dauid:",
           "notes": [
             {
               "label": "1",
               "text": "<i>I wil not lie</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
+        },
+        {
+          "verse": 37,
+          "text": "his ſeede shal continewe for euer."
         },
         {
           "verse": 38,
@@ -18840,7 +18844,7 @@
         },
         {
           "verse": 8,
-          "text": "Thou haſt put <na>(i)</na> our iniquities in thy ſight: our age in the light of thy countinance. <na>[1]</na>",
+          "text": "Thou haſt put <na>(i)</na> our iniquities in thy ſight: our <na>[1]</na> age in the light of thy countinance.",
           "notes": [
             {
               "label": "i",
@@ -18850,7 +18854,8 @@
             {
               "label": "1",
               "text": "<i>Sæculum.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -21645,7 +21650,8 @@
             {
               "label": "1",
               "text": "p <i>A ſvvarme of flies</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -23469,7 +23475,8 @@
             {
               "label": "1",
               "text": "Here ſome Hebrewe Rabbins beginne an other Pſalme, but by the coherence of the matter, S. Auguſtin proueth that it is but one Pſalme, where is shewed that the true inuiſible God is knowen by ſuch workes as are here recited: and contrariwiſe, that the Gentils idoles are not goddes, becauſe they are made of ſiluer, gold, or other matter, by mens handes, hauing reſemblance of liuing thinges are altogether ſenſles.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24371,7 +24378,8 @@
             {
               "label": "1",
               "text": "<i>ſermones</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24403,7 +24411,8 @@
             {
               "label": "1",
               "text": "<i>eloquia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24468,7 +24477,8 @@
             {
               "label": "1",
               "text": "<i>ſermones</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24495,7 +24505,8 @@
             {
               "label": "1",
               "text": "<i>ſermones</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24768,7 +24779,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24817,7 +24829,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24838,7 +24851,8 @@
             {
               "label": "1",
               "text": "<i>ſermonibus</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -24947,7 +24961,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25056,7 +25071,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25196,7 +25212,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25297,7 +25314,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25362,7 +25380,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25568,7 +25587,8 @@
             {
               "label": "1",
               "text": "<i>eloquia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25712,7 +25732,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25805,7 +25826,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25889,7 +25911,8 @@
             {
               "label": "1",
               "text": "<i>ſermonum</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25922,7 +25945,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -25991,7 +26015,8 @@
             {
               "label": "1",
               "text": "<i>eloquia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -26074,7 +26099,8 @@
             {
               "label": "1",
               "text": "<i>eloquia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -26139,7 +26165,8 @@
             {
               "label": "1",
               "text": "<i>eloquium</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -26169,7 +26196,8 @@
             {
               "label": "1",
               "text": "<i>eloquia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -26229,7 +26257,8 @@
             {
               "label": "1",
               "text": "<i>eloquia</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -26338,8 +26367,9 @@
             },
             {
               "label": "1",
-              "text": "Why the 15 Pſalms following are called Gradual Canticles. Here follow in order fifteen Pſalms entitle Gradual Canticles.",
-              "kind": "gloss"
+              "text": "<i>eloquium</i>.",
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -26453,7 +26483,8 @@
             },
             {
               "marker": 13,
-              "text": "<i>God in himſelf,</i>"
+              "text": "<i>God in himſelf,</i>",
+              "star": true
             },
             {
               "marker": 14,
@@ -28634,12 +28665,14 @@
             {
               "label": "1",
               "text": "<i>Colem, Embryonem.</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             },
             {
               "label": "2",
               "text": "<i>Of knowlege</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -28817,7 +28850,8 @@
             {
               "label": "1",
               "text": "<i>ſcandalum</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -29076,7 +29110,8 @@
             {
               "label": "1",
               "text": "<i>life</i>.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
@@ -29588,7 +29623,8 @@
             {
               "label": "1",
               "text": "<i>tranſmigration</i>",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },
