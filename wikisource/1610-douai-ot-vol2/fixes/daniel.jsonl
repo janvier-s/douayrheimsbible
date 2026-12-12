@@ -134,3 +134,5 @@
 {"id": "daniel-5-1-notea-sync-m", "target": ["odr"], "loc": "daniel 5:1/notea", "old": "hundred years.", "new": "hundred years old.", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
 {"id": "daniel-11-38-noten-sync-m", "target": ["odr"], "loc": "daniel 11:38/noten", "old": "Maozim, power or", "new": "The God of power or", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
 {"id": "daniel-10-21-sync-o", "target": ["odr-original"], "loc": "daniel 10:21", "old": "Bnt ", "new": "But ", "evidence": "sync-odr review: A11777.xml reading, no scan", "date": "2026-12-12"}
+{"id": "daniel-11-sum-sync2-21", "target": ["odr"], "loc": "daniel 11:sum", "old": "the King of Persia", "new": "the kings of Persia", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
+{"id": "daniel-6-10-notec-sync2-29", "target": ["odr-original"], "loc": "daniel 6:10/notec", "old": "but hie enimies", "new": "but his enimies", "evidence": "sync-odr review: A11777.xml reading, no scan", "date": "2026-12-12"}
