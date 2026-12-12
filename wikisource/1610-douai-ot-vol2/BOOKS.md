@@ -15,7 +15,7 @@ Columns:
 | 267–316   | Proverbs              |       31 |    917 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md)     | not run  | 27 left  |   117 | no     |
 | 317–333   | Ecclesiastes          |       12 |    223 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiastes-scan-queue.md) | not run  | not run  |    26 | no     |
 | 334–342   | Canticle of Canticles |        8 |    116 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-canticle-scan-queue.md)     | not run  | not run  |    15 | no     |
-| 343–372   | Wisdom                |       19 |    439 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 343–372   | Wisdom                |       19 |    439 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-wisdom-scan-queue.md)       | not run  | not run  |    42 | no     |
 | 373–448   | Ecclesiasticus        |       51 |   1589 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
 | 449–546   | Isaias                |       66 |   1292 | set up only                  | —                                                                       | not run  | not run  |     5 | no     |
 | 547–649   | Ieremie               |       52 |   1363 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
