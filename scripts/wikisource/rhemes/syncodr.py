@@ -227,8 +227,10 @@ def propose(diffs, orig, odr, taken=None, date=None):
 
 
 def _counts(text, cont, key):
-    t = text or ''
+    t = (text or '').replace('<na>(†)</na>', '')  # odr's marker for a restored print slip (odr-notes)
     got = {m: t.count(m) for m in ('<na>', '<mn>', '<cr>', '*')}
+    if key == 'text' and cont.get('star') and not got['*']:  # odr-original flags the *, odr writes it
+        got['*'] = 1
     if key in ('text', 'summary') and isinstance(cont.get('notes'), list):
         got['notes'] = len(cont['notes'])
     if isinstance(cont.get('lemmas'), list) and key == 'text':
