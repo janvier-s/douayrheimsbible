@@ -71,6 +71,14 @@ def _unmarked_pages():
     return {(n, c, v) for b, c, v in UNMARKED_VERSES if b in books
             for n in range(books[b]['first'], books[b]['last'] + 1)}
 
+def _opening_verses():
+    """(wiki page, chapter, verse) a book's first page may open at (overrides.OPENS_AT_VERSE)."""
+    from .overrides import OPENS_AT_VERSE
+    from .sources import load_books
+    books = load_books()
+    return {(books[b]['first'], c, v) for b, c, v in OPENS_AT_VERSE if b in books}
+
+
 NOINC = re.compile(r'<noinclude>.*?</noinclude>', re.S)
 ITAL = re.compile(r"(?<!')''(?!')")
 BOLD = re.compile(r"(?<!')'''(?!')")
@@ -358,6 +366,7 @@ def _check_tables(n, body, out):
 
 
 _UNMARKED = _unmarked_pages()
+_OPENS = _opening_verses()
 
 
 _SECTION = re.compile(r'<section (begin|end)="([^"]*)" />')
@@ -398,7 +407,7 @@ def _check_verses(n, t, body, last_ch, last_v, midpage_resets, out):
         if n in midpage_resets and v == 1:  # new book begins mid-page (configured in volume.json)
             last_ch = last_v = None
         if ch != last_ch:
-            if v != 1:
+            if v != 1 and not (last_ch is None and (n, ch, v) in _OPENS):
                 out.append(('E-verse', n, f'chapter {ch} starts at verse {v}'))
         elif v != last_v + 1:
             out.append(('E-verse', n, f'{ch}:{v} follows {ch}:{last_v}'))

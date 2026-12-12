@@ -1120,6 +1120,10 @@ CROSS_PAGE_MERGE = {('genesis', 24, 64), ('genesis', 36, 4), ('1-paralipomenon',
 # (book, chapter, verse). The page keeps the verse anchor, without the †.
 UNMARKED_VERSES = {('judith', 4, 6)}  # p. 1014 (wiki 1034): no † or 6 before 'that they should take'; the margin goes 5, 7
 
+# A book that begins on the previous book's last page (TRAILING_ARGUMENTS), so that its own pages open mid-chapter:
+# (book, chapter, verse) of the first verse on its first page.
+OPENS_AT_VERSE = {('2-machabees', 1, 4)}  # 1:1-3 stand at the foot of p. 946 (1 Machabees)
+
 # A verse note the print sets as a paragraph of its own after the verse (or 'before' it), with other notes of
 # the verse anchored inside it: (book, chapter, verse): (paragraph note label, [(note label, mark, text the
 # note follows[, 'in'|'out' margin])][, 'before']). The note's <i> runs are kept. Esther: S. Jerome's notes on
