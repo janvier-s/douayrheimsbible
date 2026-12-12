@@ -9,37 +9,37 @@ Columns:
 - **ſh sweep / XML gaps:** `rh.py sh-sweep` and `rh.py xml-gaps`, both read by agy.
 - **Fixes:** entries in `fixes/<book>.jsonl` (`odr-original` and `odr` together).
 
-| Pages     | Book                  | Chapters | Verses | Text pass                    | Scan queue                                                          | ſh sweep | XML gaps | Fixes | Posted |
-| --------- | --------------------- | -------: | -----: | ---------------------------- | ------------------------------------------------------------------- | -------- | -------- | ----: | ------ |
-| 3–266     | Psalms                |      150 |        | commentary and page cuts set | —                                                                   | not run  | not run  |     4 | no     |
-| 267–316   | Proverbs              |       31 |    917 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md) | not run  | 27 left  |   117 | no     |
-| 317–333   | Ecclesiastes          |       12 |    223 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 334–342   | Canticle of Canticles |        8 |    116 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 343–372   | Wisdom                |       19 |    439 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 373–448   | Ecclesiasticus        |       51 |   1589 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 449–546   | Isaias                |       66 |   1292 | set up only                  | —                                                                   | not run  | not run  |     5 | no     |
-| 547–649   | Ieremie               |       52 |   1363 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 650–660   | Lamentations          |        5 |    154 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 661–674   | Baruch                |        6 |    213 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 675–768   | Ezechiel              |       48 |   1272 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 769–809   | Daniel                |       14 |    531 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 810–823   | Osee                  |       14 |    198 | set up only                  | —                                                                   | not run  | not run  |     3 | no     |
-| 824–829   | Ioel                  |        3 |     73 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 830–839   | Amos                  |        9 |    147 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 840–841   | Abdias                |        1 |     21 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 842–845   | Ionas                 |        4 |     48 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 846–853   | Micheas               |        7 |    104 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 854–857   | Nahum                 |        3 |     47 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 858–861   | Habacuc               |        3 |     56 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 862–865   | Sophonias             |        3 |     53 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 866–868   | Aggeus                |        2 |     38 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 869–883   | Zacharias             |       14 |    211 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 884–888   | Malachie              |        4 |     55 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 889–946   | 1 Machabees           |       16 |    929 | set up only                  | —                                                                   | not run  | not run  |     7 | no     |
-| 947–1004  | 2 Machabees           |       15 |    558 | set up only                  | —                                                                   | not run  | not run  |     4 | no     |
-| 1005–1006 | Prayer of Manasses    |        1 |     15 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 1007–1032 | 3 Esdras              |        9 |    451 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
-| 1033–1075 | 4 Esdras              |       16 |    873 | set up only                  | —                                                                   | not run  | not run  |     0 | no     |
+| Pages     | Book                  | Chapters | Verses | Text pass                    | Scan queue                                                              | ſh sweep | XML gaps | Fixes | Posted |
+| --------- | --------------------- | -------: | -----: | ---------------------------- | ----------------------------------------------------------------------- | -------- | -------- | ----: | ------ |
+| 3–266     | Psalms                |      150 |        | commentary and page cuts set | —                                                                       | not run  | not run  |     4 | no     |
+| 267–316   | Proverbs              |       31 |    917 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md)     | not run  | 27 left  |   117 | no     |
+| 317–333   | Ecclesiastes          |       12 |    223 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiastes-scan-queue.md) | not run  | not run  |    26 | no     |
+| 334–342   | Canticle of Canticles |        8 |    116 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 343–372   | Wisdom                |       19 |    439 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 373–448   | Ecclesiasticus        |       51 |   1589 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 449–546   | Isaias                |       66 |   1292 | set up only                  | —                                                                       | not run  | not run  |     5 | no     |
+| 547–649   | Ieremie               |       52 |   1363 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 650–660   | Lamentations          |        5 |    154 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 661–674   | Baruch                |        6 |    213 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 675–768   | Ezechiel              |       48 |   1272 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 769–809   | Daniel                |       14 |    531 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 810–823   | Osee                  |       14 |    198 | set up only                  | —                                                                       | not run  | not run  |     3 | no     |
+| 824–829   | Ioel                  |        3 |     73 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 830–839   | Amos                  |        9 |    147 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 840–841   | Abdias                |        1 |     21 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 842–845   | Ionas                 |        4 |     48 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 846–853   | Micheas               |        7 |    104 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 854–857   | Nahum                 |        3 |     47 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 858–861   | Habacuc               |        3 |     56 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 862–865   | Sophonias             |        3 |     53 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 866–868   | Aggeus                |        2 |     38 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 869–883   | Zacharias             |       14 |    211 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 884–888   | Malachie              |        4 |     55 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 889–946   | 1 Machabees           |       16 |    929 | set up only                  | —                                                                       | not run  | not run  |     7 | no     |
+| 947–1004  | 2 Machabees           |       15 |    558 | set up only                  | —                                                                       | not run  | not run  |     4 | no     |
+| 1005–1006 | Prayer of Manasses    |        1 |     15 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 1007–1032 | 3 Esdras              |        9 |    451 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
+| 1033–1075 | 4 Esdras              |       16 |    873 | set up only                  | —                                                                       | not run  | not run  |     0 | no     |
 
 ## Proverbs
 

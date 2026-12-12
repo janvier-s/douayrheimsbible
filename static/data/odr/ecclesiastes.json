@@ -30,7 +30,7 @@
         },
         {
           "verse": 2,
-          "text": "Vanity of vanities, said Ecclesiastes: vanity of vanities, and all things are vanity."
+          "text": "Vanity of vanities, said Ecclesiastes: vanity of vanities, and all things vanity."
         },
         {
           "verse": 3,
@@ -1236,7 +1236,7 @@
         },
         {
           "verse": 3,
-          "text": "If the clouds be full, they will pour out rain upon the earth. If the tree shall fall to the South, or the North, in what place soever it shall fall <na>(c)</na> there shall it be.",
+          "text": "If the clouds be full, they will pour out rain upon the earth. If the tree shall fall to the South, or to the North, in what place soever it shall fall <na>(c)</na> there shall it be.",
           "notes": [
             {
               "label": "c",
