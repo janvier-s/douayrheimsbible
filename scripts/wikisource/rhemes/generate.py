@@ -13,7 +13,7 @@ import json, os, re, sys
 from pathlib import Path
 
 from .sources import book_pages
-from . import align as alignmod, config, pagebreaks, paths, sources, text, volume
+from . import align as alignmod, config, pagebreaks, paths, psalter, sources, text, volume
 from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, ARGUMENT_ON_TITLE_PAGE, TRAILING_OPENINGS, TITLE_INTROS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED,
@@ -931,6 +931,7 @@ def build_stream(book, ann, run=None, openings=True):
         for art in arts:  # after_verse 0: after the summary, before verse 1 (Psalm 118's general annotations)
             if art.get('after_verse') == 0:
                 _emit_article(art)
+        first_line = psalter.first_line(ch, chap['verses']) if book_name == 'psalms' else None
         for v in chap['verses']:
             if book_name == '2-peter' and ch == 1:
                 if v['verse'] in (1, 2, 3):
@@ -965,8 +966,18 @@ def build_stream(book, ann, run=None, openings=True):
                 tt_np = tokens_of(note_paragraph(v, ch, run=run), ch=ch, kind='summary')
                 tt_np[0]['block'] = True
                 S += tt_np
-            vt = tokens_of(finish(render_verse(v, ch, run=run), dropcap=v['verse'] == 1, ch=ch, run=run), ch=ch, kind='verse', verse=v['verse'])
+            if book_name == 'psalms':
+                vt = psalm_verse_tokens(v, chap['verses'], ch, first_line, run=run)
+            else:
+                vt = tokens_of(finish(render_verse(v, ch, run=run), dropcap=v['verse'] == 1, ch=ch, run=run), ch=ch, kind='verse', verse=v['verse'])
             vt[0]['vstart'] = True
+            if book_name == 'psalms':
+                vt[0]['block'] = True  # the print starts every psalm verse on its own line
+                ahead = commentary_paragraph(chap['verses'], ch, f"b{v['verse']}", run=run)
+                if ahead:  # a gloss the print sets before the psalm starts
+                    bt = tokens_of(ahead, ch=ch, kind='ann')
+                    bt[0]['block'] = True
+                    S += bt
             if block_next:
                 vt[0]['block'] = True
                 block_next = False
@@ -984,7 +995,9 @@ def build_stream(book, ann, run=None, openings=True):
                     t['nopara'] = True
             cut = ANNOT_IN_VERSE.get((book_name, ch, v['verse']))
             if cut and anns:
-                k = next(i for i, t in enumerate(vt) if cut in t["text"])
+                k = next((i for i, t in enumerate(vt) if t.get('psalm_start')), None)
+                if k is None:  # the annotation is not at the psalm's first line
+                    k = next(i for i, t in enumerate(vt) if cut in t["text"])
                 S += vt[:k]
                 _emit_annotations()
                 anns_done = True
@@ -992,7 +1005,7 @@ def build_stream(book, ann, run=None, openings=True):
                 vt = vt[k:]
             S += vt
             np_text = note_paragraph(v, ch, run=run) if NOTE_PARAGRAPHS.get((book_name, ch, v['verse']), ('', [], 'after'))[2:3] != ('before',) else ''
-            np_text = np_text or commentary_paragraph(v, ch, run=run)
+            np_text = np_text or commentary_paragraph(chap['verses'], ch, v['verse'], run=run)
             if np_text:
                 tt_np = tokens_of(np_text, ch=ch, kind='ann')
                 tt_np[0]['block'] = True
@@ -1296,19 +1309,48 @@ def render_verse(v, ch, run=None):
 
 
 
-def commentary_paragraph(v, ch, run=None):
-    """The verse's glosses that the print runs under it (commentary.json), as one paragraph, each with
-    the ∷ of its mark in the verse, in the order of the marks. '' if it has none."""
-    labels = run.commentary.get((ch, v['verse'])) if run is not None else None
-    if not labels:
+def psalm_verse_tokens(v, chap_verses, ch, first_line, run=None):
+    """A psalm verse's tokens. The drop initial goes to the psalm's first line (psalter.first_line),
+    not to the title; a verse that holds both is split there, and the glosses the print runs under
+    the title come between them."""
+    def toks(s, drop=False):
+        return tokens_of(finish(s, dropcap=drop, ch=ch, run=run), ch=ch, kind='verse', verse=v['verse'])
+    rendered = render_verse(v, ch, run=run)
+    if not first_line or first_line[0] != v['verse']:
+        return toks(rendered)
+    title, psalm = psalter.split_title(rendered, first_line[1])
+    if not title:
+        return toks(psalm, drop=True)
+    out = toks(title)
+    cm = commentary_paragraph(chap_verses, ch, f"t{v['verse']}", run=run)
+    if cm:
+        ct = tokens_of(cm, ch=ch, kind='ann')
+        ct[0]['block'] = True
+        out += ct
+    tail = toks(psalm, drop=True)
+    tail[0]['block'] = tail[0]['psalm_start'] = True
+    return out + tail
+
+
+def commentary_paragraph(chap_verses, ch, anchor, run=None):
+    """The glosses the print sets in the column after the line `anchor` (a verse number, "t" + the number
+    of the verse whose title it is, or "b" + the verse they stand before), as one paragraph in the order of the verses and their marks,
+    each with the ∷ of its mark. '' if there are none. commentary.json: {(ch, verse): {label: anchor}}."""
+    if run is None or not run.commentary:
         return ''
-    notes = {n['label']: n['text'] for n in v.get('notes', [])}
-    order = re.findall(r'\[(\w+)\]|\((\w+)\)', ' '.join(re.findall(r'<na>(.*?)</na>', v['text'])))
-    marks = [a or b for a, b in order]
-    labels = sorted(labels, key=lambda l: marks.index(l) if l in marks else len(marks))
-    out = ' '.join('{{sup|∷}} ' + re.sub(r'^\s*∷\s*', '', notes[l]).replace('<i>', "''").replace('</i>', "''")
-                   for l in labels)
-    return finish(out, run=run)
+    out = []
+    for v in chap_verses:
+        under = run.commentary.get((ch, v['verse'])) or {}
+        labels = [l for l, a in under.items() if a == anchor]
+        if not labels:
+            continue
+        notes = {n['label']: n['text'] for n in v.get('notes', [])}
+        order = re.findall(r'\[(\w+)\]|\((\w+)\)', ' '.join(re.findall(r'<na>(.*?)</na>', v['text'])))
+        marks = [a or b for a, b in order]
+        labels.sort(key=lambda l: marks.index(l) if l in marks else len(marks))
+        out += ['{{sup|∷}} ' + re.sub(r'^\s*∷\s*', '', notes[l]).replace('<i>', "''").replace('</i>', "''")
+                for l in labels]
+    return finish(' '.join(out), run=run) if out else ''
 
 
 def star_text(t):

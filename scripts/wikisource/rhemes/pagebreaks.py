@@ -113,6 +113,21 @@ def _keys(s):
     return [k for k in (norm(w) for w in s.split()) if k]
 
 
+def heading_catch(catch):
+    """'@chap' / '@annhead' when the catchword announces a heading, else None."""
+    k = _keys(catch)
+    if not k:
+        return None
+    for pre, how in HEAD_CATCH:
+        if k[0].startswith(pre):
+            return how
+    # a psalm's heading is printed in capitals and survives one misread letter ('PSAIME', 'PALME')
+    head = catch.split()[0].strip('.,:;')
+    if head.isupper() and len(head) >= 4 and (k[0].startswith('psal') or _ratio(k[0], 'psalme') >= 0.8):
+        return '@chap'
+    return None
+
+
 def place(words, est, prev, nxt, window=60, strict=False):
     """Where the page after `prev` starts in `words` (normalised words), near index est.
 
@@ -125,10 +140,12 @@ def place(words, est, prev, nxt, window=60, strict=False):
         return est, 0, None
     catch = prev['catch']
     ck = _keys(catch)
-    if ck:
-        for pre, how in HEAD_CATCH:
-            if ck[0].startswith(pre):
-                return est, 0, how
+    read = prev.get('read') or ''
+    if read[:1] != 'P':  # the fallback is for PSALME only, which Vision misreads most
+        read = ''
+    how = heading_catch(catch) or heading_catch(read)
+    if how:
+        return est, 0, how
     foot = ''.join(_keys(prev['foot']))[-30:]
     first = ''.join(_keys(nxt['first']))[:30]
     lo, hi = max(1, est - window), min(len(words), est + window + 1)
@@ -202,6 +219,9 @@ def refine(S, starts, pages, tk_dir, log=None, first=0):
     pos_of = {ti: k for k, ti in enumerate(idx)}
     words = [S[i]['norm'] for i in idx]
     E = [edges(vision_tsv(p['src'], tk_dir)) for p in pages]
+    for e, p in zip(E, pages):  # the page reading's own catchword, where Vision misses a heading's
+        if e:
+            e['read'] = p.get('catch') or ''
     splits = {}
     new = list(starts)
     for n in range(1, min(len(starts), len(pages))):

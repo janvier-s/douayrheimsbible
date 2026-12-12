@@ -236,6 +236,14 @@ SHIFT_OK = {}
 # '@annhead' / '@chap': the page opens with the ANNOTATIONS or CHAP. heading; '@summary_cont': with the rest of a
 # split chapter summary; '~text': with the token whose wikitext contains text (a one-token heading).
 PAGE_STARTS = {
+    # 1610 Psalms (2026-12-12): the print's foot and head lines as Kraken reads them; not checked on a scan
+    ('psalms', 20): 'vnto the end in songves',
+    ('psalms', 74): 'this psalme is composed in order',
+    ('psalms', 77): '@summary_cont',
+    ('psalms', 97): 'a psalme to asaph',
+    ('psalms', 104): 'o god save me',
+    ('psalms', 204): 'ovr lord on thy righthand',
+    ('psalms', 251): 'vnto the end a psalme os',
     # 1610 OT Vol. 2 (2026-12-12): the printed catchword (Vision), page-breaks --strict; not yet checked on a crop
     ('ecclesiasticus', 421): 'to him that seareth',
     ('nahum', 856): 'to thee citie os',
@@ -949,6 +957,7 @@ NO_PARAS.update({
 
 # Chapter summaries split across a page break in the print: (book, chapter) -> substring ending page N.
 SPLIT_SUMMARIES = {
+    ('psalms', 37): 'truſting in',  # 1610 p.76 ends here, catchword 'God'
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     ('2-paralipomenon', 8): 'in the ſolemne feaſtes.',
