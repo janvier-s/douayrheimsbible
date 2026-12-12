@@ -104,3 +104,4 @@
 {"id": "daniel-odr-5-15-in-into", "target": ["odr"], "loc": "daniel 5:15", "old": "come into my", "new": "come in into my", "evidence": "print (A11777.xml); owner: keep the print's oddities and mistakes", "date": "2026-12-12"}
 {"id": "daniel-odr-3-28-in", "target": ["odr"], "loc": "daniel 3:28", "old": "brought upon", "new": "brought in upon", "evidence": "print (A11777.xml); owner: keep the print's oddities and mistakes", "date": "2026-12-12"}
 {"id": "daniel-odr-4-13a1-v31", "target": ["odr"], "loc": "daniel 4:13a1", "old": "32.)", "new": "31.)", "evidence": "print (A11777.xml); owner: keep the print's oddities and mistakes", "date": "2026-12-12"}
+{"id": "daniel-odr-4-22-oze", "target": ["odr"], "loc": "daniel 4:22", "old": "as an ox, a", "new": "as an oze, a", "evidence": "print (A11777.xml and the Kraken read); owner: keep the print's oddities and mistakes", "date": "2026-12-12"}

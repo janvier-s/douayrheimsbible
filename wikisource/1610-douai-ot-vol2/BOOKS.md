@@ -22,7 +22,7 @@ Columns:
 | 650–660   | Lamentations          |        5 |    154 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-lamentations-scan-queue.md)   | not run  | not run  |    13 | no     |
 | 661–674   | Baruch                |        6 |    213 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-baruch-scan-queue.md)         | not run  | not run  |    12 | no     |
 | 675–768   | Ezechiel              |       48 |   1272 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ezechiel-scan-queue.md)       | not run  | not run  |   209 | no     |
-| 769–809   | Daniel                |       14 |    531 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-daniel-scan-queue.md)         | not run  | not run  |   106 | no     |
+| 769–809   | Daniel                |       14 |    531 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-daniel-scan-queue.md)         | not run  | not run  |   107 | no     |
 | 810–823   | Osee                  |       14 |    198 | set up only                  | —                                                                         | not run  | not run  |     3 | no     |
 | 824–829   | Ioel                  |        3 |     73 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
 | 830–839   | Amos                  |        9 |    147 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
