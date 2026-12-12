@@ -286,7 +286,14 @@ def _order_ot_tsvs(book, bdir, tsvs):
     return [t for i, t in enumerate(tsvs) if i in kept or i in keep_extra]
 
 
-def transkribus_pages(book, tk_dir=None):
+def _wide_edge(words, page_width):
+    """The left edge of the page's full lines. In the Psalms the commentary under a verse starts left of
+    the verse column, so the recurring word start (body_lines) can cut its lines short."""
+    lefts = sorted(line['left'] for line in body_lines(words, page_width, edge=0))
+    return lefts[len(lefts) // 10] if lefts else None
+
+
+def transkribus_pages(book, tk_dir=None, wide_edge=False):
     """Pages of one book from the Transkribus split, in strip order.
 
     Supports both NT manifest.json layout (~/facsimiles/transkribus/pages/<book>) and
@@ -315,7 +322,7 @@ def transkribus_pages(book, tk_dir=None):
         stem = tsv.name[:-len('.tess.tsv')]
         words = read_tsv(tsv)
         width = read_page_width(tsv) or max((w['left'] + w['width'] for w in words), default=1)
-        body = body_lines(words, width)
+        body = body_lines(words, width, edge=_wide_edge(words, width) if wide_edge else None)
         img = bdir / f'{stem}.jpg'
         if img.exists():
             mark_indents(body, img, width)
@@ -332,7 +339,7 @@ def book_pages(book, source=None):
     if (source or os.environ.get('WS_OCR', 'tesseract')) == 'transkribus':
         return transkribus_pages(book)
     if (source or os.environ.get('WS_OCR')) == 'kraken':  # written by rhemes/kraken_tsv.py
-        return transkribus_pages(book, Path.home() / 'facsimiles/kraken-spike/ot2/tsv')
+        return transkribus_pages(book, Path.home() / 'facsimiles/kraken-spike/ot2/tsv', wide_edge=True)
     pages = []
     for ch, n, tsv, txt, also in scan_pages(book):
         words = read_tsv(tsv)

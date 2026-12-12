@@ -39,6 +39,7 @@ class BookRun:
     vol: volume.Volume = field(default_factory=volume.load)
     data: Path = paths.REPO / 'static/data/odr-original'
     ornaments: dict = field(default_factory=dict)
+    commentary: dict = field(default_factory=dict)  # (chapter, verse): labels of the glosses set under the verse
     markdiff: list = field(default_factory=list)
     macron: list = field(default_factory=list)
 
@@ -991,6 +992,7 @@ def build_stream(book, ann, run=None, openings=True):
                 vt = vt[k:]
             S += vt
             np_text = note_paragraph(v, ch, run=run) if NOTE_PARAGRAPHS.get((book_name, ch, v['verse']), ('', [], 'after'))[2:3] != ('before',) else ''
+            np_text = np_text or commentary_paragraph(v, ch, run=run)
             if np_text:
                 tt_np = tokens_of(np_text, ch=ch, kind='ann')
                 tt_np[0]['block'] = True
@@ -1244,11 +1246,15 @@ def render_verse(v, ch, run=None):
 
     np_ = NOTE_PARAGRAPHS.get((book_name, ch, v['verse']))
     np_labels = {np_[0], *(e[0] for e in np_[1])} if np_ else set()
+    under = run.commentary.get((ch, v['verse']), ()) if run is not None else ()
+    np_labels.update(under)
     for kind, lbl, ntext in unrendered_marks(v, raw, refs, notes, skip=np_labels):
         UNRENDERED[(book_name, ch, v['verse'], kind, lbl)] = ntext
 
     def _one_na(lbl):
         n = notes.get(lbl)
+        if n and lbl in under:  # the mark stays; the gloss follows the verse (commentary_paragraph)
+            return '{{sup|∷}} '
         if not n or lbl in np_labels:  # set in the paragraph after the verse (note_paragraph)
             return ''
         tag = f'⟦na:{lbl}⟧'
@@ -1288,6 +1294,21 @@ def render_verse(v, ch, run=None):
 
 
 
+
+
+def commentary_paragraph(v, ch, run=None):
+    """The verse's glosses that the print runs under it (commentary.json), as one paragraph, each with
+    the ∷ of its mark in the verse, in the order of the marks. '' if it has none."""
+    labels = run.commentary.get((ch, v['verse'])) if run is not None else None
+    if not labels:
+        return ''
+    notes = {n['label']: n['text'] for n in v.get('notes', [])}
+    order = re.findall(r'\[(\w+)\]|\((\w+)\)', ' '.join(re.findall(r'<na>(.*?)</na>', v['text'])))
+    marks = [a or b for a, b in order]
+    labels = sorted(labels, key=lambda l: marks.index(l) if l in marks else len(marks))
+    out = ' '.join('{{sup|∷}} ' + re.sub(r'^\s*∷\s*', '', notes[l]).replace('<i>', "''").replace('</i>', "''")
+                   for l in labels)
+    return finish(out, run=run)
 
 
 def star_text(t):
@@ -1758,6 +1779,10 @@ def main(argv):
     ornaments = json.loads(orn.read_text()) if orn.exists() and (orn_flag or cfg_raw.get('ornaments')) else {}
     run = BookRun(repo=repo, book=book_name, first=first, out=out_dir, maxp=maxp or 10 ** 6,
                   cfg=cfg, vol=vol, data=data_dir, ornaments=ornaments)
+    under = repo / paths.WS_REL / 'commentary.json'  # commentary.py
+    if under.exists():
+        run.commentary = {tuple(int(x) for x in k.split(':')): v
+                          for k, v in json.loads(under.read_text()).get(book_name, {}).items()}
     book = json.loads((run.data / f'{run.book}.json').read_text())
     UNRENDERED.clear()
     # A chapter 0 is not printed text: in Tobias it is a stray modern copy of the Argument (the print has
