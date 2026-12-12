@@ -143,8 +143,14 @@ def chapter_word(book: str) -> str:
     return 'Psalme' if book == 'psalms' else 'Chap.'
 
 
+# one-chapter books the print sets with no chapter heading
+UNHEADED_BOOKS = {'prayer-of-manasses'}
+
+
 def chapter_head(ch: int, book: str = '') -> str:
     """A body chapter heading with its {{Chapter}} anchor (#chapter_N, WS:BIBLE); the annotation heading has none."""
+    if book in UNHEADED_BOOKS:  # the anchor and the chapter label only
+        return '{{Chapter|' + str(ch) + '|}}'
     return '{{c|{{larger|{{sc|{{Chapter|' + str(ch) + '|' + chapter_word(book) + ' ' + to_roman(ch) + '.}}}}}}}}'
 
 
