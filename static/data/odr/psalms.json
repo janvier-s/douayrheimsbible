@@ -2245,7 +2245,7 @@
         },
         {
           "verse": 3,
-          "text": "All have declined, they are become <na>(d)</na> unprofitable together: there is not that doth good, no not one. Their throat is an open sepulchre, with their tongues they did deceitfully, the poison of asps under their lips. Whose mouth is full of cursing and bitterness: their feet swift to shed blood. <na>(e)</na> Destruction and infelicity in their ways, and the way of peace they have not known: there is no fear of God before their eyes. <cr>[1]</cr>",
+          "text": "All have declined, they are become <na>(d)</na> unprofitable together: there is not that doth good, no not one. Their throat is an open sepulchre, with their tongues they did deceitfully, the poison of asps under their lips. Whose mouth is full of cursing and bitterness: their feet <na>[1]</na> swift to shed blood. <na>(e)</na> Destruction and infelicity in their ways, and the way of peace they have not known: there is no fear of God before their eyes. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Isa. 59. v. 8."
@@ -2254,12 +2254,17 @@
           "notes": [
             {
               "label": "d",
-              "text": "Without faith in Christ none had meritorious works. * These three verses being not in the Hebrew, nor Greek, yet are in the English, an. 1577. and are three distinct verses in other psalms. 5. 9. <i>and</i> 35.",
+              "text": "Without faith in Christ none had meritorious works.",
               "kind": "gloss"
             },
             {
               "label": "e",
               "text": "They are wholly occupied in vexing others.",
+              "kind": "gloss"
+            },
+            {
+              "label": "1",
+              "text": "* These three verses being not in the Hebrew, nor Greek, yet are in the English, an. 1577. and are three distinct verses in other psalms. 5. 9. <i>and</i> 35.",
               "kind": "gloss"
             }
           ]
@@ -3831,7 +3836,7 @@
         },
         {
           "verse": 2,
-          "text": "<sc>God</sc> <na>(c)</na> my God have respect to me: <na>(d)</na> why hast thou forsaken me? <na>(e)</na> Far from my salvation are the words of my sins.",
+          "text": "<sc>God</sc> <na>(c)</na> my God have respect to me: <na>(d)</na> why hast thou forsaken <cr>[1]</cr> me? <na>(e)</na> Far from my salvation are the words of my sins.",
           "notes": [
             {
               "label": "c",
@@ -3847,6 +3852,11 @@
               "label": "e",
               "text": "Iam neither delivered from dying, nor comforted in my passion, having undertaken to die for the sins of mankind, and reputed them as mine own words or facts.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "v. 6. Mat. 27."
             }
           ]
         },
@@ -13261,7 +13271,7 @@
         },
         {
           "verse": 7,
-          "text": "God that maketh men to inhabit <na>(h)</na> of one manner in a house. That bringeth forth them <na>(i)</na> that be bound, in strength, likewise them that <na>(k)</na> exasperate, that dwell <na>(l)</na> in sepulchres.",
+          "text": "God that maketh men to inhabit <na>(h)</na> of one manner in a house. That bringeth forth them <na>(i)</na> that be bound, in strength, <cr>[1]</cr> likewise them that <na>(k)</na> exasperate, that dwell <na>(l)</na> in sepulchres.",
           "notes": [
             {
               "label": "h",
@@ -13282,6 +13292,11 @@
               "label": "l",
               "text": "also the dead and dry hearts that cared not for spiritual things are softened, and quickened with new grace.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "S.Cypr.ep.76."
             }
           ]
         },
@@ -13912,12 +13927,17 @@
         },
         {
           "verse": 21,
-          "text": "In thy sight are all they that afflict me, my heart hath looked for reproach and misery. And I expected somebody that would be sorry together with me, and there <na>(t)</na> was none: and that would comfort me, and I found not.",
+          "text": "In thy sight are all they that afflict me, my heart hath looked for reproach and misery. And I expected somebody that would be sorry together with me, and there <na>(t)</na> <cr>[1]</cr> was none: and that would comfort me, and I found not.",
           "notes": [
             {
               "label": "t",
               "text": "Not any that could mitigate our Saviour's affliction, would shew compassion towards him.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Mat. 27. Ioan. 19."
             }
           ]
         },
@@ -21690,7 +21710,7 @@
           "notes": [
             {
               "label": "v",
-              "text": "The tenth plague. The fifth and sixth of pestilence and boyles are omitted.",
+              "text": "The tenth plague.",
               "kind": "gloss"
             }
           ]
@@ -21711,10 +21731,17 @@
         },
         {
           "verse": 39,
-          "text": "He spread a cloud for their protection, and fire to shine unto them by night. <cr>[1]</cr>",
+          "text": "He spread a cloud for their protection, and fire to shine <na>[1]</na> unto them by night. <cr>[1]</cr>",
           "cross_refs": [
             {
               "text": "Exod. 13. v. 21. Exod. 16. v. 13. Exod. 17. v. 6. Gen. 12."
+            }
+          ],
+          "notes": [
+            {
+              "label": "1",
+              "text": "The fifth and sixth of pestilence and boyles are omitted.",
+              "kind": "gloss"
             }
           ]
         },

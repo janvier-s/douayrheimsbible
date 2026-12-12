@@ -524,17 +524,22 @@
         },
         {
           "verse": 3,
-          "text": "<na>(b)[1]</na> If thou haſt vowed anie thing to God, differre not to pay it: for an vnfaithful and foolish promiſe diſpleaſeth him. But what ſoeuer thou haſt vowed, pay it:",
+          "text": "<na>(b)[1]</na> If thou haſt vowed anie thing to God, differre not to pay it: for an vnfaithful and foolish promiſe <cr>[1]</cr> diſpleaſeth him. But what ſoeuer thou haſt vowed, pay it:",
           "notes": [
             {
               "label": "b",
-              "text": "Deut. 23. · Vow or promiſe once made muſt be fulfilled.",
+              "text": "Vow or promiſe once made muſt be fulfilled.",
               "kind": "gloss"
             },
             {
               "label": "1",
               "text": "Deu. 23.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Deut. 23."
             }
           ]
         },
@@ -717,7 +722,7 @@
           "notes": [
             {
               "label": "2",
-              "text": "The 2. part. True felicitie is procured by good life, and conſiſteth in the eternal ſight of God. · Prou. 22.",
+              "text": "The 2. part. True felicitie is procured by good life, and conſiſteth in the eternal ſight of God.",
               "kind": "gloss"
             }
           ]

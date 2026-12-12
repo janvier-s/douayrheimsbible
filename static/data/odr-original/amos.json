@@ -514,7 +514,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Rom. 11. Pſal. 96. · <i>If men ſeeke good & not euil</i>, God vvil aſſiſt them, as in the former verſe, and in innumerable holie ſcriptures: but it is here ſayd: <i>perhaps God wil haue mercie</i> by reaſon of the difficultie of mans part who conuerteth not alwayes perfectly, as he hath freevvil to do by Gods grace aſſiſting him.",
+              "text": "<i>If men ſeeke good & not euil</i>, God vvil aſſiſt them, as in the former verſe, and in innumerable holie ſcriptures: but it is here ſayd: <i>perhaps God wil haue mercie</i> by reaſon of the difficultie of mans part who conuerteth not alwayes perfectly, as he hath freevvil to do by Gods grace aſſiſting him.",
               "kind": "gloss"
             }
           ]
@@ -576,7 +576,7 @@
           "notes": [
             {
               "label": "c",
-              "text": "Act. 7. Pſal. 94. · In the firſt yeare of the 40. and beginning of the ſecond they offered ſacrifices to God. <i>Leuit.</i> 8 & 9. <i>Num.</i> 7. But not aftervvardes. <i>S. Aug q</i> 47. <i>in Exod</i>.",
+              "text": "In the firſt yeare of the 40. and beginning of the ſecond they offered ſacrifices to God. <i>Leuit.</i> 8 & 9. <i>Num.</i> 7. But not aftervvardes. <i>S. Aug q</i> 47. <i>in Exod</i>.",
               "kind": "gloss"
             }
           ]
@@ -606,7 +606,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Iac. 5. · It is a fowle & odious fault vvhen rich men neglect the poore, but moſt deteſtable vvhen the <i>rich in Sion</i>, welthie clergie men, haue not compaſſion on them that vvant, either ſpiritual or temporal helpe.",
+              "text": "It is a fowle & odious fault vvhen rich men neglect the poore, but moſt deteſtable vvhen the <i>rich in Sion</i>, welthie clergie men, haue not compaſſion on them that vvant, either ſpiritual or temporal helpe.",
               "kind": "gloss"
             }
           ]
@@ -646,7 +646,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Iere. 51. · VVheras Iacob by humilitie, patience, & manie other vertues, became great in Gods fauour: novv his progenie by pride and delicacie become hateful to God in reſpect of theſe ſinnes, & are therfore afflicted, and miſerably ſlaine, and caried captiues.",
+              "text": "VVheras Iacob by humilitie, patience, & manie other vertues, became great in Gods fauour: novv his progenie by pride and delicacie become hateful to God in reſpect of theſe ſinnes, & are therfore afflicted, and miſerably ſlaine, and caried captiues.",
               "kind": "gloss"
             }
           ]
@@ -866,7 +866,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "In their great proſperitie; vvhen they leaſt ſuſpect, calamities ſhal fal vpon them. · Deut. 1. Iere 15.",
+              "text": "In their great proſperitie; vvhen they leaſt ſuſpect, calamities ſhal fal vpon them.",
               "kind": "gloss"
             }
           ]
@@ -906,7 +906,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "I SAW our Lord ſtanding vpon <na>(a)</na> the altar, and he ſayd: Strike <na>(b)</na> the henges, & let the lintels be moued: for there is auarice in the head of al, and the laſt of them wil I kil by the ſword: there shal be no flight for them: they shal flee, and he shal not be ſaued that shal flee of them.",
+          "text": "I SAW our Lord ſtanding vpon <na>(a)</na> the altar, and he ſayd: Strike <na>(b)</na> the henges, & let the lintels be moued: for there is auarice in the head of al, and the laſt of them wil I kil by the ſword: there shal be no flight for them: they shal flee, and he <cr>[1]</cr> shal not be ſaued that shal flee of them.",
           "notes": [
             {
               "label": "a",
@@ -915,8 +915,13 @@
             },
             {
               "label": "b",
-              "text": "and the Temple, importe the abolishing of ſacrifice, vvhen the two tribes vvere caried into Babylon. · Pſal. 13.",
+              "text": "and the Temple, importe the abolishing of ſacrifice, vvhen the two tribes vvere caried into Babylon.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Pſal. 13."
             }
           ]
         },
@@ -982,17 +987,22 @@
         },
         {
           "verse": 11,
-          "text": "<na>(e)[1]</na> In that day I wil rayſe vp the tabernacle of Dauid, that was fallen: & I wil reedifie the breaches of the walles therof, and thoſe thinges, that were fallen I wil repayre: and I wil reedifie him as in the dayes of old.",
+          "text": "<na>(e)[1]</na> In that day I wil rayſe vp the tabernacle of Dauid, that <cr>[1]</cr> was fallen: & I wil reedifie the breaches of the walles therof, and thoſe thinges, that were fallen I wil repayre: and I wil reedifie him as in the dayes of old.",
           "notes": [
             {
               "label": "e",
-              "text": "S. Iames conformable to S. Peters doctrine, interpreteth this place of the conuerſion of the Gentiles to Chriſt. <i>Act.</i> 15. <i>v.</i> 15. <i>&c</i>. · Act. 15.",
+              "text": "S. Iames conformable to S. Peters doctrine, interpreteth this place of the conuerſion of the Gentiles to Chriſt. <i>Act.</i> 15. <i>v.</i> 15. <i>&c</i>.",
               "kind": "gloss"
             },
             {
               "label": "1",
               "text": "Act. 15.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Act. 15."
             }
           ]
         },

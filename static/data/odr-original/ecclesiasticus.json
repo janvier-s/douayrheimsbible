@@ -1576,12 +1576,17 @@
         },
         {
           "verse": 2,
-          "text": "<na>(a)</na> According to the Iudge of the people, ſo alſo are his miniſters: and what maner of man the ruler of a citie is, ſuch alſo are the inhabitants therein.",
+          "text": "<na>(a)</na> According to the Iudge <cr>[1]</cr> of the people, ſo alſo are his miniſters: and what maner of man the ruler of a citie is, ſuch alſo are the inhabitants therein.",
           "notes": [
             {
               "label": "a",
-              "text": "Prou. 19. · Example of rulers is of great efficacie.",
+              "text": "Example of rulers is of great efficacie.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Prou. 19."
             }
           ]
         },
@@ -2937,11 +2942,11 @@
         },
         {
           "verse": 22,
-          "text": "Be not hindered <na>(b)[1]</na> to pray alwayes, & feare not to be iuſtified euen to death: becauſe the reward of God abideth for euer.",
+          "text": "Be not hindered <na>(b)[1]</na> to pray alwayes, & feare not to be iuſtified euen to death: <cr>[1]</cr> becauſe the reward of God abideth for euer.",
           "notes": [
             {
               "label": "b",
-              "text": "Luc. 18. 1. · 1. Theſs. 5. · They pray always that pray at certaine conuenient times. And ſtil haue intention ſo to frequent the ſame exerciſe al their life. <i>S. Aug. Epiſt.</i> 121. <i>c.</i> 9. <i>ad Probam</i>.",
+              "text": "They pray always that pray at certaine conuenient times. And ſtil haue intention ſo to frequent the ſame exerciſe al their life. <i>S. Aug. Epiſt.</i> 121. <i>c.</i> 9. <i>ad Probam</i>.",
               "kind": "gloss"
             },
             {
@@ -2949,11 +2954,21 @@
               "text": "Luc. 18. 1. 1. Thes. 5.",
               "kind": "gloss"
             }
+          ],
+          "cross_refs": [
+            {
+              "text": "Luc. 18. 1."
+            }
           ]
         },
         {
           "verse": 23,
-          "text": "Before praier prepare thy ſoule: and be not as a man that tempteth God."
+          "text": "Before praier <cr>[1]</cr> prepare thy ſoule: and be not as a man that tempteth God.",
+          "cross_refs": [
+            {
+              "text": "1. Theſs. 5."
+            }
+          ]
         },
         {
           "verse": 24,
@@ -4971,7 +4986,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Lending is a worke of mercie, & a kinde of almes. · To repay that is borowed is a worke of iuſtice, wittingly not to reſtore is as bad as theft.",
+              "text": "Lending is a worke of mercie, & a kinde of almes. To repay that is borowed is a worke of iuſtice, wittingly not to reſtore is as bad as theft.",
               "kind": "gloss"
             }
           ]
@@ -5464,7 +5479,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "As bread is the chiefe ſuſtenāce of the bodie, ſo doctrine is of the minde, which being good nourisheth, & if it be bad corrupteth them that receiue it. · Prou. 22.",
+              "text": "As bread is the chiefe ſuſtenāce of the bodie, ſo doctrine is of the minde, which being good nourisheth, & if it be bad corrupteth them that receiue it.",
               "kind": "gloss"
             }
           ]
@@ -7637,14 +7652,19 @@
           "notes": [
             {
               "label": "b",
-              "text": "Enoch shal preach penance in the time of Antichriſt. · Gen. 5. Gen. 6.",
+              "text": "Enoch shal preach penance in the time of Antichriſt.",
               "kind": "gloss"
             }
           ]
         },
         {
           "verse": 16,
-          "text": "Henoch pleaſed God, and was tranſlated into paradiſe, that he may geue repentance to the nations."
+          "text": "Henoch pleaſed God, and was tranſlated <cr>[1]</cr> into paradiſe, that he may geue repentance to the nations.",
+          "cross_refs": [
+            {
+              "text": "Gen. 5. Gen. 6."
+            }
+          ]
         },
         {
           "verse": 17,
@@ -7675,17 +7695,22 @@
         },
         {
           "verse": 20,
-          "text": "Abraham the great <na>(d)[1]</na> father of the multitude of the nations, and there was not found the like to him in glorie, who kept the law of the Higheſt, and was in couenant with him.",
+          "text": "Abraham the great <na>(d)[1]</na> <cr>[1]</cr> father of the multitude of the nations, and there was not found the like to him in glorie, who kept the law of the Higheſt, and was in couenant with him.",
           "notes": [
             {
               "label": "d",
-              "text": "Abraham father of al the beleuers in Chriſt. · Gen. 12.",
+              "text": "Abraham father of al the beleuers in Chriſt.",
               "kind": "gloss"
             },
             {
               "label": "1",
               "text": "Gen. 12.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Gen. 12."
             }
           ]
         },
@@ -7799,12 +7824,17 @@
         },
         {
           "verse": 8,
-          "text": "He eſtablished vnto him <na>(b)</na> an euerlaſting teſtament, and gaue him the prieſthood of the nation, and made him bleſſed in glorie,",
+          "text": "He eſtablished vnto him <na>(b)</na> an euerlaſting <cr>[1]</cr> teſtament, and gaue him the prieſthood of the nation, and made him bleſſed in glorie,",
           "notes": [
             {
               "label": "b",
-              "text": "Aarons prieſthood continued ſo long as Moyſes law: that was til Chriſt. And now the prieſthood according to the order of Melchiſedech continueth to the end of the world. · Exo. 18.",
+              "text": "Aarons prieſthood continued ſo long as Moyſes law: that was til Chriſt. And now the prieſthood according to the order of Melchiſedech continueth to the end of the world.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Exo. 18."
             }
           ]
         },
@@ -7990,7 +8020,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "Only Ioſue and Caleb remained of thoſe which came out of Ægypt, al the reſt dyed in the deſert, and their children entered into Chanaan. <i>Num.</i> 14. · Num. 14.",
+              "text": "Only Ioſue and Caleb remained of thoſe which came out of Ægypt, al the reſt dyed in the deſert, and their children entered into Chanaan. <i>Num.</i> 14.",
               "kind": "gloss"
             }
           ]
@@ -8272,17 +8302,22 @@
         },
         {
           "verse": 22,
-          "text": "thou <na>(d)[1]</na> haſt made a blotte in thy glorie, and profaned thy ſeede to bring wrath to thy children, and thy follie to be kindled,",
+          "text": "thou <na>(d)[1]</na> haſt made a blotte in thy glorie, and <cr>[1]</cr> profaned thy ſeede to bring wrath to thy children, and thy follie to be kindled,",
           "notes": [
             {
               "label": "d",
-              "text": "Salomons ſinnes were punished, but Gods mercie continued in conſeruing his poſteritie. <i>Pſal.</i> 88. · 3.Reg. 11.",
+              "text": "Salomons ſinnes were punished, but Gods mercie continued in conſeruing his poſteritie. <i>Pſal.</i> 88.",
               "kind": "gloss"
             },
             {
               "label": "1",
               "text": "3. Reg. 11.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "3.Reg. 11."
             }
           ]
         },

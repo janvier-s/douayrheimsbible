@@ -524,7 +524,7 @@
         },
         {
           "verse": 3,
-          "text": "<na>(b)[1]</na> If thou hast vowed any thing to God, differ not to pay it: for an unfaithful and foolish promise displeaseth him. But whatsoever thou hast vowed, pay it:",
+          "text": "<na>(b)[1]</na> If thou hast vowed any thing to God, differ not to pay it: for an unfaithful and foolish promise <cr>[1]</cr> displeaseth him. But whatsoever thou hast vowed, pay it:",
           "notes": [
             {
               "label": "b",
@@ -535,6 +535,11 @@
               "label": "1",
               "text": "Deu. 23.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Deut. 23."
             }
           ]
         },

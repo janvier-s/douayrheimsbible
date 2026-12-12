@@ -91,3 +91,5 @@ Their data essays were not the print's text (a modernised transcription, 13–17
 Every set-up book still needs the text pass (Kraken + XML vote, chapter diff, sync-odr, the intros' modern spellings), its scan queue, the ſh sweep and the XML gaps. Lint errors now are data (final ſ, modern J), for that pass.
 
 **`*` notes (2026-12-12).** Set for all books from `A11777.xml` `n="*"`, checked against the Kraken reads; open items in `docs/audits/2026-12-12-ot-vol2-stars-scan-queue.md`.
+
+**Joined notes (2026-12-12).** Separated from `A11777.xml`; open items in `docs/audits/2026-12-12-ot-vol2-joined-notes-queue.md`.

@@ -1574,12 +1574,17 @@
         },
         {
           "verse": 2,
-          "text": "<na>(a)</na> According to the judge of the people, so also are his ministers: and what manner of man the ruler of a city is, such also are the inhabitants therein.",
+          "text": "<na>(a)</na> According to the judge <cr>[1]</cr> of the people, so also are his ministers: and what manner of man the ruler of a city is, such also are the inhabitants therein.",
           "notes": [
             {
               "label": "a",
               "text": "Example of rulers is of great efficacy.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Prou. 19."
             }
           ]
         },
@@ -2935,7 +2940,7 @@
         },
         {
           "verse": 22,
-          "text": "Be not hindered <na>(b)[1]</na> to pray always, and fear not to be justified even to death, because the reward of God abideth for ever.",
+          "text": "Be not hindered <na>(b)[1]</na> to pray always, and fear not to be justified even to death, <cr>[1]</cr> because the reward of God abideth for ever.",
           "notes": [
             {
               "label": "b",
@@ -2947,11 +2952,21 @@
               "text": "Luc. 18. 1. 1. Thes. 5.",
               "kind": "gloss"
             }
+          ],
+          "cross_refs": [
+            {
+              "text": "Luc. 18. 1."
+            }
           ]
         },
         {
           "verse": 23,
-          "text": "Before prayer prepare thy soul: and be not as a man that tempteth God."
+          "text": "Before prayer <cr>[1]</cr> prepare thy soul: and be not as a man that tempteth God.",
+          "cross_refs": [
+            {
+              "text": "1. Thess. 5."
+            }
+          ]
         },
         {
           "verse": 24,
@@ -7642,7 +7657,12 @@
         },
         {
           "verse": 16,
-          "text": "Henoch pleased God, and was translated into paradise, that he may give repentance to the nations."
+          "text": "Henoch pleased God, and was translated <cr>[1]</cr> into paradise, that he may give repentance to the nations.",
+          "cross_refs": [
+            {
+              "text": "Gen. 5. Gen. 6."
+            }
+          ]
         },
         {
           "verse": 17,
@@ -7673,7 +7693,7 @@
         },
         {
           "verse": 20,
-          "text": "Abraham the great <na>(d)[1]</na> father of the multitude of the nations, and there was not found the like to him in glory, who kept the law of the Highest, and was in covenant with him.",
+          "text": "Abraham the great <na>(d)[1]</na> <cr>[1]</cr> father of the multitude of the nations, and there was not found the like to him in glory, who kept the law of the Highest, and was in covenant with him.",
           "notes": [
             {
               "label": "d",
@@ -7684,6 +7704,11 @@
               "label": "1",
               "text": "Gen. 12.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Gen. 12."
             }
           ]
         },
@@ -7797,12 +7822,17 @@
         },
         {
           "verse": 8,
-          "text": "He established unto him <na>(b)</na> an everlasting testament, and gave him the Priesthood of the nation, and made him blessed in glory,",
+          "text": "He established unto him <na>(b)</na> an everlasting <cr>[1]</cr> testament, and gave him the Priesthood of the nation, and made him blessed in glory,",
           "notes": [
             {
               "label": "b",
               "text": "Aaron's priesthood continued so long as Moyses' law: that was till Christ. And now the priesthood according to the order of Melchisedech continueth to the end of the world.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Exo. 18."
             }
           ]
         },
@@ -8270,7 +8300,7 @@
         },
         {
           "verse": 22,
-          "text": "Thou <na>(d)[1]</na> hast made a blot in thy glory, and profaned thy seed to bring wrath to thy children, and thy folly to be kindled,",
+          "text": "Thou <na>(d)[1]</na> hast made a blot in thy glory, and <cr>[1]</cr> profaned thy seed to bring wrath to thy children, and thy folly to be kindled,",
           "notes": [
             {
               "label": "d",
@@ -8281,6 +8311,11 @@
               "label": "1",
               "text": "3. Reg. 11.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "3.Reg. 11."
             }
           ]
         },

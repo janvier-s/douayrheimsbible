@@ -902,7 +902,7 @@
       "verses": [
         {
           "verse": 1,
-          "text": "I <sc>saw</sc> our Lord standing upon <na>(a)</na> the altar, and he said: Strike <na>(b)</na> the hinges, and let the lintels be moved: for there is avarice in the head of all, and the last of them will I kill by the sword: there shall be no flight for them: they shall flee, and he shall not be saved that shall flee of them.",
+          "text": "I <sc>saw</sc> our Lord standing upon <na>(a)</na> the altar, and he said: Strike <na>(b)</na> the hinges, and let the lintels be moved: for there is avarice in the head of all, and the last of them will I kill by the sword: there shall be no flight for them: they shall flee, and he <cr>[1]</cr> shall not be saved that shall flee of them.",
           "notes": [
             {
               "label": "a",
@@ -913,6 +913,11 @@
               "label": "b",
               "text": "and the Temple, import the abolishing of sacrifice, when the two tribes were carried into Babylon.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Psal. 13."
             }
           ]
         },
@@ -978,7 +983,7 @@
         },
         {
           "verse": 11,
-          "text": "<na>(e)[1]</na> In that day I will raise up the tabernacle of David, that was fallen: and I will reedify the breaches of the walls thereof, and those things, that were fallen I will repair: and I will reedify him as in the days of old.",
+          "text": "<na>(e)[1]</na> In that day I will raise up the tabernacle of David, that <cr>[1]</cr> was fallen: and I will reedify the breaches of the walls thereof, and those things, that were fallen I will repair: and I will reedify him as in the days of old.",
           "notes": [
             {
               "label": "e",
@@ -989,6 +994,11 @@
               "label": "1",
               "text": "Act. 15.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Act. 15."
             }
           ]
         },

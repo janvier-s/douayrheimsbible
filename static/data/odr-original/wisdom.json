@@ -1451,7 +1451,7 @@
         },
         {
           "verse": 10,
-          "text": "And <na>(h)[1]</na> the iuſt fleing his brothers wrath, she conducted by the right wayes, and shewed him the kingdom of God, and gaue him the knowlege of the holie, did honeſt him in labours, and accomplised his labours.",
+          "text": "And <na>(h)[1]</na> the iuſt fleing his brothers wrath, she <cr>[1]</cr> conducted by the right wayes, and shewed him the kingdom of God, and gaue him the knowlege of the holie, did honeſt him in labours, and accomplised his labours.",
           "notes": [
             {
               "label": "h",
@@ -1460,8 +1460,13 @@
             },
             {
               "label": "1",
-              "text": "Iacob. · Gen. 28.",
+              "text": "Iacob.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Gen. 28."
             }
           ]
         },
@@ -2570,7 +2575,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Literally the Ægyptians had darknes three dayes together. <i>Exo.</i> 10. <i>v.</i> 22. Morally they & other gentiles were in darknes without faith in God, til Chriſts Reſurrection the 3. third day. · Exo. 10.",
+              "text": "Literally the Ægyptians had darknes three dayes together. <i>Exo.</i> 10. <i>v.</i> 22. Morally they & other gentiles were in darknes without faith in God, til Chriſts Reſurrection the 3. third day.",
               "kind": "gloss"
             }
           ]
@@ -2822,7 +2827,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Exo. 14. · God foreſeing the Ægyptians malice, permitted them to perſecute his people, but was no way the cauſe nor auctor of their ſinne. Exo. 14. Exo. 16.",
+              "text": "God foreſeing the Ægyptians malice, permitted them to perſecute his people, but was no way the cauſe nor auctor of their ſinne. Exo. 14. Exo. 16.",
               "kind": "gloss"
             }
           ]
