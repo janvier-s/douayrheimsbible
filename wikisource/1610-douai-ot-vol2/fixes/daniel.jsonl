@@ -131,3 +131,6 @@
 {"id":"daniel-2-47-note2-text-star-odr","target":["odr"],"loc":"daniel 2:47/note2#text","old":"mysterie.","new":"* mysterie.","evidence":"odr-original flags a * on this note; odr writes it in the text","date":"2026-12-12"}
 {"id":"daniel-3-46-note1-text-star-odr","target":["odr"],"loc":"daniel 3:46/note1#text","old":"<i>chalky, clay, or lime.</i>","new":"<i>* chalky, clay, or lime.</i>","evidence":"odr-original flags a * on this note; odr writes it in the text","date":"2026-12-12"}
 {"id":"daniel-11-4-note1-star-star-xml","target":["odr-original"],"loc":"daniel 11:4/note1#star","old":null,"new":true,"evidence":"A11777.xml sets this margin note with n=\"*\"; odr already has the *","date":"2026-12-12"}
+{"id": "daniel-5-1-notea-sync-m", "target": ["odr"], "loc": "daniel 5:1/notea", "old": "hundred years.", "new": "hundred years old.", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
+{"id": "daniel-11-38-noten-sync-m", "target": ["odr"], "loc": "daniel 11:38/noten", "old": "Maozim, power or", "new": "The God of power or", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
+{"id": "daniel-10-21-sync-o", "target": ["odr-original"], "loc": "daniel 10:21", "old": "Bnt ", "new": "But ", "evidence": "sync-odr review: A11777.xml reading, no scan", "date": "2026-12-12"}
