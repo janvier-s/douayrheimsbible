@@ -909,7 +909,7 @@
         },
         {
           "verse": 5,
-          "text": "And one of the Seniors said to me: Weep not; behold <cr>[1]</cr> the <na>[2]</na> Lion of the Tribe of Juda, the root of David, hath won, to open the book, and to loose the seven seals thereof.",
+          "text": "And one of the Seniors said to me: Weep not; behold <na>[2]</na> the <cr>[1]</cr> Lion of the Tribe of Juda, the root of David, hath won, to open the book, and to loose the seven seals thereof.",
           "cross_refs": [
             {
               "text": "Gen. 49, 9."
@@ -2500,7 +2500,7 @@
         },
         {
           "verse": 19,
-          "text": "And <cr>[1]</cr> the great city was made into three parts: and the cities of the Gentiles fell. And Babylon the great came into memory before God, <na>[2]</na> to give her the cup of wine of the indignation of his wrath.",
+          "text": "And <na>[2]</na> the great city was made into three parts: and the cities of the Gentiles fell. And Babylon the great came into memory before God, <cr>[1]</cr> to give her the cup of wine of the indignation of his wrath.",
           "cross_refs": [
             {
               "text": "Ier. 25, 15."
@@ -2733,7 +2733,7 @@
         },
         {
           "verse": 7,
-          "text": "As much as she hath glorified herself, and hath been in delicacies, <cr>[1]</cr> so much give her torment and mourning: because she saith in her heart, <na>[2]</na> I sit a queen, and widow I am not, and mourning I shall not see.",
+          "text": "As much as she hath glorified herself, and hath been in delicacies, <na>[2]</na> so much give her torment and mourning: because she saith in her heart, <cr>[1]</cr> I sit a queen, and widow I am not, and mourning I shall not see.",
           "cross_refs": [
             {
               "text": "Esa. 47, 8."
@@ -3127,7 +3127,7 @@
         },
         {
           "verse": 7,
-          "text": "And when the thousand years shall be consummate, Satan shall be loosed out of his prison, and shall go forth and seduce <cr>[1]</cr> the nations that are upon the four corners of the earth, <na>[2]</na> Gog, and Magog, and shall gather them into battle, the number of whom is as the sand of the sea.",
+          "text": "And when the thousand years shall be consummate, Satan shall be loosed out of his prison, and shall go forth and seduce <na>[2]</na> the nations that are upon the four corners of the earth, <cr>[1]</cr> Gog, and Magog, and shall gather them into battle, the number of whom is as the sand of the sea.",
           "has_annotation": true,
           "lemmas": [
             [
@@ -3195,7 +3195,7 @@
         },
         {
           "verse": 12,
-          "text": "And I saw the dead, great and little, standing in the sight of the throne, and <cr>[1]</cr> books were opened: and <na>[2]</na> another book was opened, which is of life: and the dead were judged of those things which were written in the books according to their works.",
+          "text": "And I saw the dead, great and little, standing in the sight of the throne, and <na>[2]</na> books were opened: and <cr>[1]</cr> another book was opened, which is of life: and the dead were judged of those things which were written in the books according to their works.",
           "has_annotation": true,
           "lemmas": [
             [
@@ -3227,12 +3227,7 @@
         },
         {
           "verse": 15,
-          "text": "And <cr>[1]</cr> he that was not found written in the book of life, was cast into the pool of fire.",
-          "cross_refs": [
-            {
-              "text": "Mat. 24. Lu. 18, 8."
-            }
-          ],
+          "text": "And <na>[1]</na> he that was not found written in the book of life, was cast into the pool of fire.",
           "notes": [
             {
               "label": "1",
@@ -3477,7 +3472,7 @@
         },
         {
           "verse": 27,
-          "text": "There shall <cr>[1]</cr> not enter into it any polluted thing, nor that doeth abomination and maketh lie, but <na>[2]</na> they that are written in the book of life of the Lamb.",
+          "text": "There shall <na>[2]</na> not enter into it any polluted thing, nor that doeth abomination and maketh lie, but <cr>[1]</cr> they that are written in the book of life of the Lamb.",
           "cross_refs": [
             {
               "text": "Apo. 20, 12."

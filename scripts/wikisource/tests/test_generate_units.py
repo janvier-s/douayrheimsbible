@@ -665,3 +665,19 @@ def test_cross_page_merge(tmp_path):
     assert '{{verse|chapter=12|verse=3|align=float|notext=3, 4}}' in text.page_view(b)
     with pytest.raises(ValueError):
         cross_page_merge(tmp_path, range(1, 2), 9, 9)
+
+
+def test_unrendered_notes_and_citations_are_reported():
+    """A note or citation with no <na>/<cr> in the verse text is listed, never dropped silently (commit 758345f9)."""
+    from rhemes import generate
+    generate.UNRENDERED.clear()
+    v = {'verse': 41, 'text': 'confirming the Churches: <na>[1]</na> commaunding them',
+         'notes': [{'label': '1', 'text': 'Not only', 'kind': 'gloss'}, {'label': '2', 'text': 'Lost gloss', 'kind': 'gloss'}],
+         'cross_refs': [{'text': 'Luc. 10, 11.'}, {'text': 'Act. 16, 4.', 'source': 'sancta'}]}
+    generate.render_verse(v, 15)
+    found = {(k[3], k[4]): t for k, t in generate.UNRENDERED.items()}
+    assert found == {('note', '2'): 'Lost gloss', ('cross_ref', '1'): 'Luc. 10, 11.'}
+    # combined OT tags count as anchored, and a blank citation needs no marker
+    assert generate.unrendered_marks({}, 'x <na>(a)[1]</na> y', [{'text': ' '}],
+                                     {'a': {'text': 'g'}, '1': {'text': 'Gen. 1.'}}) == []
+    generate.UNRENDERED.clear()

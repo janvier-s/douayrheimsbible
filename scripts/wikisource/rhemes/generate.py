@@ -1074,6 +1074,22 @@ def build_stream(book, ann, run=None):
     return S
 
 
+# Notes and citations of a verse that its text never anchors: (book, ch, verse, kind, label) -> text.
+# render_verse fills it; main lists it in the QA warnings, so a note is never dropped silently.
+UNRENDERED = {}
+
+
+def unrendered_marks(v, raw, refs, notes, skip=()):
+    """(kind, label, text) for each note or citation of v whose <na>/<cr> is missing from raw."""
+    na_used = {g for m in re.finditer(r'<na>((?:[\[(][^\])]+[\])])+)</na>', raw)
+               for g in re.findall(r'[\[(]([^\])]+)[\])]', m.group(1))}
+    cr_used = {int(g) for g in re.findall(r'<cr>\[(\d+)\]</cr>', raw)}
+    out = [('note', lbl, n.get('text', '')) for lbl, n in notes.items() if lbl not in na_used and lbl not in skip]
+    out += [('cross_ref', str(i + 1), r.get('text', '')) for i, r in enumerate(refs)
+            if i + 1 not in cr_used and r.get('text', '').strip()]
+    return out
+
+
 def render_verse(v, ch, run=None):
     book_name = run.book if run is not None else BOOK
     unstarred = run.vol.unstarred_refs if run is not None else False
@@ -1142,6 +1158,8 @@ def render_verse(v, ch, run=None):
 
     np_ = NOTE_PARAGRAPHS.get((book_name, ch, v['verse']))
     np_labels = {np_[0], *(e[0] for e in np_[1])} if np_ else set()
+    for kind, lbl, ntext in unrendered_marks(v, raw, refs, notes, skip=np_labels):
+        UNRENDERED[(book_name, ch, v['verse'], kind, lbl)] = ntext
 
     def _one_na(lbl):
         n = notes.get(lbl)
@@ -1628,6 +1646,7 @@ def main(argv):
     run = BookRun(repo=repo, book=book_name, first=first, out=out_dir, maxp=maxp or 10 ** 6,
                   cfg=cfg, vol=vol, data=data_dir, ornaments=ornaments)
     book = json.loads((run.data / f'{run.book}.json').read_text())
+    UNRENDERED.clear()
     # A chapter 0 is not printed text: in Tobias it is a stray modern copy of the Argument (the print has
     # the Argument once, in intros). verify-ebooks.ts skips it the same way.
     book['chapters'] = [c for c in book['chapters'] if c.get('chapter') != 0]
@@ -1797,6 +1816,8 @@ def main(argv):
         if bk == run.book:
             cross_page_merge(run.out, range(run.first, run.first + len(pages)), ch, v)
     guard = page_guard(run, pages, shift_bodies, cfg_raw, maxp)
+    for (_, uch, uv, kind, lbl), utext in sorted(UNRENDERED.items(), key=lambda kv: kv[0][1:]):
+        qa_warnings.append(f'  {uch}:{uv}: unrendered {kind} [{lbl}] (no marker in the verse text): {utext[:80]!r}')
     if qa_warnings:
         report.append('\nQA warnings (check before proofing):')
         report.extend(qa_warnings)

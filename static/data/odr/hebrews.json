@@ -1218,7 +1218,7 @@
         },
         {
           "verse": 5,
-          "text": "that <cr>[1]</cr> serve the exampler and shadow of heavenly things. As it was answered Moyses, when he finished the tabernacle, <na>[2]</na> See (quoth he) that thou make all things according to the exampler which was shewed thee in the mount.",
+          "text": "that <na>[2]</na> serve the exampler and shadow of heavenly things. As it was answered Moyses, when he finished the tabernacle, <cr>[1]</cr> See (quoth he) that thou make all things according to the exampler which was shewed thee in the mount.",
           "has_annotation": true,
           "lemmas": [
             [
@@ -2441,7 +2441,7 @@
         },
         {
           "verse": 16,
-          "text": "Lest there be any fornicator or profane person <cr>[1]</cr> as Esau: <na>[2]</na> who for one dish of meat sold his first-birth-rights.",
+          "text": "Lest there be any fornicator or profane person <na>[2]</na> as Esau: <cr>[1]</cr> who for one dish of meat sold his first-birth-rights.",
           "cross_refs": [
             {
               "text": "Gen. 25, 33."
