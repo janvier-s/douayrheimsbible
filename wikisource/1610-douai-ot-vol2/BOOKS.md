@@ -17,7 +17,7 @@ Columns:
 | 334–342   | Canticle of Canticles |        8 |    116 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-canticle-scan-queue.md)       | not run  | not run  |    36 | no     |
 | 343–372   | Wisdom                |       19 |    439 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-wisdom-scan-queue.md)         | not run  | not run  |    42 | no     |
 | 373–448   | Ecclesiasticus        |       51 |   1589 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiasticus-scan-queue.md) | not run  | not run  |    61 | no     |
-| 449–546   | Isaias                |       66 |   1292 | set up only                  | —                                                                         | not run  | not run  |     5 | no     |
+| 449–546   | Isaias                |       66 |   1292 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-isaie-scan-queue.md)          | not run  | not run  |   150 | no     |
 | 547–649   | Ieremie               |       52 |   1363 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
 | 650–660   | Lamentations          |        5 |    154 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
 | 661–674   | Baruch                |        6 |    213 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
