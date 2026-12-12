@@ -982,7 +982,9 @@ def build_stream(book, ann, run=None, openings=True):
         if book_name in END_MATTERS and chap is book['chapters'][-1]:
             em_cfg = END_MATTERS[book_name]
             for em, lines in zip(book.get('endMatters') or [], em_cfg['heads']):
-                _emit_article(em, head_lines=lines)  # after the last chapter and its annotations (Job's Recapitulation)
+                # after the last chapter and its annotations (Job's Recapitulation); `essay`: its own subpage
+                _emit_article(em, head_lines=lines,
+                              essay=run is not None and run.cfg.chapter_pages and em_cfg.get('essay', False))
             if em_cfg.get('close'):
                 S += tokens_of(em_cfg['close'], block=True, ch=ch, kind='ann')
     if book_name == 'acts':

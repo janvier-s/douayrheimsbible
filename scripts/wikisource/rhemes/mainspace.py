@@ -177,6 +177,13 @@ def load_config() -> list:
                 a, b, fs, ts = spans[f'{key}-ch{n}']
                 e.subpages.append(Entry(f'{name}/Chapter {n}', first=a, last=b, fromsection=fs, tosection=ts,
                                         book=key, chapter=n, slug=f'Chapter {n}', **common))
+            label = f'{key}-essay{anchors[-1] + 1}'
+            if label in spans:  # an essay printed after the last chapter (1610: the sixth age, after 2 Machabees)
+                if label not in essays:
+                    raise ValueError(f'mainspace.json "essays" has no title for {label}')
+                a, b, fs, ts = spans[label]
+                e.subpages.append(Entry(f'{name}/{essays[label]}', first=a, last=b, fromsection=fs, tosection=ts,
+                                        book=key, slug=essays[label], **common))
         out.append(e)
     return out
 

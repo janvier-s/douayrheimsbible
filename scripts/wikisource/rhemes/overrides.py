@@ -106,6 +106,7 @@ TRAILING_OPENINGS = {
     'aggeus': dict(next='zacharias', cut='whoſe firſt and'),                       # p. 868
     'zacharias': dict(next='malachie', cut='before his laſt coming to iudge.'),    # p. 883
     'prayer-of-manasses': dict(next='3-esdras', cut='according to your villages and'),  # p. 1002 (wiki 1006)
+    '1-machabees': dict(next='2-machabees', cut='and geue he'),                     # p. 946
     '3-esdras': dict(next='4-esdras', cut='two prouinces Tyre'),                    # p. 1028 (wiki 1032)
 }
 
@@ -629,6 +630,7 @@ PAGE_STARTS = {
 CATCHWORDS = {
     # 1610 OT Vol. 2: Vision reads CHAF. on the Commons scan of p. 810 (Kraken: the page ends under the summary)
     ('osee', 810): 'CHAP.',
+    ('2-machabees', 987): 'gliſh',  # En-gliſh (SPLIT_WORDS)
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     ('1-paralipomenon', 840): 'ſume',
@@ -813,6 +815,7 @@ SPLIT_WORDS = {
     ('job', 1131): ('ac', 'knowlege', 'acknowlege'), ('job', 1120): ('ex', 'cedingly', 'excedingly'),
     ('judith', 1052): ('pe', 'culiar', 'peculiar'), ('judith', 1054): ('proui', 'ding', 'prouiding'),
     ('3-kings', 734): ('Ordinan', 'ces', 'Ordinances'),
+    ('2-machabees', 987): ('En', 'gliſh', 'Engliſh'),  # 1610 OT Vol. 2: XML En-gliſh, Kraken gliſh on 988
     ('genesis', 30): ('cō', 'manded', 'cōmanded'),
     ('genesis', 34): ('ſub', 'iection', 'ſubiection'),
     ('genesis', 49): ('propa', 'gation', 'propagation'),
@@ -990,12 +993,17 @@ TRAILING_ARGUMENTS = {
 }
 
 # A book's end matters (data endMatters) set after its last verse, in the order of the data: `heads`, the title
-# lines of each as printed [[(size or '', line), ...], ...]; `close`, wikitext the print sets after them.
+# lines of each as printed [[(size or '', line), ...], ...]; `close`, wikitext the print sets after them; `essay`,
+# with chapter_pages, a section and subpage of its own ("<book>-essay<last chapter + 1>", titled in mainspace.json).
 # Their <i> runs are kept as in an article.
 END_MATTERS = {
     # pp. 1110-1114 (wiki 1130-1134); the volume closes under a double rule
     'job': dict(heads=[[('x-larger', 'A BRIEF RECAPITVLATION'), ('larger', 'of this ſtrange and ſacred hiſtorie.')]],
                 close='{{rule|80%}}\n\n{{c|{{larger|THE END OF THE FIRST TOME.}}}}'),
+    # 1610 pp. 988-1004: the sixth-age Continuance essay after the last annotation (data endMatters[0])
+    '2-machabees': dict(heads=[[('x-larger', 'THE CONTINVANCE OF THE CHVRCH,'), ('larger', 'AND RELIGION IN THE SIXTH AGE:'),
+                                ('', 'from the captiuitie in Babylon to the coming of our'),
+                                ('', 'Sauiour, nere the ſpace of 640. yeares.')]], essay=True),
 }
 
 # (book, chapter, verse): mixed-case words of the data's <sc> spans that the page sets in small capitals all the

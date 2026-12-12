@@ -326,6 +326,21 @@
 		"running": ["THE FIRST BOOKE", "OF MACHABEES."],
 		"running_topics": [[889, 946, ""]]
 	},
+	"2-machabees": {
+		"first": 947,
+		"last": 1004,
+		"ornaments": false,
+		"golden": false,
+		"ocr": "transkribus",
+		"first_head_cha": false,
+		"chapter_pages": true,
+		"title_lines": [
+			["xx-larger", "THE SECOND BOOKE"],
+			["x-larger", "OF MACHABEES."]
+		],
+		"running": ["SECOND BOOKE", "OF MACHABEES."],
+		"running_topics": [[947, 987, ""]]
+	},
 	"prayer-of-manasses": {
 		"first": 1005,
 		"last": 1006,
