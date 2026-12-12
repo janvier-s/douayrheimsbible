@@ -12,11 +12,11 @@ Columns:
 | Pages     | Book                  | Chapters | Verses | Text pass                    | Scan queue                                                                | ſh sweep | XML gaps | Fixes | Posted |
 | --------- | --------------------- | -------: | -----: | ---------------------------- | ------------------------------------------------------------------------- | -------- | -------- | ----: | ------ |
 | 3–266     | Psalms                |      150 |        | commentary and page cuts set | —                                                                         | not run  | not run  |     4 | no     |
-| 267–316   | Proverbs              |       31 |    917 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md)       | not run  | 27 left  |   143 | no     |
+| 267–316   | Proverbs              |       31 |    917 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md)       | not run  | 27 left  |   144 | no     |
 | 317–333   | Ecclesiastes          |       12 |    223 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiastes-scan-queue.md)   | not run  | not run  |    44 | no     |
 | 334–342   | Canticle of Canticles |        8 |    116 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-canticle-scan-queue.md)       | not run  | not run  |    36 | no     |
-| 343–372   | Wisdom                |       19 |    439 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-wisdom-scan-queue.md)         | not run  | not run  |    42 | no     |
-| 373–448   | Ecclesiasticus        |       51 |   1589 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiasticus-scan-queue.md) | not run  | not run  |    61 | no     |
+| 343–372   | Wisdom                |       19 |    439 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-wisdom-scan-queue.md)         | not run  | not run  |    43 | no     |
+| 373–448   | Ecclesiasticus        |       51 |   1589 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiasticus-scan-queue.md) | not run  | not run  |    62 | no     |
 | 449–546   | Isaias                |       66 |   1292 | 2026-12-12                   | [open](../../docs/audits/2026-12-12-ot-vol2-isaie-scan-queue.md)          | not run  | not run  |   150 | no     |
 | 547–649   | Ieremie               |       52 |   1363 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
 | 650–660   | Lamentations          |        5 |    154 | set up only                  | —                                                                         | not run  | not run  |     0 | no     |
