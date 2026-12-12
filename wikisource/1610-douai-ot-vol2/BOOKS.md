@@ -19,3 +19,11 @@ Columns:
 - 2026-12-11: pipeline set up, 74 print fixes (`748f7973`).
 - 2026-12-12: text-only pass, 26 Kraken+XML fixes, 2 from the chapter diff, 13 odr restorations (`1be152d6`).
 - Open before posting: everything in the scan queue doc above; the odr `arg:1` margin notes (no scan needed); the two `page-breaks --strict` flags at 280–282 (judged false positives on 2026-12-11; the checker cannot record that).
+
+### Proverbs: next steps, in order (2026-12-12)
+
+1. Rebuild the odr `arg:1` margin notes from odr-original (no scans).
+2. agy: the scan queue doc's reads (§1), the `n="*"` check and the stars at 24:16, 25:10, 25:20 (§2), `rh.py sh-sweep`, and the 27 XML-gap crops.
+3. Split the joined note at 30:15–16 once a scan places the second mark (relettering in both datasets).
+4. Optional: teach `pagebreaks.py` a heading catchword, so `page-breaks --strict` is silent at 280–282.
+5. Gate (PLAYBOOK §5) and post with the owner's OK. Page 267 is shared with the end of Psalms and waits for it; 268–316 can go first.
