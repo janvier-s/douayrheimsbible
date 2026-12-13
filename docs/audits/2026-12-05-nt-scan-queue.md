@@ -135,7 +135,7 @@ The rest of `diff ocr`'s findings are in `~/facsimiles/nt-review-2026-12/ocr-ope
 
 The commit put 17 swapped citation `*` and gloss marks back in print order (ledger entries `<book>-<c>-<v>-crna`). These were not settled:
 
-- **1 Corinthians 15:3:** held back, not applied. Two notes are both lettered c, and two citations are merged into one entry. Needs a scan read (page 492).
+- **1 Corinthians 15:3:** held back, not applied. Two notes are both lettered c, and two citations are merged into one entry. Needs a scan read (page 492). The old `janvier-s/odr-wikisource` fix (`758345f9`, merged into `main` as superseded) proposed `<na>[2]</na><cr>[1]</cr>`, citing A16049.xml; `main` keeps `<cr>[1]</cr><na>[2]</na>`.
 - **1 Thessalonians 5:17:** applied, but check it against the scan. The XML puts the gloss, and so the letter c, before "Pray"; the Nov 22 fix had the c after it (page 579). See also the margin letter c in section 3.4.
 - **Acts 7:16:** the XML has three citations (Gen. 50, Gen. 23, Iosue 24) and the data only the last two, so "Gen. 50" is missing (page 335).
 - **Notes with no marker in the verse text:** the generator's new warning (`report.txt`) lists six notes that never reach the page: Matthew 16:28 (page 73), John 1:51 (246), John 21:25 (307), Romans 9:33 (433), 1 Peter 5:14 (692) and 1 John 4:21 (711). Find where the print marks each one before adding a marker.
