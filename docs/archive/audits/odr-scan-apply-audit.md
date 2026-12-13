@@ -1,6 +1,6 @@
 # ODR scan-batch apply audit (Nov 16 2026)
 
-Input: `docs/audits/scan-batch-results.jsonl` (82 worklist notes, 85 questions) read against
+Input: `~/Data/11.01-douayrheimsbible/audits-raw/scan-batch-results.jsonl` (82 worklist notes, 85 questions) read against
 `static/data/odr-original` and `static/data/odr`. Method: normalised word diff between each `print_text` and our
 note (ignoring long s, vv, hyphenation, italics, leading marker), then a second diff of modern against the print for
 the notes where odr-original already matched. Fixes are exact string replacements on the raw JSON (62 edits, 28 files,

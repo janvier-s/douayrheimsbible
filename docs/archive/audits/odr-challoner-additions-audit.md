@@ -1,6 +1,6 @@
 # Challoner-style additions removed from modern annotations: recheck against the page scans
 
-Commit 00721721 (`docs/audits/odr-annotations-modern-audit.md`) removed passages from
+Commit 00721721 (`docs/archive/audits/odr-annotations-modern-audit.md`) removed passages from
 `static/data/odr/<book>/annotations/*.json` on a majority vote of modern, odr-original and the Sancta scrape.
 None of those witnesses is a page image, and a similar removal (saints' days in lectionary notes) turned out to
 be print content from the Table of Epistles and Gospels. This audit re-checks every removed passage against the

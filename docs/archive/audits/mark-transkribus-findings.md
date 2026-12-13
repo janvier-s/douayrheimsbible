@@ -1,7 +1,7 @@
 # Mark: Transkribus + Tesseract vs odr-original (2026-11-17)
 
 Preprocessing pass before the Mark Wikisource round. Nothing in `static/data` was changed.
-Per-location list: `docs/audits/mark-transkribus-findings.tsv` (columns: class, vote,
+Per-location list: `docs/archive/audits/mark-transkribus-findings.tsv` (columns: class, vote,
 section, location, data word, Transkribus, Tesseract, odr-modern hint, context).
 
 ## Method

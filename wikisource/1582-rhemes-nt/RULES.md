@@ -313,7 +313,7 @@ Enforced by: wikipost
 ## Open items
 
 - Acts p. 367 `neceſſary`: not read on the scan yet.
-- 19 ornament files missing on Commons (listed in `docs/audits/2026-11-21-phase1-reconcile.md`): ornaments stay off (§2.3).
+- 19 ornament files missing on Commons (listed in `docs/archive/audits/2026-11-21-phase1-reconcile.md`): ornaments stay off (§2.3).
 - The frozen pages (§6.1) have no generator. Front matter is costly to generate for little gain; the eight table pages would need a table renderer.
 
 ## Enforcement index

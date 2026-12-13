@@ -50,7 +50,7 @@ Uncommitted, not posted. Partial pass: the items below were checked on crops; th
 ## Seventh pass
 - p5 second "indifferētly" is plain "indifferently" (crop); p28 "Arīus" is "Arîus" (circumflex, crop). p10 1 Cor. 2 / 2 Cor. 4 notes already on the right line. p16 "The vulgar Latin Tranſlatiō" moved to "the Greeke alſo, as they doe"; p28 "Of Caluin, of Iuel" moved to "the other plagues"; p27 note kept (between two lines, nearer the draft's). p20 top notes confirmed.
 - Still open: p16 καινοφωνίας notes (2) and p23 "Act. 15." (stacked with 1 Cor. 11, 2 Theſ. 2 at "we adde the").
-- Upload prompt for agy: docs/audits/front-upload-prompt.md
+- Upload prompt for agy: ~/Data/11.01-douayrheimsbible/agent-history/audits/front-upload-prompt.md
 
 ## Eighth pass: last open notes, and ours vs the proofread live pages (2-10)
 - p16 καινοφωνίας and the Greek "Codex veronenſis ... ἑαυτοὺς" note are one contiguous margin block, left as is (καινοφωνίας already level with "and expounded them, agreable"). p23: Act. 15 moved to "Seniores, πρεσβυτέρους", 2 Theſ. 2 to "Præcepta, παραδόσεις", 1 Cor. 11 already at "falſe tranſlation".

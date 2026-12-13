@@ -1,6 +1,6 @@
 # 1609 OT Vol. 1: work that needs the scans (2026-12-05)
 
-Everything in Tome 1 that can't be settled without reading the print. Nothing here is posted or changed yet. The review so far is in [BOOKS.md](../../wikisource/1609-douai-ot-vol1/BOOKS.md).
+Everything in Tome 1 that can't be settled without reading the print. Nothing here is posted or changed yet. The review so far is in [BOOKS.md](../../../wikisource/1609-douai-ot-vol1/BOOKS.md).
 
 ## 1. For the owner to inspect
 

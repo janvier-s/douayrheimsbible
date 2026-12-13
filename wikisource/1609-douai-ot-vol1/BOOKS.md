@@ -81,7 +81,7 @@ Ledger hygiene: earlier whole-text entries that today's word fixes edit inside a
 
 ## Round 4 (2026-12-05)
 
-- **Candidates scanned:** 294 open words in essays, annotations and margin notes, plus the items the agy sessions had logged in `docs/audits/2026-11-29-ot-vol1-*-open.md`. 219 were boxed or anchored on the scans and read twice by agy (gemini-4-neon-medium). Uncertain readings got a second pair of runs with -high.
+- **Candidates scanned:** 294 open words in essays, annotations and margin notes, plus the items the agy sessions had logged in `docs/archive/audits/2026-11-29-ot-vol1-*-open.md`. 219 were boxed or anchored on the scans and read twice by agy (gemini-4-neon-medium). Uncertain readings got a second pair of runs with -high.
 - **Result:** 60 readings changed in `odr-original` (51141d41), mostly abbreviations and spellings the data had modernised (li., lib., Theod., Eccli., geue, ſaieth, maſter, Auguſtin.). Citation digits that are wrong in the data were also fixed in `odr` (Gen 6:3 mn3 22., Gen 37:35 mn3 17., 4 Kgs 5:19 Tit.). In 72 notes and 13 words the print agrees with the data and the XML is wrong.
 - **Joined notes:** 13 notes in Tome 1 joined two margin items with `·`. As the print sets them apart: Exod 24:12 now has its own lectionary note, Job 30:11 and 1 Par 1:24 have their own ∷ notes, and 2 Esd 9:17 has the cross reference `Num 14.` (both datasets). Duplicate citations were dropped from Josue 24:32, 2 Par 35:1, 2 Esd 8:9 and Judith 5:22. The rest are one note across a line or page and stay as they are.
 - **Logged open items closed:** Job 3:7 `not`, Judith 5:27 `vvho`, Tobias 13:22 `is` (data right), the 2 Paralipomenon Argument italics (page 889), Job 38:37 (already starred), and Gen 20:14 `il.` (the print's slip). Job 21:13 and the Job Argument's `cauſes` already matched.
@@ -98,7 +98,7 @@ Ledger hygiene: earlier whole-text entries that today's word fixes edit inside a
 
 ## Open after the review
 
-Everything that needs the scans, with page links for the owner, is in [docs/audits/2026-12-05-ot-vol1-scan-queue.md](../../docs/audits/2026-12-05-ot-vol1-scan-queue.md).
+Everything that needs the scans, with page links for the owner, is in [docs/audits/OT.md](../../docs/audits/OT.md) (Vol. 1).
 
 - **ſh sweep, part 2** (2026-12-06, not posted): the second agy read of the last 69 sheets used `gemini-4-hydrogen-low` (calibrated: 83/85 against earlier agreed reads). Where both reads say long, 852 round s became ſ (Genesis 333, Exodus 183, 1 Kings 85, Deuteronomy 73, 3 Kings 67, 2 Paralipomenon 52, 4 Kings 41, Esther 15, Job 3), plus Job 17:1 from the owner's reading: 318 pages. Six older whole-text entries are now `superseded_by` ſh entries. Still open: about 385 words agy read as `?` (mostly crop boxes that miss or overrun the word): re-box them from the page TSV before another read. Two data ſ that both runs read as round (found by `rh.py sh-sweep propose`, which also checks that direction): 3 Kings 1:27 "ſhould" and Deut 10:20 "thou ſhalt"; not changed, check on the scan.
 - **Not settled on the crops:** about 50 of the round-4 candidates (list and boxes in `~/facsimiles/ot-review-2026-12/u/verdict2.tsv`, `OPEN` rows); from the logs, 1 Par 6:28 Vaſſeni (ſſ or ſl) and Job 8:9 inferre/inſerre.

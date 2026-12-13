@@ -1,4 +1,4 @@
-// Writes docs/audits/kjv-1611-long-s.md from the evidence, calibration and conflicts files.
+// Writes docs/archive/audits/kjv-1611-long-s.md from the evidence, calibration and conflicts files.
 // Usage: npx tsx scripts/kjv1611/audit.ts <rule-only dir> <final dir>
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { homedir } from 'os';
@@ -92,5 +92,5 @@ ${conflicts
 ${conflicts.length > 400 ? `\n…and ${conflicts.length - 400} more in \`~/facsimiles/kjv-1611/conflicts.tsv\`.\n` : ''}`;
 
 mkdirSync(join(ROOT, 'docs/audits'), { recursive: true });
-writeFileSync(join(ROOT, 'docs/audits/kjv-1611-long-s.md'), md);
-console.log('wrote docs/audits/kjv-1611-long-s.md');
+writeFileSync(join(ROOT, 'docs/archive/audits/kjv-1611-long-s.md'), md);
+console.log('wrote docs/archive/audits/kjv-1611-long-s.md');

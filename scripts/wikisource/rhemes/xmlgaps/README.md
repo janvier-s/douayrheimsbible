@@ -1,6 +1,6 @@
 # xmlgaps: fill the `<gap>`s in the 1609 OT XML
 
-`rh.py xml-gaps` fills the `<gap>` elements in `original-douay-rheims-ot/A11777.xml` (EEBO-TCP), one book or range of books at a time. It reads the cheapest evidence first. Every fill comes from the `odr-original` JSON, confirmed by alignment, by OCR or by the scan. Round 1 covered Genesis to 3 Kings by hand with the earlier scripts (log: `docs/audits/xml-open-gaps-gen-3k.md`). Round 2, 1 Paralipomenon to 2 Esdras, used this command (log: `docs/audits/xml-open-gaps-1par-2esd.md`).
+`rh.py xml-gaps` fills the `<gap>` elements in `original-douay-rheims-ot/A11777.xml` (EEBO-TCP), one book or range of books at a time. It reads the cheapest evidence first. Every fill comes from the `odr-original` JSON, confirmed by alignment, by OCR or by the scan. Round 1 covered Genesis to 3 Kings by hand with the earlier scripts (log: `docs/archive/audits/xml-open-gaps-gen-3k.md`). Round 2, 1 Paralipomenon to 2 Esdras, used this command (log: `docs/archive/audits/xml-open-gaps-1par-2esd.md`).
 
 ```
 RHEMES_VOLUME=wikisource/1609-douai-ot-vol1 python3 -I scripts/wikisource/rh.py xml-gaps STAGE --books FIRST..LAST

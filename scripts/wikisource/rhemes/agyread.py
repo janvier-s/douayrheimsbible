@@ -206,7 +206,7 @@ def select_key(boxes, rows, n_hard=150, n_ordinary=150, seed=1582):
 
 
 def build_key(books=('mark', 'luke', 'john'), **kw):
-    rows = {b: list(csv.DictReader(open(paths.REPO / f'docs/audits/{b}-transkribus-findings.tsv'), delimiter='\t'))
+    rows = {b: list(csv.DictReader(open(paths.REPO / f'docs/archive/audits/{b}-transkribus-findings.tsv'), delimiter='\t'))
             for b in books}
     return select_key({b: word_boxes(b) for b in books}, rows, **kw)
 

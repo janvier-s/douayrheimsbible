@@ -1,6 +1,6 @@
 # 1610 OT Vol. 2, Proverbs (wiki 267–316): what is left before posting (2026-12-12)
 
-This list is what remains after the text-only pass of 2026-12-12. That pass applied the Kraken findings that A11777.xml confirms, the chapter-level XML diff and sync-odr. Each item below needs a scan read (agy, per the [Vol. 2 PLAYBOOK](../../wikisource/1610-douai-ot-vol2/PLAYBOOK.md) §4) or an owner decision. Nothing in Proverbs has been posted. The corrected Commons PDF has been live since 2026-12-12, so scan = printed page throughout.
+This list is what remains after the text-only pass of 2026-12-12. That pass applied the Kraken findings that A11777.xml confirms, the chapter-level XML diff and sync-odr. Each item below needs a scan read (agy, per the [Vol. 2 PLAYBOOK](../../../wikisource/1610-douai-ot-vol2/PLAYBOOK.md) §4) or an owner decision. Nothing in Proverbs has been posted. The corrected Commons PDF has been live since 2026-12-12, so scan = printed page throughout.
 
 Applied in this pass (`fixes/proverbs.jsonl`, all dated 2026-12-12):
 
@@ -47,4 +47,4 @@ The data's 30:15 note `e` reads "Concupiſcence of the flesh, & of the eyes. · 
 - **Generator warnings:** a long foot margin note on 278 and 314 (`SPLIT_NOTES`), and a word-count ratio of 0.77 on 313.
 - **ſh sweep:** not run yet (`rh.py sh-sweep`, agy).
 - **XML gaps:** 27 gap tokens are left for agy crops (`~/facsimiles/xml-gaps-ot/proverbs/crops`).
-- ~~**BOOKS.md:**~~ done: Proverbs has a row in [Vol. 2 BOOKS.md](../../wikisource/1610-douai-ot-vol2/BOOKS.md).
+- ~~**BOOKS.md:**~~ done: Proverbs has a row in [Vol. 2 BOOKS.md](../../../wikisource/1610-douai-ot-vol2/BOOKS.md).

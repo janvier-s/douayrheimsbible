@@ -9,37 +9,37 @@ Columns:
 - **ſh sweep / XML gaps:** `rh.py sh-sweep` and `rh.py xml-gaps`, both read by agy.
 - **Fixes:** entries in `fixes/<book>.jsonl` (`odr-original` and `odr` together).
 
-| Pages     | Book                  | Chapters | Verses | Text pass  | Scan queue                                                                 | ſh sweep | XML gaps | Fixes | Posted |
-| --------- | --------------------- | -------: | -----: | ---------- | -------------------------------------------------------------------------- | -------- | -------- | ----: | ------ |
-| 3–266     | Psalms                |      150 |        | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-psalms-scan-queue.md)          | not run  | 108 left |   441 | no     |
-| 267–316   | Proverbs              |       31 |    917 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-proverbs-scan-queue.md)        | not run  | 25 left  |   161 | no     |
-| 317–333   | Ecclesiastes          |       12 |    223 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiastes-scan-queue.md)    | not run  | 3 left   |    56 | no     |
-| 334–342   | Canticle of Canticles |        8 |    116 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-canticle-scan-queue.md)        | not run  | 1 left   |    37 | no     |
-| 343–372   | Wisdom                |       19 |    439 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-wisdom-scan-queue.md)          | not run  | 23 left  |    53 | no     |
-| 373–448   | Ecclesiasticus        |       51 |   1589 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-ecclesiasticus-scan-queue.md)  | not run  | 45 left  |   108 | no     |
-| 449–546   | Isaias                |       66 |   1292 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-isaie-scan-queue.md)           | not run  | 36 left  |   189 | no     |
-| 547–649   | Ieremie               |       52 |   1363 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-jeremie-scan-queue.md)         | not run  | 26 left  |   129 | no     |
-| 650–660   | Lamentations          |        5 |    154 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lamentations-scan-queue.md)    | not run  | 8 left   |    14 | no     |
-| 661–674   | Baruch                |        6 |    213 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-baruch-scan-queue.md)          | not run  | 4 left   |    13 | no     |
-| 675–768   | Ezechiel              |       48 |   1272 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-ezechiel-scan-queue.md)        | not run  | 39 left  |   234 | no     |
-| 769–809   | Daniel                |       14 |    531 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-daniel-scan-queue.md)          | not run  | 6 left   |   136 | no     |
-| 810–823   | Osee                  |       14 |    198 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 2 left   |    45 | no     |
-| 824–829   | Ioel                  |        3 |     73 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 2 left   |    16 | no     |
-| 830–839   | Amos                  |        9 |    147 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 3 left   |    43 | no     |
-| 840–841   | Abdias                |        1 |     21 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | none     |     7 | no     |
-| 842–845   | Ionas                 |        4 |     48 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | none     |    15 | no     |
-| 846–853   | Micheas               |        7 |    104 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 1 left   |    26 | no     |
-| 854–857   | Nahum                 |        3 |     47 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 2 left   |    12 | no     |
-| 858–861   | Habacuc               |        3 |     56 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 1 left   |    19 | no     |
-| 862–865   | Sophonias             |        3 |     53 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 5 left   |    12 | no     |
-| 866–868   | Aggeus                |        2 |     38 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 1 left   |    19 | no     |
-| 869–883   | Zacharias             |       14 |    211 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 1 left   |    43 | no     |
-| 884–888   | Malachie              |        4 |     55 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-lesser-prophets-scan-queue.md) | not run  | 6 left   |    25 | no     |
-| 889–946   | 1 Machabees           |       16 |    929 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-machabees-scan-queue.md)       | not run  | 9 left   |   116 | no     |
-| 947–1004  | 2 Machabees           |       15 |    558 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-machabees-scan-queue.md)       | not run  | 13 left  |   102 | no     |
-| 1005–1006 | Prayer of Manasses    |        1 |     15 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-manasses-scan-queue.md)        | not run  | none     |    22 | no     |
-| 1007–1032 | 3 Esdras              |        9 |    451 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-3-esdras-scan-queue.md)        | not run  | 1 left   |    18 | no     |
-| 1033–1075 | 4 Esdras              |       16 |    873 | 2026-12-12 | [open](../../docs/audits/2026-12-12-ot-vol2-4-esdras-scan-queue.md)        | not run  | 14 left  |    56 | no     |
+| Pages     | Book                  | Chapters | Verses | Text pass  | Scan queue                                                       | ſh sweep | XML gaps | Fixes | Posted |
+| --------- | --------------------- | -------: | -----: | ---------- | ---------------------------------------------------------------- | -------- | -------- | ----: | ------ |
+| 3–266     | Psalms                |      150 |        | 2026-12-12 | [open](../../docs/audits/OT.md#psalms)                           | not run  | 108 left |   441 | no     |
+| 267–316   | Proverbs              |       31 |    917 | 2026-12-12 | [open](../../docs/audits/OT.md#proverbs)                         | not run  | 25 left  |   161 | no     |
+| 317–333   | Ecclesiastes          |       12 |    223 | 2026-12-12 | [open](../../docs/audits/OT.md#ecclesiastes)                     | not run  | 3 left   |    56 | no     |
+| 334–342   | Canticle of Canticles |        8 |    116 | 2026-12-12 | [open](../../docs/audits/OT.md#canticle-of-canticles)            | not run  | 1 left   |    37 | no     |
+| 343–372   | Wisdom                |       19 |    439 | 2026-12-12 | [open](../../docs/audits/OT.md#wisdom)                           | not run  | 23 left  |    53 | no     |
+| 373–448   | Ecclesiasticus        |       51 |   1589 | 2026-12-12 | [open](../../docs/audits/OT.md#ecclesiasticus)                   | not run  | 45 left  |   108 | no     |
+| 449–546   | Isaias                |       66 |   1292 | 2026-12-12 | [open](../../docs/audits/OT.md#isaias)                           | not run  | 36 left  |   189 | no     |
+| 547–649   | Ieremie               |       52 |   1363 | 2026-12-12 | [open](../../docs/audits/OT.md#ieremie)                          | not run  | 26 left  |   129 | no     |
+| 650–660   | Lamentations          |        5 |    154 | 2026-12-12 | [open](../../docs/audits/OT.md#lamentations)                     | not run  | 8 left   |    14 | no     |
+| 661–674   | Baruch                |        6 |    213 | 2026-12-12 | [open](../../docs/audits/OT.md#baruch)                           | not run  | 4 left   |    13 | no     |
+| 675–768   | Ezechiel              |       48 |   1272 | 2026-12-12 | [open](../../docs/audits/OT.md#ezechiel)                         | not run  | 39 left  |   234 | no     |
+| 769–809   | Daniel                |       14 |    531 | 2026-12-12 | [open](../../docs/audits/OT.md#daniel)                           | not run  | 6 left   |   136 | no     |
+| 810–823   | Osee                  |       14 |    198 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 2 left   |    45 | no     |
+| 824–829   | Ioel                  |        3 |     73 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 2 left   |    16 | no     |
+| 830–839   | Amos                  |        9 |    147 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 3 left   |    43 | no     |
+| 840–841   | Abdias                |        1 |     21 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | none     |     7 | no     |
+| 842–845   | Ionas                 |        4 |     48 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | none     |    15 | no     |
+| 846–853   | Micheas               |        7 |    104 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 1 left   |    26 | no     |
+| 854–857   | Nahum                 |        3 |     47 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 2 left   |    12 | no     |
+| 858–861   | Habacuc               |        3 |     56 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 1 left   |    19 | no     |
+| 862–865   | Sophonias             |        3 |     53 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 5 left   |    12 | no     |
+| 866–868   | Aggeus                |        2 |     38 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 1 left   |    19 | no     |
+| 869–883   | Zacharias             |       14 |    211 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 1 left   |    43 | no     |
+| 884–888   | Malachie              |        4 |     55 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | not run  | 6 left   |    25 | no     |
+| 889–946   | 1 Machabees           |       16 |    929 | 2026-12-12 | [open](../../docs/audits/OT.md#1-and-2-machabees)                | not run  | 9 left   |   116 | no     |
+| 947–1004  | 2 Machabees           |       15 |    558 | 2026-12-12 | [open](../../docs/audits/OT.md#1-and-2-machabees)                | not run  | 13 left  |   102 | no     |
+| 1005–1006 | Prayer of Manasses    |        1 |     15 | 2026-12-12 | [open](../../docs/audits/OT.md#prayer-of-manasses)               | not run  | none     |    22 | no     |
+| 1007–1032 | 3 Esdras              |        9 |    451 | 2026-12-12 | [open](../../docs/audits/OT.md#3-esdras)                         | not run  | 1 left   |    18 | no     |
+| 1033–1075 | 4 Esdras              |       16 |    873 | 2026-12-12 | [open](../../docs/audits/OT.md#4-esdras)                         | not run  | 14 left  |    56 | no     |
 
 ## Volume-wide XML gap and sync-odr passes (2026-12-12)
 
@@ -97,6 +97,6 @@ Their data essays were not the print's text (a modernised transcription, 13–17
 
 Every set-up book still needs the text pass (Kraken + XML vote, chapter diff, sync-odr, the intros' modern spellings), its scan queue, the ſh sweep and the XML gaps. Lint errors now are data (final ſ, modern J), for that pass.
 
-**`*` notes (2026-12-12).** Set for all books from `A11777.xml` `n="*"`, checked against the Kraken reads; open items in `docs/audits/2026-12-12-ot-vol2-stars-scan-queue.md`.
+**`*` notes (2026-12-12).** Set for all books from `A11777.xml` `n="*"`, checked against the Kraken reads; open items in `docs/audits/OT.md` (Vol. 2, `*` notes).
 
-**Joined notes (2026-12-12).** Separated from `A11777.xml`; open items in `docs/audits/2026-12-12-ot-vol2-joined-notes-queue.md`.
+**Joined notes (2026-12-12).** Separated from `A11777.xml`; open items in `docs/audits/OT.md` (Vol. 2, joined notes).

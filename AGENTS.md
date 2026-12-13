@@ -51,7 +51,7 @@ Hard rules:
 - `src/` the app · `static/data/` generated Bible data · `tests/` unit tests
 - `scripts/` build and data tools (`wikisource/`, `audit/`, `kjv1611/`) · `wikisource/` page sources per edition
 - `docs/` only living documentation: `wikisource-publishing.md`, `odr-errata.md`,
-  `audits/` (open work queues for the owner), `fixes-ot/` (fix ledgers), `archive/` (finished reports)
+  `audits/` (the owner's open work queues: `NT.md`, `OT.md`, `KJV1611.md`; add to these, do not start new audit files), `fixes-ot/` (fix ledgers), `archive/` (finished reports)
 - Large or raw data (scans, exports, sources, clips): `~/Data/11.01-douayrheimsbible/`, never in the repo.
 
 Rules for agents:

@@ -63,7 +63,7 @@ The ſh sweep is `rh.py sh-sweep`. The working scripts for the others live outsi
 Before asking the owner to post a book:
 
 - `xml-gaps status` exits 0, `page-breaks --strict` is silent, `triage` counts are reviewed.
-- The sweep queues in §4 are empty, or each open item is in a scan-queue doc like `docs/audits/2026-12-05-ot-vol1-scan-queue.md`.
+- The sweep queues in §4 are empty, or each open item is in the scan queue `docs/audits/OT.md` (`NT.md` for the NT).
 - Tests and lint are clean, and the book has a row in a `BOOKS.md` here.
 - Diff our generation against any foreign page in the range and report it.
 
