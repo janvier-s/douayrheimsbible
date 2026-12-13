@@ -63,3 +63,16 @@ wikisource/*/pages/markdiff.json
 wikisource/*/pages/paragraphs.json
 wikisource/*/pages/report.txt
 
+
+# Agent artefacts: never commit plans, handoffs, brainstorms, screenshots or tool configs.
+# Put them in ~/Work/00-09-system/02-scratch/<date>-<topic>/ instead.
+.superpowers/
+docs/superpowers/
+/plans/
+.playwright-mcp/
+/*.png
+/*.jpg
+/*.log
+opencode.json
+AGENTS.AWS.md
+.vscode/

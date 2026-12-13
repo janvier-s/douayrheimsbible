@@ -45,3 +45,19 @@ Hard rules:
   npm run test    # vitest
   npm run lint    # eslint + prettier
   ```
+
+## 3. Layout — where things go
+
+- `src/` the app · `static/data/` generated Bible data · `tests/` unit tests
+- `scripts/` build and data tools (`wikisource/`, `audit/`, `kjv1611/`) · `wikisource/` page sources per edition
+- `docs/` only living documentation: `wikisource-publishing.md`, `odr-errata.md`,
+  `audits/` (open work queues for the owner), `fixes-ot/` (fix ledgers), `archive/` (finished reports)
+- Large or raw data (scans, exports, sources, clips): `~/Data/11.01-douayrheimsbible/`, never in the repo.
+
+Rules for agents:
+
+1. Do not create new files or folders at the repo root.
+2. Plans, handoffs, brainstorms, screenshots, logs and scratch output are never committed. Write them
+   to `~/Work/00-09-system/02-scratch/<YYYY-MM-DD>-<topic>/` (cleaned up automatically after 30 days).
+3. Delete your own temporary files before you finish.
+4. Past agent plans and handoffs are archived in `~/Data/11.01-douayrheimsbible/agent-history/`.
