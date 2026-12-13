@@ -1037,7 +1037,7 @@ ANNOT_IN_VERSE = {('psalms', 28, 1): 'Bring'}
 SC_MIXED = {('genesis', 1, 1): ['God']}
 
 # (book, chapter, verse) whose float number merges with the next verse's ("4, 5"): the two numbers fall on one
-# line of the main-namespace column (456px) and overlap, though the verse is longer than MERGE_VERSE_CHARS.
+# line of the main-namespace column (460px) and overlap, though the verse is longer than MERGE_VERSE_CHARS.
 # Found by rendering every 1609 chapter page in a browser and comparing the numbers' boxes (2026-12-05: 122, all
 # on one line) and every 1582 chapter page (116).
 FORCE_MERGE = {
@@ -1110,7 +1110,7 @@ FORCE_MERGE = {
 }
 
 # (book, chapter, verse) at the foot of a page whose float number overlaps the next verse's at the top of the
-# next page, once the two pages run together in the main namespace (one line of the 456px column). Each Page:
+# next page, once the two pages run together in the main namespace (one line of the 460px column). Each Page:
 # keeps its own number; transcluded, the first shows none and the second "v, v+1" (cross_page_merge).
 # Found by the same rendering as FORCE_MERGE (2026-12-05).
 CROSS_PAGE_MERGE = {('genesis', 24, 64), ('genesis', 36, 4), ('1-paralipomenon', 6, 25), ('2-esdras', 12, 2),

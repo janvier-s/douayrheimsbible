@@ -259,7 +259,7 @@ def render_chapter(c, book, nxt_book) -> str:
             '\n</div>\n{{sidenotes end}}\n')
 
 
-# the reading column: 456px of text with 9.5em gutters for the {{outside L}}/{{outside R}} notes, and on a narrow
+# the reading column: 460px of text with 9.5em gutters for the {{outside L}}/{{outside R}} notes, and on a narrow
 # screen or e-reader no gutters, the notes floating inside the column (Template:Bible (Douay-Rheims Original)/styles.css)
 STYLES = 'Bible (Douay-Rheims Original)/styles.css'
 COLUMN = f'<templatestyles src="{STYLES}" />\n<div class="dro-column">'
@@ -268,7 +268,7 @@ COLUMN = f'<templatestyles src="{STYLES}" />\n<div class="dro-column">'
 def render_root(entries) -> str:
     """The root page: per volume in print order, its title page, then its front matter, its books in columns
     (an item printed between books, in italics, where the print has it) and its back matter, in the books'
-    456px reading column."""
+    460px reading column."""
     cfg = _cfg()
     vols = cfg['volumes']
     lines = [cfg['root_header'], '__NOTOC__', COLUMN]

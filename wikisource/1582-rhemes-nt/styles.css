@@ -41,7 +41,7 @@ p {
 }
 
 /* A new paragraph is indented, as in the print. Not the first paragraph of a Page: page (it continues
-   the page before), the paragraph right after an image (a headpiece, then a drop initial: "Nos infrascripti"), the paragraph right after centred text (a chapter's first verse, after its summary;
+   the page before), the paragraph right after an image (a headpiece, then a drop initial: "Nos infrascripti"; in the main namespace an empty span comes between), the paragraph right after a hanging-indent heading (the Preface, "The holy Bible long since translated": the same, with a span between in the main namespace), the paragraph right after centred text (a chapter's first verse, after its summary;
    in the main namespace an empty span or a {{nop}} may come between), centred text or margin notes.
    The first annotation after its heading (.dro-annot-head, rh.py generate) is indented, as printed. */
 p {
@@ -49,6 +49,9 @@ p {
 }
 p:first-of-type,
 figure + p,
+figure + span + p,
+.wst-hanging-indent + p,
+.wst-hanging-indent + span + p,
 .wst-center + p,
 .wst-center + span + p,
 .wst-center + .wst-nop + p,
