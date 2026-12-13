@@ -65,6 +65,13 @@ def test_structure_reported(tmp_path):
     assert any(s.startswith('tiny 1:1 ') and '<na>' in s for s in got)
 
 
+def test_star_flag_and_editorial_dagger_are_not_differences(tmp_path):
+    o, m = _pair(tmp_path,
+                 [{'text': 'A <na>[1]</na> the b.', 'notes': [{'label': '1', 'text': '<i>dust</i>.', 'star': True}]}],
+                 [{'text': 'A <na>[1]</na> <na>(†)</na> be b.', 'notes': [{'label': '1', 'text': '<i>* dust.</i>'}]}])
+    assert syncodr.structure_diffs(o, m) == []
+
+
 def test_sync_odr_never_writes(tmp_path, capsys):
     o, m = _pair(tmp_path, [{'text': 'his band'}], [{'text': 'his hand'}])
     files = sorted((tmp_path / 'static/data').rglob('*.json'))

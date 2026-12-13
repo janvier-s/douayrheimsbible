@@ -57,3 +57,9 @@ static/data/odr-sancta/
 # Raw external sources (EEBO-TCP XML, etc.)
 sources/
 
+# Ephemeral Wikisource generator diagnostics (never commit into pages/)
+wikisource/*/pages/tokens.json
+wikisource/*/pages/markdiff.json
+wikisource/*/pages/paragraphs.json
+wikisource/*/pages/report.txt
+

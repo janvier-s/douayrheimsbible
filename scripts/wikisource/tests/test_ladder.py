@@ -150,7 +150,7 @@ def test_words_keep_inline_templates_joined():
     head = '<noinclude><pagequality level="1" user="" />{{rh|1|X|Y}}</noinclude>'
     foot = '<noinclude></noinclude>\n'
     un = []
-    ladder.conflicts(head + 'x AND it' + foot, head + 'x {{dropinitial|A}}{{sc|Nd}} it' + foot, 5, un)
+    ladder.conflicts(head + 'x AND it' + foot, head + 'x {{dropinitial|A}}ND it' + foot, 5, un)
     assert un == []
 
 

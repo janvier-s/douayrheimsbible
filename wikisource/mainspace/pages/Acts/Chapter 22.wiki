@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Acts]], Chapter 22
+ | previous = [[../Chapter 21|Chapter 21]]
+ | next     = [[../Chapter 23|Chapter 23]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=384 to=386 fromsection="acts-ch22" tosection="acts-ch22" />
+</div>
+{{sidenotes end}}

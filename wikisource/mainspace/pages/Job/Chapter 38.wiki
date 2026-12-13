@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Job]], Chapter 38
+ | previous = [[../Chapter 37|Chapter 37]]
+ | next     = [[../Chapter 39|Chapter 39]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=1123 to=1124 fromsection="job-ch38" />
+</div>
+{{sidenotes end}}

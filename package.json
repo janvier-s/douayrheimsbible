@@ -5,7 +5,7 @@
 	"type": "module",
 	"scripts": {
 		"dev": "vite dev",
-		"prebuild": "tsx scripts/prepare-data.ts",
+		"prebuild": "tsx scripts/prepare-data.ts && tsx scripts/data-validation.ts",
 		"build": "vite build",
 		"preview": "vite preview",
 		"prepare": "(git config core.hooksPath .githooks 2>/dev/null || true) && (svelte-kit sync || echo '')",
@@ -15,7 +15,8 @@
 		"test:e2e": "playwright test",
 		"lint": "prettier --check . && eslint src/",
 		"format": "prettier --write .",
-		"upload-index": "tsx scripts/upload-search-index.ts"
+		"upload-index": "tsx scripts/upload-search-index.ts",
+		"validate:data": "tsx scripts/data-validation.ts"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -25,6 +26,7 @@
 		"@sveltejs/vite-plugin-svelte": "^7.0.0",
 		"@typescript-eslint/eslint-plugin": "^8.57.1",
 		"@typescript-eslint/parser": "^8.57.1",
+		"ajv8": "npm:ajv@^8.20.0",
 		"autoprefixer": "^10.4.27",
 		"eslint": "^10.0.3",
 		"eslint-plugin-svelte": "^3.15.2",

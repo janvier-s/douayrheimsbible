@@ -1,74 +1,64 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}</noinclude>{{c|{{larger|THE BOOKES OF THE NEVV Te{{ls}}tament, according to the counte of the Catholike Churche.}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}</noinclude>{{c|{{x-larger|❧ THE BOOKES OF THE NEVV}}}}
+{{c|{{larger|Te{{ls}}tament, according to the counte of}}}}
+{{c|{{larger|the Catholike Churche.}}}}
 
-4 GOSPELS.
-
-The Go{{ls}}pel of S. Matthevv.
-
-The Go{{ls}}pel of S. Marke.
-
-The Go{{ls}}pel of S. Luke.
-
-The Go{{ls}}pel of S. Iohn.
-
-The ACTES of the Apo{{ls}}tles.
-
-S. PAVLES EPIST. 14.
-
-The Epi{{ls}}tle to the Romanes.
-
-The 1 Epi{{ls}}tle to the Corinthians.
-
-The 2 Epi{{ls}}tle to the Corinthians.
-
-The Epi{{ls}}tle to the Galatians.
-
-The Epi{{ls}}tle to the Ephe{{ls}}ians.
-
-The Epi{{ls}}tle to the Philippians.
-
-The Epi{{ls}}tle to the Colo{{ls}}{{ls}}ians.
-
-The 1 Epi{{ls}}t. to the The{{ls}}{{ls}}alonians.
-
-The 2 Epi{{ls}}tle to the The{{ls}}{{ls}}aloniās.
-
-The 1 Epi{{ls}}tle to Timothee.
-
-The 2 Epi{{ls}}tle to Timothee.
-
-The Epi{{ls}}tle to Titus.
-
-The Epi{{ls}}tle to Philemon.
-
-The Epi{{ls}}tle to the Hebrevves.
-
-THE 7 CATHOL. EPISTLES.
-
-The Epi{{ls}}tle of S. Iames.
-
-The 1 Epi{{ls}}tle of S. Peter.
-
-The 2 Epi{{ls}}tle of S. Peter.
-
-The 1 Epi{{ls}}tle of S. Iohn.
-
-The 2 Epi{{ls}}tle of S. Iohn.
-
-The 3 Epi{{ls}}tle of S. Iohn.
-
-The Epi{{ls}}tle of S. Iude.
-
-The APOCALYPSE of S. Iohn.
+{| style='border-collapse: collapse; border: none; width: 100%;'
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | {{c|4 {{sc|Gospels.}}}}
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle to the The{{ls}}{{ls}}aloniās.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Matthevv.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 1 Epi{{ls}}tle to Timothee.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Marke.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle to Timothee.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Luke.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle to Titus.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Go{{ls}}pel of S. Iohn.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle to Philemon.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The {{sc|Actes}} of the Apo{{ls}}tles.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle to the Hebrevves.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | {{c|S. {{sc|Pavles Epist.}} 14.}}
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | {{c|{{sc|The}} 7 {{sc|cathol. epistles.}}}}
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Romanes.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle of S. Iames.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The 1 Epi{{ls}}tle to the Corinthians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 1 Epi{{ls}}tle of S. Peter.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The 2 Epi{{ls}}tle to the Corinthians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle of S. Peter.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Galatians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 1 Epi{{ls}}tle of S. Iohn.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Ephe{{ls}}ians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 2 Epi{{ls}}tle of S. Iohn.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Philippians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The 3 Epi{{ls}}tle of S. Iohn.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The Epi{{ls}}tle to the Colo{{ls}}{{ls}}ians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The Epi{{ls}}tle of S. Iude.
+|-
+| style='width: 50%; vertical-align: top; padding: 1px 12px 1px 0;' | The 1 Epi{{ls}}t. to the The{{ls}}{{ls}}alonians.
+| style='width: 50%; vertical-align: top; padding: 1px 0;' | The {{sc|Apocalypse}} of S. Iohn.
+|}
 
 1 The infallible authoritie and excellencie of them aboue al other Writings.
 
-''S. Augu{{ls}}tine li. 11. cont. Fau{{ls}}tum. cap. 5.''
+''S. Augu{{ls}}tine li.'' 11. ''cont. Fau{{ls}}tum. cap.'' 5.
 
 THe excellencie of the Canonical authoritie of the old and new Te{{ls}}tament, is di{{ls}}tincted from the bookes of later writers: which being confirmed in the Apo{{ls}}tles times, by the {{ls}}ucce{{ls}}{{ls}}ions of Bi{{ls}}hops, and propagations of Churches, is placed as it were in a certaine throne on high, wherevnto euery faithful & godly vnder{{ls}}tanding mu{{ls}}t be {{ls}}ubiect and obedient. There, if any thing moue or trouble thee as ab{{ls}}urd, thou maie{{ls}}t not {{ls}}ay, The author of this booke held not the truth: but, either the copie is faultie, or the Tran{{ls}}latour erred, or thou vnder{{ls}}tande{{ls}}t not. But in the workes of them that wrote afterward, which are conteined in infinite bookes, but are in no ca{{ls}}e equal to that mo{{ls}}t {{ls}}acred authoritie of {{sc|Canonical Scriptvres}}: in which {{ls}}oeuer of them is found euen the {{ls}}ame truth, yet the authoritie is far vnequal.
 
 2 The di{{ls}}cerning of Canonical from not Canonical,and of their infallible truth,and {{ls}}en{{ls}}e, commeth vnto vs, only by the credite vve giue vnto the {{sc|Catholike Chvrche}}: through vvho{{ls}}e cōmendation vve beleeue both the Go{{ls}}pel and Chri{{ls}}t him {{ls}}elf. Vvhereas the Sectaries mea{{ls}}ure the matter by their fanta{{ls}}ies and opinion.
 
-''S. Augu{{ls}}tine cont. Epi{{ls}}t. fundamenti cap. 5.''
+''S. Augu{{ls}}tine cont. Epi{{ls}}t. fundamenti cap.'' 5.
 
 I for my part, vvould not beleeue the Go{{ls}}pel,vnles the authoritie of the {{sc|Catholike Chvrch}} moued me. They therfore whom I obeied {{ls}}aying,Beleeue the Go{{ls}}pel: vvhy {{ls}}hould I not beleeue them {{ls}}aying, Beleeue not * {{outside R|* ''Luther, Caluin.''}} Manichæus?Choo{{ls}}e vvhether thou vvilt. If thou wilt {{ls}}ay, Beleeue the Catholikes:loe they vvarne me that I giue no credite vnto you: and therefore beleeuing them,I mu{{ls}}t needes not beleeue thee. If thou {{ls}}ay, Beleeue not the Catholikes:it is not the right vvay,by the Go{{ls}}pel to driue me to the faith of Manichæus, becau{{ls}}e I beleeued<noinclude>{{continues|ued}}
 {{sidenotes end}}</noinclude>

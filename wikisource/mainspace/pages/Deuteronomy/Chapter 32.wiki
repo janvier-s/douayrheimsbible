@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Deuteronomy]], Chapter 32
+ | previous = [[../Chapter 31|Chapter 31]]
+ | next     = [[../Chapter 33|Chapter 33]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=481 to=485 fromsection="deuteronomy-ch32" tosection="deuteronomy-ch32" />
+</div>
+{{sidenotes end}}

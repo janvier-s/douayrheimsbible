@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|4 Kings]], Chapter 7
+ | previous = [[../Chapter 6|Chapter 6]]
+ | next     = [[../Chapter 8|Chapter 8]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=795 to=796 fromsection="4-kings-ch7" tosection="4-kings-ch7" />
+</div>
+{{sidenotes end}}

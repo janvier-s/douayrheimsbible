@@ -50,7 +50,7 @@ Enforced by: books.json, generator
 
 Pages write long s as `{{ls}}`: `{{ls}}{{ls}}` for ſſ and `{{ls}}s` for ſs (`po{{ls}}sible`). It shows as ſ in the Page: namespace and as s when transcluded, so the text stays searchable. The data and `A16049.xml` keep the literal ſ (U+017F). Round `s` is counted for information, so that a shift ſ→s shows. The print never sets round s before long s (sſ), so a page or reading with `s{{ls}}` is a misread.
 
-Enforced by: `ls`, `s`, `E-shift`, ladder
+Enforced by: `ls`, `s`, `E-shift`, `E-longs`, ladder
 
 ### 3.2 Long s in small caps and abbreviations
 
@@ -62,7 +62,7 @@ Enforced by: generator, golden tests
 
 Keep the print's distribution: `vpō`, `vnto`, `euery`, `haue`, `Iesvs`. A modern `j` doesn't appear.
 
-Enforced by: `v_initial`, `u_initial`, `j`
+Enforced by: `v_initial`, `u_initial`, `j`, `W-modern-j`
 
 ### 3.4 vv and w
 
@@ -78,15 +78,15 @@ Enforced by: `macron`, data tests
 
 ### 3.6 Ligatures and &c.
 
-Keep æ, œ and &c. as printed.
+Keep æ, œ and &c. as printed. Typographic ligatures are written as their letters, as Wikisource advises: the italic ſs ligature is `{{ls}}s` (never ß), ſt is `{{ls}}t` (never ﬆ), and fi, fl, ff and ct are plain letters. No `{{Ligature …}}` templates (owner 2026-11-30; the print's ſs in _Confeſs._, _Seſs._ and _commiſsion_ is one joined glyph).
 
-Enforced by: `ae`, `oe`, `etc`
+Enforced by: `ae`, `oe`, `etc`, `E-ligature`
 
 ### 3.7 NFC
 
 All text is Unicode NFC. MediaWiki saves NFC, so a non-NFC page never matches live (Greek oxia becomes tonos, combining marks recompose). Generators and tools normalise before writing, and the data tests (`tests/test_data_encoding.py`) check every string of `odr-original` and `odr`.
 
-Enforced by: `E-nfc`, data tests
+Enforced by: `E-nfc`, `E-artifact`, data tests
 
 ### 3.8 No double quotes
 
@@ -94,17 +94,17 @@ The print has no double quotes; quotations are in italics. The OCR reads the ann
 
 Enforced by: `dquote`, `W-quote`
 
-### 3.9 Greek
+### 3.9 Greek, Hebrew and Aramaic
 
-Polytonic Greek goes in `{{lang|grc|…}}` with its accents, breathings and iota subscripts as printed. In the XML it is `<foreign xml:lang="grc">`; a legible passage is never left as `<gap>`.
+Polytonic Greek goes in `{{lang|grc|…}}` with its accents, breathings and iota subscripts as printed; Hebrew and Aramaic go in `{{lang|he|…}}` / `{{lang|arc|…}}`. In the XML Greek is `<foreign xml:lang="grc">`; a legible passage is never left as `<gap>`.
 
-Enforced by: generator
+Enforced by: generator, `E-lang`
 
 ## 4. Typography
 
 ### 4.1 Roman and italic
 
-Set roman and italic as printed. Each Page: is parsed alone, so an italic run that crosses a page break is closed at the end of one page and reopened at the start of the next. Never write four or more apostrophes in a row. The running head and the footer are balanced on their own.
+Set roman and italic as printed. Arabic numerals (`0–9`) are never set in italic; close italics around them (`''Luc.'' 3, 31.`, `12. ''Word.'']`; owner 2026-11-26). Each Page: is parsed alone, so an italic run that crosses a page break is closed at the end of one page and reopened at the start of the next. Never write four or more apostrophes in a row. The running head and the footer are balanced on their own.
 
 Enforced by: `italic`, `E-ital`, `E-foot-ital`
 
@@ -125,10 +125,11 @@ Enforced by: `E-bold`
 Small capitals are kept as `{{sc|…}}` (in the XML, `<hi rend="smallcaps">`):
 
 - sacred names with a full capital first: `{{sc|Iesvs}}`, `{{sc|Christ}}`, `{{sc|Lord}}`, `{{sc|God}}`;
-- display capitals in headings and arguments, never left as spaced letters from the OCR;
-- the rest of the first word after a drop initial (§4.6).
+- display capitals in headings and arguments, never left as spaced letters from the OCR.
 
-Enforced by: `sc`
+A chapter's opening word after its drop initial is the one exception: it is plain capitals, not small caps, even when it is a sacred name (owner 2026-11-26, §4.6). Later occurrences of the same word keep their small caps. The 1609 Old Testament sets it differently (owner 2026-11-29): the letter after the drop initial is a full capital and the rest of the word is in small caps, `{{dropinitial|A}}N{{sc|d}}`, `{{dropinitial|A}}L{{sc|beit}}`. When the initial is a word of its own, the next word takes that form: `{{dropinitial|I}} H{{sc|ave}}`. The catchword before it stays in plain capitals (AND). `volume.json` `drop_word_sc` turns this on.
+
+Enforced by: `sc`, `W-spaced-caps`
 
 ### 4.5 Running heads
 
@@ -138,7 +139,11 @@ Enforced by: `W-rh-caps`, `W-header`
 
 ### 4.6 Drop initials
 
-A chapter's woodcut initial is `{{dropinitial|…}}`, carrying the verse marker, with the rest of the word in small caps: `{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}{{sc|He}} booke`. In the sidenotes format (§5.3) the verse number goes in the margin like the others, before the initial, and so does a left note whose anchor falls in the lines beside the initial (a float after the initial is pushed right by its width): `{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3, 31.''}}{{dropinitial|T}}{{sc|He}} booke of the * generation`. The verse numbers are placed by `Index:1582_Rhemes_New_Testament.pdf/styles.css`, which sets them just left of the text column, so that a drop initial or a note on the same line cannot push them aside. The same stylesheet starts each note below the one before it on the same side (`clear`), so notes never overlap, and sets the left notes 1em further out than `{{outside L}}` does, clear of two-digit verse numbers.
+A chapter's woodcut initial is `{{dropinitial|…}}`, carrying the verse marker, with the rest of the opening word in plain capitals: `{{dropinitial|T|fl={{verse|chapter=1|verse=1}}}}HE booke`. The owner chose this on 2026-11-26 in place of the earlier `{{sc|He}}`: the rule applies to every chapter opening, with no exception for sacred names (`{{dropinitial|I}}ESVS`, `{{dropinitial|C}}HRIST`), and leaves every other small cap unchanged. In the sidenotes format (§5.3) the verse number goes in the margin like the others, before the initial, and so does a left note whose anchor falls in the lines beside the initial (a float after the initial is pushed right by its width): `{{verse|chapter=1|verse=1|align=float}}{{outside L|''Luc. 3, 31.''}}{{dropinitial|T}}HE booke of the * generation`. The verse numbers are placed by `Index:1582_Rhemes_New_Testament.pdf/styles.css`, which sets them just left of the text column, so that a drop initial or a note on the same line cannot push them aside. The same stylesheet starts each note below the one before it on the same side (`clear`), so notes never overlap, and sets the left notes 1em further out than `{{outside L}}` does, clear of two-digit verse numbers.
+
+In the 1582 New Testament, `Index:1582_Rhemes_New_Testament.pdf/styles.css` sets the drop initial at font-size 3.2em and moves it 3px down (`position: relative; top: 3px`) (owner 2026-11-30).
+
+In the 1609 Old Testament the drop initial is exactly two lines high, its line spacing included. `Index:1609_Doway_Old_Testament.pdf/styles.css` sets the text at a line height of 1.6 and the initial's box at 2 × 1.6em = 3.2em with line-height 1. It takes 1px off the bottom margin, because 51.2px is not a whole layout unit and rounding would otherwise let the float catch a third line (owner 2026-11-29).
 
 Enforced by: `dropinitial`
 
@@ -150,7 +155,7 @@ Enforced by: `size`
 
 ### 4.8 Print marks
 
-The print's marks stay in the text: `*` (citation), `∷` (gloss), `‖` (annotation mark, written `{{sup|‖}}`), `⊣` (end of a liturgical reading), and † wherever it isn't a verse start. Lectionary notes and headings that the print sets without a ∷ have none. In the data, a verse note's place is `<na>` and a citation's `<cr>`; a ledger entry may not drop one without an `allow`.
+The print's marks stay in the text: `*` (citation), `∷` (gloss, written `{{sup|∷}}` in the body text), `‖` (annotation mark, written `{{sup|‖}}`), `⊣` (end of a liturgical reading), and † wherever it isn't a verse start. Lectionary notes, headings, and margin-letter notes (`a`, `b`, `c`, `d`) that the print sets without a ∷ have none. In the data, a verse note's place is `<na>` and a citation's `<cr>`; a ledger entry may not drop one without an `allow`.
 
 Enforced by: `star`, `quad`, `bar`, `sup_bar`, `tack`, `dagger`, `note_mark`
 
@@ -170,19 +175,23 @@ Enforced by: `E-status`, wikipost
 
 ### 5.3 Margin notes
 
-Every page is in the sidenotes format of the validated 1610 Douai Old Testament pages ([Page:1610_Douai_Old_Testament.pdf/336](https://en.wikisource.org/wiki/Page:1610_Douai_Old_Testament.pdf/336), 337): Matthew 1 from 2026-11-22, the rest of the book, the Argument pages and the frozen pages the same day. It is the generator's default; `books.json` `sidenotes: false` or `[first, last]` would narrow it for a book. `{{MarginNote}}` is no longer used. Each note is `{{outside L|…}}` (left margin) or `{{outside R|…}}` (right; it stays on the right for readers too, which the owner chose over `{{outside RL}}` on 2026-11-22), set straight after its anchor in the text, as the print shows it: a citation after its `*` (`the * {{outside L|''Luc. 3, 31.''}} generation`), a gloss after its `∷`, which the print repeats in the note (`∷ {{outside RL|∷ ''de qua''.}} of vvhom`). A note the print sets without an anchor (lectionary notes, headings, the annotations' side notes such as `Virginitie preferred`) has none. The side follows the print, note by note: by default as below, with the exceptions in `overrides.py` (`INNER_NOTES`, `OUTER_NOTES`). The text goes in `1=` when it holds a top-level `=`, and a line that would open with `*` or `#` starts with `<nowiki/>`.
+Every page is in the sidenotes format of the validated 1610 Douai Old Testament pages ([Page:1610_Douai_Old_Testament.pdf/336](https://en.wikisource.org/wiki/Page:1610_Douai_Old_Testament.pdf/336), 337): Matthew 1 from 2026-11-22, the rest of the book, the Argument pages and the frozen pages the same day. It is the generator's default; `books.json` `sidenotes: false` or `[first, last]` would narrow it for a book. `{{MarginNote}}` is no longer used. Each note is `{{outside L|…}}` (left margin) or `{{outside R|…}}` (right; it stays on the right for readers too, which the owner chose over `{{outside RL}}` on 2026-11-22), set straight after its anchor in the text, as the print shows it: a citation after its `*` (`the * {{outside L|''Luc. 3, 31.''}} generation`), a gloss after its `∷`, which the print repeats in the note (`∷ {{outside RL|∷ ''de qua''.}} of vvhom`). A note the print sets without an anchor (lectionary notes, headings, the annotations' side notes such as `Virginitie preferred`) has none. In a `chapter_pages` book such a note follows the first word of the text it is beside (`Gospel. Secondly{{outside R|2.}} holie`), not precedes it: a float before a line break stays on the line above, so in the chapter pages it sat a line too high wherever that word wrapped (owner 2026-11-30). A note next to an italic run or a raised letter stays before its word. The side follows the print, note by note: by default as below, with the exceptions in `overrides.py` (`INNER_NOTES`, `OUTER_NOTES`). The text goes in `1=` when it holds a top-level `=`, and a line that would open with `*` or `#` starts with `<nowiki/>`.
 
-Notes are never empty. On recto (odd) pages the inner margin is left and the outer right; on verso pages it's the reverse. Citations go in the inner margin; glosses, summaries and lectionary notes go in the outer. A margin `*` before a citation stays in the note (`* Mr. 12, 18.`). Line breaks inside a note are `{{br}}`. Leave no space before the template when punctuation follows it.
+Notes are never empty. On recto (odd) pages the inner margin is left and the outer right; on verso pages it's the reverse. Citations and Greek/Latin word notes (`kind: "word"`) go in the inner margin; glosses, summaries and lectionary notes go in the outer. A margin `*` before a citation stays in the note (`* Mr. 12, 18.`). Line breaks inside a note are `{{br}}`. Leave no space before the template when punctuation follows it.
 
-**Margin letters.** Where the print sets a letter (`a`, `b`, `c`, `d`) over the annotated word, it sets the same letter at the head of the margin note, and the XML has `<note n="c">`. `odr-original` keeps both: `c <na>[1]</na>` in the verse text and `c …` at the start of the note (inside the `<i>` for a Greek note). `odr` carries no letters: its note text has none and its text has no letter. A letter at the end of a verse text (Romans 8:37) is the marker for the next verse's note and stays. When the XML puts a note in a verse and the data has it in the next, move the note and its anchor in both datasets (John 10:16). A misprinted citation in such a note stays in `odr-original` and the XML and is corrected in `odr` (Acts 22:20: print `Act. 7, 38`, `odr` `7, 58`).
+**Margin letters.** Where the print sets a raised letter (`a`, `b`, `c`, `d`) over the annotated word, it sets the same letter at the head of the margin note (replacing `∷`), and the XML has `<note n="c">`. On Wikisource the body letter is superscript (`{{sup|c}}`) and no `∷` is added. `odr-original` keeps both: `c <na>[1]</na>` in the verse text and `c …` at the start of the note (inside the `<i>` for a Greek note). `odr` carries no letters: its note text has none and its text has no letter. A letter at the end of a verse text (Romans 8:37) is the marker for the next verse's note and stays. When the XML puts a note in a verse and the data has it in the next, move the note and its anchor in both datasets (John 10:16). A misprinted citation in such a note stays in `odr-original` and the XML and is corrected in `odr` (Acts 22:20: print `Act. 7, 38`, `odr` `7, 58`).
 
-Enforced by: `E-margin`, `margin_note`
+Enforced by: `E-margin`, `margin_note`, `W-paren-letter`
 
 ### 5.4 Verse markers
 
-Verses are `{{verse|chapter=N|verse=M}}`. In the sidenotes format they are `{{verse|chapter=N|verse=M|align=float}}` followed by the print's † (§2.1): the number floats in the left margin, as `{{verseline}}` sets it on the 1610 pages, without `{{verseline}}`'s white background, which shows in dark mode. A chapter's first verse is set before its drop initial (§4.6). Verses are in the print's order and numbering, with none repeated or skipped.
+Verses are `{{verse|chapter=N|verse=M}}`. In the sidenotes format they are `{{verse|chapter=N|verse=M|align=float}}` followed by the print's † (§2.1): the number floats in the left margin, as `{{verseline}}` sets it on the 1610 pages, without `{{verseline}}`'s white background, which shows in dark mode. A chapter's first verse is set before its drop initial (§4.6). Where consecutive verses in the same paragraph are short enough to share a rendered line (such as a short verse 1 beside a drop initial or short verses like Num 27:15–16 / 1 Thess 5:16–18), the first verse carries `|notext=N, M` and the absorbed verse(s) pass `|notext=` so every verse keeps its anchor without overlapping numbers in the margin. Verses are in the print's order and numbering, with none repeated or skipped.
 
-Enforced by: `verse`, `E-verse`
+A body chapter heading carries `{{Chapter|N|…}}` round the printed words (`{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}`, WS:BIBLE), so the page looks the same and gains the anchor `#chapter_N` that the main-namespace book pages link to. N is the chapter of the verses that follow. The annotation heading (`Chap. II.` under A N N O T A T I O N S) carries none, so each chapter has one anchor.
+
+A page that ends one book and starts the next (the next book's Argument or opening set on the last page of the one before) carries section labels named by the `books.json` keys: `<section begin="judges" />…<section end="judges" /><section begin="ruth" />…<section end="ruth" />`, so each book page transcludes only its own part. The generator writes them; a page it cannot regenerate (1609 p. 982) has them by hand.
+
+Enforced by: `verse`, `E-verse`, `E-chapter`, `E-section`
 
 ### 5.5 The annotation mark never splits a word
 
@@ -204,9 +213,11 @@ Enforced by: `W-catchword`
 
 ### 5.8 {{nop}} at a paragraph's foot
 
+A margin note that runs onto the next page keeps each half on its own page, as printed, and is joined for transclusion (owner 2026-11-30): the first half carries the rest in `<includeonly>` inside the same `{{outside …}}`, and the carried half on the next page is wrapped in `<noinclude>`, so a transcluded chapter shows one note. The generator does this for `SPLIT_NOTES` (one note in the data) and `CARRIED_NOTES` (2 John p. 718 and Jude p. 722, where the 1582 NT data keeps the rest as a note of its own); lint and the fidelity check read the page as the Page namespace shows it (`text.page_view`).
+
 When a paragraph ends at the foot of a page and the next page opens a new one, the page ends with `{{nop}}` on its own line (Help:Page breaks).
 
-Enforced by: `W-nop`
+Enforced by: `W-nop`, `W-orphan`
 
 ### 5.9 No single line breaks
 
@@ -307,59 +318,69 @@ Enforced by: wikipost
 
 ## Enforcement index
 
-| Code or feature | Kind    | Rule  |
-| --------------- | ------- | ----- |
-| `E-loss`        | lint    | §1.1  |
-| `E-shift`       | lint    | §1.1  |
-| `W-mark`        | lint    | §2.1  |
-| `W-signature`   | lint    | §2.2  |
-| `ls`            | feature | §3.1  |
-| `s`             | feature | §3.1  |
-| `E-shift`       | lint    | §3.1  |
-| `v_initial`     | feature | §3.3  |
-| `u_initial`     | feature | §3.3  |
-| `j`             | feature | §3.3  |
-| `vv`            | feature | §3.4  |
-| `w`             | feature | §3.4  |
-| `macron`        | feature | §3.5  |
-| `ae`            | feature | §3.6  |
-| `oe`            | feature | §3.6  |
-| `etc`           | feature | §3.6  |
-| `E-nfc`         | lint    | §3.7  |
-| `dquote`        | feature | §3.8  |
-| `W-quote`       | lint    | §3.8  |
-| `italic`        | feature | §4.1  |
-| `E-ital`        | lint    | §4.1  |
-| `E-foot-ital`   | lint    | §4.1  |
-| `E-tpl-italic`  | lint    | §4.2  |
-| `E-bold`        | lint    | §4.3  |
-| `sc`            | feature | §4.4  |
-| `W-rh-caps`     | lint    | §4.5  |
-| `W-header`      | lint    | §4.5  |
-| `dropinitial`   | feature | §4.6  |
-| `size`          | feature | §4.7  |
-| `star`          | feature | §4.8  |
-| `quad`          | feature | §4.8  |
-| `note_mark`     | feature | §4.8  |
-| `bar`           | feature | §4.8  |
-| `sup_bar`       | feature | §4.8  |
-| `tack`          | feature | §4.8  |
-| `dagger`        | feature | §4.8  |
-| `E-tag`         | lint    | §5.1  |
-| `E-brace`       | lint    | §5.1  |
-| `E-sentinel`    | lint    | §5.1  |
-| `E-status`      | lint    | §5.2  |
-| `E-margin`      | lint    | §5.3  |
-| `margin_note`   | feature | §5.3  |
-| `verse`         | feature | §5.4  |
-| `E-verse`       | lint    | §5.4  |
-| `E-lemma-split` | lint    | §5.5  |
-| `E-hw-title`    | lint    | §5.6  |
-| `W-catchword`   | lint    | §5.7  |
-| `W-nop`         | lint    | §5.8  |
-| `W-linebreak`   | lint    | §5.9  |
-| `W-space`       | lint    | §5.10 |
-| `E-darkmode`    | lint    | §5.12 |
-| `E-gap`         | lint    | §5.13 |
-| `E-loss`        | lint    | §6.1  |
-| `E-shift`       | lint    | §6.1  |
+| Code or feature  | Kind    | Rule  |
+| ---------------- | ------- | ----- |
+| `E-loss`         | lint    | §1.1  |
+| `E-shift`        | lint    | §1.1  |
+| `W-mark`         | lint    | §2.1  |
+| `W-signature`    | lint    | §2.2  |
+| `ls`             | feature | §3.1  |
+| `s`              | feature | §3.1  |
+| `E-shift`        | lint    | §3.1  |
+| `E-longs`        | lint    | §3.1  |
+| `v_initial`      | feature | §3.3  |
+| `u_initial`      | feature | §3.3  |
+| `j`              | feature | §3.3  |
+| `W-modern-j`     | lint    | §3.3  |
+| `vv`             | feature | §3.4  |
+| `w`              | feature | §3.4  |
+| `macron`         | feature | §3.5  |
+| `ae`             | feature | §3.6  |
+| `oe`             | feature | §3.6  |
+| `etc`            | feature | §3.6  |
+| `E-ligature`     | lint    | §3.6  |
+| `E-nfc`          | lint    | §3.7  |
+| `E-artifact`     | lint    | §3.7  |
+| `dquote`         | feature | §3.8  |
+| `W-quote`        | lint    | §3.8  |
+| `E-lang`         | lint    | §3.9  |
+| `italic`         | feature | §4.1  |
+| `E-ital`         | lint    | §4.1  |
+| `E-foot-ital`    | lint    | §4.1  |
+| `E-tpl-italic`   | lint    | §4.2  |
+| `E-bold`         | lint    | §4.3  |
+| `sc`             | feature | §4.4  |
+| `W-spaced-caps`  | lint    | §4.4  |
+| `W-rh-caps`      | lint    | §4.5  |
+| `W-header`       | lint    | §4.5  |
+| `dropinitial`    | feature | §4.6  |
+| `size`           | feature | §4.7  |
+| `star`           | feature | §4.8  |
+| `quad`           | feature | §4.8  |
+| `note_mark`      | feature | §4.8  |
+| `bar`            | feature | §4.8  |
+| `sup_bar`        | feature | §4.8  |
+| `tack`           | feature | §4.8  |
+| `dagger`         | feature | §4.8  |
+| `E-tag`          | lint    | §5.1  |
+| `E-brace`        | lint    | §5.1  |
+| `E-sentinel`     | lint    | §5.1  |
+| `E-status`       | lint    | §5.2  |
+| `E-margin`       | lint    | §5.3  |
+| `W-paren-letter` | lint    | §5.3  |
+| `margin_note`    | feature | §5.3  |
+| `verse`          | feature | §5.4  |
+| `E-verse`        | lint    | §5.4  |
+| `E-chapter`      | lint    | §5.4  |
+| `E-section`      | lint    | §5.4  |
+| `E-lemma-split`  | lint    | §5.5  |
+| `E-hw-title`     | lint    | §5.6  |
+| `W-catchword`    | lint    | §5.7  |
+| `W-nop`          | lint    | §5.8  |
+| `W-orphan`       | lint    | §5.8  |
+| `W-linebreak`    | lint    | §5.9  |
+| `W-space`        | lint    | §5.10 |
+| `E-darkmode`     | lint    | §5.12 |
+| `E-gap`          | lint    | §5.13 |
+| `E-loss`         | lint    | §6.1  |
+| `E-shift`        | lint    | §6.1  |

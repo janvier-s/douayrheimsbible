@@ -12,7 +12,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Luc. 2.</i>"
+          "text": "<i>Luc.</i> 2."
         },
         {
           "marker": 3,
@@ -40,7 +40,7 @@
         },
         {
           "marker": 9,
-          "text": "<i>Catech. Ro. p. 2. c. 3. q. 24.</i>"
+          "text": "<i>Catech. Ro. p.</i> 2. <i>c.</i> 3. <i>q.</i> 24."
         }
       ]
     },

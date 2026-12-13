@@ -1,0 +1,32 @@
+{{other versions|Tobit (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Tobias
+ | previous = [[../2 Esdras|2 Esdras]]
+ | next     = [[../Judith|Judith]]
+ | year     = 1609
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]] · [[/Chapter 11|11]] · [[/Chapter 12|12]] · [[/Chapter 13|13]] · [[/Chapter 14|14]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=1009 to=1010 />
+</div>
+{{sidenotes end}}
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+* [[/Chapter 3|Chapter 3]]
+* [[/Chapter 4|Chapter 4]]
+* [[/Chapter 5|Chapter 5]]
+* [[/Chapter 6|Chapter 6]]
+* [[/Chapter 7|Chapter 7]]
+* [[/Chapter 8|Chapter 8]]
+* [[/Chapter 9|Chapter 9]]
+* [[/Chapter 10|Chapter 10]]
+* [[/Chapter 11|Chapter 11]]
+* [[/Chapter 12|Chapter 12]]
+* [[/Chapter 13|Chapter 13]]
+* [[/Chapter 14|Chapter 14]]
+}}

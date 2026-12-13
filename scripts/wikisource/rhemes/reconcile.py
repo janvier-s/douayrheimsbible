@@ -19,12 +19,12 @@ from typing import NamedTuple
 from . import paths
 from .sources import load_books, ocr_by_page
 from . import sources
+from . import volume
 from .lock import data_lock, lock_path
 from .jsonfmt import write_like
 from .wikipost import norm
 
 REPO, WS, PAGES, MANIFEST = paths.REPO, paths.WS, paths.PAGES, paths.MANIFEST
-LIVE_BASE = 'c1ac5aff'  # the commit whose pages equal the live pages: all 800 pages including Acts & Romans final audit (54 pages) posted 2026-11-25
 
 
 def generate_book(book, out, ornaments=None):
@@ -118,8 +118,11 @@ def write_pages(book, gen, pages, manifest, rng=None):
     return written
 
 
-def mark_status(pages, manifest, base=LIVE_BASE):
-    """status = changed when the page text differs from the live-equal commit base (pagequality ignored)."""
+def mark_status(pages, manifest, base):
+    """status = changed when the page text differs from the live-equal commit base (pagequality ignored).
+    base is the volume's live_base (volume.json): a commit whose pages all equal live."""
+    if not base and any((Path(pages) / f'{k}.wiki').exists() for k in manifest):
+        raise SystemExit(f'no live_base in {Path(pages).parent / "volume.json"}: set it to a commit whose pages equal live')
     changes = {}
     for key, ent in manifest.items():
         f = Path(pages) / f'{key}.wiki'
@@ -168,13 +171,17 @@ def cmd_status(write=False):
     """With write, the whole read-mark-write holds the lock, so no other writer's change is lost."""
     with data_lock(lock_path()) if write else contextlib.nullcontext():
         manifest = json.loads(MANIFEST.read_text())
-        if manifest.get('266', {}).get('revid') == 16474655:  # live revid by ShakespeareFan00 (audit 2026-11-20)
-            manifest['266']['revid'] = 16475295
-        changes = mark_status(PAGES, manifest)
+        vol = volume.load(MANIFEST.parent)
+        if vol.name == '1582-rhemes-nt' and manifest.get('266', {}).get('revid') == 16474655:
+            manifest['266']['revid'] = 16475295  # NT p. 266: live revid by ShakespeareFan00 (audit 2026-11-20)
+        changes = mark_status(MANIFEST.parent / 'pages', manifest, vol.live_base)
         print(f'{len(changes)} status changes:', ' '.join(f'{n}:{s}' for n, s in sorted(changes.items())))
         print('changed pages:', sum(e.get('status') == 'changed' for e in manifest.values()))
         if write:
             write_like(MANIFEST, manifest)
+    from .xmlgaps.status import warnings as xml_gap_warnings
+    for line in xml_gap_warnings(MANIFEST.parent):
+        print(line)
 
 
 def verify_decisions(decisions, pages):

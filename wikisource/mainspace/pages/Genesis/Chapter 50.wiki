@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Genesis]], Chapter 50
+ | previous = [[../Chapter 49|Chapter 49]]
+ | next     = [[../../Exodus|Exodus]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=171 to=173 fromsection="genesis-ch50" />
+</div>
+{{sidenotes end}}

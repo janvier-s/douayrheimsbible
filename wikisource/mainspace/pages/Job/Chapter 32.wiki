@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Job]], Chapter 32
+ | previous = [[../Chapter 31|Chapter 31]]
+ | next     = [[../Chapter 33|Chapter 33]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=1116 to=1117 fromsection="job-ch32" tosection="job-ch32" />
+</div>
+{{sidenotes end}}

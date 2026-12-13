@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|3 Kings]], The Church and Religion in the Fourth Age
+ | previous = [[../Chapter 6|Chapter 6]]
+ | next     = [[../Chapter 7|Chapter 7]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=721 to=737 fromsection="3-kings-essay7" tosection="3-kings-essay7" />
+</div>
+{{sidenotes end}}

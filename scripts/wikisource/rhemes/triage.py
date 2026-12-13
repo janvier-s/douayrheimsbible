@@ -39,14 +39,15 @@ Usage:
 from pathlib import Path
 import collections, difflib, hashlib, json, re, subprocess, sys, unicodedata
 
-from . import paths, text, xmldiff as X
+from . import paths, sources, text, xmldiff as X
 
 REPO = X.REPO
-ROOT = REPO / 'wikisource/1582-rhemes-nt'
+ROOT = paths.WS
 ACCEPTED = paths.HERE / 'triage-accepted.txt'
 MAC = '\x01'
 CHECKED = {'matthew', 'mark', 'luke', 'john'}  # BOOKS.md: checked against the scans
-BOOKS = list(X.BOOKN)
+_VOL_BOOKS = [b for b, c in sources.load_books().items() if isinstance(c, dict) and 'first' in c]
+BOOKS = _VOL_BOOKS if set(_VOL_BOOKS) - set(X.BOOKN) else list(X.BOOKN)  # the volume's books.json (1609 OT), else the NT
 
 fold_char = text.fold_chars
 
@@ -82,13 +83,21 @@ def fine_xml(raw):
 def xml_verses(ch):
     """{verse: (fine string, notes[(anchor, words, label)])} for one XML chapter, no folding."""
     st = X.Stream()
-    X.walk(ch, st, None)
-    cur, raw, notes = 0, {}, {}
+    has_label = any(X.ln(x) == 'label' and x.get('type') == 'milestone' for x in ch.iter())
+    X.walk(ch, st, None, skip_head=not has_label)
+    cur, raw, notes = (0, {}, {}) if has_label else (1, {1: []}, {1: []})
     for ev in st.ev:
         if ev[0] == 'verse':
             cur = int(re.sub(r'\D', '', ev[1]) or 0) or cur
             raw.setdefault(cur, [])
             notes.setdefault(cur, [])
+        elif ev[0] == 'raw' and not has_label and '†' in ev[1]:  # no verse labels (A11777.xml): † starts a verse
+            first, *rest = ev[1].split('†')
+            raw.setdefault(cur, []).append(first)
+            for seg in rest:
+                cur += 1
+                raw.setdefault(cur, []).append(seg)
+                notes.setdefault(cur, [])
         elif ev[0] == 'raw':
             raw.setdefault(cur, []).append(ev[1])
         elif ev[0] == 'stroke':
@@ -269,27 +278,16 @@ def collapse_splits(rows, c, xv, jv):
         return jorder[i]
     rows = [r for r in rows if not (r[0] == c and r[2] in ('text', 'stray-letter', 'anchor-letter', 'w/vv', 'longs', 'macron', 'lig', 'spacing'))]
     rows.append((c, bad[0], 'verse-split', f'XML/JSON verse boundaries differ over {bad[0]}-{bad[-1]}', '', '', ''))
+    ch_labels = {str(l).lower() for v_ in xv.values() for _, _, l in v_[1]}
     for kind, a, b, off, jc_, xc_ in fs:
+        if kind == 'stray-letter' and anchor_letter(a, b) in ch_labels:
+            kind = 'anchor-letter'
         rows.append((c, verse_at(off), kind, a, b, jc_, xc_))
     return rows
 
 
-LIVE = {'matthew': (31, 113), 'mark': (114, 160), 'luke': (161, 241), 'john': (242, 308),
-        'acts': (309, 404), 'romans': (405, 451), '1-corinthians': (452, 496),
-        '2-corinthians': (497, 521), 'galatians': (522, 539),
-        'ephesians': (540, 552), 'philippians': (553, 562),
-        'colossians': (563, 572), '1-thessalonians': (573, 580), '2-thessalonians': (581, 590),
-        '1-timothy': (591, 613), '2-timothy': (614, 622),
-        'titus': (623, 627), 'philemon': (628, 630),
-        'hebrews': (631, 667),
-        'james': (668, 681),
-        '1-peter': (682, 694),
-        '2-peter': (695, 701),
-        '1-john': (702, 716),
-        '2-john': (717, 718),
-        '3-john': (719, 719),
-        'jude': (720, 723),
-        'apocalypse': (724, 773)}  # wiki page ranges (BOOKS.md / git log)
+LIVE = {b: (cfg['first'], cfg['last']) for b, cfg in sources.load_books().items()
+        if isinstance(cfg, dict) and 'first' in cfg and 'last' in cfg}  # wiki page ranges from books.json
 TEXT_KINDS = {'w/vv', 'longs', 'macron', 'stray-letter', 'text', 'lig', 'spacing'}  # anchor-letter is expected, not checked
 
 
@@ -338,6 +336,9 @@ def ocr_key(s):
 
 def ocr_text(book):
     """One spaceless key per OCR file (Transkribus; Matthew only has the sancta-scan Tesseract)."""
+    vol_dir = sources.volume.load().tk_dir
+    if vol_dir:  # a volume's cut pages (the 1609 OT): the Apple Vision text
+        return [(p, ocr_key(sources.tsv_text(p))) for p in sorted((vol_dir / book).glob('*' + sources.VISION))]
     root = SCAN / book if book == 'matthew' else TK / book
     return [(p, ocr_key(p.read_text(errors='replace'))) for p in sorted(root.rglob('*.txt'))]
 
@@ -368,10 +369,10 @@ def pages_section():
         e = m.get(str(n))
         if not e:
             never.append(n)
-        elif hashlib.sha1(p.read_bytes()).hexdigest() != e['sha1']:
+        elif text.page_sha1(p.read_text(encoding='utf-8')) != e['sha1']:
             changed.append(n)
     out.append(f'pages: {len(m)} in manifest; local differs from posted: {ranges(changed)}; not in manifest: {ranges(never)}')
-    g = subprocess.run(['git', 'status', '--short', '--', 'wikisource/1582-rhemes-nt/pages', 'static/data/odr-original'],
+    g = subprocess.run(['git', 'status', '--short', '--', str(paths.WS_REL / 'pages'), 'static/data/odr-original'],
                        cwd=REPO, capture_output=True, text=True).stdout.split('\n')
     dirty_pages = [int(m.group(1)) for l in g if 'pages/' in l and (m := re.search(r'pages/(\d+)\.wiki', l))]
     dirty_data = [Path(l.split()[-1]).stem for l in g if 'odr-original' in l]

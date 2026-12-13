@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Apocalypse]], Chapter 18
+ | previous = [[../Chapter 17|Chapter 17]]
+ | next     = [[../Chapter 19|Chapter 19]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=760 to=762 fromsection="apocalypse-ch18" tosection="apocalypse-ch18" />
+</div>
+{{sidenotes end}}

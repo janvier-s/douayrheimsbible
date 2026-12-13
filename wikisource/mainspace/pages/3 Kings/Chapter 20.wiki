@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|3 Kings]], Chapter 20
+ | previous = [[../Chapter 19|Chapter 19]]
+ | next     = [[../Chapter 21|Chapter 21]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=771 to=774 fromsection="3-kings-ch20" tosection="3-kings-ch20" />
+</div>
+{{sidenotes end}}

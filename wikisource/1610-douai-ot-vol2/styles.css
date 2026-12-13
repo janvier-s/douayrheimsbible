@@ -1,0 +1,106 @@
+/* Index:1610 Douai Old Testament.pdf/styles.css: the 1609 Index rules (owner OK 2026-12-06).
+   Post it with the first generated Vol. 2 pages: it restyles every page of this Index,
+   including the ones other editors made in the {{verseline}} layout. */
+
+* {
+	font-family: Junicode; /* So we get paleo forms working */
+}
+
+/* Verse numbers ({{verse|…|align=float}}) just left of the text column, with a little space before
+   the text, wherever a drop initial or a margin note shares the line. */
+p {
+	position: relative;
+}
+.wst-verse-float {
+	float: none;
+	position: absolute;
+	right: 100%;
+	width: auto;
+	margin: 0;
+	white-space: nowrap;
+}
+.wst-verse-float sup {
+	/* a little more space before the text (owner 2026-12-01) */
+	margin-right: 0.6em;
+	/* the print sets verse numbers on the line at full size, not raised (owner 2026-12-01; as on the 1582 Index) */
+	vertical-align: baseline;
+	font-size: inherit;
+	line-height: inherit;
+}
+
+/* A margin note ({{outside L}}, {{outside R}}) starts below the one before it on the same side,
+   instead of on top of it. */
+.wst-outside {
+	clear: left;
+	/* {{outside L}} sets margin-left:-9em inline; -10.5em keeps a long note clear of
+	   two-digit and paired verse numbers ("15, 16") */
+	margin-left: -10.5em !important;
+}
+.wst-outside2 {
+	clear: right;
+	/* {{outside R}} sets width:8em and margin-right:-9em inline; 11em wide (fewer lines, so fewer notes
+	   pushed below their line by the one above), 3em from the text */
+	width: 11em !important;
+	margin-right: -14em !important;
+}
+
+/* A new paragraph is indented, as in the print. Not the first paragraph of a Page: page (it continues
+   the page before), the paragraph right after an image (a headpiece, then a drop initial: "Nos infrascripti"; in the main namespace an empty span comes between), the paragraph right after centred text (a chapter's drop-initial paragraph, after
+   its summary; in the main namespace an empty span or a {{nop}} may come between), centred text or
+   margin notes. The first annotation after its heading (.dro-annot-head, rh.py generate) is indented,
+   as printed. */
+p {
+	text-indent: 1.5em;
+}
+p:first-of-type,
+figure + p,
+figure + span + p,
+.wst-center + p,
+.wst-center + span + p,
+.wst-center + .wst-nop + p,
+.wst-center p,
+.wst-outside,
+.wst-outside2,
+.wst-sidenote {
+	text-indent: 0;
+}
+/* A paragraph the print sets flush though it follows another (<div class="dro-noindent">, by hand on a
+   frozen page: p. 402, the Summe of the Actes, "Specially the Gestes" continuing its heading). */
+.dro-noindent p {
+	text-indent: 0;
+}
+.wst-center.dro-annot-head + p,
+.wst-center.dro-annot-head + span + p,
+.wst-center.dro-annot-head + .wst-nop + p {
+	text-indent: 1.5em;
+}
+
+/* A chapter's summary (.dro-summary, rh.py generate): justified, the first line at the margin and the
+   others indented, as printed; its rest on the next page (.dro-summary-cont) at the indent. */
+.wst-center.dro-summary,
+.wst-center.dro-summary p {
+	text-align: justify !important;
+	padding-left: 1.5em;
+	text-indent: -1.5em !important;
+}
+.wst-center.dro-summary p {
+	padding-left: 0;
+}
+.wst-center.dro-summary-cont,
+.wst-center.dro-summary-cont p {
+	text-indent: 0 !important;
+}
+
+/* A drop initial is exactly two lines high, line spacing included: the text is set at a
+   line height of 1.6 (Vector's), and the initial's box at 2 x 1.6em with line-height 1. */
+p {
+	line-height: 1.6;
+}
+p .dropinitial .dropinitial-mid .dropinitial-initial {
+	/* the owner's values, set on the wiki 2026-12-02 */
+	font-size: 3.3em;
+	line-height: 0.9;
+	margin-bottom: -17px;
+	position: relative;
+	bottom: -7px;
+}

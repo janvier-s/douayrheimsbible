@@ -12,15 +12,15 @@
         },
         {
           "marker": 2,
-          "text": "<i>2. Pet. 3.</i>"
+          "text": "2. <i>Pet.</i> 3."
         },
         {
           "marker": 3,
-          "text": "<i>Ro. 5, 20.</i>"
+          "text": "<i>Ro.</i> 5, 20."
         },
         {
           "marker": 4,
-          "text": "<i>Ro. 3, 4.</i>"
+          "text": "<i>Ro.</i> 3, 4."
         },
         {
           "marker": 5,
@@ -39,18 +39,18 @@
         },
         {
           "marker": 2,
-          "text": "<i>Iob. 1.</i>"
+          "text": "<i>Iob.</i> 1."
         },
         {
           "marker": 3,
-          "text": "<i>* Luc, 1.</i>"
+          "text": "<i>* Luc,</i> 1."
         }
       ]
     },
     {
       "verse": 20,
       "title": "By the works of the Law.",
-      "text": "<mn>◦</mn> S. Hierom and S. Chrysostom expound this of the ceremonial works only, and in that sense the Apostle specially protesteth this proposition in his Epistle to the Galatians. But it is true also of all man's moral works done without faith and the grace of God: which can not be acceptable or available in God's sight, to justify any man, And so S. Augustine taketh it <i>de Sp. and lit. c. 8. to. 3.</i>",
+      "text": "<mn>◦</mn> S. Hierom and S. Chrysostom expound this of the ceremonial works only, and in that sense the Apostle specially protesteth this proposition in his Epistle to the Galatians. But it is true also of all man's moral works done without faith and the grace of God: which can not be acceptable or available in God's sight, to justify any man, And so S. Augustine taketh it <i>de Sp. and lit. c.</i> 8. <i>to.</i> 3.",
       "notes": [
         {
           "marker": "◦",
@@ -69,7 +69,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>De pec. mer. li. 1. c. 9. 10.</i>"
+          "text": "<i>De pec. mer. li.</i> 1. <i>c.</i> 9. 10."
         },
         {
           "marker": 3,
@@ -88,11 +88,11 @@
         },
         {
           "marker": 2,
-          "text": "<i>de grat. and lib. arb. c. 7.</i>"
+          "text": "<i>de grat. and lib. arb. c.</i> 7."
         },
         {
           "marker": 3,
-          "text": "<i>Gal. 5.</i>"
+          "text": "<i>Gal.</i> 5."
         }
       ]
     }

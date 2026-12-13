@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Corinthians]], Chapter 12
+ | previous = [[../Chapter 11|Chapter 11]]
+ | next     = [[../Chapter 13|Chapter 13]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=519 to=520 fromsection="2-corinthians-ch12" tosection="2-corinthians-ch12" />
+</div>
+{{sidenotes end}}

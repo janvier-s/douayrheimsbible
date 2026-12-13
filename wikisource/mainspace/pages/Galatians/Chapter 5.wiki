@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Galatians]], Chapter 5
+ | previous = [[../Chapter 4|Chapter 4]]
+ | next     = [[../Chapter 6|Chapter 6]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=536 to=538 fromsection="galatians-ch5" tosection="galatians-ch5" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Acts]], Chapter 27
+ | previous = [[../Chapter 26|Chapter 26]]
+ | next     = [[../Chapter 28|Chapter 28]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=395 to=398 fromsection="acts-ch27" tosection="acts-ch27" />
+</div>
+{{sidenotes end}}

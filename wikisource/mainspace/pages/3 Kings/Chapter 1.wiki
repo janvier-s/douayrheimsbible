@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|3 Kings]], Chapter 1
+ | previous = [[../|3 Kings]]
+ | next     = [[../Chapter 2|Chapter 2]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=707 to=710 fromsection="3-kings-ch1" tosection="3-kings-ch1" />
+</div>
+{{sidenotes end}}

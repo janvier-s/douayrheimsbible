@@ -30,7 +30,7 @@
         },
         {
           "verse": 2,
-          "text": "Vanity of vanities, said Ecclesiastes: vanity of vanities, and all things are vanity."
+          "text": "Vanity of vanities, said Ecclesiastes: vanity of vanities, and all things vanity."
         },
         {
           "verse": 3,
@@ -293,7 +293,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Generation, Corruption, and Alteration, pertain only to things of this world under heaven, often here described by the term, Under the sun. For spiritual substances are not comprehended in time nor place. <i>S. Ierom. in hunc locum. tom 7.</i>",
+              "text": "Generation, Corruption, and Alteration, pertain only to things of this world under heaven, often here described by the term, Under the sun. For spiritual substances are not comprehended in time nor place. <i>S. Ierom. in hunc locum. tom</i> 7.",
               "kind": "gloss"
             }
           ]
@@ -416,7 +416,7 @@
           "notes": [
             {
               "label": "b",
-              "text": "It is indeed better not to be at all, than to be in eternal misery <i>(Mat. 26. v. 24.)</i> but temporal affliction which the just suffer is not misery, as worldly men esteem it, but a special mean to attain eternal felicity.",
+              "text": "It is indeed better not to be at all, than to be in eternal misery <i>(Mat.</i> 26. <i>v.</i> 24.) but temporal affliction which the just suffer is not misery, as worldly men esteem it, but a special mean to attain eternal felicity.",
               "kind": "gloss"
             }
           ]
@@ -524,7 +524,7 @@
         },
         {
           "verse": 3,
-          "text": "<na>(b)[1]</na> If thou hast vowed any thing to God, differ not to pay it: for an unfaithful and foolish promise displeaseth him. But whatsoever thou hast vowed, pay it:",
+          "text": "<na>(b)[1]</na> If thou hast vowed any thing to God, differ not to pay it: for an unfaithful and foolish promise <cr>[1]</cr> displeaseth him. But whatsoever thou hast vowed, pay it:",
           "notes": [
             {
               "label": "b",
@@ -535,6 +535,11 @@
               "label": "1",
               "text": "Deu. 23.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Deut. 23."
             }
           ]
         },
@@ -881,7 +886,7 @@
           "notes": [
             {
               "label": "f",
-              "text": "God made man right, and he of his own will fell from God. See <i>S. Aug. li. 14. c. 11. civit.</i>",
+              "text": "God made man right, and he of his own will fell from God. See <i>S. Aug. li.</i> 14. <i>c.</i> 11. <i>civit.</i>",
               "kind": "gloss"
             },
             {
@@ -1218,7 +1223,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "Of all virtues, the works of mercy, corporal and spiritual, most avail for obtaining eternal felicity. <i>Mat. 25.</i>",
+              "text": "Of all virtues, the works of mercy, corporal and spiritual, most avail for obtaining eternal felicity. <i>Mat.</i> 25.",
               "kind": "gloss"
             }
           ]
@@ -1236,7 +1241,7 @@
         },
         {
           "verse": 3,
-          "text": "If the clouds be full, they will pour out rain upon the earth. If the tree shall fall to the South, or the North, in what place soever it shall fall <na>(c)</na> there shall it be.",
+          "text": "If the clouds be full, they will pour out rain upon the earth. If the tree shall fall to the South, or to the North, in what place soever it shall fall <na>(c)</na> there shall it be.",
           "notes": [
             {
               "label": "c",
@@ -1298,7 +1303,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "An admonition to all in general to live well in this world, remembering the day of general judgement, before which such signs shall come as are described here, and by our Saviour <i>Mat. 24.</i> And likewise every one is admonished in particular to serve God diligently whiles he hath time, before death come, when all his senses and former helps shall fail.",
+              "text": "An admonition to all in general to live well in this world, remembering the day of general judgement, before which such signs shall come as are described here, and by our Saviour <i>Mat.</i> 24. And likewise every one is admonished in particular to serve God diligently whiles he hath time, before death come, when all his senses and former helps shall fail.",
               "kind": "gloss"
             }
           ]

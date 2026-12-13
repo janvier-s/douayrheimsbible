@@ -1,0 +1,40 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"title": "Per-book reading format",
+	"description": "Chapter number -> paragraph/poetry blocks (b) and line-break offsets (l). Offsets are JavaScript string offsets into the verse text.",
+	"type": "object",
+	"patternProperties": {
+		"^[1-9][0-9]*$": {
+			"type": "object",
+			"required": ["b", "l"],
+			"properties": {
+				"b": {
+					"type": "array",
+					"items": {
+						"type": "array",
+						"prefixItems": [
+							{ "type": "integer", "minimum": 1 },
+							{ "type": "integer", "minimum": 0 },
+							{ "enum": [0, 1] }
+						],
+						"items": false,
+						"minItems": 3,
+						"maxItems": 3
+					}
+				},
+				"l": {
+					"type": "object",
+					"patternProperties": {
+						"^[1-9][0-9]*$": {
+							"type": "array",
+							"items": { "type": "integer", "minimum": 0 }
+						}
+					},
+					"additionalProperties": false
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"additionalProperties": false
+}

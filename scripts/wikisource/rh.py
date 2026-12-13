@@ -15,10 +15,13 @@ COMMANDS = {
     'triage': ('triage', []),            # [BOOK…] [--detail KIND] [--accept BOOK KIND] …
     'diff xml': ('xmldiff', []),         # BOOK [out.tsv]
     'diff ocr': ('ocrdiff', []),         # BOOK OUT_DIR
+    'page-breaks': ('pagebreaks', []),   # [BOOK…] [--pages DIR] [--sheet DIR]: breaks vs the print's catchwords
     'reconcile': ('reconcile', []),      # diff|ladder|adopt|write|verify BOOK …
     'status': ('reconcile', ['status']), # [--write]
     'fetch': ('wikifetch', []),          # FIRST-LAST OUT_DIR [--index …]
     'live-check': ('livecheck', []),     # [PAGES…] [--all-overwritten] [--pending]
+    'live-sync': ('livesync', []),       # scan|propose|apply|mark|status …
+    'transclude': ('mainspace', []),   # build | diff [TITLE…] | post TITLE… [--post --summary …]
     'post': ('wikipost', []),            # FIRST-LAST [--post] [--summary …] …
     'ocr-split': ('transkribus', []),    # STRIP_DIR XML_DIR [OUT] [--no-vision]
     'ocr-vision': ('visionocr', []),     # [--force] PATH…  (Apple Vision, macOS)
@@ -31,7 +34,10 @@ COMMANDS = {
     'sync-odr': ('syncodr', []),         # BOOK… [--min-spelling N] [--corpus all|nt|B,…] [--out FILE]
     'detect': ('detectors', []),
     'agy': ('agyread', []),              # key | calibrate [--models M,…] [--prompts P,…] | read BOOK …         # stars|wvv|longs BOOK … [--out FILE] [--repo R]
-    'backmatter': ('backmatter', []),    # [--xml PATH] [--out DIR] [--update-manifest]
+    'backmatter': ('backmatter', []),
+    'index-chapters': ('indexchapters', []),  # [--index FILE] [--write]: the Index's Chapters: links (1609)
+    'sh-sweep': ('shsweep', []),         # boxes BOOK…|measure|sheets [--round-min R] [--long-band B]|read RUN [--model M]|status|propose [--write] [--dir D]
+    'xml-gaps': ('xmlgaps.cli', []),     # extract|align|vote|infer|crops|apply FILE|status --books FIRST..LAST    # [--xml PATH] [--out DIR] [--update-manifest]
 }
 
 

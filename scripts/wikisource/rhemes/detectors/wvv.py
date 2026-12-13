@@ -93,9 +93,10 @@ def replace_at(text, word, ctx, new):
 def xml_words(book):
     """xml(loc) -> the set of words in the XML verse at 'ch:v' (lowercase, ſ and w/vv kept), or None."""
     from .. import triage, xmldiff
-    if book not in xmldiff.BOOKN:
+    try:  # an NT book, or a book of the volume's XML (the 1609 OT)
+        chapters, cache = xmldiff.xml_chapters(book), {}
+    except ValueError:
         return lambda loc: None
-    chapters, cache = xmldiff.xml_chapters(book), {}
 
     def xml(loc):
         m = re.fullmatch(r'(\d+):(\d+)', loc)

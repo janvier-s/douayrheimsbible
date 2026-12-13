@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Deuteronomy]], Chapter 8
+ | previous = [[../Chapter 7|Chapter 7]]
+ | next     = [[../Chapter 9|Chapter 9]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=436 to=437 fromsection="deuteronomy-ch8" tosection="deuteronomy-ch8" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Mark]], Chapter 16
+ | previous = [[../Chapter 15|Chapter 15]]
+ | next     = [[../../Luke|Luke]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=159 to=160 fromsection="mark-ch16" />
+</div>
+{{sidenotes end}}

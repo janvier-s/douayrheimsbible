@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Genesis]], The Church and Religion in the First Age
+ | previous = [[../Chapter 7|Chapter 7]]
+ | next     = [[../Chapter 8|Chapter 8]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=49 to=55 fromsection="genesis-essay8" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,55 @@
+{
+	"name": "1609-douai-ot-vol1",
+	"index_pdf": "1609_Doway_Old_Testament.pdf",
+	"live_base": "92cd5b1a",
+	"page_offset": 20,
+	"xml_name": "A11777.xml",
+	"xml_path": "~/Documents/Bible-n-stuff/original-douay-rheims-ot/A11777.xml",
+	"tk_dir": "~/facsimiles/transkribus-ot/pages",
+	"tk_split": "~/facsimiles/transkribus-ot/split",
+	"xml_gaps_work": "~/facsimiles/xml-gaps-ot",
+	"midpage_starts": {},
+	"midpage_resets": [],
+	"running_overrides": {
+		"282": "261||Sacrifices.",
+		"283": "Sacrifices.|{{sc|Leviticvs.}}|262",
+		"708": "688|{{sc|First Booke}}|Dauid.",
+		"1030": "1010|{{sc|The Booke of Tobias.}}|",
+		"724": "604|{{sc|Third Booke}}|Salomon.",
+		"780": "760|{{sc|Fovrth Booke}}|",
+		"782": "762|{{sc|Third Booke}}|Of Iſr. Ioram. Elias. Eliſeus.",
+		"786": "766|{{sc|Third Booke}}|Of Iſr. Ioram. Eliſeus.",
+		"804": "784|{{sc|Third Booke}}|Of Iſr. Iehu. Ioachaz.",
+		"808": "788|{{sc|Ovrth Booke}}|Of Iſr. Iachaz. Ioas.",
+		"858": "838|THE FIRST BOOKE OF|Dauid.",
+		"954": "934||",
+		"955": "|Continuance of the Church and Religion.|935",
+		"956": "936|Continuance of the|",
+		"957": "|Church and Religion.|937",
+		"958": "938|Continuance of the|",
+		"959": "|Church and Religion.|939",
+		"960": "940|Continuance of the|",
+		"961": "|Church and Religion.|941",
+		"962": "942|Continuance of the|",
+		"963": "|Church and Religion.|943",
+		"1080": "1060|The argument of Iob.|",
+		"1133": "|{{sc|Of Iob.}}|2113",
+		"1134": "1114|{{sc|The Booke of Iob.}}|"
+	},
+	"nop_pages": [],
+	"unstarred_refs": true,
+	"render_articles": true,
+	"rh_title_cap": true,
+	"vision_breaks": true,
+	"drop_word_sc": true,
+	"lint_ok": {
+		"W-modern-j": {
+			"693": "Benjamin",
+			"704": "Benjamin",
+			"754": "Benjamin"
+		},
+		"W-nop": {
+			"955": ""
+		}
+	}
+}

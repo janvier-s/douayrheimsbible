@@ -15,7 +15,8 @@ Keys of a book in books.json (only `first` and `last` are required):
   argument_intros   intros printed as the Argument, in print order (default [0]; Romans: [1, 0],
                     the General Argument of the Epistles, then its own)
   argument_roman    the Argument is set in roman with italic quotations (the data's <i> is italic);
-                    Mark's, Luke's and John's are italic
+                    Mark's, Luke's and John's are italic. A list names the intros set in roman
+                    (1 Esdras [1]: the fifth-age Continuance essay is roman, its Argument italic)
   first_head_cha    the first page's head prints the chapter beside the page number
                     (mark 115: "CHA. I." … "87")
   scripture_pages   number of scripture pages (excluding end-matter tables/creed) for book alignment
@@ -29,6 +30,10 @@ Keys of a book in books.json (only `first` and `last` are required):
                     {{outside L}}/{{outside R}}, after Page:1610_Douai_Old_Testament.pdf/336) is the default for
                     every page; false keeps a book on {{MarginNote}} and {{verse}}, [first, last] limits it
                     to those wiki pages
+  chapter_pages     the main namespace gives the book one subpage per chapter (…/Genesis/Chapter 1): the
+                    pages label each chapter "<book>-ch<N>", one label after the other, chapter 1 from the
+                    book title on (owner, 2026-11-30); what comes before the title (the Argument) stays on
+                    the book page (a book too large for one transclusion: 2 MB post-expand limit)
 """
 from typing import NamedTuple
 
@@ -43,14 +48,17 @@ class Book(NamedTuple):
     golden: bool = False
     ocr: str = 'tesseract'
     title_end: str | None = None
+    title_lines: tuple | None = None  # optional ((size, text), ...) overriding hardcoded NT title patterns
     argument_page: int | None = None
     argument_intros: tuple = (0,)
-    argument_roman: bool = False
+    argument_roman: bool | tuple = False  # True, False, or the intro indexes set in roman
     first_head_cha: bool = False
     scripture_pages: int | None = None
     running: tuple | None = None
+    running_topics: tuple | None = None  # optional ((first_wiki, last_wiki, label), ...) for OT topical heads
     holy_week: tuple | None = None  # (first, last, frozenset of skipped pages)
     sidenotes: bool | tuple = True  # True (the whole book), False, or (first, last) wiki pages
+    chapter_pages: bool = False  # one main-namespace subpage per chapter; chapter section labels on the pages
 
 
 KEYS = set(Book._fields) - {'name'}
@@ -64,10 +72,19 @@ def from_dict(name, d):
     d = dict(d)
     if 'argument_intros' in d:
         d['argument_intros'] = tuple(d['argument_intros'])
+    if isinstance(d.get('argument_roman'), list):
+        d['argument_roman'] = tuple(d['argument_roman'])
     if isinstance(d.get('sidenotes'), list):
         d['sidenotes'] = tuple(d['sidenotes'])
     if 'running' in d:
         d['running'] = tuple(d['running'])
+    if 'running_topics' in d:
+        d['running_topics'] = tuple(
+            (int(a), int(b), tuple(str(x) for x in lbl) if isinstance(lbl, list) else str(lbl))
+            for a, b, lbl in d['running_topics']
+        )
+    if 'title_lines' in d:
+        d['title_lines'] = tuple(tuple(pair) for pair in d['title_lines'])
     if 'holy_week' in d:
         hw = d['holy_week']
         d['holy_week'] = (hw['first'], hw['last'], frozenset(hw.get('skip', [])))
@@ -84,8 +101,9 @@ def book(name, repo=None):
 
 def argument_pages(name, repo=None):
     """Wiki pages the book's Argument takes before chapter 1: 0 without one, 2 when one word is split
-    across its two pages (John), else one per page break in the print (Acts 3, Romans 5) or 1."""
-    from .overrides import ARGUMENT_BREAKS, ARGUMENT_SPLIT
-    if book(name, repo).argument_page is None:
+    across its two pages (John), else one per page break in the print (Acts 3, Romans 5) or 1; 0 when the
+    Argument shares its page with the book's title (ARGUMENT_ON_TITLE_PAGE)."""
+    from .overrides import ARGUMENT_BREAKS, ARGUMENT_SPLIT, ARGUMENT_ON_TITLE_PAGE
+    if book(name, repo).argument_page is None or name in ARGUMENT_ON_TITLE_PAGE:
         return 0
     return 2 if name in ARGUMENT_SPLIT else len(ARGUMENT_BREAKS.get(name, [])) + 1

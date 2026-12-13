@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Matthew]], Chapter 17
+ | previous = [[../Chapter 16|Chapter 16]]
+ | next     = [[../Chapter 18|Chapter 18]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=76 to=78 fromsection="matthew-ch17" tosection="matthew-ch17" />
+</div>
+{{sidenotes end}}

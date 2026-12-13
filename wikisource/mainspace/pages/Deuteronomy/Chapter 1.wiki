@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Deuteronomy]], Chapter 1
+ | previous = [[../|Deuteronomy]]
+ | next     = [[../Chapter 2|Chapter 2]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=419 to=422 fromsection="deuteronomy-ch1" tosection="deuteronomy-ch1" />
+</div>
+{{sidenotes end}}

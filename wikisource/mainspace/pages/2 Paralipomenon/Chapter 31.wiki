@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Paralipomenon]], Chapter 31
+ | previous = [[../Chapter 30|Chapter 30]]
+ | next     = [[../Chapter 32|Chapter 32]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=940 to=942 fromsection="2-paralipomenon-ch31" tosection="2-paralipomenon-ch31" />
+</div>
+{{sidenotes end}}

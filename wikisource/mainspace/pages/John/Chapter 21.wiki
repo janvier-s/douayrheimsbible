@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|John]], Chapter 21
+ | previous = [[../Chapter 20|Chapter 20]]
+ | next     = [[../../Sum and Order of the Evangelical History|Sum and Order of the Evangelical History]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=306 to=308 fromsection="john-ch21" />
+</div>
+{{sidenotes end}}

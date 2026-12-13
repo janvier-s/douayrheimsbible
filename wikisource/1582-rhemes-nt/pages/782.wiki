@@ -1,4 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>''Communitie'' of life and goodes in the fir{{ls}}t Chri{{ls}}tians, v{{ls}}ed now of the religious only. p. 296. not a commaundement, but a coun{{ls}}el only. ibidem.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|a table}}|}}</noinclude>{{div col|cols=2|width=8em|gap=1.8em}}
+''Communitie'' of life and goodes in the fir{{ls}}t Chri{{ls}}tians, v{{ls}}ed now of the religious only. p. 296. not a commaundement, but a coun{{ls}}el only. ibidem.
 
 ''Concupi{{ls}}cence'' after Bapti{{ls}}me is of it {{ls}}elf no {{ls}}inne without con{{ls}}ent. p. 397. 399. 643. 682. It moueth to {{ls}}inne. 642. mar. How the Apo{{ls}}tle calleth it {{ls}}inne. pag. 397. It maketh not al the actions of a iu{{ls}}t man, {{ls}}innes. p. 399. nu. 25.
 
@@ -18,14 +19,16 @@
 
 ''Coun{{ls}}els Euangelical.'' Things not commaunded as nece{{ls}}{{ls}}arie, but coun{{ls}}eiled as the better. p. 55. nu. 14. 21. p. 296. nu. 44. p. 440. tending to perfection, followed by religious men. p. 55. 114 m. See ''Vvorkes of {{ls}}upererogation. Religious.''
 
-{{sc|Crosse}}. The honour of the holy Cro{{ls}}{{ls}}e. p. 273. 622. Called the {{ls}}igne of the {{ls}}onne of man. p. 69 m. The {{ls}}igne of the Cro{{ls}}{{ls}}e in ble{{ls}}{{ls}}ing. p. 213. 576. In Sacraments, and other halovved creatures, ibid, Vvhy in our forehead. 213. 712 marg. 511 marg. The Crucifixe or Roode with Marie and Iohn. pa. 337. The vertue of the {{ls}}igne of the Cro{{ls}}{{ls}}e. 112. nu. 38. p. 577. The appearing thereof at the later day, {{ls}}hal no le{{ls}}{{ls}}e confound the Caluini{{ls}}tes then the Iewes, pag. 69 marg.
+{{sc|Crosse}}. The honour of the holy Cro{{ls}}{{ls}}e. p. 273. 622. Called the {{ls}}igne of the {{ls}}onne of man. p. 69. m. The {{ls}}igne of the Cro{{ls}}{{ls}}e in ble{{ls}}{{ls}}ing. p. 213. 576. In Sacraments, and other halovved creatures, ibid, Vvhy in our forehead. 213. 712 marg. 511 marg. The Crucifixe or Roode with Marie and Iohn. pa. 337. The vertue of the {{ls}}igne of the Cro{{ls}}{{ls}}e. 112. nu. 38. p. 577. The appearing thereof at the later day, {{ls}}hal no le{{ls}}{{ls}}e confound the Caluini{{ls}}tes then the Iewes, pag. 69 marg.
 
 {{c|D}}
 
-{{dropinitial|D}}''Aies,'' di{{ls}}tinction of daies. 418. one day more {{ls}}anctified then an other. See ''Fea{{ls}}tes'' and ''Fe{{ls}}tiuities.'' The vveeke daies called ''feriae,'' not by their pro{{ls}}ane names. 210. and 211 marg. 701.
+{{dropinitial|D}}''Aies,'' di{{ls}}tinction of daies. 418. one day more {{ls}}anctified then an other. See ''Fea{{ls}}tes'' and ''Fe{{ls}}tiuities.'' The vveeke daies called ''feriæ,'' not by their pro{{ls}}ane names. 210. and 211 marg. 701.
 
 ''Deacons.'' The election of the 7 Deacons. 304. 305. their office. ibid. See ''Orders.''
 
 ''Deuotion.'' vttered by external {{ls}}ignes. 23. marg. 93 m. 198. 195. 219. nu. 14. pag. 530. 652. 116. marg. See ''Pilgrimage.'' God is {{ls}}erued and adored in {{ls}}pirit, notvvith{{ls}}tanding external deuotion. 384, 228.
+
+{{div col end}}
 {{nop}}<noinclude>{{continues|Deuotion}}
 {{sidenotes end}}</noinclude>

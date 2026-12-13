@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|John]], Chapter 9
+ | previous = [[../Chapter 8|Chapter 8]]
+ | next     = [[../Chapter 10|Chapter 10]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=273 to=275 fromsection="john-ch9" tosection="john-ch9" />
+</div>
+{{sidenotes end}}

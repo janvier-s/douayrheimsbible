@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Job]], Chapter 34
+ | previous = [[../Chapter 33|Chapter 33]]
+ | next     = [[../Chapter 35|Chapter 35]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=1118 to=1120 fromsection="job-ch34" tosection="job-ch34" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Thessalonians]], Chapter 1
+ | previous = [[../|2 Thessalonians]]
+ | next     = [[../Chapter 2|Chapter 2]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=581 to=582 fromsection="2-thessalonians-ch1" tosection="2-thessalonians-ch1" />
+</div>
+{{sidenotes end}}

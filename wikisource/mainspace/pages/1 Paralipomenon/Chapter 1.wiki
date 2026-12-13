@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Paralipomenon]], Chapter 1
+ | previous = [[../|1 Paralipomenon]]
+ | next     = [[../Chapter 2|Chapter 2]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=838 to=841 fromsection="1-paralipomenon-ch1" tosection="1-paralipomenon-ch1" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Exodus]], Chapter 30
+ | previous = [[../Chapter 29|Chapter 29]]
+ | next     = [[../Chapter 31|Chapter 31]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=259 to=261 fromsection="exodus-ch30" tosection="exodus-ch30" />
+</div>
+{{sidenotes end}}

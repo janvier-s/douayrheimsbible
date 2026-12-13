@@ -1,4 +1,6 @@
-<noinclude><pagequality level="1" user="" /></noinclude>{{c|{{larger|THE SIGNIFICATION OR MEANING OF THE NVMBERS AND MARKES v{{ls}}ed in this Nevv Te{{ls}}tament.}}}}
+<noinclude><pagequality level="1" user="" /></noinclude>{{c|{{larger|THE SIGNIFICATION OR MEANING}}}}
+{{c|{{sc|of the Nvmbers and Markes}}}}
+{{c|v{{ls}}ed in this Nevv Te{{ls}}tament.}}
 
 {{dropinitial|T}}H{{sc|e}} numbers in the inner margent of the text, {{ls}}hevv the number of ver{{ls}}es in euery Chapter.
 
@@ -12,7 +14,7 @@ The numbers in the inner margent, or els vvhere, ioyned to the citations of Scri
 
 ‖ This marke in the text, {{ls}}ignifieth that there is an Annotation vpon that vvord or vvordes vvhich folovv the {{ls}}aid marke.
 
-* This {{ls}}tarre in the text, or in the Annotatiōs, {{ls}}ignifieth the allegations cited ouer again{{ls}}t the {{ls}}ame in the margent, or {{ls}}ome other thing an{{ls}}vvering therevnto.
+<nowiki/>* This {{ls}}tarre in the text, or in the Annotatiōs, {{ls}}ignifieth the allegations cited ouer again{{ls}}t the {{ls}}ame in the margent, or {{ls}}ome other thing an{{ls}}vvering therevnto.
 
 [ ] This marke {{ls}}hevveth an other reading in the margent. And if there be nothing in the margent, it {{ls}}ignifieth that tho{{ls}}e vvordes are not in {{ls}}ome copies.
 

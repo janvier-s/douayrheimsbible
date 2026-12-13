@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|3 Kings]], Chapter 5
+ | previous = [[../Chapter 4|Chapter 4]]
+ | next     = [[../Chapter 6|Chapter 6]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=717 to=719 fromsection="3-kings-ch5" tosection="3-kings-ch5" />
+</div>
+{{sidenotes end}}

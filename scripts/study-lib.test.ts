@@ -234,8 +234,8 @@ describe('reference documents', () => {
 
 describe('pinned unreferenced notes', () => {
 	it('keeps a note no marker points at as a footnote at the end of the verse', () => {
-		// romans 10:16 is pinned in KNOWN_UNREFERENCED: a <cr> marker, and a gloss no marker references.
-		const inl = markedInline('But all <cr>[1]</cr> do not obey.', 'verse', 'romans 10:16', {
+		// romans 9:33 is pinned in KNOWN_UNREFERENCED. A <cr> marker, and a gloss no marker references.
+		const inl = markedInline('But all <cr>[1]</cr> do not obey.', 'verse', 'romans 9:33', {
 			notes: [{ label: '1', text: 'Free will gloss' }],
 			refs: [{ text: 'Esa. 53, 1.' }],
 			noteBlock: 'verse'

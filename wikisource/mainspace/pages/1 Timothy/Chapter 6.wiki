@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Timothy]], Chapter 6
+ | previous = [[../Chapter 5|Chapter 5]]
+ | next     = [[../../2 Timothy|2 Timothy]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=610 to=613 fromsection="1-timothy-ch6" tosection="1-timothy-ch6" />
+</div>
+{{sidenotes end}}

@@ -16,11 +16,11 @@
         },
         {
           "marker": 3,
-          "text": "<i>li. 15. c. 2. civit.</i>"
+          "text": "<i>li.</i> 15. <i>c.</i> 2. <i>civit.</i>"
         },
         {
           "marker": 4,
-          "text": "<i>Epist. 48. and 50.</i>"
+          "text": "<i>Epist.</i> 48. <i>and</i> 50."
         },
         {
           "marker": 5,
@@ -28,7 +28,7 @@
         },
         {
           "marker": 6,
-          "text": "<i>Tract. 11. in Ioan.</i>"
+          "text": "<i>Tract.</i> 11. <i>in Ioan.</i>"
         },
         {
           "marker": 7,
@@ -36,11 +36,11 @@
         },
         {
           "marker": 8,
-          "text": "<i>Tract. 12.</i>"
+          "text": "<i>Tract.</i> 12."
         },
         {
           "marker": 9,
-          "text": "<i>in 4. Gal</i>"
+          "text": "<i>in</i> 4. <i>Gal</i>"
         }
       ]
     }

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Timothy]], Chapter 4
+ | previous = [[../Chapter 3|Chapter 3]]
+ | next     = [[../Chapter 5|Chapter 5]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=601 to=605 fromsection="1-timothy-ch4" tosection="1-timothy-ch4" />
+</div>
+{{sidenotes end}}

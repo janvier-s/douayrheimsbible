@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Corinthians]], Chapter 3
+ | previous = [[../Chapter 2|Chapter 2]]
+ | next     = [[../Chapter 4|Chapter 4]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=457 to=459 fromsection="1-corinthians-ch3" tosection="1-corinthians-ch3" />
+</div>
+{{sidenotes end}}

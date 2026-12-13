@@ -36,6 +36,7 @@ function stripHtml(text: string): string {
 
 function cleanText(text: string): string {
 	return stripHtml(text)
+		.normalize('NFC')
 		.replace(/\[[\d]+\]/g, '')
 		.replace(/  +/g, ' ')
 		.trim();

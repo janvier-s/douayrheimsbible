@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Leviticus]], Chapter 13
+ | previous = [[../Chapter 12|Chapter 12]]
+ | next     = [[../Chapter 14|Chapter 14]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=305 to=308 fromsection="leviticus-ch13" tosection="leviticus-ch13" />
+</div>
+{{sidenotes end}}

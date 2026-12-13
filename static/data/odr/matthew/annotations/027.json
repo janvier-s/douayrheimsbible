@@ -52,7 +52,7 @@
       "notes": [
         {
           "marker": 1,
-          "text": "<i>Catechis. Calv. and Instit. li. 2. 16.</i>"
+          "text": "<i>Catechis. Calv. and Instit. li.</i> 2. 16."
         },
         {
           "marker": 2,
@@ -75,7 +75,7 @@
         },
         {
           "marker": 3,
-          "text": "<i>* to. 1. Concil.</i>",
+          "text": "<i>* to.</i> 1. <i>Concil.</i>",
           "star": true
         },
         {

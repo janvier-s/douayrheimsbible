@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|1 Paralipomenon]], Chapter 25
+ | previous = [[../Chapter 24|Chapter 24]]
+ | next     = [[../Chapter 26|Chapter 26]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=880 to=881 fromsection="1-paralipomenon-ch25" tosection="1-paralipomenon-ch25" />
+</div>
+{{sidenotes end}}

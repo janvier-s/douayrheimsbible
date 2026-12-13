@@ -11,7 +11,8 @@ words of the page their anchor landed on (and the next page) and aligned there.
 
 Known OCR habits are folded before comparing: ſ/s/f, vv/w/vy/vu, u/v, i/j, l for I
 at word start, † read as f/t glued to the next word, hyphen breaks, macrons (vpō = vpon).
-Separate passes report w vs vv (glyph class per witness) and Tesseract's ſ evidence.
+Separate passes report w vs vv (glyph class per witness) and the second OCR's ſ evidence
+(Tesseract's f for ſ; Kraken's own ſ where volume.json has kraken_alto, see cut_ocr_pages).
 Each finding also carries the XML's word at that place (column xml, by context; '' when unsure).
 
 Usage: python3 -I scripts/wikisource/rh.py diff ocr <book> <out_dir>
@@ -22,9 +23,9 @@ without one (Matthew) votes Apple Vision against Tesseract on the sancta scans, 
 """
 from pathlib import Path
 from collections import Counter, defaultdict
-import difflib, json, re, sys
+import difflib, functools, json, re, sys
 
-from . import paths, sources as O
+from . import krakenocr, paths, sources as O
 from .transkribus import tag_margins, PAGE_W
 
 REPO = paths.REPO
@@ -90,6 +91,7 @@ def attested(w):
     return key(clean_ocr(w)) in _ATTESTED
 
 
+@functools.lru_cache(maxsize=1 << 18)
 def ratio(a, b):
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() if a and b else 0.0
 
@@ -153,6 +155,9 @@ def ocr_pages(book, source):
     """[(page id, body, margin)] for the book's argument then its pages. A book without a
     Transkribus split (Matthew) is read on the sancta scans instead: Apple Vision in the 'tk'
     slot, Tesseract in 'ts', page ids 'chapter/n'."""
+    vol_dir = O.volume.load().tk_dir
+    if vol_dir and not (vol_dir / book / 'manifest.json').exists():
+        return cut_ocr_pages(book, source, vol_dir / book)
     if not (O.TK / book / 'manifest.json').exists():
         return scan_ocr_pages(book, source)
     pages = []
@@ -167,6 +172,36 @@ def ocr_pages(book, source):
         if tsv.exists():
             pages.append((m['id'],) + page_streams(tsv, source, m['id']))
     return pages
+
+
+def cut_ocr_pages(book, source, bdir):
+    """ocr_pages on a volume's cut pages without a Transkribus manifest (the 1609 OT, volume.json
+    tk_dir): Apple Vision in the 'tk' slot, Tesseract in 'ts', in print order (sources._order_ot_tsvs),
+    page ids the page stems. Both carry Tesseract's TSV layout, so margins go by the column-edge rule.
+    A volume with Kraken reads (volume.json kraken_alto) puts Kraken in 'ts' instead of Tesseract:
+    its pages are the book's wiki pages (ids 'k<wiki>'), and Vision keeps 'tk', whose boxes are on
+    the cut pages (word_boxes)."""
+    if source == 'ts':
+        kr = kraken_pages(book)
+        if kr:
+            return kr
+    pages = []
+    for tess in O._order_ot_tsvs(book, bdir, sorted(bdir.glob('*.tess.tsv'))):
+        stem = tess.name[:-len('.tess.tsv')]
+        tsv = bdir / f'{stem}{O.VISION}' if source == 'tk' else tess
+        if tsv.exists():
+            pages.append((stem,) + page_streams(tsv, 'ts', stem))
+    return pages
+
+
+def kraken_pages(book):
+    """[(page id, body, margin)] from Kraken for the book's wiki pages (books.json first..last), or []."""
+    vol = O.volume.load()
+    b = O.load_books().get(book) or {}
+    if not vol.kraken_alto or not b.get('first') or not b.get('last'):
+        return []
+    return [(f'k{wiki}',) + page_streams(tsv, 'ts', f'k{wiki}')
+            for wiki, tsv in krakenocr.book_tsvs(b['first'], b['last'], vol)]
 
 
 def scan_ocr_pages(book, source):
@@ -403,10 +438,10 @@ def run(book, out_dir):
                 wv[(sec, ch)]['agree'] += 1
             else:
                 wv[(sec, ch)]['mixed'] += 1
-        # long s: Tesseract reads ſ as f
+        # long s: Tesseract reads ſ as f, Kraken reads ſ
         if ots == 'eq' and len(ts) == len(w) and sec != 'intro':
             for k, (a, b) in enumerate(zip(w, ts)):
-                if a == 's' and b == 'f' and k < len(w) - 1 and w[k + 1:k + 2].isalpha():
+                if a == 's' and b in 'fſ' and k < len(w) - 1 and w[k + 1:k + 2].isalpha():
                     longs.append((loc, w, ts))
                     break
     # insertions both OCRs share (same data gap, same word)

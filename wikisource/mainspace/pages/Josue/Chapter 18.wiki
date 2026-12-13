@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Josue]], Chapter 18
+ | previous = [[../Chapter 17|Chapter 17]]
+ | next     = [[../Chapter 19|Chapter 19]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=522 to=523 fromsection="josue-ch18" tosection="josue-ch18" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Esdras]], Chapter 10
+ | previous = [[../Chapter 9|Chapter 9]]
+ | next     = [[../Chapter 11|Chapter 11]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=1000 to=1001 fromsection="2-esdras-ch10" tosection="2-esdras-ch10" />
+</div>
+{{sidenotes end}}

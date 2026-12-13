@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Matthew]], Chapter 13
+ | previous = [[../Chapter 12|Chapter 12]]
+ | next     = [[../Chapter 14|Chapter 14]]
+ | year     = 1582
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1582 Rhemes New Testament.pdf" from=62 to=66 fromsection="matthew-ch13" tosection="matthew-ch13" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Genesis]], Chapter 39
+ | previous = [[../Chapter 38|Chapter 38]]
+ | next     = [[../Chapter 40|Chapter 40]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=141 to=142 fromsection="genesis-ch39" tosection="genesis-ch39" />
+</div>
+{{sidenotes end}}

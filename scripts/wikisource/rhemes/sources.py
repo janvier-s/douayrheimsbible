@@ -10,7 +10,7 @@ For each page we keep the body lines: lines wide enough to be the text column
 from pathlib import Path
 import functools, hashlib, json, os, re
 
-from . import paths
+from . import paths, volume
 
 SCAN = Path.home() / 'facsimiles/ocr-2026-11-12/sancta-scan'
 IMG = Path.home() / 'facsimiles/sancta'
@@ -19,9 +19,12 @@ TK = Path.home() / 'facsimiles/transkribus/pages'
 
 
 def xml_path():
-    """A16049.xml (EEBO-TCP, literal ſ): RHEMES_XML if set, else the original-douay-rheims-nt repo's copy."""
+    """TEI XML (literal ſ): RHEMES_XML if set, else volume.json xml_path, else the 1582 NT repo copy."""
     env = os.environ.get('RHEMES_XML')
-    return Path(env) if env else Path.home() / 'Documents/Bible-n-stuff/original-douay-rheims-nt/A16049.xml'
+    if env:
+        return Path(env)
+    vp = volume.load().xml_path
+    return vp if vp else Path.home() / 'Documents/Bible-n-stuff/original-douay-rheims-nt/A16049.xml'
 
 
 @functools.lru_cache(maxsize=2)
@@ -35,7 +38,10 @@ def xml_text():
 
 def load_books(repo=None):
     """Per-book run table from books.json: first/last wiki page, ornaments flag, golden flag."""
-    return json.loads(((Path(repo) / paths.BOOKS_JSON.relative_to(paths.REPO)) if repo else paths.BOOKS_JSON).read_text())
+    bj = paths.BOOKS_JSON
+    if repo and bj.is_relative_to(paths.REPO):  # a volume outside the repo (RHEMES_VOLUME=/abs/path) is read as is
+        bj = Path(repo) / bj.relative_to(paths.REPO)
+    return json.loads(bj.read_text())
 
 
 def manifest():
@@ -140,8 +146,13 @@ def body_lines(words, page_width, edge=None):
                         boxes=[(w['left'], w['top'], w['width'], w['height']) for w in body]))
     body = [l for l in out if l['right'] - l['left'] > 0.40 * page_width and l['conf'] > 45]
     body.sort(key=lambda l: l['top'])
-    if body and re.search(r'ACCORD|GOSPEL|CHA|EPISTLE|ACTES|APOCALYPSE', ' '.join(body[0]['words']), re.I) \
-            and len(body[0]['words']) <= 8:
+    if body and re.search(
+        r'ACCORD|GOSPEL|CHA|EPISTLE|ACTES|APOCALYPSE|GENESIS|EXODVS|LEVITICVS|NVMBERS|DEVTERONOM|'
+        r'IOSVE|IVDGES|RVTH|KINGES|PARALIPOM|ESDRAS|TOBIAS|IVDITH|ESTHER|IOB|PSALM|PROVERB|'
+        r'ECCLESIAST|CANTICLE|VVISDOM|ISAIAS|IEREMIAS|LAMENT|BARVCH|EZECHIEL|DANIEL|OSEE|IOEL|'
+        r'AMOS|ABDIAS|IONAS|MICHEAS|NAHVM|HABACVC|SOPHONIAS|AGGEVS|ZACHARIAS|MALACHIAS|MACHAB',
+        ' '.join(body[0]['words']), re.I
+    ) and len(body[0]['words']) <= 8:
         body = body[1:]
     return body
 
@@ -201,25 +212,124 @@ def catchword(words, page_width):
     return w['text']
 
 
-def transkribus_pages(book):
+def _tk_dir(tk_dir=None):
+    return Path(tk_dir) if tk_dir is not None else (volume.load().tk_dir or TK)
+
+
+def _order_ot_tsvs(book, bdir, tsvs):
+    """Order OT per-page TSVs by printed page number using the volume's TEI XML <pb n="..."/> spans.
+
+    Guards against mis-sorted local scan splits (e.g., genesis-026/027 holding printed pp. 34-35)."""
+    xp = xml_path()
+    if not xp.exists():
+        return tsvs
+    try:
+        from . import xmlspan
+        s, e = xmlspan.span(_read(xp), book)
+    except (ValueError, OSError):
+        return tsvs
+    chunk = _read(xp)[s:e]
+    # Exclude a standalone Argument div (handled by argument_page), but keep a shared first page
+    # when body_of_book begins on the same <pb> as the Argument (e.g. 4 Kings p. 760).
+    body_m = re.search(r'<div\b[^>]*\btype="body_of_book"[^>]*>', chunk)
+    if body_m:
+        after_body = chunk[body_m.start():]
+        first_pb = re.search(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', after_body)
+        lead_words = re.findall(r'[a-z]{5,}', re.sub(r'<[^>]+>', ' ', after_body[:first_pb.start()] if first_pb else after_body).lower())
+        if len(lead_words) >= 10:
+            prev_pbs = list(re.finditer(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', chunk[:body_m.start()]))
+            chunk = chunk[prev_pbs[-1].start():] if prev_pbs else chunk
+        else:
+            chunk = after_body
+    parts = re.split(r'<pb\b[^>]*\bn="(\d+)"[^>]*/>', chunk)
+    if len(parts) < 3:
+        return tsvs
+    # Index sequentially so duplicate misprinted page numbers (e.g. Leviticus 261, 261) don't collide
+    xml_pages = [
+        set(re.findall(r'[a-z]{5,}', re.sub(r'<[^>]+>', ' ', parts[k + 1]).lower()))
+        for k in range(1, len(parts), 2)
+    ]
+    if not xml_pages:
+        return tsvs
+    by_slot, lost = {}, {}
+    for idx, tsv in enumerate(tsvs):
+        stem = tsv.name[:-len('.tess.tsv')]
+        vis = bdir / f'{stem}.vision.tsv'
+        txt = tsv_text(vis) if vis.exists() else tsv_text(tsv)
+        ws = set(re.findall(r'[a-z]{5,}', txt.lower()))
+        best_slot, best_s = max(((slot, len(ws & xws)) for slot, xws in enumerate(xml_pages)), key=lambda x: x[1])
+        # Drop stray scans from other books (or Argument pages) that don't match any body page
+        if best_s < 8:
+            continue
+        prev = by_slot.get(best_slot)
+        if prev is None or best_s > prev[0]:
+            if prev is not None:
+                lost[prev[1]] = prev[2]
+            by_slot[best_slot] = (best_s, idx, tsv)
+        else:
+            lost[idx] = tsv
+    if len(by_slot) < len(xml_pages) // 2:
+        return tsvs
+    kept = {v[1] for v in by_slot.values()}
+    # A scan that lost its slot to a neighbour but sits between two kept scans is a real page whose
+    # <pb> the XML merged or duplicated (2 Paralipomenon scan 011): keep it, in file order.
+    keep_extra = {i for i in lost if i - 1 in kept and i + 1 in kept and 0 < i < len(tsvs) - 1}
+    from .overrides import SCAN_KEEP  # a scan the matching drops though it is the page (a page shared with the next book)
+    keep_extra |= {i for i in range(len(tsvs)) if i not in kept and (book, tsvs[i].name[:-len('.tess.tsv')]) in SCAN_KEEP}
+    dropped = sorted(set(lost) - keep_extra)
+    if dropped:  # the page guard in generate.py fails the run if this shifts the pages
+        import sys
+        sys.stderr.write(f'{book}: scan order dropped {", ".join(lost[i].name for i in dropped)} '
+                         '(its text best matches an XML page another scan holds)\n')
+    if not keep_extra:
+        return [by_slot[slot][2] for slot in sorted(by_slot)]
+    return [t for i, t in enumerate(tsvs) if i in kept or i in keep_extra]
+
+
+def _wide_edge(words, page_width):
+    """The left edge of the page's full lines. In the Psalms the commentary under a verse starts left of
+    the verse column, so the recurring word start (body_lines) can cut its lines short."""
+    lefts = sorted(line['left'] for line in body_lines(words, page_width, edge=0))
+    return lefts[len(lefts) // 10] if lefts else None
+
+
+def transkribus_pages(book, tk_dir=None, wide_edge=False):
     """Pages of one book from the Transkribus split, in strip order.
 
-    Words in TSV blocks 90/91 were tagged as left/right margin by the splitter;
-    they are kept out of the body lines but still count for the catchword."""
+    Supports both NT manifest.json layout (~/facsimiles/transkribus/pages/<book>) and
+    OT per-page numbered TSV layout (<book>-001.tess.tsv + .vision.tsv + .jpg)."""
     import json
+    tk = _tk_dir(tk_dir)
+    bdir = tk / book
     pages = []
-    for m in json.loads((TK / book / 'manifest.json').read_text()):
-        tsv = TK / book / f"{m['id']}.tsv"
+    mf = bdir / 'manifest.json'
+    if mf.exists():
+        for m in json.loads(mf.read_text()):
+            tsv = bdir / f"{m['id']}.tsv"
+            words = read_tsv(tsv)
+            width = read_page_width(tsv) or max((w['left'] + w['width'] for w in words), default=1)
+            body = body_lines([w for w in words if w['block'] < 90], width, edge=m.get('edge'))
+            img = bdir / f"{m['id']}.jpg"
+            if img.exists():
+                mark_indents(body, img, width)
+            chs = [int(m['id'].split('/')[0])] if m['src'] == 'sancta' else []
+            pages.append(dict(chapters=chs, src=f"{book}/{m['id']}", pdf=m.get('pdf'), body=body,
+                              text=(bdir / f"{m['id']}.txt").read_text(errors='replace'),
+                              catch=catchword(words, width)))
+        return pages
+    tsvs = _order_ot_tsvs(book, bdir, sorted(bdir.glob('*.tess.tsv')))
+    for tsv in tsvs:
+        stem = tsv.name[:-len('.tess.tsv')]
         words = read_tsv(tsv)
         width = read_page_width(tsv) or max((w['left'] + w['width'] for w in words), default=1)
-        body = body_lines([w for w in words if w['block'] < 90], width, edge=m.get('edge'))
-        img = TK / book / f"{m['id']}.jpg"
+        body = body_lines(words, width, edge=_wide_edge(words, width) if wide_edge else None)
+        img = bdir / f'{stem}.jpg'
         if img.exists():
             mark_indents(body, img, width)
-        chs = [int(m['id'].split('/')[0])] if m['src'] == 'sancta' else []
-        pages.append(dict(chapters=chs, src=f"{book}/{m['id']}", pdf=m.get('pdf'), body=body,
-                          text=(TK / book / f"{m['id']}.txt").read_text(errors='replace'),
-                          catch=catchword(words, width)))
+        vis = bdir / f'{stem}.vision.tsv'
+        txt = tsv_text(vis) if vis.exists() else tsv_text(tsv)
+        pages.append(dict(chapters=[], src=f'{book}/{stem}', pdf=None, body=body,
+                          text=txt, catch=catchword(words, width)))
     return pages
 
 
@@ -228,6 +338,8 @@ def book_pages(book, source=None):
     import os
     if (source or os.environ.get('WS_OCR', 'tesseract')) == 'transkribus':
         return transkribus_pages(book)
+    if (source or os.environ.get('WS_OCR')) == 'kraken':  # written by rhemes/kraken_tsv.py
+        return transkribus_pages(book, Path.home() / 'facsimiles/kraken-spike/ot2/tsv', wide_edge=True)
     pages = []
     for ch, n, tsv, txt, also in scan_pages(book):
         words = read_tsv(tsv)

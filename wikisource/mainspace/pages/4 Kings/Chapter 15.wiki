@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|4 Kings]], Chapter 15
+ | previous = [[../Chapter 14|Chapter 14]]
+ | next     = [[../Chapter 16|Chapter 16]]
+ | year     = 1609
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1609 Doway Old Testament.pdf" from=811 to=814 fromsection="4-kings-ch15" tosection="4-kings-ch15" />
+</div>
+{{sidenotes end}}

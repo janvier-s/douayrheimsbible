@@ -1,4 +1,5 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|of controversies.}}|}}</noinclude>auncient Doctors. 614 marg. The people may not iudge of the {{ls}}en{{ls}}e of Scriptures, or of their Pa{{ls}}tors expo{{ls}}itions. 344. The comfort and profite of Chri{{ls}}tian Cathol. men in reading and hearing the Scriptures. 344. 419 marg. 592. Vvhat they finde in {{ls}}earching the Scriptures. 230. Not only Scriptures. but tradition al{{ls}}o. 622. marg. 559. 592. 279 marg. 678 marg. 717 marg. The Apo{{ls}}tles and Churches precepts. 336 marg. See ''Tradition.'' The Churches order in reading the Scriptures in her diuine Seruice. See CHVRCH.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|of controversies.}}|}}</noinclude>{{div col|cols=2|width=8em|gap=1.8em}}
+auncient Doctors. 614 marg. The people may not iudge of the {{ls}}en{{ls}}e of Scriptures, or of their Pa{{ls}}tors expo{{ls}}itions. 344. The comfort and profite of Chri{{ls}}tian Cathol. men in reading and hearing the Scriptures. 344. 419 marg. 592. Vvhat they finde in {{ls}}earching the Scriptures. 230. Not only Scriptures. but tradition al{{ls}}o. 622. marg. 559. 592. 279 marg. 678 marg. 717 marg. The Apo{{ls}}tles and Churches precepts. 336 marg. See ''Tradition.'' The Churches order in reading the Scriptures in her diuine Seruice. See CHVRCH.
 
 ''Secte'' taken {{ls}}ometime in good part, but novv in the euil. 373. 362 marg.
 
@@ -20,5 +21,7 @@
 
 ''Tongues.'' Praiers in an vnknovven tōgue. See ''Praiers.'' The 14 chap. of the fir{{ls}}t to the Corinthians explicated concerning tongues. 460. The Prote{{ls}}tants vaine boa{{ls}}ting of tongues. 457 marg. The three principal tongues in the title of the Cro{{ls}}{{ls}}e of Chri{{ls}}t. 271 marg. The holy Scriptures mo{{ls}}t conueniently pre{{ls}}erued in them. ibid.
 
-''Traditions'' not written. 559. at large. 413. 414. 476. 612. 653. 279 marg. 353. 451. 454. 43. 106. 464 marg. 695. 591 marg. Apo{{ls}}tolical traditions. 413. 414. 451. 476. 559. 560. 612. 464 marg. Particular traditiōs of the Apo{{ls}}tles. the Lent. 12. 145 marg. the admini{{ls}}tration of the B. Sacrament. 451. 454. a commemoration & inuocation of Saincts in the Ma{{ls}}{{ls}}e. ibid. praier for the dead. ibid. and 560. mingling water with wine. ibid. Baptizing of infantes. 559. the Apo{{ls}}tles Creede. 560. See other particular traditions, pag. 454. 559. ''Pater''<noinclude>{{continues|''no{{ls}}ter''}}
+''Traditions'' not written. 559. at large. 413. 414. 476. 612. 653. 279 marg. 353. 451. 454. 43. 106. 464 marg. 695. 591 marg. Apo{{ls}}tolical traditions. 413. 414. 451. 476. 559. 560. 612. 464 marg. Particular traditiōs of the Apo{{ls}}tles. the Lent. 12. 145 marg. the admini{{ls}}tration of the B. Sacrament. 451. 454. a commemoration & inuocation of Saincts in the Ma{{ls}}{{ls}}e. ibid. praier for the dead. ibid. and 560. mingling water with wine. ibid. Baptizing of infantes. 559. the Apo{{ls}}tles Creede. 560. See other particular traditions, pag. 454. 559. ''Pater''
+
+{{div col end}}<noinclude>{{continues|''no{{ls}}ter''}}
 {{sidenotes end}}</noinclude>

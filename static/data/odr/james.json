@@ -15,7 +15,7 @@
         },
         {
           "marker": "◦",
-          "text": "<i>Ia. 1.</i>"
+          "text": "<i>Ia.</i> 1."
         }
       ]
     },
@@ -29,7 +29,7 @@
         },
         {
           "marker": 2,
-          "text": "<i>Euseb. li. 2. hist. c. 22.</i>"
+          "text": "<i>Euseb. li.</i> 2. <i>hist. c.</i> 22."
         }
       ]
     }
