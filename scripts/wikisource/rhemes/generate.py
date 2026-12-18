@@ -1226,6 +1226,16 @@ def render_verse(v, ch, run=None):
         raw = raw[:start] + '‖ ' + raw[start:]
     refs = [r for r in v.get('cross_refs', []) if r.get('source') != 'sancta']
     notes = {n['label']: n for n in v.get('notes', [])}
+    # One note, a second printed mark: `marks_after` lists words of the verse after which the print sets
+    # the note's mark again, with no second margin note (Prov 30:16 'but ∷ the fyre', Isaias 46:1 'BEL ∷ is broken,').
+    for n in v.get('notes', []):
+        for snip in n.get('marks_after', ()):
+            hits = [m.end() for m in re.finditer(r'(?<![^\W\d_])' + re.escape(snip) + r'(?![^\W\d_])', raw)]
+            if len(hits) != 1:
+                raise ValueError(f'ch {ch} v {v.get("verse")}: marks_after {snip!r} found {len(hits)} times (needs 1)')
+            mark = '* ' if n.get('star') else '{{sup|∷}} '
+            j = hits[0] + len(raw[hits[0]:]) - len(raw[hits[0]:].lstrip())
+            raw = raw[:j] + mark + raw[j:]
     variants = set(re.findall(r'<na>\[(\d+)\]</na>\s*(?:<i>)?<alt>', raw))
 
     # Notes keyed by a margin letter (a, b, c, d) never take ∷ (the letter replaces ∷).
