@@ -243,3 +243,37 @@ def test_infer_needs_one_json_reading_and_one_corpus_form():
     assert I.infer(g('tith●s', []), lex)[0] is None              # no JSON reading
     assert I.infer(g('c. 1●.', ['2']), lex)[0] is None           # citation numbers are never inferred
     assert I.infer(g('t⁂s', ['ithe']), lex)[0] is None           # word gaps are not inferred
+
+
+def _tsv(path, words):
+    hdr = 'level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n'
+    rows = ''.join(f'5\t1\t1\t1\t{i}\t1\t{x}\t{y}\t40\t30\t90\t{t}\n' for i, (x, y, t) in enumerate(words, 1))
+    path.write_text(hdr + rows, encoding='utf-8')
+    return str(path)
+
+
+def test_pagemap_reads_the_running_head_number_only(tmp_path):
+    from rhemes.xmlgaps import pagemap as PM
+    head = _tsv(tmp_path / 'a.tsv', [(100, 40, 'THE'), (1400, 42, '112'), (100, 300, '23'), (100, 2000, 'end')])
+    body = _tsv(tmp_path / 'b.tsv', [(100, 40, 'PSALME'), (100, 900, '23'), (100, 2000, 'end')])
+    assert PM.head_number(head) == 112
+    assert PM.head_number(body) is None
+
+
+def test_pagemap_offset_is_the_mode_and_maps_every_file():
+    from rhemes.xmlgaps import pagemap as PM
+    # Psalms: the split leaves out the preface, so file 1 is page 15; misprinted heads are outvoted
+    heads = {1: 15, 2: 16, 3: 9, 4: 18, 5: None, 6: 224, 7: 21}
+    assert PM.offset(heads) == 14
+    pm = PM.build(heads, 7)
+    assert pm[15] == 1 and pm[19] == 5 and pm[21] == 7 and len(pm) == 7
+    assert PM.build({1: 15, 2: 90}, 2) is None          # no settled offset: keep books.json
+    assert PM.build(heads, 2, page_offset=4)[19] == 1
+
+
+def test_fileno_prefers_a_pagemap_over_the_books_json_offset(monkeypatch):
+    from rhemes.xmlgaps import fill as F
+    monkeypatch.setitem(F.BOOKS, 'zz-book', {'first': 3, 'last': 20})
+    monkeypatch.setitem(F._PM, 'zz-book', {15: 1, 16: 2})
+    assert F.fileno('zz-book', 15) == 1
+    assert F.fileno('zz-book', 10) == 8                 # outside the map: the plain offset

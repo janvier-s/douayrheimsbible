@@ -42,4 +42,4 @@ Ledger each difference in `wikisource/1609-douai-ot-vol1/fixes/<book>.jsonl`, th
 
 A `reason="duplicate"` gap (one of EEBO's duplicated page images) explains itself. Explain any other gap you leave in `wikisource/1609-douai-ot-vol1/xml-gaps-explained.tsv` (`book <TAB> pb <TAB> token <TAB> reason`). `rh.py status` warns about every book of the volume with an unexplained gap in its XML span.
 
-`pagemaps/` maps a PDF page to its split-file number for the books where the plain offset from `books.json` drifts.
+`pagemaps/` maps a PDF page to its split-file number for the books where the plain offset from `books.json` drifts. `xml-gaps pagemap --books …` reads each split file's running-head page number and prints where the split really starts; `--write` saves the map for a book whose split skips pages (a preface or argument page no chapter touches) and has no map yet.

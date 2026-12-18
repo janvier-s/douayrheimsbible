@@ -16,6 +16,8 @@ apply each stage's rows before running the next.
   apply FILE [--write] [--show]  check FILE's rows (wordfix format), print what they do, and with --write write the XML
                        when no row is refused and the result is NFC, parses, and leaves the gaps outside
                        the run's books as they were
+  pagemap [--write]    the page each OCR split file shows, from its running-head number; --write saves
+                       pagemaps/pagemap-BOOK.json for a book whose split does not start on its books.json first page
   status               open gaps per book, each with its explanation from <volume>/xml-gaps-explained.tsv;
                        exits 1 while a gap is unexplained
 Options: --books defaults to every book of books.json for status; --work defaults to
@@ -198,7 +200,7 @@ def cmd_status(raw, sp):
 
 def main(argv):
     if not argv or argv[0] in ('-h', '--help') or argv[0] not in (
-            'extract', 'align', 'vote', 'infer', 'crops', 'apply', 'status'):
+            'extract', 'align', 'vote', 'infer', 'crops', 'apply', 'status', 'pagemap'):
         print(__doc__)
         return 2
     xml, raw, sp, work = load(argv)
@@ -207,6 +209,10 @@ def main(argv):
         return cmd_status(raw, sp)
     if cmd == 'apply':
         return cmd_apply(xml, raw, sp, argv)
+    if cmd == 'pagemap':
+        from . import pagemap
+        pagemap.cmd(sp, argv)
+        return 0
     os.makedirs(work, exist_ok=True)
     if cmd == 'extract':
         from .gaps import summary
