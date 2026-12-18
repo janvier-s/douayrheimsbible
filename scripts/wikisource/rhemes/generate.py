@@ -15,7 +15,7 @@ from pathlib import Path
 from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, psalter, sources, text, volume
 from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
-                        SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, CREND_AT, CATCHWORDS, SPLIT_WORDS,
+                        SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, NOTE_MARKS, NOTE_MARK_KEEP, CREND_AT, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, ARGUMENT_ON_TITLE_PAGE, TRAILING_OPENINGS, TITLE_INTROS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED,
                         CROSS_PAGE_MERGE, ANNOT_IN_VERSE)
 
@@ -1290,6 +1290,11 @@ def render_verse(v, ch, run=None):
         side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
             return tag + '{{' + side + '|' + n['text'] + '}}'
+        nmode = NOTE_MARKS.get((book_name, ch))
+        if nmode == 'letters' and lbl.isalpha():
+            return '{{sup|' + lbl + '}} ' + tag + '{{' + side + '|' + f"''{lbl}'' " + n['text'] + '}} '
+        if nmode == 'bare' and (book_name, ch, v['verse'], lbl) not in NOTE_MARK_KEEP:
+            return tag + '{{' + side + '|' + n['text'] + '}} '
         if lbl in lettered:
             return tag + '{{' + side + '|' + n['text'] + '}} '
         nt = n['text'] if n['text'].lstrip().startswith('∷') else '∷ ' + n['text']

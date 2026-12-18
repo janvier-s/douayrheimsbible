@@ -1249,3 +1249,12 @@ SPLIT_NOTES = {
     ('4-kings', 819): 'but when the',
     ('4-kings', 825): 'by like',
 }
+
+
+# How the print marks a book's glosses where it is not the generic ∷ (1610 Proverbs, survey 2026-12-18):
+# 'letters' = an italic letter in the text and the same letter before the margin note (ch 1, 2, 3, 5);
+# 'bare' = the side topics of ch 10-29: margin note, no mark in the text, except the NOTE_MARK_KEEP glosses
+# (A11777 n="::", 15:1, 16:1, 22:1) and the starred ones, which keep their mark.
+NOTE_MARKS = {**{('proverbs', c): 'letters' for c in (1, 2, 3, 5)},
+              **{('proverbs', c): 'bare' for c in range(10, 30)}}
+NOTE_MARK_KEEP = {('proverbs', 15, 1, '1'), ('proverbs', 16, 1, '1'), ('proverbs', 22, 1, '1')}
