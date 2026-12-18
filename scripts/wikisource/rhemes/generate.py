@@ -1286,7 +1286,7 @@ def render_verse(v, ch, run=None):
         if unstarred and lbl.isdigit() and ITALIC_REF.match(n.get('text', '')):
             return tag + '{{MINNER|' + f"''{n['text']}''" + '}}'
         if (book_name, ch, v['verse'], lbl) in STAR_NOTES or n.get('star'):  # the print's * in the text, note in the inner margin
-            return tag + '{{MINNER|' + star_text(n['text']) + '}}* '
+            return tag + '{{MINNER|' + margin_star(n['text'], run) + '}}* '
         side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
         if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
             return tag + '{{' + side + '|' + n['text'] + '}}'
@@ -1366,8 +1366,15 @@ def commentary_paragraph(chap_verses, ch, anchor, run=None):
 
 def star_text(t):
     """A starred note's margin text: the print repeats the * at its head ('* a peece of braſſe.',
-    '* A wonderful thing', '* Sandalia.'; owner 2026-12-05; the 1582 NT too). Text that already has it is left alone."""
+    '* A wonderful thing', '* Sandalia.'; owner 2026-12-05; OT only, see margin_star). Text that already has it is left alone."""
     return t if re.match(r'\s*(?:<i>)?\s*\*', t) else '* ' + t
+
+
+def margin_star(t, run=None):
+    """A starred note's margin text by volume: the 1609/1610 OT repeats the * at its head (star_text);
+    the 1582 NT does not (39 of 40 notes checked on the scans, 2026-12-18: pp. 32-160 margin strips,
+    and pp. 49, 68, 71, 74). A note whose own text begins with a printed * keeps it."""
+    return star_text(t) if run is not None and run.vol.unstarred_refs else t
 
 
 def note_paragraph(v, ch, run=None):
@@ -1425,7 +1432,7 @@ def render_annotation(a, ch=None, ai=None, run=None):
         # or upright leading numerals ("1. <i>Cor.</i> 7.", "18, 1. 21, 36.")
         if (re.match(r'\s*(?:\* |[a-z] )?(?:\(?\d+[.,:;]?\s*)*<i>', n['text'])
                 or re.fullmatch(r'\s*(?:\* )?\d+,\s*\d[\d.,:;\s]*', n['text'])) and (book_name, ch, ai, k) not in OUTER_NOTES:
-            return f'⟦mn:{k}⟧' + '{{MINNER|' + (star_text(n['text']) if n.get('star') else n['text']) + '}}' + ('* ' if n.get('star') else '')
+            return f'⟦mn:{k}⟧' + '{{MINNER|' + (margin_star(n['text'], run) if n.get('star') else n['text']) + '}}' + ('* ' if n.get('star') else '')
         return f'⟦mn:{k}⟧' + '{{MOUTER|' + n['text'] + '}}'
 
     # the margin marker sits outside the text line: no space before it ahead of punctuation ("ground</i> <mn>[3]</mn>.")
