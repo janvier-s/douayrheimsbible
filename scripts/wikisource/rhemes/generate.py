@@ -1295,6 +1295,8 @@ def render_verse(v, ch, run=None):
         # OT compound <na>(c)[1]</na> often pairs an outer gloss (c) with a numeric Scripture citation ([1])
         if unstarred and lbl.isdigit() and ITALIC_REF.match(n.get('text', '')):
             return tag + '{{MINNER|' + f"''{n['text']}''" + '}}'
+        if n.get('star') and n.get('unmarked'):  # the * only at the note's head, none in the text, note outside (3 Kings 10:12, p. 748)
+            return tag + '{{MOUTER|' + margin_star(n['text'], run) + '}}'
         if (book_name, ch, v['verse'], lbl) in STAR_NOTES or n.get('star'):  # the print's * in the text, note in the inner margin
             return tag + '{{MINNER|' + margin_star(n['text'], run) + '}}* '
         side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
