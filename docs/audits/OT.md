@@ -41,11 +41,11 @@ No page is posted yet. Book status: [BOOKS.md](../../wikisource/1610-douai-ot-vo
 
 ### XML gaps
 
-`rh.py xml-gaps status` (2026-12-18): 145 gap tokens open, 125 unexplained.
+`rh.py xml-gaps status` (2026-12-18): 12 gap tokens open, 11 explained, 1 unexplained.
 
-- **101 unexplained outside Psalms** (Proverbs has none). The usual cause is a crop tile that misses or clips the gap, mostly margin notes and single words; these are not marked unreadable. Proposed patch: place the tiles from the wiki-keyed Kraken ALTO line that holds the gap's neighbouring words (report: `~/facsimiles/push-2026-12-18/report.md`). Whole-word rows not applied: Ecclesiasticus 397, Isaias 460, Jeremie 572, Osee 816, Micheas 851.
-- **Psalms: 33 open (24 unexplained).** They need margin strips at 1.4x placed by hand.
-- 4 Esdras: the 4 left are EEBO duplicate page images, not lost text.
+- **Unexplained:** Ezechiel p. 709 "See ●. 39.": the note was not found on the scan.
+- **Explained:** Psalms 4 and 4 Esdras 4 (EEBO duplicate page images, no lost text), Ecclesiasticus 2 (pp. 416 and 418, cut off at the scan edge), Jeremie 1 (p. 581, blurred).
+- **Lower-confidence reads, for a later look:** "ſo cerly" (p. 816), "1 contended" (p. 951), "Patriarc." (c or e), "Gods" (faint s), "1. Not leaue" (p. 36; the print has "1.").
 
 ### ſh
 
@@ -54,20 +54,16 @@ The sweep is applied (`d53e3f55`, `6cb8d799`). The words read as "?" (cut or mis
 ### Psalms
 
 - 13:1a1 "ſomtimes" and "ſo endleſſe": the print is damaged.
-- **Annotation titles:** 14:1a1 The/the, 50:19a3 ſacrifice/Sacrifice, 77:40a1 final stop or "?" (lemma line not found); 49:14a1, the print has "23." before the lemma and the ledger refuses the edit.
-- **Preface:** about 40 rows with mislocated crops, and its margin notes (rows "LEFT" in `~/facsimiles/push-2026-12-18/rb-log.tsv`).
-- 98:6 note 1 "q. 23. in leuit." has no marker in the verse, so it never reaches the page.
-- **Kraken candidates worth a crop** (the rest of the 184 rows are OCR noise): 160 keper/Care (p. 301), 163 that/Heare not (p. 307), 178 and/Salomon (p. 315), 118/177 not/nor, 117 eſpecially/eſpecialy, 116 yongmen/youngmen, 153 offſprings/ofſprings, 171 things/thinges.
 
 ### Proverbs
 
 - 64 Kraken rows with no XML match (`~/facsimiles/kraken-spike/ot2/proverbs/triage.tsv`), mostly OCR noise.
+- The 26 Kraken findings the XML confirms are applied (`1be152d6`).
 - Generator warnings: a long foot margin note on 278 and 314 (`SPLIT_NOTES`), and a word-count ratio of 0.77 on 313.
 
 ### Other books
 
 - **Isaias 32:1:** the second printed mark of the note falls across a page break.
-- **Ecclesiastes 11:3 note c:** the XML has a gap; the note is in the margin of p. 332, not read.
 - **Words not applied as likely garble or a shared misread, not read on the scan:**
   - Isaias: `iſles` for `ashes` (1:31), `lewes`, `hingdom`, `thal`, `ſpitit`, `yineyard`, `inhatiter`, `obl on`, `mighreſt`.
   - Jeremie: `ſlaughter` (7:32, 46:21), `Gods grace` (XML `God`), `Neregel` (39:13), `eielids runne` (9:18), `diſtreſſe` (13:12 note b), `Aëlam` (49:36).
