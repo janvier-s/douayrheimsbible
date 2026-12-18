@@ -1,0 +1,3 @@
+# Gaps left in a book's XML span on purpose: book<TAB>pb<TAB>token (as rh.py xml-gaps shows it)<TAB>reason. Read by rh.py xml-gaps status and rh.py status.
+psalms	209	t●s	damaged print (crop gx2.jpg g29, psalms-195): "diuers ſo t s alſo of Idolatrie", the letter is lost (the word is ſortes); 2026-12-18
+psalms	148	●	nothing legible on the print between "ſleepeth :" and "as a" (crop gx2.jpg g27, psalms-134); 2026-12-18
