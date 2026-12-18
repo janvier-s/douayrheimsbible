@@ -222,7 +222,7 @@
         },
         {
           "verse": 13,
-          "text": "and in the midst of the seven candlesticks of gold, one <cr>[1]</cr> like to the Son of man, vested in a <na>[2]</na> priestly garment to the foot, and girded about near to the paps with a girdle of gold.",
+          "text": "and in the midst of the seven candlesticks of gold, one <na>[2]</na> like to the Son of man, vested in a <cr>[1]</cr> priestly garment to the foot, and girded about near to the paps with a girdle of gold.",
           "has_annotation": true,
           "lemmas": [
             [
@@ -2976,7 +2976,7 @@
           "text": "<cr>[1]</cr> And he was clothed with a garment sprinkled with blood: and his name is called, <na>[2]</na> <sc>The Word of God</sc>.",
           "cross_refs": [
             {
-              "text": "Esa. 63. 1."
+              "text": "Esa. 63, 1."
             }
           ],
           "notes": [

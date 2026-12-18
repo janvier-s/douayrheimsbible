@@ -1190,17 +1190,18 @@
         },
         {
           "verse": 6,
-          "text": "For vvhy did Chriſt, vvhen vve as yet vvere <na>[1]</na> c <na>[2]</na> vveake, according to the time die for the impious?",
+          "text": "For vvhy did Chriſt, <na>[1]</na> vvhen vve as yet vvere c <na>[2]</na> vveake, according to the time die for the impious?",
           "notes": [
             {
               "label": "1",
-              "text": "ἀσθενῶν · The Heretikes falſely tranſlate, <i>of no ſtrength</i>, to take avvay al free wil. <i>No. Teſt.</i> 1580.",
-              "kind": "gloss"
+              "text": "<i>ἀσθενῶν</i>",
+              "kind": "word",
+              "unmarked": true
             },
             {
               "label": "2",
-              "text": "<i>c ἀσθενεῖς</i>",
-              "kind": "word"
+              "text": "c The Heretikes falſely tranſlate, <i>of no ſtrength</i>, to take avvay al free wil. <i>No. Teſt.</i> 1580.",
+              "kind": "gloss"
             }
           ]
         },
