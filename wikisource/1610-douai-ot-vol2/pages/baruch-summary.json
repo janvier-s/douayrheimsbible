@@ -1,0 +1,90 @@
+{
+	"stats": {
+		"intro:words": 491,
+		"summary:words": 214,
+		"summary:word:one": 12,
+		"summary:extra:both": 2,
+		"verse:words": 5092,
+		"verse:word:one": 182,
+		"summary:word:both-unattested": 1,
+		"verse:word:both-unattested": 1,
+		"verse:word:both": 1,
+		"summary:missing:both": 31
+	},
+	"mstats": {
+		"note:gloss:items": 23,
+		"note:gloss:word:both": 2,
+		"cross_ref:items": 10
+	},
+	"quality": {
+		"tk": {
+			"eq": 4260,
+			"del": 603,
+			"merge": 636,
+			"sub": 190,
+			"split": 108
+		},
+		"ts": {
+			"eq": 5627,
+			"merge": 56,
+			"split": 50,
+			"sub": 34,
+			"del": 30
+		}
+	},
+	"wv": {
+		"note:gloss|1": {
+			"agree": 5
+		},
+		"note:gloss|2": {
+			"agree": 3
+		},
+		"note:gloss|3": {
+			"agree": 2
+		},
+		"note:gloss|4": {
+			"agree": 1
+		},
+		"note:gloss|5": {
+			"agree": 1
+		},
+		"note:gloss|6": {
+			"agree": 7
+		},
+		"summary|1": {
+			"agree": 2
+		},
+		"summary|3": {
+			"agree": 5
+		},
+		"summary|5": {
+			"agree": 1
+		},
+		"summary|6": {
+			"agree": 2
+		},
+		"verse|1": {
+			"agree": 41
+		},
+		"verse|2": {
+			"agree": 58
+		},
+		"verse|3": {
+			"agree": 56
+		},
+		"verse|4": {
+			"agree": 43
+		},
+		"verse|5": {
+			"agree": 18
+		},
+		"verse|6": {
+			"agree": 129
+		}
+	},
+	"longs": 2,
+	"longs_ex": [
+		["3:sum", "because", "becauſe"],
+		["3:sum", "Christ.", "Chriſt."]
+	]
+}

@@ -1,0 +1,70 @@
+{
+	"stats": {
+		"intro:words": 328,
+		"intro:word:one": 2,
+		"intro:word:both-unattested": 1,
+		"verse:words": 3388,
+		"verse:word:one": 86,
+		"verse:word:both-unattested": 2,
+		"verse:word:both": 1,
+		"verse:missing:both": 2
+	},
+	"mstats": {
+		"note:gloss:items": 178,
+		"note:gloss:word:both": 4,
+		"note:gloss:notfound": 2
+	},
+	"quality": {
+		"tk": {
+			"eq": 2978,
+			"split": 42,
+			"del": 309,
+			"merge": 306,
+			"sub": 81
+		},
+		"ts": {
+			"eq": 3620,
+			"del": 37,
+			"sub": 25,
+			"merge": 18,
+			"split": 16
+		}
+	},
+	"wv": {
+		"intro|arg": {
+			"agree": 6
+		},
+		"note:gloss|1": {
+			"agree": 6
+		},
+		"note:gloss|3": {
+			"agree": 8,
+			"mixed": 1,
+			"w->vv": 1
+		},
+		"note:gloss|4": {
+			"agree": 7
+		},
+		"note:gloss|5": {
+			"agree": 3,
+			"w->vv": 1
+		},
+		"verse|1": {
+			"agree": 32
+		},
+		"verse|2": {
+			"agree": 62
+		},
+		"verse|3": {
+			"agree": 37
+		},
+		"verse|4": {
+			"agree": 52
+		},
+		"verse|5": {
+			"agree": 34
+		}
+	},
+	"longs": 0,
+	"longs_ex": []
+}

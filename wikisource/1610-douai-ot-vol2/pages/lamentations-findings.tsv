@@ -1,0 +1,15 @@
+cls	conf	sec	loc	occ	data	tk	ts	xml	modern	page	box	ctx
+word	both-unattested	intro	arg:0	1	Ieruſalem	Ierafalem	Ieraſalem	Ieruſalem		lamentations-001	457,598,194,59	brought into captiuitie, and [Ieruſalem] was deſolate, Ieremie the
+word	both-unattested	verse	1:18	0	yong	pong	pong	pong	like-data	lamentations-002	694,2182,100,54	my virgins, and my [yong] men are gone into
+word	both-unattested	verse	2:4	0	daughter	daughrer	daughrer	daughter	like-data	lamentations-003	970,1720,178,59	the tabernacle of the [daughter] of Sion, he hath
+word	both	verse	3:50	0	our	out	out	our	like-data	lamentations-007	405,1594,69,42	was no reſt: Til [our] Lord regarded and looked
+missing	both	verse	2:6		-	Our	Our	furie.	has-ocr-word	lamentations-003	1406,2222,83,36	the indignation of his [furie.] Our Lord hath reiected, + Our
+missing	both	verse	2:17		-	Our	Our	Lord	has-ocr-word	lamentations-005	385,157,104,104	haue ſene it. Our [Lord] hath done the thinges + Our
+word	both	note:gloss	1:4/note1	0	Daleth.	Deleth.	Deleth.		?			 [Daleth.] 
+word	both	note:gloss	1:8/note1	0	Heth.	Beth.	Beth.		?			 [Heth.] 
+word	both	note:gloss	1:9/note1	0	Teth.	Beth.	Beth.		?			 [Teth.] 
+word	both	note:gloss	3:26/noteg	0	geue.	geuc.	geuc.	geue.	?			Which God wil [geue.] 
+w_for_vv	both	note:gloss	3:65/noteo	0	Wherwith	::VVherwith	::VVherwith					Wherwith thou afflicteſt the wicked,
+w_for_vv	both	note:gloss	5:6/notec	0	We	VVe	VVe					We haue put ourſelues to worke and trauel in ſtrange countri
+margin_notfound	both	note:gloss	5:21/noteg		As Iere. 31. <i>v.</i> 18. and S. Auguſtin li. de Gratia. & lib. arb. c. 1. 4. &c.	0.36	0.42					
+margin_notfound	both	note:gloss	5:22/noteh		Hauing ſo ſeuerly puniſhed vs, we beſeech thee now to ceaſe from more.	0.41	0.50					

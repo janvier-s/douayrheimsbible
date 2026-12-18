@@ -1,0 +1,22 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||651}}</noinclude><section begin="lamentations-ch1" />{{c|{{x-larger|THE THRENES,}}}}
+{{c|{{|that is to {{ls}}ay,}}}}
+{{c|{{xx-larger|THE LAMENTATIONS}}}}
+{{c|{{x-larger|OF IEREMIE THE PROPHET.}}}}
+
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
+
+{{verse|chapter=1|verse=1|align=float}}{{dropinitial|H}}O{{sc|w}} {{sup|∷}} {{outside R|∷ Aleph.}} {{sup|∷}} {{outside R|∷ The mi{{ls}}erable change in Ieru{{ls}}alem made the beholders a{{ls}}tonied.}} doeth the citie ful of people, {{ls}}itte {{ls}}olitarie: how is the ladie of the Gentiles become as a widow: the prince{{ls}}{{ls}}e of prouinces is made tributarie?
+
+{{verse|chapter=1|verse=2|align=float}}† {{sup|∷}} {{outside R|∷ Beth.}} Weeping she hath wept in the night, and her teares are on her cheekes: there is none to comfort her of al her deare ones: al her freindes haue de{{ls}}pi{{ls}}ed her, and are become her enimies.
+
+{{verse|chapter=1|verse=3|align=float}}† {{sup|∷}} {{outside R|∷ Ghimel.}} Iudas is {{sup|∷}} {{outside R|∷ Some Iewes {{ls}}eing their bretheren ledde captiues into Babylon, went into Ægypt, but there al{{ls}}o were in mi{{ls}}erie.}} gone into tran{{ls}}migration becau{{ls}}e of affliction, and the multitude of bondage: she hath dwelt among the Gentiles, neither hath she found re{{ls}}t: al her per{{ls}}ecuters haue apprehended her within the {{ls}}traites.
+
+{{verse|chapter=1|verse=4|align=float}}† {{sup|∷}} {{outside R|∷ Daleth.}} The waies of Sion mourne, becau{{ls}}e there are none that come to the {{ls}}olemnitie: al her gates are de{{ls}}troyed: her prie{{ls}}tes {{ls}}ighing: her virgins loth{{ls}}ome, and her{{ls}}elf is oppre{{ls}}{{ls}}ed with bitternes.
+
+{{verse|chapter=1|verse=5|align=float}}† {{sup|∷}} {{outside R|∷ He.}} Her aduer{{ls}}aries are made {{sup|∷}} {{outside R|∷ It is a de{{ls}}olate mi{{ls}}erie when enimies obtaine dominion.}} in the head, her enemies are enriched: becau{{ls}}e our Lord hath {{ls}}poken vpon her for the multitude of her iniquities: her litle ones are led into captiuitie, before the face of the afflicter.
+
+{{verse|chapter=1|verse=6|align=float}}† {{sup|∷}} {{outside R|∷ Vau.}} And from the daughter of Sion al her beautie is departed: her princes are become as {{sup|∷}} {{outside R|∷ Fleing from place to place to {{ls}}eeke relife.}} rammes not fynding pa{{ls}}tures: and they are gone without {{ls}}trength before the face of the pur{{ls}}ewer.
+
+{{verse|chapter=1|verse=7|align=float}}† {{sup|∷}} {{outside R|∷ Zain.}} Ieru{{ls}}alem hath remembred the dayes of her affliction, and preuarication of al her thinges worthie to be de{{ls}}yred, which she had from the daies of old, when her people fel in the enimies hand, and there was no helper: the enemies haue {{ls}}ene her, and haue {{ls}}corned her {{ls}}abbathes.
+{{nop}}<section end="lamentations-ch1" /><noinclude>{{continues|Ieru{{ls}}alem}}
+{{sidenotes end}}</noinclude>
