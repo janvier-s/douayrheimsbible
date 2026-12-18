@@ -467,7 +467,7 @@
             {
               "label": "1",
               "text": "MAGNIFICAT at Euenſong.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -600,7 +600,7 @@
             {
               "label": "1",
               "text": "BENEDICTVS at Laudes.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -920,7 +920,7 @@
             {
               "label": "1",
               "text": "NVNC DIMITTIS at Complin.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -3338,7 +3338,7 @@
             {
               "label": "2",
               "text": "The TRANSFIGVRATION.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -3979,7 +3979,7 @@
             {
               "label": "2",
               "text": "The Goſpel vpō the 3 Sunday in Lent.",
-              "kind": "gloss"
+              "kind": "lectionary"
             }
           ],
           "xrefs": [
@@ -5934,7 +5934,7 @@
           "text": "And as it came to paſſe in the <cr>[1]</cr> daies of Noé, ſo ſhal it be alſo in the daies of the Sonne of man.",
           "cross_refs": [
             {
-              "text": "* Gen. 7, 5."
+              "text": "Gen. 7, 5."
             }
           ]
         },
@@ -6495,7 +6495,7 @@
             {
               "label": "1",
               "text": "PALME SVNDAY.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -6589,7 +6589,7 @@
             {
               "label": "2",
               "text": "MVNDAY",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -6634,7 +6634,7 @@
             {
               "label": "2",
               "text": "TVESDAY.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -6986,7 +6986,7 @@
             {
               "label": "1",
               "text": "TVESDAY night.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ]
         },
@@ -7224,7 +7224,7 @@
             {
               "label": "2",
               "text": "MAVNDY Thurſday.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -7511,7 +7511,7 @@
             {
               "label": "1",
               "text": "THVRSDAY night.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -7660,7 +7660,7 @@
             {
               "label": "2",
               "text": "GOOD FRIDAY.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
@@ -7976,7 +7976,7 @@
             {
               "label": "2",
               "text": "EASTER DAY.",
-              "kind": "gloss"
+              "kind": "head"
             },
             {
               "label": "3",
@@ -8281,7 +8281,7 @@
             {
               "label": "1",
               "text": "ASCENSION DAY.",
-              "kind": "gloss"
+              "kind": "head"
             }
           ],
           "xrefs": [
