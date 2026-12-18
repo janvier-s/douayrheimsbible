@@ -268,13 +268,12 @@ export const KNOWN_UNBOUND: ReadonlySet<string> = new Set([
 	'genesis 15 summary marker †'
 ]);
 
-/** The 11 notes no marker references, as `${ref} note ${token}`. */
+/** The 10 notes no marker references, as `${ref} note ${token}`. */
 export const KNOWN_UNREFERENCED: ReadonlySet<string> = new Set([
 	'1-corinthians 14 article[0] note 8',
 	'acts endMatter[0] note 1',
 	'matthew intro[1] note 1',
 	'matthew intro[1] note 2',
-	'psalms 98:6 note 1',
 	'romans ann 8:30 note 2',
 	'romans ann 8:38 note 2',
 	'romans ann 9:14 note ◦',

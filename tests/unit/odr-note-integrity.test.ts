@@ -120,7 +120,9 @@ describe('ODR verse note integrity', () => {
 				30,
 				15,
 				'e',
-				'Concupiscence of the flesh, and of the eyes. Envy, Luxury, Avarice, and Ambition.'
+				// The print has two margin notes here: "Envy, Luxury, Avarice, and Ambition." is
+				// gloss f of verse 16 (split in 890c9d6f, 2026-12-18; checked below).
+				'Concupiscence of the flesh, and of the eyes.'
 			]
 		];
 
@@ -135,6 +137,11 @@ describe('ODR verse note integrity', () => {
 			// The marker itself is genuine here and must survive.
 			expect(verse.text).toContain(`<na>(${label})</na>`);
 		}
+
+		const v16 = books['../../static/data/odr/proverbs.json']
+			.chapters!.find((c) => c.chapter === 30)!
+			.verses!.find((v) => v.verse === 16)!;
+		expect(v16.notes?.map((n) => n.text)).toEqual(['Envy, Luxury, Avarice, and Ambition.']);
 	});
 
 	it("Genesis 16:3's annotation notes remain intact in their own sidecar", () => {

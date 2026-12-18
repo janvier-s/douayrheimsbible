@@ -164,7 +164,8 @@ describe('bindMarkers', () => {
 describe('the known-defect list', () => {
 	it('holds exactly the measured irregularities', () => {
 		expect(KNOWN_UNBOUND.size).toBe(16);
-		expect(KNOWN_UNREFERENCED.size).toBe(11);
+		// 11 before Psalm 98:6's unmarked gloss became a cross_ref (f8d6bd35, 2026-12-18).
+		expect(KNOWN_UNREFERENCED.size).toBe(10);
 		expect(KNOWN_DUPLICATE_VERSE.size).toBe(0);
 	});
 
@@ -201,8 +202,8 @@ describe('the known-defect list', () => {
 
 	it('allows a listed unreferenced note', () => {
 		const notes = [{ label: '1', text: 'x' }];
-		const r = bindMarkers('no marker here', notes, 'verse', 'psalms 98:6');
-		expect(() => assertOnlyKnownDefects(r, notes, 'psalms 98:6')).not.toThrow();
+		const r = bindMarkers('no marker here', notes, 'verse', 'acts endMatter[0]');
+		expect(() => assertOnlyKnownDefects(r, notes, 'acts endMatter[0]')).not.toThrow();
 	});
 
 	it('rejects an unlisted unreferenced note', () => {

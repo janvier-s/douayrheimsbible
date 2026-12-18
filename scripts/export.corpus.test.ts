@@ -175,7 +175,9 @@ describe('the corpus markup', () => {
 		// 2,240 before 1 Cor 16:20 and 2 Cor 13:11 c notes left cross_refs in odr, as in odr-original (2026-12-18).
 		// 2,238 before Matt 22:23's merged citation was split in two, as in the 1582 print pp. 90-91 (2026-12-18).
 		// 2,239 before Luke 9:49's Sancta-only "Mark 9, 39" was removed (not in the 1582 print p.193; 2026-12-18).
-		expect(crossRefs).toHaveLength(2238);
+		// 2,238 before Psalm 98:6's margin citation "q. 23. in leuit." moved from an unmarked gloss
+		// note to a cross_ref, as in the print p.181 (f8d6bd35, 2026-12-18).
+		expect(crossRefs).toHaveLength(2239);
 		// 43,797 before b2e0381c: +220 Sancta cross_refs and +1 title, less the 156
 		// annotation continuation parts it joined (1,677 to 1,521 annotations) and 3 notes.
 		// 43,877 before 13 chapters were re-divided to the 1609/1582 printing (net +6 verses;
@@ -202,7 +204,8 @@ describe('the corpus markup', () => {
 		// 43,958 before the 1 Cor 16:20 and 2 Cor 13:11 odr cross_refs became c notes (-2 blocks; 2026-12-18).
 		// 43,956 before Matt 22:23's citation was split in two as in the 1582 print (+1 block; 2026-12-18).
 		// 43,957 before Luke 9:49's Sancta-only "Mark 9, 39" was removed (-1 block; 2026-12-18).
-		expect(blocks).toHaveLength(43956);
+		// 43,956 before Psalm 98:6's margin citation became a cross_ref (+1 block; f8d6bd35, 2026-12-18).
+		expect(blocks).toHaveLength(43957);
 	});
 
 	it('names exactly one block per ref', () => {
@@ -352,7 +355,7 @@ describe('the corpus markup', () => {
 		expect(doubled).toEqual([]);
 	});
 
-	it('leaves exactly 11 notes unreferenced', () => {
+	it('leaves exactly 10 notes unreferenced', () => {
 		let unreferenced = 0;
 		for (const b of blocks)
 			unreferenced += bindMarkers(b.text, b.notes, b.block, b.ref).unreferenced.length;
@@ -361,7 +364,8 @@ describe('the corpus markup', () => {
 		// 21 before 3 Kings 6:38, Acts 15:41, Apoc 20:15 and Rom 10:16 got their markers (2026-12).
 		// 17 before the stray verse notes Rom 9:33, 1 Pet 5:14 and 1 John 4:21 (copies of annotation text) were removed (2026-12-18).
 		// 14 before the stray verse notes Matt 16:28, John 1:51 and John 21:25 (copies of annotation margin notes) were removed in d57918a9 (2026-12-18).
-		expect(unreferenced).toBe(11);
+		// 11 before Psalm 98:6's unmarked gloss became a cross_ref (f8d6bd35, 2026-12-18).
+		expect(unreferenced).toBe(10);
 	});
 
 	it('strips to prose with no angle bracket surviving', () => {
