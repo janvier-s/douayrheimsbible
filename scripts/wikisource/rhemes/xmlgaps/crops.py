@@ -8,7 +8,9 @@ import re
 
 from PIL import Image, ImageDraw, ImageFont
 
+from .. import krakenocr
 from . import fill as F
+from . import krakenloc
 
 LINE_H = 64      # target pixel height of a text line in the tile
 MAXW = 1500      # collage width
@@ -103,6 +105,8 @@ def locate_in(g, part):
 
 
 def img_of(p):
+    if p.endswith(krakenocr.SUFFIX):
+        return krakenloc.image_of(p)
     return re.sub(r'(\.vision|\.tess)?\.tsv$', '.jpg', p)
 
 
@@ -127,6 +131,10 @@ def tile(p, rows, k):
         c = c.resize((int(c.width * 150 / c.height), 150), Image.LANCZOS)
     if c.width > MAXW // 2:
         c = c.resize((MAXW // 2, int(c.height * (MAXW // 2) / c.width)), Image.LANCZOS)
+    return label(c, k)
+
+
+def label(c, k):
     out = Image.new('RGB', (c.width, c.height + 22), 'white')
     out.paste(c, (0, 22))
     d = ImageDraw.Draw(out)
@@ -157,8 +165,14 @@ def pack(tiles, outdir):
     return len(sheets)
 
 
+def kraken_tile(g, k):
+    """The tile from the Kraken line holding the gap's neighbouring words, or None."""
+    x = krakenloc.locate(g)
+    return tile(x[0], x[1], k) if x else None
+
+
 def word_tile(g, k):
-    """A word-targeted tile for a voted gap row: the OCR box a vote found, else the word locator, else a line window."""
+    """A word-targeted tile for a voted gap row (after kraken_tile): the OCR box a vote found, else the word locator, else a line window."""
     from . import crops2
     loc = None
     if g.get('boxes'):

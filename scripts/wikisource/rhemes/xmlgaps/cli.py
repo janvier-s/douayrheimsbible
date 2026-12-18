@@ -116,10 +116,16 @@ def cmd_infer(raw, sp, work):
     print(f'infer: {len(rows)} rows -> {work}/c-infer.tsv')
 
 
+def todo_row(g, k, how, n):
+    from .fill import widen
+    old, _ = widen(g, g['tok'], g['tok'])
+    guess = ' / '.join(c[0] for c in (g.get('cand') or [])[:3])
+    return (g['book'], g['pb'], old, '', f'tile #{k} {how}; note: {n["text"][:80]}; JSON: {guess or "-"}')
+
+
 def cmd_crops(raw, sp, work, argv):
     from . import crops as C
     from . import notecrops as NC
-    from .fill import widen
     G = voted(raw, sp, work)
     out = os.path.join(work, 'crops')
     os.makedirs(out, exist_ok=True)
@@ -129,23 +135,32 @@ def cmd_crops(raw, sp, work, argv):
         gs = [byid[i] for i in n['ids']]
         k = len(tiles) + 1
         t, how = None, ''
+        kt = [C.kraken_tile(g, k + j) for j, g in enumerate(gs)]
+        if all(x is not None for x in kt):
+            for j, (g, x) in enumerate(zip(gs, kt)):
+                tiles.append(x)
+                todo.append(todo_row(g, k + j, 'kraken', n))
+            continue
         if n['is_note']:
+            from . import krakenloc as K
+            strip = K.margin_strip(n, k)
+            if strip is not None:
+                t, how = strip, 'strip'
+        if t is None and n['is_note']:
             b = NC.band(n)
             if b:
                 t, how = NC.band_tile(b[0], b[1], b[2], f'#{k} {n["book"]} {n["pb"]} [band]'), 'band'
             else:
                 t, flag = NC.note_tile(n, k, '--columns' in argv)
                 how = 'note' + flag
-        else:
+        elif t is None:
             t = C.word_tile(gs[0], k)
             how = 'word'
         if t is None:
             missed.append(n); continue
         tiles.append(t)
         for g in gs:
-            old, _ = widen(g, g['tok'], g['tok'])
-            guess = ' / '.join(c[0] for c in (g.get('cand') or [])[:3])
-            todo.append((g['book'], g['pb'], old, '', f'tile #{k} {how}; note: {n["text"][:80]}; JSON: {guess or "-"}'))
+            todo.append(todo_row(g, k, how, n))
     n_sheets = C.pack(tiles, out)
     W.write_rows(os.path.join(out, 'todo.tsv'), todo)
     for n in missed:
