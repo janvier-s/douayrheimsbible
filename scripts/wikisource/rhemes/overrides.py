@@ -703,7 +703,7 @@ CATCHWORDS = {
     ('2-paralipomenon', 924): 'CHAP.', ('2-paralipomenon', 926): "''yeares''",
               ('1-esdras', 964): 'lettes', ('1-esdras', 966): 'rub,', ('1-esdras', 968): 'CHAP.',
               ('1-esdras', 972): 'ment', ('1-esdras', 979): 'nations',
-              ('judges', 547): 'toward', ('2-esdras', 996): 'CHAP.', ('2-esdras', 982): 'THE', ('1-esdras', 955): "3. ''Reg.''", ('1-esdras', 956): 'mentes:', ('1-esdras', 958): 'Contrari-', ('1-esdras', 959): 'heauen', ('1-esdras', 961): 'red,',
+              ('judges', 547): 'toward', ('2-esdras', 996): 'CHAP.', ('1-esdras', 982): 'THE', ('1-esdras', 955): "3. ''Reg.''", ('1-esdras', 956): 'mentes:', ('1-esdras', 958): 'Contrari-', ('1-esdras', 959): 'heauen', ('1-esdras', 961): 'red,',
               ('1-esdras', 962): 'admonished',
               ('john', 242): 'ſion', ('john', 243): 'THE', ('john', 245): 'the', ('john', 247): 'CHAP. II.', ('john', 249): 'to',
               ('john', 251): 'led.', ('john', 252): 'CHAP.', ('john', 253): 'band.', ('john', 254): 'haue', ('john', 256): 'AFTER', ('john', 259): 'that', ('john', 260): 'to',
@@ -987,6 +987,10 @@ SPLIT_SUMMARIES = {
 # the next book opens with the rest above its title. `split_note`: a margin note that runs across the
 # page break, as in SPLIT_NOTES (the previous book's last page also needs that SPLIT_NOTES entry).
 TRAILING_ARGUMENTS = {
+    # 1609 p. 962 (wiki 982): the whole Argument of Nehemias stands under 1 Esdras 10; 2 Esdras opens with its title
+    # roman=0: the Vol. 1 data's <i> spans are the print's roman ones (as on write_argument's pages); default 1 (Vol. 2)
+    '1-esdras': dict(next='2-esdras', cut=None, notes=4, roman=0,
+                     lines=[('x-larger', 'THE ARGVMENT OF THE BOOKE'), ('larger', 'OF NEHEMIAS.')]),
     # 1610 (Vol. 2), the cut from the XML <pb>: `intro` is the next book's intro (default 0); cut None, the whole
     # Argument stands on the previous book's last page and the next book opens with its title
     'ecclesiastes': dict(next='canticle-of-canticles', cut='the twelue tribes', notes=4,           # pp. 333-334
@@ -1018,6 +1022,8 @@ TRAILING_ARGUMENTS = {
 # with chapter_pages, a section and subpage of its own ("<book>-essay<last chapter + 1>", titled in mainspace.json).
 # Their <i> runs are kept as in an article.
 END_MATTERS = {
+    # 1609 p. 988 (wiki 1008): under the last verse of Nehemias, a rule and the note that 3-4 Esdras follow the Machabees
+    '2-esdras': dict(heads=[], close="{{rule|100%}}\n\n{{c|{{larger|THE THIRD, AND FOVRTH BOOKES OF ESDRAS, WITH THE PRAYER OF MANASSES, ''folow after the'' MACHABEES.}}}}"),
     # pp. 1110-1114 (wiki 1130-1134); the volume closes under a double rule
     'job': dict(heads=[[('x-larger', 'A BRIEF RECAPITVLATION'), ('larger', 'of this ſtrange and ſacred hiſtorie.')]],
                 close='{{rule|80%}}\n\n{{c|{{larger|THE END OF THE FIRST TOME.}}}}'),

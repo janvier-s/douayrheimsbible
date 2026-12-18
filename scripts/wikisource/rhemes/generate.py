@@ -635,7 +635,7 @@ def trailing_rest_paras(prev_book, data_dir, run=None):
     _, _, rest, carried = trailing_argument(prev_book, data_dir, run=run)
     if not rest['text'].strip():  # the whole Argument stood on the previous book's last page (cut None)
         return []
-    paras = render_argument_paras(rest, 1, argument_mark(rest['notes'], run=run), run=run)
+    paras = render_argument_paras(rest, TRAILING_ARGUMENTS[prev_book].get('roman', 1), argument_mark(rest['notes'], run=run), run=run)
     paras[0] = re.sub(r"^\{\{dropinitial\|([^}]*)\}\}('')?", r"\2\1", paras[0])  # no drop initial mid-Argument
     if carried:
         paras[0] = '<noinclude>{{MOUTER|' + finish(carried, run=run) + '}}</noinclude>' + paras[0]  # joined on the page before
@@ -1106,7 +1106,7 @@ def build_stream(book, ann, run=None, openings=True):
     elif book_name in TRAILING_ARGUMENTS:
         head, first, _, _ = trailing_argument(book_name, data_dir, run=run)
         ch_num = book['chapters'][-1]['chapter']
-        paras = render_argument_paras(first, 1, argument_mark(first['notes'], run=run), run=run)
+        paras = render_argument_paras(first, TRAILING_ARGUMENTS[book_name].get('roman', 1), argument_mark(first['notes'], run=run), run=run)
         for k, p_ in enumerate(paras):
             tt_p = tokens_of((SEC + head + '\n\n' if k == 0 else '') + p_, ch=ch_num, kind='ann')
             tt_p[0]['block'] = True
