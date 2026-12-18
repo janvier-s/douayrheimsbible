@@ -1670,7 +1670,8 @@
             },
             {
               "marker": 94,
-              "text": "<i>Iudic. 3.</i>"
+              "text": "<i>Iudic. 3.</i>",
+              "star": true
             },
             {
               "marker": 95,
@@ -2181,18 +2182,12 @@
       "verses": [
         {
           "verse": 1,
-          "text": "BVT <na>[1]</na> the Queene of <na>(a)</na> Saba alſo hauing heard the fame of Salomon, in the name of our Lord came to proue him, in hard propoſitions.",
+          "text": "BVT the Queene of <na>(a)</na> Saba alſo hauing heard the fame of Salomon, in the name of our Lord came to proue him, in hard propoſitions.",
           "notes": [
             {
               "label": "a",
               "text": "Part of Arabia is called Saba, nere to Iurie. but this Saba is beyond Arabia, as S. Hierom teſtifieth <i>in Eſaia.</i> 60. <i>li.</i> 17. it ſemeth to be in Æthiopia. for our Sauiour ſaith <i>Mat</i> 12. <i>The quene of the South came frō the endes of the earth, to heare the vviſdom of Salomon</i>.",
               "kind": "gloss"
-            },
-            {
-              "label": "1",
-              "text": "A wonderful thing, that a Quene vpon fame of a mans wiſdom traueled ſo farre to heare him ſpeake, and to ſee his gouernment, but it was Gods inſpiration, to ſignifie by this figure, that the Church of Chriſt ſhould be gathered of the Gentiles in al nations. Kiges, Quenes & moſt potent Princes alſo ſubmitting themſelues to Chriſt. <i>Iſaie.</i> 49.",
-              "kind": "gloss",
-              "star": true
             }
           ]
         },
@@ -2245,7 +2240,15 @@
         },
         {
           "verse": 12,
-          "text": "And the king made of the thyine trees the porches of the houſe of our Lord, and of the kinges houſe and harpes & vials for the ſingers: there wete not ſuch thyine trees brought, nor ſeen vntil this preſent daye.)"
+          "text": "And the king made of the thyine trees the porches of the houſe of our Lord, and of the kinges houſe and harpes & vials for the ſingers: there wete not ſuch <na>[1]</na> thyine trees brought, nor ſeen vntil this preſent daye.)",
+          "notes": [
+            {
+              "label": "1",
+              "text": "A wonderful thing, that a Quene vpon fame of a mans wiſdom traueled ſo farre to heare him ſpeake, and to ſee his gouernment, but it was Gods inſpiration, to ſignifie by this figure, that the Church of Chriſt ſhould be gathered of the Gentiles in al nations. Kiges, Quenes & moſt potent Princes alſo ſubmitting themſelues to Chriſt. <i>Iſaie.</i> 49.",
+              "kind": "gloss",
+              "star": true
+            }
+          ]
         },
         {
           "verse": 13,
