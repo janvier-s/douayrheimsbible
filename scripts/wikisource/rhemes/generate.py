@@ -1277,6 +1277,10 @@ def render_verse(v, ch, run=None):
         if not n or lbl in np_labels:  # set in the paragraph after the verse (note_paragraph)
             return ''
         tag = f'⟦na:{lbl}⟧'
+        # A table_only note comes from the lectionary table, not the margin: nothing on the page
+        # (print margins empty at 1 Cor 12:27 p. 484, 2 Cor 10:17 p. 516, 2 Tim 2:8 p. 616, 3:10 p. 619)
+        if n.get('table_only'):
+            return tag
         # A variant reading (the note anchored to an <alt> span) is set in the inner
         # margin with no mark: the print's ` ' around the words are the mark
         # (checked on the scans: 14:3, 19:4, 23:25).
@@ -1288,7 +1292,7 @@ def render_verse(v, ch, run=None):
         if (book_name, ch, v['verse'], lbl) in STAR_NOTES or n.get('star'):  # the print's * in the text, note in the inner margin
             return tag + '{{MINNER|' + margin_star(n['text'], run) + '}}* '
         side = 'MINNER' if n.get('kind') == 'word' or (book_name, ch, v['verse'], lbl) in INNER_NOTES else 'MOUTER'
-        if n.get('kind') in ('lectionary', 'head') or n.get('unmarked') or n.get('table_only'):
+        if n.get('kind') in ('lectionary', 'head') or n.get('unmarked'):
             return tag + '{{' + side + '|' + n['text'] + '}}'
         nmode = NOTE_MARKS.get((book_name, ch))
         if nmode == 'letters' and lbl.isalpha():
