@@ -336,14 +336,15 @@ describe('the corpus markup', () => {
 		expect(doubled).toEqual([]);
 	});
 
-	it('leaves exactly 17 notes unreferenced', () => {
+	it('leaves exactly 14 notes unreferenced', () => {
 		let unreferenced = 0;
 		for (const b of blocks)
 			unreferenced += bindMarkers(b.text, b.notes, b.block, b.ref).unreferenced.length;
 		// 26 before b2e0381c, which gave acts ann 8:38 and romans ann 8:38 their markers.
 		// 23 before James intro[0] note ◦ and John 21:25 note 2 were bound (2026-11-24).
 		// 21 before 3 Kings 6:38, Acts 15:41, Apoc 20:15 and Rom 10:16 got their markers (2026-12).
-		expect(unreferenced).toBe(17);
+		// 17 before the stray verse notes Rom 9:33, 1 Pet 5:14 and 1 John 4:21 (copies of annotation text) were removed (2026-12-18).
+		expect(unreferenced).toBe(14);
 	});
 
 	it('strips to prose with no angle bracket surviving', () => {
