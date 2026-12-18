@@ -20272,7 +20272,7 @@
         },
         {
           "verse": 6,
-          "text": "Moyses and Aaron in his <na>(f)</na> Priests: and Samuel among them that invocate his name: They invocated our Lord <na>(g)</na> and he heard them:",
+          "text": "Moyses and Aaron in his <na>(f)</na> Priests: and Samuel among them that invocate his name: They invocated our Lord <na>(g)</na> and he heard them: <cr>[1]</cr>",
           "notes": [
             {
               "label": "f",
@@ -20280,14 +20280,14 @@
               "kind": "gloss"
             },
             {
-              "label": "1",
-              "text": "q. 23. in Levit.",
-              "kind": "gloss"
-            },
-            {
               "label": "g",
               "text": "By example of their praying and obtaining; the Psalmist confirmeth his prophecy, that Priests of the new Testament shall pray, and obtain mercy of Christ for the Church.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "q. 23. in Levit."
             }
           ]
         },

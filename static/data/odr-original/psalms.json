@@ -20277,7 +20277,7 @@
         },
         {
           "verse": 6,
-          "text": "Moyſes, and Aaron in his <na>(f)</na> prieſtes: and Samuel among them, that inuocate his name: They inuocated our Lord <na>(g)</na> and he heard them:",
+          "text": "Moyſes, and Aaron in his <na>(f)</na> prieſtes: and Samuel among them, that inuocate his name: They inuocated our Lord <na>(g)</na> and he heard them: <cr>[1]</cr>",
           "notes": [
             {
               "label": "f",
@@ -20285,14 +20285,14 @@
               "kind": "gloss"
             },
             {
-              "label": "1",
-              "text": "q. 23. in leuit.",
-              "kind": "gloss"
-            },
-            {
               "label": "g",
               "text": "By example of their praying and obtaining, the Pſalmiſt confirmeth his prophecie, that Prieſtes of the new Teſtament ſhal pray, and obtaine mercie of Chriſt for the Church.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "q. 23. in leuit."
             }
           ]
         },
