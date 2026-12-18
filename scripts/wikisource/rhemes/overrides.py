@@ -73,7 +73,7 @@ ARGUMENT_TITLES = {('psalms', 1): [('x-larger', 'PROEMIAL ANNOTATIONS'), ('large
 ARGUMENT_BREAKS = {'proverbs': ["''Al fiue''"],  # 1610 p. 268 opens a paragraph
                    'daniel': ['wordes: Wheras'],  # 1610 p. 770
                    # 1610 pp. 4-14, the Proemial Annotations (Kraken's first line of each page)
-                   'psalms': ['not diuers Authores, but', ('Catullus, and Cerenus,', 'Cerenus', 2), "he)'' al greatnes",
+                   'psalms': ['not diuers authores, but', ('Catullus, and Cerenus,', 'Cerenus', 2), "he)'' al greatnes",
                               'was none before, and prophecied', 'manie admirable and miraculous', 'application of ſome ſpecial part',
                               'exactly tranſlated, yet the number', ('It conioyneth the whole', 'conioyneth', 3),
                               'inſtruments praiſing God. Likewiſe', ('often alteration, yet', 'alteration', 6), 'forme (as S. Ierom'],
