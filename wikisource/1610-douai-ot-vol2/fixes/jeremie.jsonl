@@ -39,7 +39,7 @@
 {"id": "jeremie-30-23-kr1", "target": ["odr-original"], "loc": "jeremie 30:23", "old": "it shal light", "new": "it ſhal light", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
 {"id": "jeremie-31-9-kr1", "target": ["odr-original"], "loc": "jeremie 31:9", "old": "in weeping:", "new": "in weepeing:", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
 {"id": "jeremie-32-7-kr1", "target": ["odr-original"], "loc": "jeremie 32:7", "old": "vnto thee my", "new": "vnto the my", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
-{"id": "jeremie-32-27-kr1", "target": ["odr-original"], "loc": "jeremie 32:27", "old": "al flesh:", "new": "al fleſh:", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
+{"id": "jeremie-32-27-kr1", "target": ["odr-original"], "loc": "jeremie 32:27", "old": "al flesh:", "new": "al fleſh:", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12", "superseded_by": "jeremie-32-27-flesh-roundsh"}
 {"id": "jeremie-33-17-noted-kr1", "target": ["odr-original"], "loc": "jeremie 33:17/noted", "old": "Church, shal haue", "new": "Church, ſhal haue", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
 {"id": "jeremie-35-2a1-kr1", "target": ["odr-original"], "loc": "jeremie 35:2a1", "old": "good works of", "new": "good workes of", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
 {"id": "jeremie-35-2a1-kr2", "target": ["odr-original"], "loc": "jeremie 35:2a1", "old": "Ionadab. Which,", "new": "Ionadab. VVhich,", "evidence": "print: A11777.xml and the Kraken read agree", "date": "2026-12-12"}
