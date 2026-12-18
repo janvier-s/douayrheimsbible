@@ -520,7 +520,8 @@ def update_manifest(out_dir: Path, manifest_path: Path) -> None:
             txt = (out_dir / f"{p}.wiki").read_text()
             sha1 = textmod.page_sha1(txt)
             ent = manifest.get(str(p), {})
-            ent["sha1"] = sha1
+            if not ent.get("revid"):  # posted pages keep the posted-text hash (rh.py status)
+                ent["sha1"] = sha1
             ent["source"] = "frozen"
             ent.setdefault("status", "pending")
             manifest[str(p)] = ent

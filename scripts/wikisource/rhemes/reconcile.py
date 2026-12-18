@@ -16,7 +16,7 @@ import unicodedata
 from pathlib import Path
 from typing import NamedTuple
 
-from . import paths
+from . import paths, text
 from .sources import load_books, ocr_by_page
 from . import sources
 from . import volume
@@ -118,18 +118,15 @@ def write_pages(book, gen, pages, manifest, rng=None):
     return written
 
 
-def mark_status(pages, manifest, base):
-    """status = changed when the page text differs from the live-equal commit base (pagequality ignored).
-    base is the volume's live_base (volume.json): a commit whose pages all equal live."""
-    if not base and any((Path(pages) / f'{k}.wiki').exists() for k in manifest):
-        raise SystemExit(f'no live_base in {Path(pages).parent / "volume.json"}: set it to a commit whose pages equal live')
+def mark_status(pages, manifest):
+    """status = changed when a posted page (one with a revid) no longer matches the manifest sha1,
+    the hash of the text last posted (pagequality ignored). Never-posted pages are left alone."""
     changes = {}
     for key, ent in manifest.items():
         f = Path(pages) / f'{key}.wiki'
-        if not f.exists():
+        if not f.exists() or not ent.get('revid'):
             continue
-        r = subprocess.run(['git', '-C', str(pages), 'show', f'{base}:./{key}.wiki'], capture_output=True, text=True)
-        status = 'changed' if r.returncode or norm(r.stdout) != norm(f.read_text()) else 'posted'
+        status = 'posted' if text.page_sha1(f.read_text()) == ent.get('sha1') else 'changed'
         if ent.get('status') != status:
             ent['status'] = status
             changes[int(key)] = status
@@ -174,7 +171,7 @@ def cmd_status(write=False):
         vol = volume.load(MANIFEST.parent)
         if vol.name == '1582-rhemes-nt' and manifest.get('266', {}).get('revid') == 16474655:
             manifest['266']['revid'] = 16475295  # NT p. 266: live revid by ShakespeareFan00 (audit 2026-11-20)
-        changes = mark_status(MANIFEST.parent / 'pages', manifest, vol.live_base)
+        changes = mark_status(MANIFEST.parent / 'pages', manifest)
         print(f'{len(changes)} status changes:', ' '.join(f'{n}:{s}' for n, s in sorted(changes.items())))
         print('changed pages:', sum(e.get('status') == 'changed' for e in manifest.values()))
         if write:

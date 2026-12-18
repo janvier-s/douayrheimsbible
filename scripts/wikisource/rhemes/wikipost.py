@@ -253,6 +253,12 @@ def main(argv=None):
                 time.sleep(delay)
             continue
         if norm(ours) == norm(live['text']):
+            if post:
+                ent = manifest.get(str(n), {})
+                ent.update(sha1=text.page_sha1(ours), status='posted', revid=live['revid'])
+                ent.pop('changed_since_post', None)
+                manifest[str(n)] = ent
+                _atomic_write_json(manifest_path, manifest)
             continue
         if live['user'] != me.split('@')[0] and n not in adopt:
             print(f'{n}: SKIP newest live revision is by {live["user"]}; review their edit, then --adopt-others {n}')

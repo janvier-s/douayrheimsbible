@@ -62,17 +62,13 @@ def test_write_respects_range_and_frozen(tmp_path):
 
 
 def test_mark_status(tmp_path):
-    subprocess.run(GIT + ['init', '-q', str(tmp_path)], check=True)
-    (tmp_path / '1.wiki').write_text(page('body one'))
-    (tmp_path / '2.wiki').write_text(page('body two'))
-    subprocess.run(GIT + ['-C', str(tmp_path), 'add', '.'], check=True)
-    subprocess.run(GIT + ['-C', str(tmp_path), 'commit', '-qm', 'base'], check=True)
-    base = subprocess.run(['git', '-C', str(tmp_path), 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
+    from rhemes import text
     (tmp_path / '1.wiki').write_text(page('body ONE'))
     (tmp_path / '2.wiki').write_text(page('body two').replace('level="1" user=""', 'level="3" user="Beardo"'))
-    manifest = {'1': {'status': 'posted'}, '2': {'status': 'posted', 'source': 'frozen'}}
-    assert reconcile.mark_status(tmp_path, manifest, base) == {1: 'changed'}
-    assert manifest == {'1': {'status': 'changed'}, '2': {'status': 'posted', 'source': 'frozen'}}
+    manifest = {n: {'status': 'posted', 'revid': 1, 'sha1': text.page_sha1(page(body))}
+                for n, body in (('1', 'body one'), ('2', 'body two'))}
+    assert reconcile.mark_status(tmp_path, manifest) == {1: 'changed'}
+    assert [manifest[n]['status'] for n in '12'] == ['changed', 'posted']
 
 
 @needs_ocr
@@ -174,33 +170,17 @@ def test_status_write_holds_lock(tmp_path, monkeypatch):
         reconcile.main(['status', '--write'])
 
 
-def test_status_uses_the_volume_live_base(tmp_path, monkeypatch, capsys):
-    """rh.py status compares each volume's pages with that volume's live_base (volume.json), not a global commit."""
+def test_status_compares_pages_with_the_posted_hash(tmp_path, monkeypatch, capsys):
+    """rh.py status marks a posted page changed when it differs from the text last posted."""
     import json
+    from rhemes import text
     vol, pages = tmp_path / 'vol', tmp_path / 'vol/pages'
     pages.mkdir(parents=True)
-    subprocess.run(GIT + ['init', '-q', str(pages)], check=True)
-    (pages / '1.wiki').write_text(page('body one'))
-    (pages / '2.wiki').write_text(page('body two'))
-    subprocess.run(GIT + ['-C', str(pages), 'add', '.'], check=True)
-    subprocess.run(GIT + ['-C', str(pages), 'commit', '-qm', 'live'], check=True)
-    live = subprocess.run(['git', '-C', str(pages), 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
-    (pages / '2.wiki').write_text(page('body TWO'))
-    subprocess.run(GIT + ['-C', str(pages), 'commit', '-qam', 'later'], check=True)
-    (vol / 'manifest.json').write_text(json.dumps({'1': {'status': 'posted'}, '2': {'status': 'posted'}}))
+    for n in (1, 2, 3):
+        (pages / f'{n}.wiki').write_text(page(f'body {n}'))
+    posted = {'status': 'posted', 'revid': 5, 'sha1': text.page_sha1(page('body 1'))}
+    (vol / 'manifest.json').write_text(json.dumps({'1': posted, '2': posted, '3': {'status': 'pending'}}))
     monkeypatch.setattr(reconcile, 'MANIFEST', vol / 'manifest.json')
-    (vol / 'volume.json').write_text(json.dumps({'name': 'x', 'live_base': live}))
-    reconcile.cmd_status()
-    assert 'status changes: 2:changed' in capsys.readouterr().out
     (vol / 'volume.json').write_text(json.dumps({'name': 'x'}))
-    with pytest.raises(SystemExit, match='no live_base'):
-        reconcile.cmd_status()
-
-
-@pytest.mark.parametrize('name', ['1582-rhemes-nt', '1609-douai-ot-vol1'])
-def test_each_volume_has_a_live_base_commit(name):
-    from rhemes import paths, volume
-    base = volume.load(paths.volume_dir(name)).live_base
-    assert base
-    r = subprocess.run(['git', '-C', str(paths.REPO), 'cat-file', '-e', f'{base}^{{commit}}'])
-    assert r.returncode == 0
+    reconcile.cmd_status()
+    assert 'status changes: 2:changed\n' in capsys.readouterr().out
