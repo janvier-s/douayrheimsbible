@@ -41,6 +41,8 @@ The 1582 verse division differs from Challoner's; `odr-original` follows the pri
 
 `rh.py status` over-counts (765 here) because `live_base` in `volume.json` still points at a November commit that no longer equals live; the statuses were set from the posted-text `sha1` instead.
 
+**Scan paths (tooling, all volumes):** the scripts in `scripts/wikisource/rhemes/` (`sources.py`, `cropsheet.py`, `ornaments.py`, `kraken_tsv.py`, `commentary.py`, `agyread.py`) hard-code `Path.home() / 'facsimiles/…'`. That folder moved to `~/Data/21.03-facsimiles` on 2026-12-13; a symlink `~/facsimiles` → `~/Data/21.03-facsimiles` was restored on 2026-12-18 so the generator runs. Move the paths to one constant (or an environment variable) pointing at the new home, then remove the symlink.
+
 ## 7. ODR site data: older questions (2026-11, not re-checked)
 
 - **Mark 16:18 gloss:** not located in the print.
