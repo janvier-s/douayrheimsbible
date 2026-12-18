@@ -136,4 +136,4 @@
 {"id": "daniel-10-21-sync-o", "target": ["odr-original"], "loc": "daniel 10:21", "old": "Bnt ", "new": "But ", "evidence": "sync-odr review: A11777.xml reading, no scan", "date": "2026-12-12"}
 {"id": "daniel-11-sum-sync2-21", "target": ["odr"], "loc": "daniel 11:sum", "old": "the King of Persia", "new": "the kings of Persia", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
 {"id": "daniel-6-10-notec-sync2-29", "target": ["odr-original"], "loc": "daniel 6:10/notec", "old": "but hie enimies", "new": "but his enimies", "evidence": "sync-odr review: A11777.xml reading, no scan", "date": "2026-12-12"}
-{"id": "daniel-9-25-note1-star-scan18", "target": ["odr-original"], "loc": "daniel 9:25/note1#star", "old": null, "new": true, "evidence": "1610 print p.794 scan: * in the text before 'ſtraitnes of the times' (note 'trublesome times')", "date": "2026-12-18"}
+{"id": "daniel-9-25-note1-star-scan18", "target": ["odr-original"], "loc": "daniel 9:25/note1#star", "old": null, "new": true, "evidence": "1610 print p.796 scan: * in the text before 'ſtraitnes of the times' (note 'trublesome times')", "date": "2026-12-18"}
