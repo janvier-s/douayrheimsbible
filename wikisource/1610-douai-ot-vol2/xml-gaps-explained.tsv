@@ -1,6 +1,4 @@
 # Gaps left in a book's XML span on purpose: book<TAB>pb<TAB>token (as rh.py xml-gaps shows it)<TAB>reason. Read by rh.py xml-gaps status and rh.py status.
-psalms	209	t●s	damaged print (crop gx2.jpg g29, psalms-195): "diuers ſo t s alſo of Idolatrie", the letter is lost (the word is ſortes); 2026-12-18
-psalms	148	●	nothing legible on the print between "ſleepeth :" and "as a" (crop gx2.jpg g27, psalms-134); 2026-12-18
 psalms	46	●●	no text lost: the print has only the margin verse number 13 at that line end ("in thy remnantes thou 13 | shalt prepare", crop gx1.jpg g11, psalms-032); the XML keys no verse numbers; 2026-12-18
 psalms	140	14●.	last digit blotted in the margin ref "Pſal.14?." (crop gm-1 #17): reads 8 or 6, not settled; 2026-12-18
 psalms	56	●in	smudge before "in" at "protected me, ,in g the ſecrete" (crop gs-1 #7): no letter is lost; 2026-12-18
@@ -11,3 +9,5 @@ jeremie	581	●	digit(s) in the margin ref v. ● blurred (sheet-25); 2026-12-18
 jeremie	617	3●	smudged digit in S. Tho. q. 3● (sheet-27, zoom); 2026-12-18
 ezechiel	675	●animahum.	first mark of the margin note *animalium illegible (sheet-31); 2026-12-18
 wisdom	358	●	mark before Aegyptians unclear on the print (sheet-02); 2026-12-18
+ecclesiasticus	416	1●.	cut off by the scan edge: the margin reads "Prou. 1" and the second digit is past the image (crop vol2-gaps-final/z/r3b-0.jpg B48); 2026-12-18
+ecclesiasticus	418	●●.	cut off by the scan edge: only "Prou" of the margin reference is on the image (crop vol2-gaps-final/z/r3b-0.jpg B49); 2026-12-18
