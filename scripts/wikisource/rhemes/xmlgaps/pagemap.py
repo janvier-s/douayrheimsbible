@@ -41,19 +41,26 @@ def offset(heads, min_votes=3, min_share=0.4):
     return d if k >= min_votes and k >= min_share * sum(c.values()) else None
 
 
-def build(heads, nfiles, page_offset=0):
-    """{wiki page: fileno} for files 1..nfiles, or None when the offset is not settled."""
+def build(heads, nfiles, page_offset=0, wiki_of=None):
+    """{wiki page: fileno} for files 1..nfiles, or None when the offset is not settled.
+    wiki_of(printed) -> wiki page (or None) for a volume whose offset changes part-way (1610 tome 2: +4 from p. 1006)."""
     d = offset(heads)
     if d is None:
         return None
-    return {n + d + page_offset: n for n in range(1, nfiles + 1)}
+    wk = {n: (wiki_of(n + d) if wiki_of else None) for n in range(1, nfiles + 1)}
+    known = [(n, w) for n, w in wk.items() if w]
+    if not known:
+        return {n + d + page_offset: n for n in range(1, nfiles + 1)}
+    # wiki pages are consecutive scans: a printed number the volume prints twice (None) takes its neighbour's step
+    n0, w0 = known[len(known) // 2]
+    return {w0 + n - n0: n for n in range(1, nfiles + 1)}
 
 
 def for_book(book, eng='vision'):
     """(pagemap or None, heads read, files) for a book's OCR split."""
     fs = sorted(glob.glob(f'{P.OCR}/{book}/{book}-[0-9][0-9][0-9].{eng}.tsv'))
     heads = {int(re.search(r'-(\d{3})\.', f).group(1)): head_number(f) for f in fs}
-    return build(heads, len(fs), P.PAGE_OFFSET), heads, len(fs)
+    return build(heads, len(fs), P.PAGE_OFFSET, P.VOLUME.wiki_for), heads, len(fs)
 
 
 def write(book, pm):

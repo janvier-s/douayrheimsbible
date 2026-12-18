@@ -269,6 +269,12 @@ def test_pagemap_offset_is_the_mode_and_maps_every_file():
     assert pm[15] == 1 and pm[19] == 5 and pm[21] == 7 and len(pm) == 7
     assert PM.build({1: 15, 2: 90}, 2) is None          # no settled offset: keep books.json
     assert PM.build(heads, 2, page_offset=4)[19] == 1
+    # a volume whose offset changes part-way keys the map by the real wiki page (tome 2: +4 from p. 1006)
+    wk = lambda p: p + (4 if p >= 1006 else 0)
+    assert PM.build({1: 1028, 2: 1029, 3: 1030, 4: 1031}, 4, wiki_of=wk) == {1032: 1, 1033: 2, 1034: 3, 1035: 4}
+    # printed pages the volume prints twice resolve to None: they follow their neighbours' consecutive wiki pages
+    dup = lambda p: None if p < 1005 else p + 4
+    assert PM.build({1: 1002, 2: 1003, 3: 1004, 4: 1005, 5: 1006, 6: 1007}, 6, wiki_of=dup) == {1006: 1, 1007: 2, 1008: 3, 1009: 4, 1010: 5, 1011: 6}
 
 
 def test_fileno_prefers_a_pagemap_over_the_books_json_offset(monkeypatch):
