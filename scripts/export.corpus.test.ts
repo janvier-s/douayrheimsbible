@@ -174,7 +174,8 @@ describe('the corpus markup', () => {
 		// 2,239 before the Psalms margin pass 5776c9f4 restored a citation (2026-12-18).
 		// 2,240 before 1 Cor 16:20 and 2 Cor 13:11 c notes left cross_refs in odr, as in odr-original (2026-12-18).
 		// 2,238 before Matt 22:23's merged citation was split in two, as in the 1582 print pp. 90-91 (2026-12-18).
-		expect(crossRefs).toHaveLength(2239);
+		// 2,239 before Luke 9:49's Sancta-only "Mark 9, 39" was removed (not in the 1582 print p.193; 2026-12-18).
+		expect(crossRefs).toHaveLength(2238);
 		// 43,797 before b2e0381c: +220 Sancta cross_refs and +1 title, less the 156
 		// annotation continuation parts it joined (1,677 to 1,521 annotations) and 3 notes.
 		// 43,877 before 13 chapters were re-divided to the 1609/1582 printing (net +6 verses;
@@ -200,7 +201,8 @@ describe('the corpus markup', () => {
 		// 43,957 before the Dec 2026 margin passes (net +1 block, measured at 444a767a, 2026-12-18).
 		// 43,958 before the 1 Cor 16:20 and 2 Cor 13:11 odr cross_refs became c notes (-2 blocks; 2026-12-18).
 		// 43,956 before Matt 22:23's citation was split in two as in the 1582 print (+1 block; 2026-12-18).
-		expect(blocks).toHaveLength(43957);
+		// 43,957 before Luke 9:49's Sancta-only "Mark 9, 39" was removed (-1 block; 2026-12-18).
+		expect(blocks).toHaveLength(43956);
 	});
 
 	it('names exactly one block per ref', () => {
