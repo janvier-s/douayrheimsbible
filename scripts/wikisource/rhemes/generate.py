@@ -849,16 +849,20 @@ def build_stream(book, ann, run=None, openings=True):
             for n in art.get('notes', []):
                 mk = str(n.get('marker', ''))
                 if mk in ('', '◦'):
-                    pending_unanchored.append(n['text'])
+                    pending_unanchored.append(n)
                 else:
-                    art_by_marker[mk] = pending_unanchored + [n['text']]
+                    art_by_marker[mk] = pending_unanchored + [n]
                     pending_unanchored = []
             def _art_mark(m, _map=art_by_marker):
                 mk = m.group(1).strip('[]')
                 items = _map.get(mk, [])
                 out = []
-                for t in items:
+                for an in items:
+                    t = an['text']
                     if not t:
+                        continue
+                    if an.get('star'):  # the print's * in the text, the starred citation inside (3 Kings 7, p. 734 '* Sauiours')
+                        out.append('{{MINNER|' + finish(margin_star(t, run), run=run) + '}}* ')
                         continue
                     is_in = bool(ITALIC_REF.match(t)) or (
                         run is not None and run.vol.unstarred_refs
