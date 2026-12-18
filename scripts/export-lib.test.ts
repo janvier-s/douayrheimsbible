@@ -164,7 +164,7 @@ describe('bindMarkers', () => {
 describe('the known-defect list', () => {
 	it('holds exactly the measured irregularities', () => {
 		expect(KNOWN_UNBOUND.size).toBe(16);
-		expect(KNOWN_UNREFERENCED.size).toBe(17);
+		expect(KNOWN_UNREFERENCED.size).toBe(11);
 		expect(KNOWN_DUPLICATE_VERSE.size).toBe(0);
 	});
 
@@ -201,8 +201,8 @@ describe('the known-defect list', () => {
 
 	it('allows a listed unreferenced note', () => {
 		const notes = [{ label: '1', text: 'x' }];
-		const r = bindMarkers('no marker here', notes, 'verse', 'john 1:51');
-		expect(() => assertOnlyKnownDefects(r, notes, 'john 1:51')).not.toThrow();
+		const r = bindMarkers('no marker here', notes, 'verse', 'psalms 98:6');
+		expect(() => assertOnlyKnownDefects(r, notes, 'psalms 98:6')).not.toThrow();
 	});
 
 	it('rejects an unlisted unreferenced note', () => {
