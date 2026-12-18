@@ -1,0 +1,17 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||335}}</noinclude><section begin="canticle-of-canticles-ch1" />{{c|{{x-larger|SALAMONS}}}}
+{{c|{{xx-larger|CANTICLE OF CANTICLES,}}}}
+{{c|{{larger|WHICH IN HEBREW IS CALLED}}}}
+{{c|{{larger|SIR HASIRIM.}}}}
+
+{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
+
+{{verse|chapter=1|verse=1|align=float}}{{dropinitial|L}}E{{sc|t}} {{sup|∷}} {{outside R|∷ The Church of the old te{{ls}}tament de{{ls}}ireth Chri{{ls}}ts coming in flesh: and the Chri{{ls}}tian Church prayeth for his coming in glorie.}} him ki{{ls}}{{ls}}e me with the ki{{ls}}{{ls}}e of his mouth: becau{{ls}}e thy bre{{ls}}tes are better then wine,
+
+{{verse|chapter=1|verse=2|align=float}}† {{ls}}melling fragrantly of the be{{ls}}t ointments. Oile powred out is thy name: therfore haue yongmaydes loued thee.
+
+{{verse|chapter=1|verse=3|align=float}}† Draw me: we wil runne after thee in the odour of thine ointments. The king hath brought me into his cellars: we wil reioyce & be glad in thee, mindful of thy bre{{ls}}ts aboue wine: the righteous loue thee.
+
+{{verse|chapter=1|verse=4|align=float}}† {{sup|∷}} {{outside R|∷ The Church outwardly afflicted, is inwardly fayre.}} I am blacke but beutiful, ô ye daughters of Ieru{{ls}}alem, as the tabernacles of Cedar, as the skinnes of Salomon.
+
+{{verse|chapter=1|verse=5|align=float}}† Doe not con{{ls}}ider me that I am browne, becau{{ls}}e the {{ls}}unne hath altered my colour: the {{ls}}onnes of my mother haue fought again{{ls}}t me, they haue made me a<section end="canticle-of-canticles-ch1" /><noinclude>{{continues|keeper}}
+{{sidenotes end}}</noinclude>

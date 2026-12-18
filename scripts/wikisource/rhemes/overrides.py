@@ -249,6 +249,8 @@ PAGE_STARTS = {
     ('nahum', 856): 'to thee citie os',
     ('3-esdras', 1023): 'then sisennes the',  # p. 1018 ends with the catchword THEN (Kraken)
     ('osee', 811): '@chap',  # p. 810 ends with the summary under the title (Vision on the Commons scan)
+    ('ecclesiasticus', 433): '@chap',  # p. 432 ends at 40:32; catchword DEATH → 433 opens ch. 41 "O death" (BOOKS.md 432|433)
+    ('isaie', 524): '@chap',  # p. 523 ends at 50:6; catchword HEARE → 524 opens ch. 51 (BOOKS.md 523|524)
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans
     # second round: rh.py page-breaks (the printed catchword), each checked on its crop

@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Canticles.}}|337}}</noinclude><section begin="canticle-of-canticles-ch2" />forth her greene figges: the florishing vineyards haue geuen their {{ls}}auour. Ari{{ls}}e my loue, my beautiful one, & come.
+
+{{verse|chapter=2|verse=14|align=float}}† My doue in the holes of the rocke, in the holow places of the wal, shew me thy face, let thy voice {{ls}}ound in mine eares: for thy voice is {{ls}}weete, and thy face comely.
+
+{{verse|chapter=2|verse=15|align=float}}† {{sup|∷}} {{outside R|∷ commandeth his pa{{ls}}tors to de{{ls}}troy here{{ls}}ies.}} Catch vs the litle foxes, that de{{ls}}troy the vineyards: for our vineyard hath florished.
+
+{{verse|chapter=2|verse=16|align=float}}† {{sup|∷}} {{outside R|∷ And {{ls}}o she repo{{ls}}eth in him.}} My beloued to me, and I to him, who feedeth among the lilies,
+
+{{verse|chapter=2|verse=17|align=float}}† til the day breake, and the shadowes decline. Returne: be like, my beloued, to a roe, and to the fawne of hartes vpon the mountaynes of Bether.
+
+<section end="canticle-of-canticles-ch2" /><section begin="canticle-of-canticles-ch3" />{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
+
+{{verse|chapter=3|verse=1|align=float}}{{dropinitial|I}}N {{sup|∷}} {{outside R|∷ The Church finding Chri{{ls}}t not in darke ignorance nor in philo{{ls}}ophie but by his reueiling him{{ls}}elfe to her, holdeth him for euer:}} my litle bed in the nightes I haue {{ls}}ought him, whom my {{ls}}oule loueth, I haue {{ls}}ought him, and haue not found.
+
+{{verse|chapter=3|verse=2|align=float}}† I wil ri{{ls}}e, and wil goe about the citie: by the {{ls}}treates and high waies, I wil {{ls}}eeke him whom my {{ls}}oule loueth: I haue {{ls}}ought him, and haue not found.
+
+{{verse|chapter=3|verse=3|align=float}}† The watchmen which kepe the citie found me; Haue you {{ls}}eene him, whom my {{ls}}oule loueth.
+
+{{verse|chapter=3|verse=4|align=float}}† When I had a litle pa{{ls}}{{ls}}ed by them, I found him whom my {{ls}}oule loueth: I held him: neither wil I let him goe, til I bring him into {{sup|∷}} {{outside R|∷ euen til the Iewes shal at la{{ls}}t al{{ls}}o find him.}} my mothers hou{{ls}}e, and into the chamber of her that bare me.
+
+{{verse|chapter=3|verse=5|align=float}}† {{sup|∷}} {{outside R|∷ Chri{{ls}}t {{ls}}peaketh as before ch. 2. v. 7.}} I adiure you ô daughters of Ieru{{ls}}alem by the roes, and the hartes of the fildes, that you ray{{ls}}e not vp, nor make the beloued to awake, til her{{ls}}elfe wil.
+
+{{verse|chapter=3|verse=6|align=float}}† {{sup|∷}} {{outside R|∷ The Church of Chri{{ls}}t admireth her owne conuer{{ls}}ion from Gentilitie,}} What is she, that a{{ls}}cendeth by the de{{ls}}ert, as a litle rod of {{ls}}moke of {{sup|∷}} {{outside R|∷ now ful of good workes.}} the aromatical {{ls}}pices of myrtrhe, and frankincen{{ls}}e, & of al powder of the apothecharie?
+
+{{verse|chapter=3|verse=7|align=float}}† {{sup|∷}} {{outside R|∷ She al{{ls}}o profe{{ls}}{{ls}}eth that the a{{ls}}cending to eternal re{{ls}}t, is by fighting manfully, in ob{{ls}}eruing the ten commandments, in the {{ls}}ix dayes of this life:}} Behold three{{ls}}core valiants of the mo{{ls}}t valiant of I{{ls}}rael, compa{{ls}}{{ls}}e the litle bed of Salomon:
+
+{{verse|chapter=3|verse=8|align=float}}† al holding {{ls}}wordes, and mo{{ls}}t cunning to battels: euerie mans {{ls}}word vpon his thigh for feares by night.
+
+{{verse|chapter=3|verse=9|align=float}}† King Salomon hath made him a portable throne of the wood of Libanus:
+
+{{verse|chapter=3|verse=10|align=float}}† the pillers therof he hath made of {{ls}}iluer, the {{ls}}eate of gold, the going vp {{sup|∷}} {{outside R|∷ euen to bloud, if nede be,}} of purple: the middes he hath paued with {{sup|∷}} {{outside R|∷ which is the highe{{ls}}t degree of charitie.}} charitie for the daughters of Ieru{{ls}}alem.
+
+{{verse|chapter=3|verse=11|align=float}}† {{sup|∷}} {{outside R|∷ And inuiteth al others to come vnto Chri{{ls}}t,}} Goe forth ye daughters of Sion, and {{ls}}ee king Salomon in {{sup|∷}} {{outside R|∷ who in the fle{{ls}}h which he tooke of his mother, was crowned in heauen after his Pa{{ls}}{{ls}}ion.}} the diademe, wherewith his mother hath crowned him in the day of his de{{ls}}pou{{ls}}ing, and in the day of the ioy of his heart.
+
+<section end="canticle-of-canticles-ch3" /><section begin="canticle-of-canticles-ch4" />{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
+{{nop}}<section end="canticle-of-canticles-ch4" /><noinclude>{{continues|HOW}}
+{{sidenotes end}}</noinclude>

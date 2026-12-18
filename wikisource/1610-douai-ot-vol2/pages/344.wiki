@@ -1,0 +1,8 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|344||}}</noinclude><section begin="wisdom-ch1" />{{c|{{xx-larger|THE BOOKE OF WISDOM.}}}}
+
+{{outside L|{{sc|The}} 1. part. An admonition to love and practi{{ls}}e ju{{ls}}tice.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
+
+{{c|class=dro-summary|1=''Superiors are admonished to do iu{{ls}}tice, {{ls}}incerely {{ls}}eking God.'' 7. ''Who being euery where {{ls}}eeth al thinges.'' 11. ''Murmuration, detraction, and lying bring to perdition.'' 13. ''God created men to liue, but they brought death vpon them{{ls}}elues.''}}
+
+{{verse|chapter=1|verse=1|align=float}}{{dropinitial|L}}O{{sc|ve}} iu{{ls}}tice,{{outside R|3. ''Reg.'' 3. ''I{{ls}}a.'' 56. 2. ''Para.'' 15.}} you that iudge the earth. Thincke of our Lord in goodnes, and in {{ls}}implicitie of hart {{ls}}eeke him: {{verse|chapter=1|verse=2|align=float}}† becau{{ls}}e he is found of them, that tempt him not: and he appeareth to them, that haue faith in him. {{verse|chapter=1|verse=3|align=float}}† For {{sup|∷}} {{outside L|∷ Mortal {{ls}}innes are not only committed in dedes & vvordes, but al{{ls}}o in thoughtes.}} peruer{{ls}}e cogitations {{ls}}eperate from God: and proued powre cha{{ls}}teneth the vnwi{{ls}}e: {{verse|chapter=1|verse=4|align=float}}† becau{{ls}}e<section end="wisdom-ch1" /><noinclude>{{continues|wi{{ls}}dom}}
+{{sidenotes end}}</noinclude>
