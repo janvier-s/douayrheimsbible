@@ -287,7 +287,7 @@ describe('the corpus markup', () => {
 		expect([...declared].sort()).toEqual([...found].sort());
 	});
 
-	it('binds 13,798 of 13,814 markers', () => {
+	it('binds 13,799 of 13,815 markers', () => {
 		let bound = 0;
 		let unbound = 0;
 		for (const b of blocks) {
@@ -317,13 +317,14 @@ describe('the corpus markup', () => {
 		// 13,779 before the print-margin passes of Dec 2026 bound 18 more (net).
 		// 13,797 before 2026-12-18: +2 from the OT/Psalms margin passes, -1 for the later-edition
 		// Matt 10:26 lectionary note (not in the 1582 print) removed with its marker in 0bca50d8.
-		expect(bound).toBe(13798);
+		// 13,798 before John 6:32 gained its own "Lu. 24, 35." margin note (A16049.xml; 2026-12-18).
+		expect(bound).toBe(13799);
 		// 15 more unbound: the (†) editorial markers added for print corrections (2 Cor 5 summary resolved).
 		expect(unbound).toBe(16);
 		// 13,776 before 1 Cor–Apocalypse audit & John 21:25 <na>[2] (+4 bound, -1 unbound; 2026-11-24).
 		// 13,779 before the 1 Paralipomenon 1 ANNOTATIONS essay (+16 bound; 2026-11-28).
 		// 13,813 before the Dec 2026 margin passes (net +1, measured at 444a767a, 2026-12-18).
-		expect(bound + unbound).toBe(13814);
+		expect(bound + unbound).toBe(13815);
 	});
 
 	// BindResult cannot report a double-bind on its own: two markers claiming
