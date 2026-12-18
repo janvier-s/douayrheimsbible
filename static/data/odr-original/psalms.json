@@ -4113,17 +4113,22 @@
         },
         {
           "verse": 18,
-          "text": "they haue <na>(l)</na> numbered al my bones. But themſelues haue <na>(m)</na> conſidered and beheld me:",
+          "text": "<cr>[1]</cr> they haue <na>(l)</na> numbered al my bones. But themſelues haue <na>(m)</na> conſidered and beheld me:",
           "notes": [
             {
               "label": "l",
-              "text": "Ioan. 19. · Our Sauiours body was ſo racked on the croſſe, that his bones might be ſeene and counted.",
+              "text": "Our Sauiours body was ſo racked on the croſſe, that his bones might be ſeene and counted.",
               "kind": "gloss"
             },
             {
               "label": "m",
               "text": "The perſecuters vvittingly determined al this crueltie, beheld it vvith their eyes, and vvithout al compaſſion perſiſted in malice, reioyced, and blaſphemed.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Ioan. 19."
             }
           ]
         },
@@ -14527,7 +14532,7 @@
             },
             {
               "label": "n",
-              "text": "Amongſt other Ilandes great Bryttannie (the greateſt of Europe) was conuerted to Chriſt, according to this prophecie : firſt ſome few in the Apoſtles time (Metaphraſtes apud Surium, Theodoret, epiſt. ad Timoth. Sophronius, Ser. de Nat. Apoſt, & alij.) More in the time of Eleutherius. Laſtly our Engliſe nation by S. Auguſtin and others ſent by S. Gregorie.",
+              "text": "Amongſt other Ilandes great Bryttannie (the greateſt of Europe) was conuerted to Chriſt, according to this prophecie : firſt ſome few in the Apoſtles time (Metaphraſtes apud Surium, Theodoret, epiſt. ad Timoth. Sophronius, Ser. de Nat. Apoſt, & alij.) More in the time of Eleutherius. Laſtly our Eugliſe nation by S. Auguſtin and others ſent by S. Gregorie.",
               "kind": "gloss"
             }
           ]
@@ -18873,7 +18878,7 @@
             },
             {
               "label": "1",
-              "text": "<i>Sæculum.</i>",
+              "text": "<i>Seculum.</i>",
               "kind": "gloss",
               "star": true
             }
@@ -20281,7 +20286,7 @@
             },
             {
               "label": "1",
-              "text": "q. 23. in Levit.",
+              "text": "q. 23. in leuit.",
               "kind": "gloss"
             },
             {
@@ -22786,7 +22791,7 @@
           "notes": [
             {
               "label": "h",
-              "text": "Arch heretikes that deuiſe newe opinions, are shortly forſaken, their followers ſtil coining new hereſies of their owne, differing from their falſe maſters.",
+              "text": "Arch heretikes that deuiſe newe opinions, are shortly forſaken, their folowers ſtil coining new hereſies of their owne, differing from their falſe maſters.",
               "kind": "gloss"
             }
           ]
@@ -29697,7 +29702,7 @@
           "notes": [
             {
               "label": "a",
-              "text": "By this title, Eldras ſignifieth that the Holie Ghoſt, vvho indited al the Pſalmes to Gods praiſe, more ſpecially in theſe ſeuen laſt ſuggeſted to Dauid, and by him to al Gods ſeruants, that al their other ſeruice muſt tend, and be directed to the praiſe of God : and that therin vve muſt continevv, and finally reſt, as in the ſabbath of the ſeuenth day, ſignified (as S. Beda ſuppoſeth) by theſe ſeuen laſt Pſalmes of praiſe, eternally praiſing our Lord God. For vvhich principal end both Angels and Men, yea and al other creatures vvere made.",
+              "text": "By this title, Eſdras ſignifieth that the Holie Ghoſt, vvho indited al the Pſalmes to Gods praiſe, more ſpecially in theſe ſeuen laſt ſuggeſted to Dauid, and by him to al Gods ſeruants, that al their other ſeruice muſt tend, and be directed to the praiſe of God : and that therin vve muſt continevv, and finally reſt, as in the ſabbath of the ſeuenth day, ſignified (as S. Beda ſuppoſeth) by theſe ſeuen laſt Pſalmes of praiſe, eternally praiſing our Lord God. For vvhich principal end both Angels and Men, yea and al other creatures vvere made.",
               "kind": "gloss"
             },
             {

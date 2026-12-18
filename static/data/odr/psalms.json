@@ -4113,7 +4113,7 @@
         },
         {
           "verse": 18,
-          "text": "they have <na>(l)</na> numbered all my bones. But themselves have <na>(m)</na> considered and beheld me:",
+          "text": "<cr>[1]</cr> they have <na>(l)</na> numbered all my bones. But themselves have <na>(m)</na> considered and beheld me:",
           "notes": [
             {
               "label": "l",
@@ -4124,6 +4124,11 @@
               "label": "m",
               "text": "The persecuters wittingly determined all this cruelty: beheld it with their eyes, and without all compassion persisted in malice, rejoiced, and blasphemed.",
               "kind": "gloss"
+            }
+          ],
+          "cross_refs": [
+            {
+              "text": "Ioan. 19."
             }
           ]
         },
@@ -8641,7 +8646,7 @@
           "notes": [
             {
               "label": "d",
-              "text": "The Israelites conquered not by ordinary power, but by the miraculous hand of God. See Iosue 23.",
+              "text": "The Israelites conquered not by ordinary power, but by the miraculous hand of God.",
               "kind": "gloss"
             },
             {
