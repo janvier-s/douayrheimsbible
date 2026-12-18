@@ -647,11 +647,14 @@ def trailing_rest_paras(prev_book, data_dir, run=None):
 def argument_mark(notes, run=None):
     """mark_fn for render_argument_paras: a citation note (italic or numbered) stands inside when the
     volume sets unstarred references there, else outside."""
-    it = iter(n['text'] for n in notes)
+    it = iter(notes)
     def mark(m):
-        t = next(it)
+        n = next(it)
+        t = n['text']
         is_in = (run is not None and run.vol.unstarred_refs
                  and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t))))
+        if n.get('star'):  # the print's * in the text (Cant Argument, wiki 334)
+            return ('{{MINNER|' if is_in else '{{MOUTER|') + finish(margin_star(t, run), run=run) + '}}* '
         return ('{{MINNER|' if is_in else '{{MOUTER|') + finish(t, run=run) + '}}'
     return mark
 
@@ -1722,15 +1725,18 @@ def argument_body(intro, ii, roman, run=None):
     book_name = run.book if run is not None else BOOK
     if (book_name, ii) in ARGUMENT_LETTERS:
         intro = argument_letters(intro, ARGUMENT_LETTERS[book_name, ii])
-    notes = iter(n['text'] for n in intro.get('notes', []))  # in the order their markers appear in the text
+    notes = iter(intro.get('notes', []))  # in the order their markers appear in the text
 
     def mark(m):
-        t = next(notes)
+        n = next(notes)
+        t = n['text']
         is_in = t in INNER_ARGUMENT_NOTES or (
             run is not None and run.vol.unstarred_refs
             and (t.startswith('<i>') or bool(re.match(r'^\d+\.', t)))
         )
         s = '\x02' if is_in else '\x01'  # outer / inner: the page's parity decides
+        if n.get('star'):  # the print's * in the text (Cant Argument wiki 334, 1 Mach Argument)
+            return margin(s, finish(margin_star(t, run), run=run)) + '* '
         return margin(s, finish(t, run=run)) + ('* ' if t.startswith('*') and not re.match(r'\*\s*\d', t) else '')
 
     lines = ARGUMENT_TITLES.get((book_name, ii))
