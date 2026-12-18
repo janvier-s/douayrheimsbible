@@ -1261,6 +1261,8 @@ def render_verse(v, ch, run=None):
         i = int(m.group(1)) - 1
         # A blank citation is a bare * in the print with no margin note (Mark 12:38, 13:34): the star alone.
         star = '' if unstarred and not (i < len(refs) and refs[i].get('star')) else '* '
+        if i < len(refs) and refs[i].get('star') is False:  # the print sets the citation with no * (Heb 10:16, p. 654)
+            star = ''
         return f'⟦cr:{m.group(1)}⟧' + ('{{MINNER|' + f"''{refs[i]['text']}''" + '}}' if i < len(refs) and refs[i]['text'].strip() else '') + star
 
     np_ = NOTE_PARAGRAPHS.get((book_name, ch, v['verse']))
