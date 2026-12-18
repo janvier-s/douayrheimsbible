@@ -75,7 +75,7 @@ ARGUMENT_BREAKS = {'proverbs': ["''Al fiue''"],  # 1610 p. 268 opens a paragraph
                    # 1610 pp. 4-14, the Proemial Annotations (Kraken's first line of each page)
                    'psalms': ['not diuers authores, but', ('Catullus, and Cerenus,', 'Cerenus', 2), "he)'' al greatnes",
                               'was none before, and prophecied', 'manie admirable and miraculous', 'application of ſome ſpecial part',
-                              'exactly tranſlated, yet the number', ('It conioyneth the whole', 'conioyneth', 3),
+                              'exactly tranſlated, yet the number', ('It conioyneth the vvhole', 'conioyneth', 3),
                               'inſtruments praiſing God. Likewiſe', ('often alteration, yet', 'alteration', 6), 'forme (as S. Ierom'],
                    'isaie': ['and Sapiential precepts:', 'of holie Scriptures, and other godlie', 'and was cruelly'],  # pp. 450-452
                    '1-machabees': ['is alſo extant in Greke, and Latin', 'fact, and admonisheth'],  # pp. 890-891
