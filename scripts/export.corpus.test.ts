@@ -172,7 +172,8 @@ describe('the corpus markup', () => {
 		// the ledger shows were not citations or not in the print (3 Kings 6:38, Lev 23:3, Acts 15:41,
 		// Apoc 20:15), -5 on the Tobias chapter 0 removed in 045053b2 (2026-12).
 		// 2,239 before the Psalms margin pass 5776c9f4 restored a citation (2026-12-18).
-		expect(crossRefs).toHaveLength(2240);
+		// 2,240 before 1 Cor 16:20 and 2 Cor 13:11 c notes left cross_refs in odr, as in odr-original (2026-12-18).
+		expect(crossRefs).toHaveLength(2238);
 		// 43,797 before b2e0381c: +220 Sancta cross_refs and +1 title, less the 156
 		// annotation continuation parts it joined (1,677 to 1,521 annotations) and 3 notes.
 		// 43,877 before 13 chapters were re-divided to the 1609/1582 printing (net +6 verses;
@@ -196,7 +197,8 @@ describe('the corpus markup', () => {
 		// 43,949 before the 1 Paralipomenon 1 ANNOTATIONS essay was added (+1 title, +1 text; 2026-11-28).
 		// 43,951 before those passes (+7 net cross_refs) and Tobias chapter 0 left (-1 verse).
 		// 43,957 before the Dec 2026 margin passes (net +1 block, measured at 444a767a, 2026-12-18).
-		expect(blocks).toHaveLength(43958);
+		// 43,958 before the 1 Cor 16:20 and 2 Cor 13:11 odr cross_refs became c notes (-2 blocks; 2026-12-18).
+		expect(blocks).toHaveLength(43956);
 	});
 
 	it('names exactly one block per ref', () => {
@@ -287,7 +289,7 @@ describe('the corpus markup', () => {
 		expect([...declared].sort()).toEqual([...found].sort());
 	});
 
-	it('binds 13,799 of 13,815 markers', () => {
+	it('binds 13,801 of 13,817 markers', () => {
 		let bound = 0;
 		let unbound = 0;
 		for (const b of blocks) {
@@ -318,13 +320,15 @@ describe('the corpus markup', () => {
 		// 13,797 before 2026-12-18: +2 from the OT/Psalms margin passes, -1 for the later-edition
 		// Matt 10:26 lectionary note (not in the 1582 print) removed with its marker in 0bca50d8.
 		// 13,798 before John 6:32 gained its own "Lu. 24, 35." margin note (A16049.xml; 2026-12-18).
-		expect(bound).toBe(13799);
+		// 13,799 before the 1 Cor 16:20 and 2 Cor 13:11 c notes were bound in odr (+2; 2026-12-18).
+		expect(bound).toBe(13801);
 		// 15 more unbound: the (†) editorial markers added for print corrections (2 Cor 5 summary resolved).
 		expect(unbound).toBe(16);
 		// 13,776 before 1 Cor–Apocalypse audit & John 21:25 <na>[2] (+4 bound, -1 unbound; 2026-11-24).
 		// 13,779 before the 1 Paralipomenon 1 ANNOTATIONS essay (+16 bound; 2026-11-28).
 		// 13,813 before the Dec 2026 margin passes (net +1, measured at 444a767a, 2026-12-18).
-		expect(bound + unbound).toBe(13815);
+		// 13,815 before the 1 Cor 16:20 and 2 Cor 13:11 odr c notes (+2 bound; 2026-12-18).
+		expect(bound + unbound).toBe(13817);
 	});
 
 	// BindResult cannot report a double-bind on its own: two markers claiming
