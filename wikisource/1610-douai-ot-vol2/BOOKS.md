@@ -100,3 +100,13 @@ Every set-up book still needs the text pass (Kraken + XML vote, chapter diff, sy
 **`*` notes (2026-12-12).** Set for all books from `A11777.xml` `n="*"`, checked against the Kraken reads; open items in `docs/audits/OT.md` (Vol. 2, `*` notes).
 
 **Joined notes (2026-12-12).** Separated from `A11777.xml`; open items in `docs/audits/OT.md` (Vol. 2, joined notes).
+
+## Review against the print (2026-12-18)
+
+Commits `bdde9259`..`e5415a25` (31 touching this folder; 558 ledger lines added or updated). No page posted.
+
+- Psalms: 214 of 225 word-table rows and the preface read; Psalm 21:18, 25:5a1 and 43:4 notes; annotation titles.
+- Proverbs: letter marks, the 30:15–16 split, second printed marks; `*` notes confirmed across the volume; anchors moved to the printed marks.
+- ſh sweep: 24 entries over 16 books, Psalms 33, Proverbs 2.
+- XML gaps (filled in `original-douay-rheims-ot`): Proverbs 0 left; 145 open in all, 125 unexplained.
+- Still open: [OT.md](../../docs/audits/OT.md).

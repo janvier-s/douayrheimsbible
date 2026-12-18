@@ -56,3 +56,12 @@ The NT was reviewed the way the 1609 OT Vol. 1 was, with no scan reading beyond 
 - **Words** (e2e3f35a, aaabc87e). `rh.py diff ocr` was run on every book. Applied where the XML and both OCRs agree against the data: 108 words, mostly spellings that had been modernised in annotations, summaries and Arguments, and 1,022 w → vv in Luke, John, Acts, Romans, James and 1–2 Peter. Two readings that contradict earlier scan reads were left alone.
 - **ſh against sh:** every s before h in the data is ſ. The pixel test settles 3,438 words as ſ. The OT's round-s threshold does not hold here, so 1,573 crops wait for agy (queue §2). **Result (2026-12-06):** two agy runs (`gemini-4-hydrogen-low`) read all 1,573 crops: 1,490 long in both, 0 round, 83 `?` or split. A third run with `gemini-4-neon-medium` on the three most extreme sheets read 89 of 90 as long, and Claude checked sheet 35 by eye (30/30 long). The 1582 print sets ſh throughout, so the data is right and nothing changes.
 - Posted: 17 pages for the `*` round, then 254 pages for the joined notes and the words (2026-12-05).
+
+## Review against the print (2026-12-18)
+
+Commits `dd78aa2d`..`0444f412` (35 touching this folder; 581 ledger lines added or updated; 255 pages regenerated). Nothing posted: 257 pages are `changed`.
+
+- Margin `*` removed from 41 starred notes on 29 pages (the print sets it in the text only); margin headings print as headings, not ∷ glosses.
+- About 250 w/vv and split-form words in annotations, and 70 `ocr-open` rows settled; 24 margin notes of the 1 Cor 14:27 declaration restored (pp. 488–491).
+- Margin strips of Matthew and Mark read; stray, missing and misplaced notes fixed; `odr` synced with the original in Mark and John.
+- Still open: [NT.md](../../docs/audits/NT.md).

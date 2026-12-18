@@ -105,3 +105,12 @@ Everything that needs the scans, with page links for the owner, is in [docs/audi
 - **Joined notes left as they are:** 2 Par 36:22 note b ends "· The end of the fifth age." (probably a trailer line, not the note). Judith 8:5 note a joins its ∷-separated parts with " · " where the print has ∷.
 - **The XML edition:** 27 rows were ambiguous and 39 were skipped by the guards (crop readings that were not single words). The XML-side typos in `2026-11-29-ot-vol1-margin-notes-open.md` (gloric, Hlias, Leutt, Fahiol, nouer, vetrues, …) are not carried over.
 - **Not checked specifically:** catchwords and running heads (beyond what lint checks), and annotation titles beyond the word alignment.
+
+## Review against the print (2026-12-18)
+
+Commits `b5212a15`..`3696f750` (19 touching this folder; 328 ledger lines added or updated; 136 pages regenerated). Nothing posted: 137 pages are `changed`.
+
+- Modernised article and argument notes rebuilt from A11777, Genesis to 3 Kings (95 leftover rows settled from Kraken and scans).
+- ſh sweep: 52 entries (50 s→ſ, 2 round-s); 16 Arguments checked for italic/roman inversion (none; 5 word fixes).
+- Starred article and marginal notes set as printed (pp. 191, 734, 748); pp. 982 and 1008 now come from the generator.
+- The book-by-book queue is closed; still open: [OT.md](../../docs/audits/OT.md).
