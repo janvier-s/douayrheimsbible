@@ -3197,7 +3197,8 @@
             {
               "label": "1",
               "text": "li. 1. c. 8. v. 1. & c.",
-              "kind": "gloss"
+              "kind": "gloss",
+              "star": true
             }
           ]
         },

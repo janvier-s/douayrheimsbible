@@ -235,3 +235,4 @@
 {"id": "ezechiel-11-sum-sync2-19", "target": ["odr"], "loc": "ezechiel 11:sum", "old": "Ezechiel prophesied", "new": "Ezechiel prophesieth", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
 {"id": "ezechiel-39-25-sync2-20", "target": ["odr"], "loc": "ezechiel 39:25", "old": "this saith", "new": "thus saith", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
 {"id": "ezechiel-7-13-noteb-sync2-0", "target": ["odr"], "loc": "ezechiel 7:13/noteb", "old": "heir, <i>Levi.</i>", "new": "heirs; <i>Levit.</i>", "evidence": "sync-odr review: A11777.xml agrees with odr-original", "date": "2026-12-12"}
+{"id": "ezechiel-1-5-note1-star-scan18", "target": ["odr-original"], "loc": "ezechiel 1:5/note1#star", "old": null, "new": true, "evidence": "1610 print p.675 scan: * in the text before 'liuing' and at the margin note 'animalium'", "date": "2026-12-18"}
