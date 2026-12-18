@@ -106,14 +106,21 @@ def img_of(p):
     return re.sub(r'(\.vision|\.tess)?\.tsv$', '.jpg', p)
 
 
-def tile(p, rows, k):
-    im = Image.open(img_of(p))
-    bx = [[int(x) for x in r[6:10]] for r in rows]
+def tile_box(bx, size):
+    """Crop box (x0, y0, x1, y1) around OCR boxes [[x, y, w, h], ...] on an image of `size`: a word box alone clips its
+    neighbours, so the tile gets about two words of context sideways and the lines above and below, kept on the page."""
     x0 = min(b[0] for b in bx); y0 = min(b[1] for b in bx)
     x1 = max(b[0] + b[2] for b in bx); y1 = max(b[1] + b[3] for b in bx)
     h = max(10, sorted(b[3] for b in bx)[len(bx) // 2])
-    pad = int(h * 0.45)
-    c = im.crop((max(0, x0 - pad), max(0, y0 - pad), min(im.width, x1 + pad), min(im.height, y1 + pad))).convert('RGB')
+    px, py = int(h * 3), int(h * 0.9)
+    return (max(0, x0 - px), max(0, y0 - py), min(size[0], x1 + px), min(size[1], y1 + py))
+
+
+def tile(p, rows, k):
+    im = Image.open(img_of(p))
+    bx = [[int(x) for x in r[6:10]] for r in rows]
+    h = max(10, sorted(b[3] for b in bx)[len(bx) // 2])
+    c = im.crop(tile_box(bx, im.size)).convert('RGB')
     sc = max(0.8, min(2.5, LINE_H / h))
     c = c.resize((int(c.width * sc), int(c.height * sc)), Image.LANCZOS)
     if c.height > 150:

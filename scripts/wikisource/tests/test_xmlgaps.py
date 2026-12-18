@@ -283,3 +283,9 @@ def test_fileno_prefers_a_pagemap_over_the_books_json_offset(monkeypatch):
     monkeypatch.setitem(F._PM, 'zz-book', {15: 1, 16: 2})
     assert F.fileno('zz-book', 15) == 1
     assert F.fileno('zz-book', 10) == 8                 # outside the map: the plain offset
+
+
+def test_tile_box_gives_a_word_its_neighbours_and_stays_on_the_page():
+    from rhemes.xmlgaps import crops as C
+    assert C.tile_box([[500, 400, 200, 60]], (2000, 3000)) == (320, 346, 880, 514)
+    assert C.tile_box([[10, 5, 200, 60]], (400, 90)) == (0, 0, 390, 90)
