@@ -1,0 +1,29 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|197}}</noinclude><section begin="psalms-ch105" />{{verse|chapter=105|verse=46|align=float}}† And he gaue them into mercies in the {{ls}}ight of al, that had taken them.{{sup|∷}}
+
+{{sup|∷}} Here the P{{ls}}almi{{ls}}t concludeth both the hi{{ls}}torie and prophecie of this P{{ls}}ame, with prayer and prai{{ls}}e, as foloweth:
+
+{{verse|chapter=105|verse=47|align=float}}† {{sup|∷}} {{outside R|∷ A verie fitte prayer in time of {{ls}}chi{{ls}}me.}} Saue vs ô Lord our God: and geather vs out of the Nations: That we may confe{{ls}}{{ls}}e to thy holie name: & may glorie in thy pray{{ls}}e.
+
+{{verse|chapter=105|verse=48|align=float}}† Ble{{ls}}{{ls}}ed be our Lord the God of I{{ls}}rael from euerla{{ls}}ting vnto euerla{{ls}}ting: and al the people shal {{ls}}ay: Be it, be it.
+
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Psalme CV.}}}}
+
+10. ''He redeemed them.''] VVhat price (or ran{{ls}}om) {{ls}}aith S. Augu{{ls}}tin, was geuen in this redemption? Or is it a prophecie, that this was done in figure of Bapti{{ls}}me, where{{outside R|The read {{ls}}ea a figure of Bapti{{ls}}me.}} we are redemed from the hand of the diuel, by a great price, which is the bloud of Chri{{ls}}t? VVherupon it was more conueniently figured, not by what {{ls}}ea {{ls}}oeuer, but by the read {{ls}}ea. For bloud hath redde coulor. And touching the effect of Bapti{{ls}}me de{{ls}}troying al former {{ls}}innes, he teacheth in the expo{{ls}}ition of the next P{{ls}}alme (and either the {{ls}}ame holie father, or {{ls}}ome other good author, Ser. 42. de temp) that as the I{{ls}}raelites pa{{ls}}{{ls}}ed {{ls}}afely through the read {{ls}}ea, and al the Ægyptians going in with them were drowned: {{ls}}o the bapti{{ls}}ed are {{ls}}aued in the water of Bapti{{ls}}me, and al their {{ls}}innes are de{{ls}}troyed.{{outside R|Al former {{ls}}innes de{{ls}}troyed in Bapti{{ls}}me.}}
+
+<section end="psalms-ch105" /><section begin="psalms-ch106" />{{outside R|{{sc|God'{{ls}}}} perpetual prouidence towards al men.}}{{c|{{larger|{{sc|{{Chapter|106|Psalme CVI.}}}}}}}}
+
+{{c|class=dro-summary|1=''Againe the P{{ls}}almi{{ls}}t inuiteth al men to render thankes to God for their deliuerie from dangers, or euils in general:'' 4. ''particularly from dangers in iorney,'' 10. ''in pri{{ls}}on, or captiuitie,'' 17. ''in {{ls}}icknes {{ls}}piritual and corporal,'' 23. ''in nauigation,'' 33. ''de{{ls}}cribing the changeable course of thinges in this world,'' 38. ''e{{ls}}pecially of mens {{ls}}tates,'' 42. ''for al which the iu{{ls}}t wil prai{{ls}}e God.''}}
+
+{{verse|chapter=106|verse=1|align=float}}† Alleluia.
+
+{{dropinitial|C}}O{{sc|nfesse}} {{sup|∷}} {{outside R|∷ Prai{{ls}}e God by confe{{ls}}{{ls}}ing his mercie, prouidence, and goodnes.}} ye to our Lord becau{{ls}}e he is good: becau{{ls}}e his mercie is for euer.{{outside L|1. ''Par.'' 16. ''v.'' 34.}}
+
+{{verse|chapter=106|verse=2|align=float}}† Let them {{ls}}ay that are {{sup|∷}} redemed of our Lord, whom he redemed out of the hand of the enemie: and out of the countries he gathered them:
+
+{{sup|∷}} God of his mercie promi{{ls}}ed the Redemer of mankind {{ls}}treight after Adams fal.
+
+{{verse|chapter=106|verse=3|align=float}}† From {{sup|∷}} the ri{{ls}}ing of the {{ls}}unne, and the going downe: from the north, and the {{ls}}ea.
+
+{{sup|∷}} VVhich redemption was intended for al, and faileth not of Gods part in anie, but of mens owne wilful refu{{ls}}ing to be duly penitent, and to kepe Gods precepts.
+{{nop}}<section end="psalms-ch106" /><noinclude>{{continues|They}}
+{{sidenotes end}}</noinclude>

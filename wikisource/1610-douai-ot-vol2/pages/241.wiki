@@ -1,0 +1,36 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|241}}</noinclude><section begin="psalms-ch128" />{{dropinitial|O}}F{{sc|ten}} haue they impugned me {{sup|∷}} from my youth, let I{{ls}}rael now {{ls}}ay:
+
+{{sup|∷}} I{{ls}}rael which is the Church of God, reioycing {{ls}}aith: that enimies haue often, {{sup|∷}} euen from the beginning of the world, per{{ls}}ecuted me, as when Cain per{{ls}}ecuted Abel, other wicked per{{ls}}ecuted Seth, Enoch, Noe: the Chalders per{{ls}}ecuted Abraham: the Ægyptians per{{ls}}ecuted the I{{ls}}raelites: and {{ls}}o in other generations.
+
+{{verse|chapter=128|verse=2|align=float}}† Often haue they impugned me from my youth: {{sup|∷}} but they haue not preuailed again{{ls}}t me.
+
+{{sup|∷}} But they haue neuer ouercome me. So the P{{ls}}almi{{ls}}t te{{ls}}tifieth for al times pa{{ls}}t, & prophecieth the {{ls}}ame for times to come.
+
+{{verse|chapter=128|verse=3|align=float}}† Sinners {{sup|∷}} haue builded vpon my backe: they haue {{sup|∷}} prolonged their iniquitie.
+
+{{sup|∷}} Per{{ls}}ecuters not being able to ouerthrow, or {{ls}}uppre{{ls}}{{ls}}e the Church, haue laide great weightie burdens of tribulations vpon her backe, which {{ls}}he hath patiently and {{ls}}trongly borne, {{sup|∷}} they haue {{ls}}til per{{ls}}i{{ls}}ted, one {{ls}}orte after an other, but with longanimitie the Church hath {{ls}}tood fa{{ls}}t, and con{{ls}}tantly pa{{ls}}{{ls}}ed through al di{{ls}}tre{{ls}}{{ls}}es. In moral {{ls}}en{{ls}}e {{ls}}inners build iniquitie vpon the back of the Church, yea and vpon Gods back, when they pre{{ls}}ume to {{ls}}inne, tru{{ls}}ting in the end to be ab{{ls}}olued by vertue of holie Sacraments leift in the Church. Likewi{{ls}}e when they excu{{ls}}e their {{ls}}innes, imputing the cau{{ls}}e to other creatures of God, vvherby they are allured. vvhich is in effect ({{ls}}aith S. Augu{{ls}}tin) to accu{{ls}}e God, and to build iniquities on Gods back, vvho made tho{{ls}}e creatures.
+
+{{verse|chapter=128|verse=4|align=float}}† {{sup|∷}} Our iu{{ls}}t Lord wil cut the neckes of {{ls}}inners:
+
+{{verse|chapter=128|verse=5|align=float}}† let them al {{sup|∷}} be confounded and {{sup|∷}} turned backward, that hate Sion.
+
+{{sup|∷}} God therfore who is iu{{ls}}t, vvil at la{{ls}}t ca{{ls}}t {{ls}}uch pre{{ls}}umptuous {{ls}}inners from his back, and breake their {{ls}}tiffe neckes: {{sup|∷}} then shal they be confounded, {{sup|∷}} {{ls}}eparated eternally from God, become like fruitles, and vvithered gra{{ls}}{{ls}}e, ca{{ls}}t avvay, de{{ls}}pi{{ls}}ed, yea cur{{ls}}ed of al, and ble{{ls}}{{ls}}ed by none, as the Prophet denounceth in the next ver{{ls}}es.
+
+{{verse|chapter=128|verse=6|align=float}}† Let them be made as gra{{ls}}{{ls}}e in the toppes of hou{{ls}}es: which is withered before it be plucked vp.
+
+{{verse|chapter=128|verse=7|align=float}}† Wherof the reaper hath not filled his hand, and he that gathereth the sheaues his bo{{ls}}ome.
+
+{{verse|chapter=128|verse=8|align=float}}† And they {{ls}}ayd not that pa{{ls}}{{ls}}ed by: The ble{{ls}}{{ls}}ing of our Lord be vpon you: we haue ble{{ls}}{{ls}}ed you in the name of our Lord.
+
+<section end="psalms-ch128" /><section begin="psalms-ch129" />{{outside R|{{sc|The}} {{ls}}ixth penitential P{{ls}}alme.}}{{c|{{larger|{{sc|{{Chapter|129|Psalme CXXIX.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Iewes, or other people in tribulation for {{ls}}inne, or temporal captiuitie, crie to God to be deliuered:'' 4. ''tru{{ls}}ting, and encoreging ech other in Gods accu{{ls}}tomed mercie, a{{ls}}{{ls}}uredly hoping that he wil redeme & deliuer them.''}}
+
+{{verse|chapter=129|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|F}}R{{sc|om}} {{sup|∷}} the depthes I haue cried to thee ô Lord:
+
+{{sup|∷}} This prayer agreeth to al true penitents, crying to God for helpe, being either in depth of {{ls}}orovv for {{ls}}inne, and {{ls}}o it is one of the Penitential P{{ls}}almes. or the depth of feruent de{{ls}}ire to a{{ls}}cend tovvards perfection in vertue, and from this vaile of mi{{ls}}erie into heauen. and {{ls}}o it is a Gradual P{{ls}}alme. or in the depth of temporal paines, and {{ls}}o it is a {{ls}}pecial prayer for {{ls}}oules in Purgatorie, offered by the Church in their behalfe.
+
+{{verse|chapter=129|verse=2|align=float}}† Lord heare my voice:<section end="psalms-ch129" /><noinclude>{{continues|Let}}
+{{sidenotes end}}</noinclude>

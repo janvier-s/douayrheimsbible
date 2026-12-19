@@ -1,0 +1,45 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|264|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch148" />{{outside L|{{sc|Our}} Creator to be prai{{ls}}ed by al creatures.}}{{c|{{larger|{{sc|{{Chapter|148|Psalme CXLVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Al creatures {{ls}}piritual and corporal, are inuited to prai{{ls}}e God, their Creator and Con{{ls}}eruer,'' 13. ''as incomparably excellent.''}}
+
+{{verse|chapter=148|verse=1|align=float}}† Alleluia.
+
+{{dropinitial|P}}R{{sc|ayse}} ye our Lord {{sup|∷}} {{outside L|∷ Al ye heauenlie {{ls}}pirites prai{{ls}}e God for the excellencie of your nature.}} from the heauens: prai{{ls}}e ye him in the high places.
+
+{{verse|chapter=148|verse=2|align=float}}† Pray{{ls}}e ye him al his Angels: pray{{ls}}e ye him {{sup|∷}} {{outside L|∷ And for your innumerable multitude.}} al his ho{{ls}}tes.
+
+{{verse|chapter=148|verse=3|align=float}}† Pray{{ls}}e ye him {{sup|∷}} {{outside L|∷ Al creatures, wanting {{ls}}en{{ls}}e or rea{{ls}}on, shewforth the Maie{{ls}}tie and excellencie of their Creator.}} {{ls}}unne and moone: pray{{ls}}e him al ye {{ls}}tarres, and light.
+
+{{verse|chapter=148|verse=4|align=float}}† Pray{{ls}}e him ye heauens of heauens: and the waters that are aboue the heauens,
+
+{{verse|chapter=148|verse=5|align=float}}† let them prai{{ls}}e the name of our Lord. Becau{{ls}}e he {{ls}}ayd, and they were made: he commanded, and they were created.
+
+{{verse|chapter=148|verse=6|align=float}}† He e{{ls}}tablished them for euer, and for euer and euer: he put a precept, and it shal not pa{{ls}}{{ls}}e.
+
+{{verse|chapter=148|verse=7|align=float}}† Pray{{ls}}e our Lord from the earth: ye dragons, and al depthes.
+
+{{verse|chapter=148|verse=8|align=float}}† Fyre, haile, {{ls}}now, y{{ls}}e, {{ls}}pirit of {{ls}}tormes: which doe his worde:
+
+{{verse|chapter=148|verse=9|align=float}}† Mountaines, and al litle hilles: trees that beare fruite, and al ceders.
+
+{{verse|chapter=148|verse=10|align=float}}† Bea{{ls}}tes, and al cattel: {{ls}}erpentes, and fethered fowles:
+
+{{verse|chapter=148|verse=11|align=float}}† {{sup|∷}} {{outside L|∷ Againe God is to be prai{{ls}}ed for the diuer{{ls}}itie of {{ls}}tates in men, wherby the whole communitie, is con{{ls}}erued & gouerned.}} Kinges of the earth, and al peoples: princes, and al iudges of the earth.
+
+{{verse|chapter=148|verse=12|align=float}}† Yongmen, and virgins: old with yong let them pray{{ls}}e the name of our Lord:
+
+{{verse|chapter=148|verse=13|align=float}}† becau{{ls}}e the name of him {{sup|∷}} {{outside L|∷ God only, & no fal{{ls}}e imagined god made & di{{ls}}po{{ls}}ed al thinges in order.}} alone is exalted.
+
+{{verse|chapter=148|verse=14|align=float}}† The confe{{ls}}{{ls}}ion of him aboue heauen, and earth: and he hath exalted {{sup|∷}} the horne of his people. An hymne to al his {{sup|∷}} {{ls}}ainctes: to the children of I{{ls}}rael, a people {{sup|∷}} approching vnto him. {{sup|∷}} Alleluia.
+
+{{sup|∷}} More e{{ls}}pecially for that God hath {{ls}}o fortified his Church. {{sup|∷}} Sanctified children, {{sup|∷}} that by grace and free wil, which he geueth them, approch vnto him. {{sup|∷}} Al this con{{ls}}idered the P{{ls}}almi{{ls}}t concluding with Alleluia, inuiteth al to prai{{ls}}e our Lord.
+
+<section end="psalms-ch148" /><section begin="psalms-ch149" />{{outside L|{{sc|The}} Church mu{{ls}}t euer prai{{ls}}e God.}}{{c|{{larger|{{sc|{{Chapter|149|Psalme CXLIX.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Church is mo{{ls}}t {{ls}}ingularly bond to prai{{ls}}e God,'' 4. ''for the grace, {{ls}}anctitie, victorie, glorie,'' 7. ''and iudicial powre, which he geueth to his Sainctes.''}}
+
+{{verse|chapter=149|verse=1|align=float}}† Alleluia.
+
+{{dropinitial|S}}I{{sc|ng}} ye to our Lord a new {{ls}}ong: let his pray{{ls}}e be in {{sup|∷}} {{outside L|∷ God our Lord whom al creatures are bond to prai{{ls}}e, only accepteth tho{{ls}}e mens prai{{ls}}es, that liue in his holie Church.}} the Church of {{ls}}ainctes.
+{{nop}}<section end="psalms-ch149" /><noinclude>{{continues|Let}}
+{{sidenotes end}}</noinclude>

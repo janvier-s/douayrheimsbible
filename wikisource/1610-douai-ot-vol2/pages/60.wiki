@@ -1,0 +1,24 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|60|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch28" />world, ''vvere shaken'' and moued, {{sup|∷}} the ''de{{ls}}ert of Cades'', {{ls}}ome of the Iewes al{{ls}}o compunct in hart with remor{{ls}}e of con{{ls}}cience hearing the voice of S. Peter, and other Apo{{ls}}tles. {{sup|∷}} ''The {{ls}}ame voice of our Lord preparing hartes'', in{{ls}}piring the mindes of men with {{ls}}pede, like hyndes and does, to a{{ls}}cend the high hilles of free and perfect life, in contemplatiue vertues. {{sup|∷}} So our Sauiour shal ''di{{ls}}couer the thicke woodes'', reueile the hidden My{{ls}}teries of the old Law, by preaching Chri{{ls}}tian doctrine, and v{{ls}}e of Chri{{ls}}tian Religion. {{sup|∷}} ''in his holie Temple'', the Catholique Church, wherin al true Chri{{ls}}tians shal ''glorifie God''. {{sup|∷}} making the great abundance of people, who are like ''the {{ls}}ea when it ouerfloweth the land'', to dwel in the {{ls}}ame Church. {{sup|∷}} Chri{{ls}}t ''our Lord {{ls}}itting'', & ruling ''king'' ouer ''al foreuer'': {{sup|∷}} by his grace ''geuing {{ls}}treingth to his people'', to pa{{ls}}{{ls}}e through the tentations of this life; {{sup|∷}} and ''ble{{ls}}{{ls}}e''e the iu{{ls}}t with eternal peace in heauen.
+
+<section end="psalms-ch28" /><section begin="psalms-ch29" />{{outside L|{{sc|Dauid}} rendereth thankes for his e{{ls}}tablishment in his kingdome.}}{{c|{{larger|{{sc|{{Chapter|29|Psalme XXIX.}}}}}}}}
+
+{{c|class=dro-summary|1=''King Dauid by voice and in{{ls}}trument rendereth thankes to God for his peaceable {{ls}}tate in the kingdom,'' 5. ''inuiteth others to reioyce in Gods benefites, teaching by his owne example that God {{ls}}ometimes geueth more conforth {{ls}}ometimes sheweth his wrath, but al for our good.''}}
+
+{{verse|chapter=29|verse=1|align=float}}† A {{sup|∷}} P{{ls}}alme of Canticle, {{sup|∷}} in the dedication of Dauids hou{{ls}}e.
+
+{{sup|∷}} The general name of P{{ls}}alme common to this whole booke conteyning in al 150. is more particularelie appropriated to {{ls}}ome, which more {{ls}}pecially were playde vpon mu{{ls}}ical in{{ls}}truments as on the P{{ls}}alter, Harpe, &c. Others are called Canticles, which were mo{{ls}}t v{{ls}}uallie {{ls}}ongue with humaine voices. So this, called ''a P{{ls}}alme of Canticle'', {{ls}}ignifieth that voyces begane the mu{{ls}}ike and in{{ls}}truments were adioyned. As contrariwi{{ls}}e others are called ''Canticles of P{{ls}}almes'', where in{{ls}}truments begane and voices folowed. {{sup|∷}} After manie great tribulations, King Dauid pro{{ls}}pering built an excellent hou{{ls}}e or palace. (2. ''Reg.'' 5. ''v.'' 11. ''Paralip.'' 14. ''v.'' 1.) And at his fir{{ls}}t dwelling therein, made this P{{ls}}alme, beginning him{{ls}}elfe to {{ls}}ing the {{ls}}ame with voice, other mu{{ls}}itians ioyned with him in the prai{{ls}}es of God and thanke{{ls}}geuing for his benefites.
+
+{{verse|chapter=29|verse=2|align=float}}{{dropinitial|I}} W{{sc|il}} {{sup|∷}} exalt thee ô Lord, {{sup|∷}} becau{{ls}}e thou ha{{ls}}t receiued me: neither ha{{ls}}t {{sup|∷}} delighted myne enemies ouer me.
+
+{{sup|∷}} Though God in him{{ls}}elfe is mo{{ls}}t high, and neither nedeth, nor can be exalted by men, yet the royal prophet knew it vvas his dutie to {{ls}}ing thankes and prai{{ls}}es to him, {{sup|∷}} for his deliuerie from manie trubles, and dangers. {{sup|∷}} not {{ls}}uffering his enemies to be delighted in his ruine.
+
+{{verse|chapter=29|verse=3|align=float}}† O Lord my God I haue cried to thee, and thou ha{{ls}}t {{sup|∷}} {{outside L|∷ con{{ls}}erued my bodie in health amōg{{ls}}t innumerable dangers.}} healed me.
+
+{{verse|chapter=29|verse=4|align=float}}† Lord thou ha{{ls}}t {{sup|∷}} {{outside L|∷ Pre{{ls}}erued my {{ls}}oule from greater dāgers of {{ls}}innes, and {{ls}}o from hel.}} brought forth my {{ls}}oule out of hel: thou ha{{ls}}t {{ls}}aued me from them that goe downe into the lake.
+
+{{verse|chapter=29|verse=5|align=float}}† Sing to our Lord {{sup|∷}} ye his {{ls}}ainctes: and {{sup|∷}} confe{{ls}}{{ls}}e to the memorie of his holines.
+
+{{sup|∷}} Ye that are iu{{ls}}t and holie prai{{ls}}e God for it, from vvhom it cometh, and not from your {{ls}}elues: {{sup|∷}} confe{{ls}}{{ls}}e his mere goodnes vvithout your de{{ls}}ertes.
+
+{{verse|chapter=29|verse=6|align=float}}† Becau{{ls}}e {{sup|∷}} wrath is in his indignation: {{sup|∷}} and life in his wil.<section end="psalms-ch29" /><noinclude>{{continues|At}}
+{{sidenotes end}}</noinclude>

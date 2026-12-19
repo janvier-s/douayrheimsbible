@@ -1,0 +1,46 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|235}}</noinclude><section begin="psalms-ch119" />{{verse|chapter=119|verse=4|align=float}}† {{sup|∷}} The sharpe arrowes of the mightie, with coales of de{{ls}}olation.
+
+{{sup|∷}} Surely the malice of wicked tongues de{{ls}}erueth sharpe{{ls}}t punishments to be afflicted by {{ls}}trong handes.
+
+{{verse|chapter=119|verse=5|align=float}}† {{sup|∷}} Woe is to me, that my {{ls}}eiourning is prolonged: I haue dwelte with the {{sup|∷}} inhabitantes of Cedar:
+
+{{verse|chapter=119|verse=6|align=float}}† My {{ls}}oule hath bene long a {{ls}}eiourner.
+
+{{sup|∷}} Iewes lamented their long ab{{ls}}ence from the holie land, e{{ls}}pecially from Ieru{{ls}}alem, and the Temple. Chri{{ls}}tians mourne for their re{{ls}}traint from Gods Seruice, and long perigrination from heauen. {{sup|∷}} Of Cedar the {{ls}}onne of I{{ls}}mael, came Mahomet, the Turkes fal{{ls}}e prophet, who{{ls}}e tyrannie is great and long. The name Cedar is interpreted, blackenes, and ob{{ls}}curitie, which {{ls}}ignifieth darkenes of error, and {{ls}}inne.
+
+{{verse|chapter=119|verse=7|align=float}}† With them, that hated peace, I was peaceable: when I {{ls}}pake to them, they impugned me {{sup|∷}} without cau{{ls}}e.
+
+{{sup|∷}} The wicked afflict tho{{ls}}e that geue no cau{{ls}}e of offence.
+
+<section end="psalms-ch119" /><section begin="psalms-ch120" />{{outside R|{{sc|God's}} protection.}}{{c|{{larger|{{sc|{{Chapter|120|Psalme CXX.}}}}}}}}
+
+{{c|class=dro-summary|1=''The iu{{ls}}t reioyce that their prayer is heard, and that God continually protecteth them.''}}
+
+{{verse|chapter=120|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|I}} H{{sc|ave}} lifted vp mine eies vnto {{sup|∷}} the mountaines, {{sup|∷}} from whence helpe shal come to me.
+
+{{sup|∷}} Towardes Ieru{{ls}}alem, and towards heauen. {{sup|∷}} Al helpe cometh from heauen, that is, from God, who of his diuine ordinance e{{ls}}pecially heareth prayers made in holie places. 3. ''Reg.'' 7.
+
+{{verse|chapter=120|verse=2|align=float}}† My helpe is from our Lord, who made heauen and earth.
+
+{{verse|chapter=120|verse=3|align=float}}† Geue he not {{sup|∷}} thy foote to be moued: neither doe he {{ls}}lumber that keepeth thee.
+
+{{sup|∷}} The iu{{ls}}t {{ls}}peaketh and wisheth wel to his owne {{ls}}oule. E{{ls}}pecially the whole Church reioyceth in Gods a{{ls}}{{ls}}ured protection.
+
+{{verse|chapter=120|verse=4|align=float}}† Loe he shal not {{ls}}lumber nor {{ls}}leepe, that kepeth {{sup|∷}} {{outside R|∷ The militant Church.}} I{{ls}}rael.
+
+{{verse|chapter=120|verse=5|align=float}}† Our lord kepeth thee, our Lord is thy protection, vpon thy right hand.
+
+{{verse|chapter=120|verse=6|align=float}}† By day {{sup|∷}} {{outside R|∷ Pro{{ls}}peritie,}} the {{ls}}unne shal not burne thee: nor {{sup|∷}} {{outside R|∷ nor aduer{{ls}}itie can ouerthrow the Church.}} the moone by night.
+
+{{verse|chapter=120|verse=7|align=float}}† Our Lord doth kepe thee from al euil: our Lord kepe {{sup|∷}} {{outside R|∷ {{ls}}piritual life.}} thy {{ls}}oule.
+
+{{verse|chapter=120|verse=8|align=float}}† Our Lord kepe thy coming in, and thy going out: from hence forth now, and for euer.
+
+<section end="psalms-ch120" /><section begin="psalms-ch121" />{{outside R|{{sc|Ioyes}} of heauen promi{{ls}}ed to the iu{{ls}}t.}}{{c|{{larger|{{sc|{{Chapter|121|Psalme CXXI.}}}}}}}}
+
+{{c|class=dro-summary|1=''Vnder the figure of returne to Ieru{{ls}}alem, vehemently de{{ls}}ired by the Iewes in captiuitie, the P{{ls}}almi{{ls}}t de{{ls}}cribeth the de{{ls}}ire, and hope of the iu{{ls}}t to po{{ls}}{{ls}}e{{ls}}{{ls}}e heauen.''}}
+
+{{verse|chapter=121|verse=1|align=float}}† A<section end="psalms-ch121" /><noinclude>{{continues|gradual}}
+{{sidenotes end}}</noinclude>

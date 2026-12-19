@@ -1,0 +1,41 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|158|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch83" />{{verse|chapter=83|verse=12|align=float}}† Becau{{ls}}e God {{sup|∷}} loueth mercie and truth: our Lord wil geue {{sup|∷}} grace, {{sup|∷}} and glorie.
+
+{{sup|∷}} The Diuine wi{{ls}}dom {{ls}}o v{{ls}}eth mercie, and veritie, that neither may preiudice the other: {{sup|∷}} and {{ls}}o geueth grace in this life, {{sup|∷}} and glorie in the next.
+
+{{verse|chapter=83|verse=13|align=float}}† He wil not depriue them of good thinges, that {{sup|∷}} walke in innocencie: ô Lord of hoa{{ls}}tes ble{{ls}}{{ls}}ed is the man, that hopeth in thee.
+
+{{sup|∷}} Be{{ls}}ides innocencie con{{ls}}erued without {{ls}}inne, there is al{{ls}}o innocencie after remi{{ls}}{{ls}}ion of {{ls}}inne, of which the prophet here {{ls}}peaketh.
+
+<section end="psalms-ch83" /><section begin="psalms-ch84" />{{outside L|{{sc|Incarnation}} of Chri{{ls}}t.}}{{c|{{larger|{{sc|{{Chapter|84|Psalme LXXXIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''With commemoration of Gods former benefites,'' 5. ''Chri{{ls}}ts Incarnation is prophecied,'' 9. ''bringing peace and {{ls}}aluation,'' 11. ''mercie and iu{{ls}}tice concurring together.''}}
+
+{{verse|chapter=84|verse=1|align=float}}† Vnto the end, to the children of Core, a P{{ls}}alme.
+
+{{verse|chapter=84|verse=2|align=float}}{{dropinitial|O}} Lord thou {{sup|∷}} ha{{ls}}t ble{{ls}}{{ls}}ed thy land: thou {{sup|∷}} ha{{ls}}t turned away the captiuitie of Iacob.
+
+{{sup|∷}} God be{{ls}}towed manie great benefites vpon the people of I{{ls}}rael: {{sup|∷}} he brought them out of the bondage of Ægypt.
+
+{{verse|chapter=84|verse=3|align=float}}† Thou {{sup|∷}} ha{{ls}}t forgeuen the iniquitie of thy people: thou {{sup|∷}} ha{{ls}}t couered al their {{ls}}innes.
+
+{{sup|∷}} Remitted their manifold {{ls}}innes: {{sup|∷}} pardoned al{{ls}}o a great part of due punishment.
+
+{{verse|chapter=84|verse=4|align=float}}† Thou ha{{ls}}t mitigated al thy wrath: thou ha{{ls}}t turned away from the wrath of thine indignation.
+
+{{verse|chapter=84|verse=5|align=float}}† {{sup|∷}} Conuert vs ô God our {{ls}}auiour: and {{sup|∷}} auert thy wrath from vs.
+
+{{sup|∷}} As thou ha{{ls}}t {{ls}}pared thy peculiar people, {{ls}}o we be{{ls}}ech thee ô God creator and general Sauiour of al mankind, {{sup|∷}} mitigate thy wrath towards vs al.
+
+{{verse|chapter=84|verse=6|align=float}}† Wilt thou be wrath with vs for euer? or wilt thou extend thy wrath from generation vnto generation?
+
+{{verse|chapter=84|verse=7|align=float}}† O God thou {{sup|∷}} being turned shalt quicken vs: and thy people {{sup|∷}} shal reioyce in thee.
+
+{{sup|∷}} Til God fir{{ls}}t shew his mercie, {{ls}}inners lye dead in guilt of {{ls}}inne, but by his grace they are {{ls}}turred vp, and quickned: {{sup|∷}} and ioyfully returne to God.
+
+{{verse|chapter=84|verse=8|align=float}}† Shew vs ô Lord thy mercie and giue vs thy {{ls}}aluation.
+
+{{verse|chapter=84|verse=9|align=float}}† I wil {{sup|∷}} heare what our Lord God wil {{ls}}peake in me: {{sup|∷}} becau{{ls}}e he wil {{ls}}peake peace vpon his people. And vpon {{sup|∷}} his {{ls}}aincts: and vpon them, that are conuerted to the hart.
+
+{{sup|∷}} The wordes of the prophet, {{sup|∷}} {{ls}}ignifying that God had reueled vnto him the redemption of mankind. {{sup|∷}} Not al men are iu{{ls}}tified, and {{ls}}aued, but tho{{ls}}e that are hartely and {{ls}}incerely conuerted.
+{{nop}}<section end="psalms-ch84" /><noinclude>{{continues|But}}
+{{sidenotes end}}</noinclude>

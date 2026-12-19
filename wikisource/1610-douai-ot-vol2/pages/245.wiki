@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|245}}</noinclude><section begin="psalms-ch132" />{{outside R|{{sc|Fraternal}} concord.}}{{c|{{larger|{{sc|{{Chapter|132|Psalme CXXXII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Fraternal concord is commended to al in the Church, as nece{{ls}}{{ls}}arie and delectable in it {{ls}}elf, and ble{{ls}}{{ls}}ed of God.''}}
+
+{{verse|chapter=132|verse=1|align=float}}† A gradual Canticle {{sup|∷}} of Dauid.
+
+{{sup|∷}} Dauid being a mo{{ls}}t peaceable man, euen tovvard his enimies, is added by E{{ls}}dras in this title, as an example for others to imitate.
+
+{{dropinitial|B}}E{{sc|hold}} {{sup|∷}} how good, and how plea{{ls}}ant a thing it is, for brethren to dwel in one:
+
+{{sup|∷}} That concord is both good and plea{{ls}}ant, nedeth no other proofe, but only to con{{ls}}ider, & to behold the fruict therof in euerie communitie, and e{{ls}}pecially in the Church of God.
+
+{{verse|chapter=132|verse=2|align=float}}† {{sup|∷}} As oyntement on {{sup|∷}} the head, which ranne downe vpon the beard, {{sup|∷}} the beard of Aaron, which ranne downe vnto {{sup|∷}} the hemme of his garment:
+
+{{sup|∷}} The ointment, wherwith Aaron, and other High Prie{{ls}}tes vvere con{{ls}}ecrated, was precious, and mo{{ls}}t odoriferous, {{ls}}ignifying grace bought by Chri{{ls}}ts blood, and producing vertues, vvhich make {{ls}}vvete {{ls}}auoure: {{sup|∷}} vvas povvred vpon the High Prie{{ls}}ts head, who being head of the Church, {{sup|∷}} vnitie and concord de{{ls}}cended from him to other Prie{{ls}}tes, {{sup|∷}} and {{ls}}o to the people, euen to the lovve{{ls}}t, and meane{{ls}}t in Gods Church.
+
+{{verse|chapter=132|verse=3|align=float}}† {{sup|∷}} As the dew of Hermon, which runneth downe vpon mount Sion. Becau{{ls}}e {{sup|∷}} there hath our Lord commanded ble{{ls}}{{ls}}ing, and life euen for euer.
+
+{{sup|∷}} An other {{ls}}imilitude to declare the excellencie of concord: As the dew of mount Hermon, vvhich is perpetually couered vvith {{ls}}now, that falleth from the heauen, thence de{{ls}}cending refresheth & fructifieth the hil of Sion: {{ls}}o mutual concord, and fraternal charitie among{{ls}}t the faithful, nourisheth each other, making them fructful in al good workes. {{sup|∷}} VVhere there is vnitie God geueth abundance of grace, as where the Apo{{ls}}tles vvith other faithful vvere geathered, and continued in prayer, the Holie Gho{{ls}}t came vpon them al. And the multitude of beleuers [then increa{{ls}}ing] had one hart and one {{ls}}oule. ''Act.'' 2. &. 4. ''v.'' 32.
+
+<section end="psalms-ch132" /><section begin="psalms-ch133" />{{outside R|{{sc|God}} continually to be prai{{ls}}ed.}}{{c|{{larger|{{sc|{{Chapter|133|Psalme CXXXIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Al, and e{{ls}}pecially clergie men that {{ls}}erue the Church, are inuited to pray{{ls}}e God by day and by night, {{ls}}o shal they be ble{{ls}}{{ls}}ed of God.''}}
+
+{{verse|chapter=133|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|L}}O{{sc|e}} {{sup|∷}} {{outside R|∷ This la{{ls}}t Gradual P{{ls}}alme, as a conclu{{ls}}ion exhorteth al to prai{{ls}}e God:}} now ble{{ls}}{{ls}}e our Lord, al ye the {{ls}}eruantes of our Lord: which {{ls}}tand in the hou{{ls}}e of our Lord, in the courtes of the hou{{ls}}e of our God.
+
+{{verse|chapter=133|verse=2|align=float}}† In the nightes lift vp your handes vnto the holie places, and ble{{ls}}{{ls}}e ye our Lord.
+
+{{verse|chapter=133|verse=3|align=float}}† Our Lord out of Sion ble{{ls}}{{ls}}e thee, who {{sup|∷}} {{outside R|∷ for to this end he made al creatures in heauen & in earth.}} made heauen and earth.
+{{nop}}<section end="psalms-ch133" /><noinclude>{{continues|PSAIME.}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|78|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch37" />{{verse|chapter=37|verse=10|align=float}}† Lord, {{sup|∷}} {{outside L|∷ ô God thou knowe{{ls}}t my de{{ls}}ire, to be re{{ls}}tored to thy fauour.}} before thee is al my de{{ls}}ire: and my groning is not hid from thee.
+
+{{verse|chapter=37|verse=11|align=float}}† My hart is trubled, my {{ls}}trength hath for{{ls}}aken me: and the light of mine eies, and the {{ls}}ame is not with me.
+
+{{verse|chapter=37|verse=12|align=float}}† My {{sup|∷}} frendes, and my neighbores haue approched, & {{ls}}tood again{{ls}}t me. And they that were neere me, {{ls}}tood far of:
+
+{{sup|∷}} tho{{ls}}e that were my freindes and companions in {{ls}}inne are become myn enemies, becau{{ls}}e I for{{ls}}ake them:
+
+{{verse|chapter=37|verse=13|align=float}}† and they did violence which {{ls}}ought my {{ls}}oule. And they that {{ls}}ought me euils, {{sup|∷}} {{outside L|∷ {{ls}}ought by al meanes to intangle me againe.}} {{ls}}pake vanities: and meditated guiles al the day.
+
+{{verse|chapter=37|verse=14|align=float}}† But I as {{sup|∷}} {{outside L|∷ I now renoūce al {{ls}}inne.}} one deafe did not heare: and as one dumme not opening his mouth.
+
+{{verse|chapter=37|verse=15|align=float}}† And I became as a man not hearing: and not hauing reproofes in his mouth.
+
+{{verse|chapter=37|verse=16|align=float}}† Becau{{ls}}e {{sup|∷}} {{outside L|∷ I now relie vpon thee ô God.}} in thee ô Lord haue I hoped, thou wilt heare me ô Lord my God.
+
+{{verse|chapter=37|verse=17|align=float}}† {{sup|∷}} {{outside L|∷ for this cau{{ls}}e I am returned to thee and doe pray that mine enemies may not preuail again{{ls}}t me.}} Becau{{ls}}e I {{ls}}aid: Le{{ls}}t {{ls}}ometime mine enemies reioyce ouer me: and whiles my feete are moued, they {{ls}}peake great thinges vpon me.
+
+{{verse|chapter=37|verse=18|align=float}}† Becau{{ls}}e I {{sup|∷}} {{outside L|∷ I re{{ls}}igne my {{ls}}elfe to thee.}} am readie for {{ls}}courges: and my {{ls}}orow is in my {{ls}}ight alwaies:
+
+{{verse|chapter=37|verse=19|align=float}}† Becau{{ls}}e {{sup|∷}} {{outside L|∷ though thou knowe{{ls}}t al yet with mouth confe{{ls}}{{ls}}ion is made to {{ls}}aluation.}} I wil declare my iniquitie: and I wil {{sup|∷}} {{outside L|∷ and I meditate of that which my {{ls}}inne hath de{{ls}}erued.}} thinke for my {{ls}}inne.
+
+{{verse|chapter=37|verse=20|align=float}}† But mine enemies liue, and are confirmed ouer me: and they are multiplied that hate me vniu{{ls}}tly.
+
+{{verse|chapter=37|verse=21|align=float}}† They that repay euil thinges for good, {{sup|∷}} detracted from me: becau{{ls}}e I folowed goodnes.
+
+{{sup|∷}} one kind of detraction is in reueling {{ls}}ecrete faultes, an other in feaning and imputing fal{{ls}}e crimes, the third (here mentioned) in calling vertue vice, as penance, hypochri{{ls}}ie.
+
+{{verse|chapter=37|verse=22|align=float}}† {{sup|∷}} {{outside L|∷ Graunt me Lord final per{{ls}}euerāce in thy grace, and {{ls}}eruice.}} For{{ls}}ake me not ô Lord my God, depart not from me.
+
+{{verse|chapter=37|verse=23|align=float}}† Attend vnto my help, ô Lord the God of my {{ls}}aluation.
+
+<section end="psalms-ch37" /><section begin="psalms-ch38" />{{outside L|{{sc|Gods}} prouidence.}}{{c|{{larger|{{sc|{{Chapter|38|Psalme XXXVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''A iu{{ls}}t man in remediles per{{ls}}ecution re{{ls}}olueth to {{ls}}uffer al with peace and {{ls}}ilence:'' 5. ''praying God to take him from this world, confe{{ls}}{{ls}}ing the vanitie therof.'' 8. ''and relying on Gods prouidence (''11. ''who punisheth man for his {{ls}}innes) prayeth for relea{{ls}}e.''}}
+{{nop}}<section end="psalms-ch38" /><noinclude>{{continues|Vnto}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|163}}</noinclude><section begin="psalms-ch87" />{{verse|chapter=87|verse=15|align=float}}† Why doe{{ls}}t thou o Lord reiect my prayer: turne{{ls}}t away thy face from me?
+
+{{verse|chapter=87|verse=16|align=float}}† I am poore, and in labours {{sup|∷}} from my youth: and being {{sup|∷}} exalted, humbled and troubled.
+
+{{sup|∷}} As wel young, {{sup|∷}} as waxing elder I haue bene {{ls}}til afflicted.
+
+{{verse|chapter=87|verse=17|align=float}}† Thy wrathes haue pa{{ls}}{{ls}}ed vpon me: and thy terrours haue trubled me.
+
+{{verse|chapter=87|verse=18|align=float}}† They haue compa{{ls}}{{ls}}ed me as water al the day: they compa{{ls}}{{ls}}ed me together.
+
+{{verse|chapter=87|verse=19|align=float}}† Thou {{sup|∷}} ha{{ls}}t made frend, and neighboure far from me: and my familiars becau{{ls}}e of mi{{ls}}erie.
+
+{{sup|∷}} My mi{{ls}}erable e{{ls}}tate hath alienated al freindes, neighboures, & acquantances from me.
+
+<section end="psalms-ch87" /><section begin="psalms-ch88" />{{outside R|{{sc|The}} Church of Chri{{ls}}t neuer faileth.}}{{c|{{larger|{{sc|{{Chapter|88|Psalme LXXXVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Gods mercie and truth, with his great promi{{ls}}es to Dauid,'' 6. ''his powre in the whole world, and iu{{ls}}t iudgements, are the true ioy of his {{ls}}eruantes.'' 20. ''Chri{{ls}}ts kingdom shal remaine for euer:'' 31. ''yea manie offending yet al shal not perish,'' 39. ''but after great affliction,'' 47. ''God wil re{{ls}}pect mans infirmitie,'' 50. ''his owne promi{{ls}}e, and the enimies reproching his {{ls}}eruantes and him{{ls}}elfe:'' 53. ''who is ble{{ls}}{{ls}}ed for euer.''}}
+
+{{verse|chapter=88|verse=1|align=float}}† Of vnder{{ls}}tanding {{sup|∷}} to Ethan the Ezrahite.
+
+{{sup|∷}} Otherwi{{ls}}e called Idithun. 1. ''Paral.'' 25. or rather Ethan, who was very wi{{ls}}e, mentioned with others, to whom Salomon is preferred for wi{{ls}}dom. 3. ''Reg.'' 4. ''v.'' 31, and {{ls}}ignifieth {{ls}}trong, applied here to tho{{ls}}e that are {{ls}}trong in a{{ls}}{{ls}}ured hope of Chri{{ls}}ts promi{{ls}}es, notwith{{ls}}tanding it {{ls}}emeth {{ls}}ometimes to the weake, that his promi{{ls}}es are not performed.
+
+{{verse|chapter=88|verse=2|align=float}}{{dropinitial|T}}H{{sc|e}} mercies of our Lord I wil {{ls}}ing for euer. In generation {{sup|∷}} {{outside R|∷ In al generations.}} and generation I wil shewe forth thy truth, in my mouth.
+
+{{verse|chapter=88|verse=3|align=float}}† Becau{{ls}}e thou {{ls}}aid{{ls}}t: Mercie shal be built vp for euer {{sup|∷}} in the heauens: thy truth shal be prepared in them.
+
+{{sup|∷}} The heauens {{ls}}hal rather fal, then Gods truth faile. My{{ls}}tically, in the Apo{{ls}}tles, and by their preaching, the Church of Chri{{ls}}t is built for euer.
+
+{{verse|chapter=88|verse=4|align=float}}† I haue ordained a te{{ls}}tament with mine elect, I haue {{ls}}worne to Dauid my {{ls}}eruant:
+
+{{verse|chapter=88|verse=5|align=float}}† {{sup|∷}} for ever wil I prepare thy {{ls}}eede. And I wil build thy {{ls}}eat vnto generation and generation.
+
+{{sup|∷}} Dauids {{ls}}eede con{{ls}}erued til Chri{{ls}}t was borne of his virgin mother: and in his {{ls}}piritual {{ls}}eede, his kingdom the Church is for euer con{{ls}}erued. Otherwi{{ls}}e not verified of Dauids temporal kingdom, which decayed in the captiuitie of Babylon, and is now wholly de{{ls}}troyed.
+
+{{verse|chapter=88|verse=6|align=float}}† The heauens shal confe{{ls}}{{ls}}e thy meruelous workes ô Lord: yea and thy truth in the church of {{ls}}aintes.
+{{nop}}<section end="psalms-ch88" /><noinclude>{{continues|For}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,41 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|248|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch135" />{{verse|chapter=135|verse=11|align=float}}† Who brought forth I{{ls}}rael out of the middes of them: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=12|align=float}}† In a mightie hand, and loftie arme: becau{{ls}}e his mercie is for euer.{{outside R|''Exo.'' 13.}}
+
+{{verse|chapter=135|verse=13|align=float}}† Who diuided the Read {{ls}}ea into diui{{ls}}ions: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=14|align=float}}† And brought forth I{{ls}}rael through the middes therof: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=15|align=float}}† And he ouerthrew Pharao, and his ho{{ls}}t in the Read {{ls}}ea: becau{{ls}}e his mercie is for euer.{{outside R|''Exo.'' 14.}}
+
+{{verse|chapter=135|verse=16|align=float}}† Who led his people through the de{{ls}}ert: becau{{ls}}e his mercie is for euer.{{outside R|''Num.'' 21.}}
+
+{{verse|chapter=135|verse=17|align=float}}† Who {{ls}}troke great kinges: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=18|align=float}}† And {{ls}}lewe {{ls}}trong kinges: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=19|align=float}}† Sehon the king of the Amorrheites: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=20|align=float}}† And Og the king of Ba{{ls}}an: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=21|align=float}}† And he gaue their land for an inheritance: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=22|align=float}}† For an inheritance to I{{ls}}rael his {{ls}}eruant: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=23|align=float}}† For in our humiliation he was mindful of vs: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=24|align=float}}† And he redemed vs from our enemies: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=25|align=float}}† Who geueth foode to {{sup|∷}} {{outside L|∷ Al Gods benignitie, as wel of particular benefites towards his people, as general to them and al others procedeth from his mercie.}} al fleshe: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=26|align=float}}† Confe{{ls}}{{ls}}e ye to the God of heauen: becau{{ls}}e his mercie is for euer. Confe{{ls}}{{ls}}e ye to the Lord of lordes: becau{{ls}}e his mercie is for euer.
+
+<section end="psalms-ch135" /><section begin="psalms-ch136" />{{outside L|{{sc|The}} Iewes lamentation in captiuitie.}}{{c|{{larger|{{sc|{{Chapter|136|Psalme CXXXVI.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Prophet de{{ls}}cribeth how lamentably the people in captiuitie of Babylon, wil bewaile the want of meanes to {{ls}}erue God, and of their natiue {{ls}}oyle:'' 7. ''with iu{{ls}}t de{{ls}}ire of their enimies punishment.''}}
+
+{{verse|chapter=136|verse=1|align=float}}† A P{{ls}}alme of Dauid {{sup|∷}} for Ieremie.
+
+{{sup|∷}} By adding to this title [ for Ieremie ] the Septuagint Interpreters {{ls}}ignifie that this P{{ls}}alme treateth of the {{ls}}ame captiuitie, in which Ieremias writte his Lamentations.
+{{nop}}<section end="psalms-ch136" /><noinclude>{{continues|VPON}}
+{{sidenotes end}}</noinclude>

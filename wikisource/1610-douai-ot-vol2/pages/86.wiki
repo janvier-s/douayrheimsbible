@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|86|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch42" />{{verse|chapter=42|verse=5|align=float}}† I wil confe{{ls}}{{ls}}e to thee {{sup|∷}} on the harpe {{sup|∷}} ô God {{sup|∷}} my God: {{sup|∷}} why art thou {{ls}}orowful ô my {{ls}}oule? and why do{{ls}}t thou trubel me?
+
+{{sup|∷}} But to this purpo{{ls}}e we prai{{ls}}e God on the harpe, mortifying our affections. {{sup|∷}} The former word is of the plural number in hebrevv, Eloim, the other of the {{ls}}ingular, {{ls}}ignifying the Ble{{ls}}{{ls}}ed Trinitie, one God. {{sup|∷}} See previous note {{sup|∷}} Thou neede{{ls}}t not therfore my {{ls}}oule, be pen{{ls}}iue, or de{{ls}}olate.
+
+{{verse|chapter=42|verse=6|align=float}}† {{sup|∷}} Hope in God, becau{{ls}}e yet {{sup|∷}} wil I cōfe{{ls}}{{ls}}e to him: the {{ls}}aluation {{sup|∷}} of my countenance, and {{sup|∷}} my God.
+
+{{sup|∷}} But tru{{ls}}t in God, {{sup|∷}} prai{{ls}}e him, {{sup|∷}} vvhom I hope to {{ls}}ee face to face, {{sup|∷}} the true eternal God.
+
+<section end="psalms-ch42" /><section begin="psalms-ch43" />{{outside L|{{sc|The}} {{ls}}tate of the Ievves.}}{{c|{{larger|{{sc|{{Chapter|43|Psalme XLIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The prophet de{{ls}}cribeth the fir{{ls}}t calling, and difficulte {{ls}}tate of the Iewish nation,'' 6. ''their pro{{ls}}peritie at other times.'' 10. ''Againe their afflictions in captiuitie, and per{{ls}}ecutions.''}}
+
+{{verse|chapter=43|verse=1|align=float}}† Vnto {{sup|∷}} the end, for the {{ls}}onnes of {{sup|∷}} Core to vnder{{ls}}tanding.
+
+{{sup|∷}} Though this P{{ls}}alme doth fir{{ls}}t and literally perteyne to the people of I{{ls}}rael, yet al thinges happening to them, vvere in figure of the Chri{{ls}}tian Catholique Church, vvhich begane vvith difficulties, aftervvards pro{{ls}}pered, and againe {{ls}}uffereth much per{{ls}}ecution. {{sup|∷}} Core {{ls}}ignifieth caluus, bauld; al{{ls}}o caluaria a {{ls}}cul, or place of {{ls}}culles: the name of the place vvhere our Sauiour vvas crucified, {{ls}}o the children of Core {{ls}}ignifie the children of Chri{{ls}}t. S. Aug.
+
+{{verse|chapter=43|verse=2|align=float}}{{dropinitial|O}} G{{sc|od}} we haue heard with our eares: our fathers haue declared to vs. The {{sup|∷}} worke, that thou ha{{ls}}t wrought in their dayes: and in the dayes of old.
+
+{{sup|∷}} The particular calling of Abraham out of Chaldea, protection of him, and I{{ls}}aac, and Iacob, the deliuerie of al I{{ls}}rael out of Ægypt, and e{{ls}}tablishing them in the promi{{ls}}ed land of Chanaan, with innumerable, great, and {{ls}}trange thinges donne for them.
+
+{{verse|chapter=43|verse=3|align=float}}† Thy hand de{{ls}}troyed the nations, and thou did{{ls}}t plant them: thou did{{ls}}t afflict the peoples, and expel them:
+
+{{verse|chapter=43|verse=4|align=float}}† For {{sup|∷}} not by their owne {{ls}}word did they po{{ls}}{{ls}}e{{ls}}{{ls}}e the land, and their owne arme did not {{ls}}aue them: But thy right hand, and thyne arme, and the illumination of thy countenance: becau{{ls}}e {{sup|∷}} thou wa{{ls}}t plea{{ls}}ed in them.
+
+{{sup|∷}} The I{{ls}}raelites conquered not by ordinarie povvre, but by the miraculous hand of God. {{sup|∷}} Not that this people de{{ls}}erued of them{{ls}}elues, but of Gods free election, al the vvorld being vvicked, he gaue peculiar grace to Abraham, I{{ls}}aac, Iacob and {{ls}}ome others, and then for their {{ls}}akes protected the vvhole people, in them con{{ls}}eruing a vi{{ls}}ible Church.
+
+{{verse|chapter=43|verse=5|align=float}}† Thou art the {{ls}}ame my king and my God: which commande{{ls}}t the {{ls}}aluations of Iacob.
+
+{{verse|chapter=43|verse=6|align=float}}† In {{sup|∷}} thee we shal turne out our enemies with {{sup|∷}} the horne, & in thy name we shal contemne them that ry{{ls}}e vp against vs.
+
+{{sup|∷}} As in former examples, {{ls}}o in Dauids time, not mans {{ls}}treingth, but Gods hand gaue them great victories. {{sup|∷}} As an oxe vvith his horne ca{{ls}}teth a {{ls}}mal thing into the vvind.
+{{nop}}<section end="psalms-ch43" /><noinclude>{{continues|For}}
+{{sidenotes end}}</noinclude>

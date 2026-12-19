@@ -1,0 +1,31 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|183}}</noinclude><section begin="psalms-ch100" />did not propo{{ls}}e before mine eies any vniu{{ls}}t thing: I hated them that do preuarication.
+
+{{verse|chapter=100|verse=4|align=float}}† A peruer{{ls}}e hart hath not cleaued to me: the malignant declining from me I knew not.
+
+{{verse|chapter=100|verse=5|align=float}}† {{sup|∷}} One {{ls}}ecretly detracting from his neighbour, him did I per{{ls}}ecute. One of a proud eye, and vn{{ls}}atiable hart, with him I did not eate.
+
+{{sup|∷}} That is, al and euerie one thus wickedly di{{ls}}po{{ls}}ed I abhorred.
+
+{{verse|chapter=100|verse=6|align=float}}† Mine eies are towards the faithful of the earth that they may {{ls}}it with me. A man that walketh in the immaculate way, {{sup|∷}} he did mini{{ls}}ter to me.
+
+{{sup|∷}} I kept {{ls}}uch vnder, as a {{ls}}eruant or {{ls}}laue.
+
+{{verse|chapter=100|verse=7|align=float}}† He that doth proudly shal not dwel in the middes of my hou{{ls}}e: he that {{ls}}peaketh vniu{{ls}}t thinges, hath {{sup|∷}} not directed in the {{ls}}ight of mine eies.
+
+{{sup|∷}} Pro{{ls}}pered not, gotte no benefite by me.
+
+{{verse|chapter=100|verse=8|align=float}}† In {{sup|∷}} the morning did I kil al the {{ls}}inners of the earth: that I might de{{ls}}troy {{sup|∷}} out of the citie of our Lord, al tho{{ls}}e that worke iniquitie.
+
+{{sup|∷}} Speedely and without delay I cutte of al di{{ls}}ordered people: {{sup|∷}} that others might not be corrupted by them.
+
+<section end="psalms-ch100" /><section begin="psalms-ch101" />{{outside R|{{sc|The}} fift penitential P{{ls}}alme.}}{{c|{{larger|{{sc|{{Chapter|101|Psalme CI.}}}}}}}}
+
+{{c|class=dro-summary|1=''A {{ls}}inner in affliction of mind prayeth God to deliuer him,'' 10. ''de{{ls}}olate of al other helpe.'' 13. ''conceiueth comforth in Gods eternal goodnes, and {{ls}}ingular mercie, in redeming mankind, and propagating the Church.'' 24. ''Prayeth to be made mature in vertue before he dye, that he may liue with God:'' 26. ''who only and wholly being immutable, e{{ls}}tablisheth his {{ls}}eruantes for euer.''}}
+
+{{verse|chapter=101|verse=1|align=float}}† The prayer of the poore, when he shal be anxious, and shal make his petition before our Lord.
+
+{{verse|chapter=101|verse=2|align=float}}{{dropinitial|L}}O{{sc|rd}} heare my {{sup|∷}} prayer: and let my {{sup|∷}} crie come to thee.
+
+{{sup|∷}} Euerie petition is a prayer, {{sup|∷}} and that which procedeth from more feruent affection, is called a crie, though it bur{{ls}}t not out into clamoure, nor perhaps into anie voice at al. For God {{ls}}aide to Moy{{ls}}es, praying in mere {{ls}}ilence, but with vehemencie of {{ls}}pirite ''(Exod.'' 14) VVhy crie{{ls}}t thou to me?
+{{nop}}<section end="psalms-ch101" /><noinclude>{{continues|Turne}}
+{{sidenotes end}}</noinclude>

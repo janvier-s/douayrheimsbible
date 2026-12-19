@@ -1,0 +1,21 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|171}}</noinclude><section begin="psalms-ch90" />present death if he {{ls}}tand con{{ls}}tant, and damnation if he denie his faith. Somtimes the tentation is more vehement, but yet ob{{ls}}cure, which he calleth, bu{{ls}}ines walking in darknes: when{{outside R|3}} by {{ls}}utle endeuoures, framing arguments in excu{{ls}}e of {{ls}}inne, men are per{{ls}}waded that they may lawfully take {{ls}}ome oath, or do {{ls}}ome other thing, which in dede is not lawful: and {{ls}}o by earne{{ls}}t, and {{ls}}utle per{{ls}}wa{{ls}}ions they ignorantly decline from Catholique Religion, or committe other greuous {{ls}}innes. But the greate{{ls}}t and manife{{ls}}t tentation is called inua{{ls}}ion & midday diuel: when{{outside R|4}} per{{ls}}ecuters {{ls}}eing neither more ea{{ls}}ie per{{ls}}wa{{ls}}ions can deceiue Gods {{ls}}eruants, nor pre{{ls}}ent death force them to denie the truth, they then a{{ls}}{{ls}}ault them more vehemently, and more dangerou{{ls}}ly with long, and continual afflictions, not remitting their crueltie til the afflicted either yeld to their wil, or dye in long torments. And by the{{ls}}e two latter kindes of per{{ls}}ecution manie are ouerthrowne, which were con{{ls}}tant in the former. For whiles tyrants propo{{ls}}ed dangers to {{ls}}imple people, and deceiued {{ls}}ome, yet threatning pre{{ls}}ent death to others, that were better in{{ls}}tructed, and confirmed in Religion, innumerable per{{ls}}euered, & gloriou{{ls}}ly died in confe{{ls}}{{ls}}ion of Chri{{ls}}tian Catholique faith. But by {{ls}}utle arguing of hard pointes of chri{{ls}}tian doctrin or practi{{ls}}e; and by long torments manie haue bene {{ls}}educed, blindly falling into errors, and manie wittingly haue denied the truth, which they clerly beleued in their hartes, to auoide this midday diuel, the extremitie of long manife{{ls}}t, and greuous afflictions. Neuertheles in al the{{ls}}e tentations God protecteth them that firmly tru{{ls}}t in him. Tho{{ls}}e ({{ls}}aith this holie Father) haue failed, which pre{{ls}}umed of them{{ls}}elues, which dwelt not in the helpe of the Highe{{ls}}t, and in protection of the God of heauen: which {{ls}}aid not to our Lord: Thou art my Protector, and my refuge, which tru{{ls}}ted not vnder the {{ls}}hadow of his winges, but relied, or attributed much to their owne {{ls}}treingth.
+
+<section end="psalms-ch90" /><section begin="psalms-ch91" />{{outside R|{{sc|The}} vvorkes of God admirable.}}{{c|{{larger|{{sc|{{Chapter|91|Psalme XCI.}}}}}}}}
+
+{{c|class=dro-summary|1=''God is by al maner of voices and in{{ls}}truments to be prai{{ls}}ed in his admirable workes.'' 7. ''which the foolish not doing are punished;'' 11. ''and the wi{{ls}}e are rewarded.''}}
+
+{{verse|chapter=91|verse=1|align=float}}† A P{{ls}}alme {{sup|∷}} of Canticle, {{sup|∷}} in the {{ls}}abbath day.
+
+{{sup|∷}} Voices beginning in{{ls}}trumentes pro{{ls}}ecute this {{ls}}ong: {{sup|∷}} when we re{{ls}}t from worke then e{{ls}}pecially vve ought to thincke vpon Gods vvorkes, prai{{ls}}e and thanke him for the {{ls}}ame.
+
+{{verse|chapter=91|verse=2|align=float}}{{dropinitial|I}}T is good {{sup|∷}} {{outside R|∷ To geue thankes.}} to confe{{ls}}{{ls}}e to our Lord; and to {{ls}}ing to thy name ô Highe{{ls}}t.
+
+{{verse|chapter=91|verse=3|align=float}}† To shewforth thy mercie in {{sup|∷}} {{outside R|∷ In pro{{ls}}peritie,}} the morning: and thy truth in {{sup|∷}} {{outside R|∷ in aduer{{ls}}itie.}} the night.
+
+{{verse|chapter=91|verse=4|align=float}}† In {{sup|∷}} the in{{ls}}trument of ten{{ls}}trings, in {{sup|∷}} P{{ls}}alter: with Canticle, on {{sup|∷}} the Harpe.
+
+{{sup|∷}} On euerie in{{ls}}trument of tenne {{ls}}tringes, {{ls}}ignifying the ob{{ls}}eruation of the tenne commandments: {{sup|∷}} namely on the P{{ls}}alter. {{sup|∷}} al{{ls}}o on the harpe, which {{ls}}ignifieth mortification.
+
+{{verse|chapter=91|verse=5|align=float}}† Becau{{ls}}e thou ha{{ls}}t delighted me ô Lord in thy workemanship: and in the workes of thy handes I wil reioyce.
+{{nop}}<section end="psalms-ch91" /><noinclude>{{continues|How}}
+{{sidenotes end}}</noinclude>

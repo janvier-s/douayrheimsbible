@@ -284,13 +284,14 @@ def _wiki_words(path):
     s = Path(path).read_text()
     s = re.sub(r'(?s)<noinclude>.*?</noinclude>', '', s)
     s = re.sub(r'<section [^>]*/>', '', s)  # chapter_pages labels stand before a page's opening heading
+    s = re.sub(r'^(?:\{\{outside [LR]\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\})+', '', s)
     s = re.sub(r'\{\{(?:outside [LR]|MarginNote)\|(?:[^{}]|\{\{(?:[^{}]|\{\{[^{}]*\}\})*\}\})*\}\}', '', s)
     hws = re.search(r'\{\{hws\|', s)
     P = r'((?:[^{}|]|\{\{[^{}]*\}\})*)'
     s = re.sub(r'\{\{hws\|' + P + r'\|' + P + r'\|title=[^{}]*\}\}', r'\2', s)  # the whole word ends the page
     s = re.sub(r'\{\{hwe\|' + P + r'\|' + P + r'\|title=[^{}]*\}\}', '', s)
     s = re.sub(r'\{\{dropinitial\|([^{}|]*)(?:\|[^{}]*)?\}\}', r'\1', s)
-    head = bool(re.match(r'\s*\{\{c\|\{\{larger\|(?:\{\{sc\|)?(?:\{\{Chapter\|\d+\|)?(?:Chap|A N N O|ANNOT)', s))
+    head = bool(re.match(r'\s*\{\{c\|\{\{larger\|(?:\{\{sc\|)?(?:\{\{Chapter\|\d+\|)?(?:Chap|Psalme|A N N O|ANNOT)', s))
     return [k for k in (norm(w) for w in text.wiki_to_plain(s).split()) if k], bool(hws), head
 
 

@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|63}}</noinclude><section begin="psalms-ch30" />{{verse|chapter=30|verse=20|align=float}}† How great is the multitude of thy {{ls}}weetne{{ls}}{{ls}}e ô Lord, which thou {{sup|∷}} ha{{ls}}t hid for them that feare thee. Thou ha{{ls}}t perfited it for them that hope in thee, {{sup|∷}} in the {{ls}}ight of the children of men.
+
+{{sup|∷}} As yet in this pre{{ls}}ent life the reward of the iu{{ls}}t is hidde: {{sup|∷}} but shal be made manife{{ls}}t in {{ls}}ight of al men.
+
+{{verse|chapter=30|verse=21|align=float}}† Thou {{sup|∷}} shalt hide them in the {{ls}}ecrete of {{sup|∷}} thy face from the di{{ls}}turbance of men. Thou shalt protect them in thy tabernacle from the contradiction of tongues.
+
+{{sup|∷}} In the meane time the iu{{ls}}t is in great e{{ls}}timation in the {{ls}}ecrete knowledge of God. {{sup|∷}} title of honoure, as we {{ls}}peake to a king; ''your maie{{ls}}tie'': or to a noble man, ''your Lordshippe''.
+
+{{verse|chapter=30|verse=22|align=float}}† Ble{{ls}}{{ls}}ed be our Lord: becau{{ls}}e he hath made his mercie merueilous to me in the fen{{ls}}ed citie.
+
+{{verse|chapter=30|verse=23|align=float}}† But I haue {{ls}}aid in {{sup|∷}} the exce{{ls}}{{ls}}e of my minde: I am ca{{ls}}t away from the {{ls}}ight of thine eies.
+
+Therfore thou ha{{ls}}t heard the voice of my praier, whiles I cried to thee.
+
+{{sup|∷}} in myn extreme affliction being almo{{ls}}t di{{ls}}tracted in my mind, I {{ls}}aid that in rea{{ls}}on I would not haue {{ls}}ayd. Holie Iob {{ls}}pake {{ls}}ome thinges in {{ls}}uch {{ls}}tate of affliction. ''ch.'' 3. & 42.
+
+{{verse|chapter=30|verse=24|align=float}}† {{sup|∷}} Loue our Lord al ye his {{ls}}ainctes: becau{{ls}}e our Lord wil require truth, & wil repay them abundantly that doe proudly.
+
+{{sup|∷}} the prophet, or other iu{{ls}}t per{{ls}}on exhorteth al the {{ls}}eruants of God
+
+{{verse|chapter=30|verse=25|align=float}}† Do ye {{sup|∷}} manfully, and let your {{sup|∷}} hart take courage, al ye that {{sup|∷}} hope in out Lord.
+
+{{sup|∷}} to con{{ls}}tancie. {{sup|∷}} longanimitie, {{sup|∷}} and final per{{ls}}euerance to the end.
+
+<section end="psalms-ch30" /><section begin="psalms-ch31" />{{outside R|{{sc|The}} {{ls}}econd pœnitential P{{ls}}alme.}}{{c|{{larger|{{sc|{{Chapter|31|Psalme XXXI.}}}}}}}}
+
+{{c|class=dro-summary|1=''Forgeuenes of {{ls}}innes is a happie thing:'' 3. ''wherto manie are brought by affliction geuing them vnder{{ls}}tanding, {{ls}}o mouing them to confe{{ls}}{{ls}}e their {{ls}}innes,'' 6. ''pray for remi{{ls}}{{ls}}ion,'' 10, ''not de{{ls}}paire, but hope in Gods mercie, and {{ls}}o reioyce with {{ls}}incere hart.''}}
+
+{{verse|chapter=31|verse=1|align=float}}† To {{sup|∷}} Dauid him {{ls}}elfe {{sup|‖}} vnder{{ls}}tanding.
+
+{{dropinitial|B}}L{{sc|essed}} are they, {{sup|∷}} who{{ls}}e iniquities are forgeuen: and who{{ls}}e {{ls}}innes {{sup|∷}} be couered.{{outside L|''Rom.'' 4. 1. ''Pet.'' 4.}}
+
+{{sup|∷}} This P{{ls}}alme {{ls}}heweth how Dauid was brought to vnder{{ls}}tand his {{ls}}innes, to confe{{ls}}{{ls}}e, bewayle, and obtaine remi{{ls}}{{ls}}ion of them. {{sup|∷}} The fir{{ls}}t ble{{ls}}{{ls}}ing of a {{ls}}inner is the forgeuenes of his {{ls}}innes. {{sup|∷}} by charitie, which couereth the multitude of {{ls}}innes. 1. ''Pet.'' 4.
+
+{{verse|chapter=31|verse=2|align=float}}† Ble{{ls}}{{ls}}ed is the man, to whom {{sup|∷}} our Lord hath {{sup|‖}} not imputed {{ls}}inne, {{sup|‖}} neither is there {{sup|∷}} guile in his {{ls}}pirit.
+
+{{sup|∷}} Satisfaction being made. {{sup|∷}} VVhen {{ls}}inners repent {{ls}}incerly without guile, then God forgeueth: without which cooperation none is iu{{ls}}tified.
+{{nop}}<section end="psalms-ch31" /><noinclude>{{continues|Becau{{ls}}e}}
+{{sidenotes end}}</noinclude>

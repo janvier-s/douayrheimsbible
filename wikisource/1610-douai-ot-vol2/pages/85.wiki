@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|85}}</noinclude><section begin="psalms-ch41" />With me {{sup|∷}} is prayer to the God of my life:
+
+{{sup|∷}} But God helpeth in opportunitie, not {{ls}}uffering his {{ls}}eruantes to be tempted aboue their {{ls}}treingth, geuing them fruit with tentations: {{sup|∷}} yea in the greate{{ls}}t tribulation, he geueth ordinarily mo{{ls}}t comfort, making them {{ls}}ing {{ls}}piritually in hart, if not al{{ls}}o in voice. {{sup|∷}} one {{ls}}pecial meanes to procure diuine con{{ls}}olation is prayer in di{{ls}}tre{{ls}}{{ls}}e.
+
+{{verse|chapter=41|verse=10|align=float}}† I wil {{ls}}ay to God: Thou art my defender. Why ha{{ls}}t thou forgotten me? and why goe I {{ls}}orowful, whiles mine enemie afflicteth me?
+
+{{verse|chapter=41|verse=11|align=float}}† Whiles my bones are broken, mine enemies that truble me haue vpbrayded me: Whiles they {{ls}}ay to me day by day: Where is thy God?
+
+{{verse|chapter=41|verse=12|align=float}}† Why art thou heauie ô my {{ls}}oule? & why do{{ls}}t thou truble me? {{sup|∷}} Hope in God, becau{{ls}}e yet I wil confe{{ls}}{{ls}}e to him: the {{ls}}aluation of my countenance, and my God.
+
+{{sup|∷}} Stil the iu{{ls}}t {{ls}}oule taketh comforth in a{{ls}}{{ls}}ured hope of {{ls}}aluation, the eternal vi{{ls}}ion of God.
+
+<section end="psalms-ch41" /><section begin="psalms-ch42" />{{outside R|{{sc|One}} God the B. Trinitie.}}{{c|{{larger|{{sc|{{Chapter|42|Psalme XLII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The iu{{ls}}t inuocateth Gods {{ls}}entence again{{ls}}t the deceiptful, that {{ls}}eeke his {{ls}}piritual ouerthrow,'' 4. ''acknowledgeth his helpe, from almightie God the B. Trinitie, in who{{ls}}e vi{{ls}}ion glorie con{{ls}}i{{ls}}teth.''}}
+
+{{verse|chapter=42|verse=1|align=float}}† A P{{ls}}alme {{sup|∷}} of Dauid.
+
+{{dropinitial|I}}V{{sc|dge}} {{sup|∷}} me ô God, & di{{ls}}cerne my cau{{ls}}e from the nation not holie, from the vniu{{ls}}t and deceitful man {{sup|∷}} deliuer me.
+
+{{sup|∷}} Holie Dauid often prefiguring Chri{{ls}}t, here repre{{ls}}enteth euerie faithful {{ls}}eruant of God, and particularly when they beginne a great and holie worke; as when Prie{{ls}}tes celebrate the diuine Sacrifice, they with their a{{ls}}{{ls}}i{{ls}}tantes recite by interchangeable ver{{ls}}es this P{{ls}}alme. {{sup|∷}} After that we haue examined, and prepared our {{ls}}elues to the mo{{ls}}t holie Sacrifice and Sacrament, according to S. Paules admonition (let a man proue him{{ls}}elfe, and {{ls}}o eate this bread, and drinke this chalice, 1. Cor. 11.) we pray God, to iudge betwen our true {{ls}}incere intention, and the vniu{{ls}}t deceipful endeuoures of our enimie: and {{ls}}o to deliuer and protect vs from {{ls}}utle malice. {{sup|∷}} and {{ls}}o to deliuer and protect vs from {{ls}}utle malice.
+
+{{verse|chapter=42|verse=2|align=float}}† Becau{{ls}}e thou art God {{sup|∷}} my {{ls}}trength: {{sup|∷}} why ha{{ls}}t thou repelled me? and why goe I {{ls}}orowful, {{sup|∷}} whiles the enemie afflicteth me?
+
+{{sup|∷}} VVith thee I can do anie thing, without thee nothing, {{sup|∷}} thou {{ls}}eme{{ls}}t {{ls}}ometimes not to regard me, {{sup|∷}} whiles tentations are more {{ls}}en{{ls}}ible then thy grace.
+
+{{verse|chapter=42|verse=3|align=float}}† Send forth {{sup|∷}} thy light and thy truth: {{sup|∷}} they haue conducted me, and haue brought me into thy holy hil, and into thy tabernacles.
+
+{{sup|∷}} As thou ha{{ls}}t {{ls}}ent Chri{{ls}}t the light and truth into this world, grant vs the {{ls}}ame now in particular. {{sup|∷}} The{{ls}}e two giftes of God, the light of knowing our duties and truth, with {{ls}}incere intention to performe the {{ls}}ame, haue brought vs into thy Church, and vnto thy Altar.
+
+{{verse|chapter=42|verse=4|align=float}}† And {{sup|∷}} I wil goe in to the altar of God: to God, which {{sup|∷}} maketh my youth ioyful.
+
+{{sup|∷}} Accompanied with light of truth, and {{ls}}incere intention, we confidently approch to thyn Altar ô God, {{sup|∷}} vvho change{{ls}}t our old corruption into newnes of life.
+{{nop}}<section end="psalms-ch42" /><noinclude>{{continues|I}}
+{{sidenotes end}}</noinclude>

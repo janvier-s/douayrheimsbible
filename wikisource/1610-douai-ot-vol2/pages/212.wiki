@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|212|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch117" />{{outside L|{{sc|Chri{{ls}}t}} beneficial My{{ls}}teries are celebrated by his Church.}}{{c|{{larger|{{sc|{{Chapter|117|Psalme CXVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Faithful people collected in the Church of Chri{{ls}}t, exhorte each other to render thankes to God, for their deliuerie from {{ls}}piritual and temporal tribulations.'' 16. ''The Laitie demand participation of Chri{{ls}}ts My{{ls}}teries, promi{{ls}}ing to {{ls}}erue him duly:'' 25. ''Which the Pa{{ls}}tors freely impert, and together with the people, {{ls}}olemnely celebrate Gods prai{{ls}}e.''}}
+
+{{verse|chapter=117|verse=1|align=float}}† Allelu ia.
+
+{{dropinitial|C}}O{{sc|nfesse}} ye to our Lord becau{{ls}}e he is {{sup|∷}} good: becau{{ls}}e {{sup|∷}} his mercie is for euer.{{outside R|''P{{ls}}al.'' 105. 106. 135.}}
+
+{{sup|∷}} Let vs prai{{ls}}e God, for his goodnes, in making vs of nothing, geuing vs manie benefites, {{sup|∷}} and remitting our {{ls}}innes.
+
+{{verse|chapter=117|verse=2|align=float}}† Let I{{ls}}rael {{sup|∷}} now {{ls}}ay that he is good: that his mercie is for euer.
+
+{{sup|∷}} Let the Church of the new te{{ls}}tament e{{ls}}pecially confe{{ls}}{{ls}}e his goodnes, which hath receiued more mercie and grace.
+
+{{verse|chapter=117|verse=3|align=float}}† Let the hou{{ls}}e of Aaron {{sup|∷}} now {{ls}}ay: that his mercie is for euer.
+
+{{sup|∷}} Let al the Clergie prai{{ls}}e God now in the time of more grace, and of greater {{ls}}piritual functions.
+
+{{verse|chapter=117|verse=4|align=float}}† Let them now {{ls}}ay {{sup|∷}} which feare our Lord: that his mercie is for euer.
+
+{{sup|∷}} Yea let the whole bodie of the Church, al that feare, and {{ls}}erue God prai{{ls}}e his mercie.
+
+{{verse|chapter=117|verse=5|align=float}}† From {{sup|∷}} {{outside L|∷ As wel {{ls}}piritual as temporal.}} tribulation I inuocated our Lord: and our Lord heard me in largenes.
+
+{{verse|chapter=117|verse=6|align=float}}† Our Lord is my helper: I wil not feare what man can doe to me.
+
+{{verse|chapter=117|verse=7|align=float}}† Our Lord is my helper: and I wil looke ouer mine enemies.
+
+{{verse|chapter=117|verse=8|align=float}}† It is good to hope in our Lord, rather then to hope in man.
+
+{{verse|chapter=117|verse=9|align=float}}† It is good to hope in our Lord, rather then to hope in princes.
+
+{{verse|chapter=117|verse=10|align=float}}† {{sup|∷}} Al nations haue compa{{ls}}{{ls}}ed me: and in the name of our Lord am I {{sup|∷}} reuenged on them.
+
+{{sup|∷}} Though innumerable oppo{{ls}}e, and endeuour to hurt me ({{ls}}aith the Church, or anie iu{{ls}}t per{{ls}}on) {{sup|∷}} yet by Gods povvre, not by myn ovvne, I am defended, and they puni{{ls}}hed, and {{ls}}o the iu{{ls}}t hath the victorie, and triumpheth,
+
+{{verse|chapter=117|verse=11|align=float}}† Compa{{ls}}{{ls}}ing they haue compa{{ls}}{{ls}}ed me: and in the name of our Lord I was reuenged on them.
+{{nop}}<section end="psalms-ch117" /><noinclude>{{continues|They}}
+{{sidenotes end}}</noinclude>

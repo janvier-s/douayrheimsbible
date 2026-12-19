@@ -1,0 +1,45 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|236|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch121" />gradual Canticle.
+
+{{dropinitial|I}} R{{sc|eioyced}} in the{{ls}}e thinges, which {{sup|∷}} were {{ls}}ayd to me: We shal goe into the hou{{ls}}e of our Lord.
+
+{{sup|∷}} Diuers Prophetes told the Iewes in captiuitie, that they {{ls}}hould returne to Ieru{{ls}}alem. Al Prophetes, Chri{{ls}}t al{{ls}}o, and his Apo{{ls}}tles, and Prie{{ls}}tes preach the entrance, and ioyes of heauen to the iu{{ls}}t. Al vvhich the P{{ls}}almi{{ls}}t {{ls}}aw in prophetical {{ls}}pirite, and reioyced.
+
+{{verse|chapter=121|verse=2|align=float}}† {{sup|∷}} Our feete were {{ls}}tanding, in thy courtes ô Ieru{{ls}}alem
+
+{{sup|∷}} The Iewes cō{{ls}}ider that {{ls}}ometimes they vvere ioyful in the Temple of Ieru{{ls}}alem: Chri{{ls}}tians reioyce in the comforte they haue in the militant Church.
+
+{{verse|chapter=121|verse=3|align=float}}† Ieru{{ls}}alem, which is built as a citie: who{{ls}}e {{sup|∷}} participation is together in it {{ls}}elf.
+
+{{sup|∷}} Communitie and participation of {{ls}}piritual graces, is a great ioy to Catholiques, wherof the {{ls}}ame Prophet {{ls}}peaketh, ''P{{ls}}al'' 118. ''v.'' 6, and often els where.
+
+{{verse|chapter=121|verse=4|align=float}}† For {{sup|∷}} thither did the tribes a{{ls}}cend, {{sup|∷}} the tribes of our Lord: the te{{ls}}timonie of I{{ls}}rael to confe{{ls}}{{ls}}e vnto the name of our Lord.
+
+{{sup|∷}} Al the twelue Tribes frequented Ieru{{ls}}alem, {{sup|∷}} and al nations of the world do come to the Catholique Church.
+
+{{verse|chapter=121|verse=5|align=float}}† Becau{{ls}}e {{ls}}eates {{sup|∷}} {{ls}}ate there in iudgement, {{sup|∷}} {{ls}}eates vpon the hou{{ls}}e {{sup|∷}} of Dauid.
+
+{{sup|∷}} Seates of Iudgement vvere placed in Ieru{{ls}}alem, {{sup|∷}} and {{ls}}eates of Iudgement in the Catholique Church {{sup|∷}} of Chri{{ls}}t.
+
+{{verse|chapter=121|verse=6|align=float}}† {{sup|∷}} Aske ye the thinges that are for the peace of Ieru{{ls}}alem: and {{sup|∷}} abundance to them that loue thee.
+
+{{sup|∷}} Chri{{ls}}t exhorteth to aske, {{sup|∷}} and promi{{ls}}eth to geue that is rightly asked; Chri{{ls}}tians al{{ls}}o inuite each other to pray for the Church.
+
+{{verse|chapter=121|verse=7|align=float}}† Peace be made in thy {{ls}}trength: and abundance in thy towers.
+
+{{verse|chapter=121|verse=8|align=float}}† {{sup|∷}} For my bretheren, and my neigbours {{ls}}akes, {{sup|∷}} I {{ls}}pake peace of thee:
+
+{{sup|∷}} Chri{{ls}}t prayeth for his Church, {{sup|∷}} and gaue his peace to the Apo{{ls}}tles, and in them to their {{ls}}ucce{{ls}}{{ls}}ors.
+
+{{verse|chapter=121|verse=9|align=float}}† For the hou{{ls}}e of our Lord God, I haue {{ls}}ought {{sup|∷}} good thinges to thee.
+
+{{sup|∷}} For in heauenlie Ieru{{ls}}alem, al good thinges are prepared, & are geuen to Sainctes reigning there for euer.
+
+<section end="psalms-ch121" /><section begin="psalms-ch122" />{{outside L|{{sc|A}} prayer in affliction.}}{{c|{{larger|{{sc|{{Chapter|122|Psalme CXXII.}}}}}}}}
+
+{{c|class=dro-summary|1=''A feruent and attentiue prayer, to be deliuered from captiuitie, or anie other affliction.''}}
+
+{{verse|chapter=122|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|T}}O thee haue I lifted vp mine eies, which dwelle{{ls}}t in the heauens.
+{{nop}}<section end="psalms-ch122" /><noinclude>{{continues|Behold}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|203}}</noinclude><section begin="psalms-ch108" />{{verse|chapter=108|verse=26|align=float}}† Helpe me ô Lord my God: {{sup|∷}} {{outside R|∷ He prayed al{{ls}}o for his re{{ls}}urrection, and glorification.}} {{ls}}aue me according to thy mercie.
+
+{{verse|chapter=108|verse=27|align=float}}† And let them know that this is thy hand: and thou ô Lord ha{{ls}}t done it.
+
+{{verse|chapter=108|verse=28|align=float}}† They wil cur{{ls}}e, and thou shalt ble{{ls}}{{ls}}e: let them that ri{{ls}}e vp again{{ls}}t me, be confounded: but thy {{ls}}eruant shal reioyce.
+
+{{verse|chapter=108|verse=29|align=float}}† Let them that detract from me, be clothed with shame: and let them be couered with their confu{{ls}}ion, as with a {{sup|∷}} {{outside R|∷ With al po{{ls}}{{ls}}ible confu{{ls}}ion.}} duble patched cloke.
+
+{{verse|chapter=108|verse=30|align=float}}† I wil confe{{ls}}{{ls}}e to our Lord excedingly with my mouth: and in the middes of manie I wil pray{{ls}}e him:
+
+{{verse|chapter=108|verse=31|align=float}}† Becau{{ls}}e he hath {{ls}}tood on the righthand of the poore, that he might {{ls}}aue my {{ls}}oule from the per{{ls}}ecutors.
+
+<section end="psalms-ch108" /><section begin="psalms-ch109" />{{outside R|{{sc|Chri{{ls}}t's}} exaltation.}}{{c|{{larger|{{sc|{{Chapter|109|Psalme CIX.}}}}}}}}
+
+{{c|class=dro-summary|1=''Chri{{ls}}t ri{{ls}}ing and a{{ls}}cending into heauen {{ls}}itteth on the right hand of God:'' 2. ''beginning in Ieru{{ls}}alem reigneth in the Church of the whole earth.'' 4. ''v{{ls}}eth the Prie{{ls}}thood of Melchi{{ls}}edechs order to the end of the world.'' 6. ''and shal iudge the world.''}}
+
+{{verse|chapter=109|verse=1|align=float}}† A p{{ls}}alme of Dauid.
+
+{{dropinitial|O}}V{{sc|r}} {{sup|∷}} Lord {{ls}}ayd {{sup|∷}} to my Lord: Sitte on my right hand: {{sup|∷}} til I make thine enemies, thy foote{{ls}}toole of thy feete.{{outside L|''Matt.'' 22. ''Act.'' 2. 1. ''Cor.'' 15. ''Heb.'' 1. & 10.}}
+
+{{sup|∷}} God the Father. {{sup|∷}} To God the Sonne, the Lord of Dauid; and of al mankind, yet the {{ls}}onne of Dauid, according to his humanitie. {{sup|∷}} He limiteth not the time, but excludeth al time, wherin the enimie might imagine, that Chri{{ls}}ts kingdom should cea{{ls}}e: {{ls}}ignifying that Chri{{ls}}t shal reigne, til al his enimies be {{ls}}ubdued, much more afterwards in al eternitie.
+
+{{verse|chapter=109|verse=2|align=float}}† Our Lord wil {{ls}}endforth the rod of thy {{ls}}trength {{sup|∷}} from Sion: rule thou in the middes of thine enemies.
+
+{{sup|∷}} The Church of Chri{{ls}}t beginning in Ieru{{ls}}alem on whit{{ls}}unday, the fiftith day from his Re{{ls}}urrection, continueth euer more.
+
+{{verse|chapter=109|verse=3|align=float}}† With thee {{sup|∷}} the beginning in the day {{sup|∷}} of thy {{ls}}trength, in {{sup|∷}} the brightnes of holie thinges: from the wombe {{sup|∷}} before the day {{ls}}tarre I begat thee.
+
+{{sup|∷}} Thou shalt haue principalitie, {{sup|∷}} in the day of thy powrful conque{{ls}}t, and ri{{ls}}ing from death. {{sup|∷}} in excellencie of al holie {{ls}}piritual my{{ls}}teries and graces: {{sup|∷}} becau{{ls}}e, I God the Father of my {{ls}}ub{{ls}}tance begate thee, God the Sonne in eternitie. The {{ls}}ame which Micheas {{ls}}aith (c. 5. v. 2.) His comingforth from the beginning, from the dayes of eternitie.
+
+{{verse|chapter=109|verse=4|align=float}}† Our Lord {{sup|∷}} {{ls}}ware, and it shal not repent him: Thou art {{sup|‖}} a Prie{{ls}}t {{sup|∷}} for euer {{sup|‖}} according to {{sup|∷}} the order of Melchi{{ls}}edech.{{outside L|''Heb.'' 5. ''v.'' 7.}}
+
+{{sup|∷}} God mo{{ls}}t firmly, and vnchangeably affirmed: that thou (Chri{{ls}}t our Me{{ls}}{{ls}}ias) art not only a King, but al{{ls}}o a Prie{{ls}}t: {{sup|∷}} not for a time, as Aaron was, but for euer, {{sup|∷}} neither of Aarons order, but according to the Order of Melchi{{ls}}edec.
+{{nop}}<section end="psalms-ch109" /><noinclude>{{continues|Our}}
+{{sidenotes end}}</noinclude>

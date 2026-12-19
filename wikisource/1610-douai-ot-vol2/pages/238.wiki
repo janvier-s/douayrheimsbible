@@ -1,0 +1,32 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|238|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch124" />{{outside L|{{sc|God's}} protection.}}{{c|{{larger|{{sc|{{Chapter|124|Psalme CXXIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Church, and holie members therof, are alwayes protected by God:'' 5. ''The wicked being {{ls}}uffered for a while, are at la{{ls}}t punished.''}}
+
+{{verse|chapter=124|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|T}}H{{sc|ey}} {{sup|∷}} that tru{{ls}}t in our Lord, as mount Sion: he shal not be moued for euer, {{sup|∷}} that dwelleth
+
+{{sup|∷}} Tho{{ls}}e that confidently tru{{ls}}t in God, are in {{ls}}uch {{ls}}ecuritie as is mount Sion, which is a hil, defended al{{ls}}o with other hilles round about. {{sup|∷}} An other thing required to this {{ls}}ecuritie, is to dwel vvithin Ieru{{ls}}alem, not the terre{{ls}}trial citie, for (as S. Augu{{ls}}tin ob{{ls}}erueth) the Ievves that dwelt therin are de{{ls}}troyed or made captiues, and hitherto reiected of God, but in the Catholique Church.
+
+{{verse|chapter=124|verse=2|align=float}}† in Ieru{{ls}}alem. Mountaines round about it: and our Lord round about his people, from hence forth now and for euer.
+
+{{verse|chapter=124|verse=3|align=float}}† Becau{{ls}}e our Lord {{sup|∷}} {{outside L|∷ God wil not alwayes, nor finally leaue his {{ls}}eruants in tribulation, but only a while for their good.}} wil not leaue the rod of {{ls}}inners vpon the lote of the iu{{ls}}t: that the iu{{ls}}t reach not their handes to iniquitie.
+
+{{verse|chapter=124|verse=4|align=float}}† {{sup|∷}} Doe wel ô Lord to the good, and right of hart.
+
+{{sup|∷}} This prayer is al{{ls}}o an a{{ls}}{{ls}}eueration, for it is certaine that God wil defend, and reward the good, and right of hart:
+
+{{verse|chapter=124|verse=5|align=float}}† But {{sup|∷}} tho{{ls}}e that decline into obligations, our Lord wil bring with them that worke iniquitie: {{sup|∷}} peace vpon I{{ls}}rael.
+
+{{sup|∷}} And no le{{ls}}{{ls}}e a{{ls}}{{ls}}uredly God wil punish not only the notorious wicked, and principal auctors of wickednes, but al{{ls}}o al tho{{ls}}e that for feare or for commoditie, or for anie other cau{{ls}}e, decline into obligations, bondes, couenants, or anie way con{{ls}}ent, in external shew with the wicked again{{ls}}t God, as in outward profe{{ls}}{{ls}}ion of Here{{ls}}ie, or Schi{{ls}}me, though {{ls}}uch temporizers do not thincke in their hart, that the pretended religion is true, wherto they are drawne to yeld external conformitie. For, as the P{{ls}}almi{{ls}}t here teacheth, our Lord wil bring al {{ls}}uch acce{{ls}}{{ls}}arie offenders, to the {{ls}}ame iudgement and puni{{ls}}hment, vvith the principal vvorkers of iniquitie. {{sup|∷}} Al vvhich being puni{{ls}}hed, then Ieru{{ls}}alem, the Catholique Church, shal haue peace.
+
+<section end="psalms-ch124" /><section begin="psalms-ch125" />{{outside L|{{sc|The}} deliuered from captiuitie reioyce.}}{{c|{{larger|{{sc|{{Chapter|125|Psalme CXXV.}}}}}}}}
+
+{{c|class=dro-summary|1=''I{{ls}}ralites relea{{ls}}ed from captiuitie of Babylon, much more the ble{{ls}}{{ls}}ed both of the old and new te{{ls}}tament deliuered by Chri{{ls}}t from captiuitie of {{ls}}inne, do reioyce:'' 5. ''Who neuertheles mu{{ls}}t pa{{ls}}{{ls}}e through tribulation to eternal felicitie.''}}
+
+{{verse|chapter=125|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|W}}H{{sc|en}} our Lord turned the captiuitie of Sion: we were made as {{sup|∷}} men comforted.
+
+{{sup|∷}} The Ievves relea{{ls}}ed from captiuitie, vvere excedingly, and almo{{ls}}t incredibly comforted, as men for great, and vnexpected {{ls}}undaine ioy thinke it rather a dreame, then a truth that they are deliuered from mi{{ls}}eries. So S. Peter when he vvas deliuered out of pri{{ls}}on by an Angel. Act.<section end="psalms-ch125" /><noinclude>{{continues|12. thought}}
+{{sidenotes end}}</noinclude>

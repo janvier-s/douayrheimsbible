@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|93}}</noinclude><section begin="psalms-ch46" />{{verse|chapter=46|verse=7|align=float}}† Sing ye to our {{sup|∷}} God, {{ls}}ing ye: Sing ye to our {{sup|∷}} king, {{ls}}ing ye.
+
+{{sup|∷}} The {{ls}}ame Chri{{ls}}t is our God, by his Diuinitie: {{sup|∷}} and our king by his Humanitie.
+
+{{verse|chapter=46|verse=8|align=float}}† Becau{{ls}}e God is king of al the earth: {{ls}}ing ye {{sup|∷}} wi{{ls}}ely.
+
+{{sup|∷}} Doe your endeuour to vnder{{ls}}tand vvhat you {{ls}}ing, read, or heare in Gods word. At lea{{ls}}t to know the principal My{{ls}}teries, and pointes of Chri{{ls}}tian doctrin, euerie one according to their capacitie and {{ls}}tate or profe{{ls}}{{ls}}ion.
+
+{{verse|chapter=46|verse=9|align=float}}† God shal reigne ouer the gentiles: God {{ls}}itteth vpon his holie {{ls}}eate.
+
+{{verse|chapter=46|verse=10|align=float}}† Princes of peoples are gathered together with {{sup|∷}} the God of Abraham: becau{{ls}}e the {{ls}}trong {{sup|∷}} goddes of the earth, are excedingly aduanced.
+
+{{sup|∷}} The faithful of the old and nevv Te{{ls}}tament are vnited in the {{ls}}eruice of one, and the {{ls}}ame eternal God. {{sup|∷}} In re{{ls}}pect of the Ble{{ls}}{{ls}}ed Trinitie, holie Scripture here, and in manie places v{{ls}}eth names of the plural number as ''Eloim'' Goddes, not diuiding Gods {{ls}}ub{{ls}}tance, vvhich is one, but in{{ls}}inuating di{{ls}}tinction of Diuine Per{{ls}}ons. The Father, the Sonne, and the Holie Gho{{ls}}t. VVhich My{{ls}}terie is more expre{{ls}}ly mentioned in Bapti{{ls}}me, and profe{{ls}}{{ls}}ed by Chri{{ls}}tian gentils, then it was by the people of the Ievves.
+
+<section end="psalms-ch46" /><section begin="psalms-ch47" />{{outside R|{{sc|The}} Church founded and protected by God.}}{{c|{{larger|{{sc|{{Chapter|47|Psalme XLVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''God mo{{ls}}t, and euerie where laudable, is e{{ls}}pecially prai{{ls}}ed in the Church of Chri{{ls}}t (pre{{ls}}igured by Sion, and there begunne)'' 9. ''Al thinges being fulfilled in the Church, euen as they were prophecied, and promi{{ls}}ed,'' 12. ''the faithful are exhorted to con{{ls}}ider and congratulate the {{ls}}ame.''}}
+
+{{verse|chapter=47|verse=1|align=float}}† A P{{ls}}alme {{sup|∷}} of Canticle to the {{ls}}onnes of Core, the {{sup|∷}} {{ls}}econd of the Sabbath.
+
+{{sup|∷}} Voices beginning the mu{{ls}}ike in{{ls}}truments pro{{ls}}ecuted; {{sup|∷}} e{{ls}}pecially for the {{ls}}econd day of the weke, the day after the {{ls}}abbath, which is our Sunday, called Dominica, our Lords day.
+
+{{verse|chapter=47|verse=2|align=float}}{{dropinitial|G}}R{{sc|eat}} is our Lord, and to be pray{{ls}}ed excedingly in {{sup|∷}} the citie of our God, in his holie mount.
+
+{{sup|∷}} Ieru{{ls}}alem, and mount Sion were mo{{ls}}t obliged to prai{{ls}}e God, for greate{{ls}}t benefites receiued, {{ls}}o the Catholique Church therby prefigured, and hauing receiued farre greatter, is mo{{ls}}t of al bonden to be gratful.
+
+{{verse|chapter=47|verse=3|align=float}}† Mount Sion is founded with the exultation of {{sup|∷}} the whole earth, {{sup|∷}} the {{ls}}ides of the North, the citie of the great king.
+
+{{sup|∷}} This can not be affirmed of Sion, or Ieru{{ls}}alem, but is only verified of the Catholique Chri{{ls}}tian Church: {{sup|∷}} who{{ls}}e coa{{ls}}tes do extend to the North, and to al quarters of the round earth.
+
+{{verse|chapter=47|verse=4|align=float}}† God shal be knowen in {{sup|∷}} the hou{{ls}}es therof, {{sup|∷}} when he shal receiue it.
+
+{{sup|∷}} The {{ls}}ame one God, one Chri{{ls}}t, one Faith, and one Religion in al particular Churches of the vvhole militant Church. {{sup|∷}} And this Vniuer{{ls}}alitie, and Vnitie shal be, after that Chri{{ls}}t taking mans nature {{ls}}hal be a{{ls}}cended, and {{ls}}hal {{ls}}end the Holie Gho{{ls}}t, to found & beginne this Church.
+
+{{verse|chapter=47|verse=5|align=float}}† For behold the kings of the earth {{sup|∷}} were gathered together: they a{{ls}}{{ls}}embled in one.
+
+{{sup|∷}} For the a{{ls}}{{ls}}ured certaintie of that is foreshewed, the Prophet {{ls}}peaketh in the pretertence, as if it vvere already done in his time, which he then {{ls}}avv in {{ls}}pirite.
+{{nop}}<section end="psalms-ch47" /><noinclude>{{continues|They}}
+{{sidenotes end}}</noinclude>

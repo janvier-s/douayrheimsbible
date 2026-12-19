@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|51}}</noinclude><section begin="psalms-ch22" />{{outside R|{{sc|Thāk{{ls}}geuing}} for God's protection.}}{{c|{{larger|{{sc|{{Chapter|22|Psalme XXII.}}}}}}}}
+
+{{c|class=dro-summary|1=''A forme of thanke{{ls}}geuing for al {{ls}}piritual benefites (de{{ls}}cribed vnder the metaphor of temporal pro{{ls}}peritie) euen from a {{ls}}inners fir{{ls}}t conuer{{ls}}ion, to final per{{ls}}euerance, and eternal beatitude.''}}
+
+{{verse|chapter=22|verse=1|align=float}}† The P{{ls}}alme of Dauid.
+
+{{dropinitial|O}}Vr {{sup|∷}} {{outside R|∷ Chri{{ls}}t the good pa{{ls}}tor, gouerneth, protecteth,}} Lord ruleth me, and nothing shal be wanting to me:
+
+{{verse|chapter=22|verse=2|align=float}}† in place {{sup|∷}} of pa{{ls}}ture there he hath placed me {{outside L|''I{{ls}}a.'' 40. ''Iere.'' 23. ''Ezech.'' 34. ''Ioan.'' 10. 1. ''Pet.'' 2. & 5.}}. Vpon {{sup|∷}} the water of refection he hath brought me vp:
+
+{{sup|∷}} and feedeth his faithful flocke. {{sup|∷}} Bapti{{ls}}me of regeneration,
+
+{{verse|chapter=22|verse=3|align=float}}† he hath {{sup|∷}} conuerted my {{ls}}oule. He hath conducted me vpon {{sup|∷}} the pathes of iu{{ls}}tice, {{sup|∷}} for his name.
+
+{{sup|∷}} which is the fir{{ls}}t iu{{ls}}tification. {{sup|∷}} Gods precepts which the bapti{{ls}}ed mu{{ls}}t ob{{ls}}erue. ''Mat.'' 28. ''v.'' 20. {{sup|∷}} Saluation is in the name and powre of Chri{{ls}}t, not in mans owne merites.
+
+{{verse|chapter=22|verse=4|align=float}}† For, although I shal walke in {{sup|∷}} the middes of the shadow of death, I wil {{sup|∷}} not feare euils: becau{{ls}}e thou art with me. Thy {{sup|∷}} rod and thy {{sup|∷}} {{ls}}taffe: they haue comforted me.
+
+{{sup|∷}} in great dangers of tentations to mortal {{ls}}inne, {{sup|∷}} yet by Gods grace we may re{{ls}}i{{ls}}t. {{sup|∷}} Gods direction and law is {{ls}}treight, {{sup|∷}} and {{ls}}trong.
+
+{{verse|chapter=22|verse=5|align=float}}† Thou ha{{ls}}t prepared in my {{ls}}ight {{sup|∷}} a table, {{sup|∷}} again{{ls}}t them; that truble me. Thou {{sup|∷}} ha{{ls}}t fatted my head with oyle: and my {{sup|∷}} chalice inebriating how goodlie is it!
+
+{{sup|∷}} Chri{{ls}}t hath prepared for our {{ls}}piritual foode the B. Sacrament of the Euchari{{ls}}t. ''S. Cyprian. Epi{{ls}}t.'' 63. ''Eutim. in hunc P{{ls}}al''. {{sup|∷}} again{{ls}}t al {{ls}}piritual enemies, the world, the flesh, and the diuel. {{sup|∷}} Chri{{ls}}tian {{ls}}oules are al{{ls}}o {{ls}}treingthned by the Sacraments of Confirmation, Penance, holie Orders, Matrimonie, and Extreme Vnction. {{sup|∷}} The B. Sacrament and Sacrifice of Chri{{ls}}ts bodie and bloud.
+
+{{verse|chapter=22|verse=6|align=float}}† And thy mercie shal folow me {{sup|∷}} al the dayes of my life: And that I may dwel in the hou{{ls}}e of our Lord, {{sup|∷}} in longitude of dayes.
+
+{{sup|∷}} continual and final pe{{ls}}euerance is by Gods {{ls}}pecial grace. {{sup|∷}} in eternal life.
+
+<section end="psalms-ch22" /><section begin="psalms-ch23" />{{outside R|{{sc|Chri{{ls}}t}} Lord of al the world.}}{{c|{{larger|{{sc|{{Chapter|23|Psalme XXIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Chri{{ls}}t is Lord of the whole earth, being Creatour, and Redemer of man.'' 3. ''Good life (with faith in him) is the way to heauen.'' 7. ''whither Chri{{ls}}t a{{ls}}cending with triumph Angels admire him.''}}
+
+{{verse|chapter=23|verse=1|align=float}}† The {{sup|∷}} fir{{ls}}t of the Sabbath, the P{{ls}}alme of Dauid.
+
+{{sup|∷}} Chri{{ls}}t ri{{ls}}ing from death the fir{{ls}}t day of the weeke, had al powre geuen him in heauen and in earth. ''Mat.'' 28.
+{{nop}}<section end="psalms-ch23" /><noinclude>{{continues|THE}}
+{{sidenotes end}}</noinclude>

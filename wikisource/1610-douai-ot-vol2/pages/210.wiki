@@ -1,0 +1,42 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|210|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch114" />{{outside L|{{sc|A}} prayer, with prai{{ls}}e of God.}}{{c|{{larger|{{sc|{{Chapter|114|Psalme CXIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The prayer of a iu{{ls}}t man in tribulation, with confidence and gratitude towards God.''}}
+
+{{verse|chapter=114|verse=1|align=float}}† Allelu ia.
+
+{{dropinitial|I}} {{sup|∷}} {{outside L|∷ I am induced to loue God,}} haue loued, becau{{ls}}e our Lord {{sup|∷}} {{outside L|∷ becau{{ls}}e he alwayes heareth my prayers.}} wil heare the voice of my prayer.
+
+{{verse|chapter=114|verse=2|align=float}}† Becau{{ls}}e he hath inclined his eare to me: and {{sup|∷}} {{outside L|∷ So long as I shal liue.}} in my daies I wil inuocate.
+
+{{verse|chapter=114|verse=3|align=float}}† The {{ls}}orowes {{sup|∷}} of death haue compa{{ls}}{{ls}}ed me: and {{sup|∷}} the perils of hel haue found me. {{sup|∷}} I haue found tribulation and {{ls}}orow:
+
+{{sup|∷}} VVhen I erred like a {{ls}}tray sheepe from thee, the paines of death, {{sup|∷}} and the danger of hel-torments, both due for {{ls}}inne, inuironed me, and I was not ware therof:
+
+{{verse|chapter=114|verse=4|align=float}}† and I {{sup|∷}} {{outside L|∷ turned to thee, and prayed as foloweth:}} inuocated the name of our Lord. O Lord deliuer my {{ls}}oule:
+
+{{sup|∷}} But by tribulation falling vpon me, I came to knowe my dangerous e{{ls}}tate:
+
+{{verse|chapter=114|verse=5|align=float}}† our Lord is merciful, and iu{{ls}}t, and our God doth mercie.
+
+{{verse|chapter=114|verse=6|align=float}}† Our Lord kepeth litle ones: {{sup|∷}} {{outside L|∷ Afflicted with tribulations.}} I was humbled, and he hath deliuered me.
+
+{{verse|chapter=114|verse=7|align=float}}† Turne ô my {{ls}}oule into thy re{{ls}}t: becau{{ls}}e our Lord hath done good to thee.
+
+{{verse|chapter=114|verse=8|align=float}}† Becau{{ls}}e he hath deliuered my {{ls}}oule from death: mine eies from teares, my feete from {{ls}}liding.
+
+{{verse|chapter=114|verse=9|align=float}}† I {{sup|∷}} wil plea{{ls}}e our Lord in the countrie of the liuing.
+
+{{sup|∷}} I wil endeuoure to plea{{ls}}e God, in the congregation of tho{{ls}}e that liue here in grace, and in heauen in glorie.
+
+<section end="psalms-ch114" /><section begin="psalms-ch115" />{{outside L|{{sc|Thankesgeuing}} for our Redeemer.}}{{c|{{larger|{{sc|{{Chapter|115|Psalme CXV.}}}}}}}}
+
+{{c|class=dro-summary|1=''A iu{{ls}}t man acknowledging that {{ls}}piritual life beginneth by faith, and by publique profe{{ls}}{{ls}}ion therof,'' 4. ''gratfully accepteth of Chri{{ls}}ts Redemption,'' 5. ''dedicateth his life, and al he hath to Gods {{ls}}eruice.''}}
+
+{{verse|chapter=115|verse=1|align=float}}† Alleluia.
+
+{{dropinitial|I}} {{sup|∷}} beleued, {{sup|∷}} for which cau{{ls}}e I {{ls}}pake: but I {{sup|∷}} was humbled excedingly.{{outside L|This in the Hebrew is ioyned to the next P{{ls}}alme before.}}
+
+{{sup|∷}} I beleued that God would helpe me: {{sup|∷}} therfore I freely profe{{ls}}{{ls}}ed that I tru{{ls}}ted in him. For then in dede faith is perfect, when we confe{{ls}}{{ls}}e with mouth, that which we beleue in hart: {{sup|∷}} I was vehemently afflicted in tribulations.
+
+{{verse|chapter=115|verse=2|align=float}}† I<section end="psalms-ch115" /><noinclude>{{continues|{{ls}}aid}}
+{{sidenotes end}}</noinclude>

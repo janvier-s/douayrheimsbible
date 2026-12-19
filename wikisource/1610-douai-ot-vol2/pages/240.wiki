@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|240|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch126" />{{verse|chapter=126|verse=3|align=float}}† {{sup|∷}} When he shal giue {{sup|∷}} {{ls}}leepe to his beloued: behold {{sup|∷}} the inheritance of our Lord {{sup|∷}} are children: {{sup|∷}} the reward, the fruite of the wombe.
+
+{{sup|∷}} Contrariwi{{ls}}e vvhere God geuing grace, tho{{ls}}e that truly loue him, do good vvorkes, {{sup|∷}} with great ea{{ls}}e, and dilight, as they take their {{ls}}leepe, {{sup|∷}} they merite inheritance in heauen, {{sup|∷}} for their good vvorkes. {{sup|∷}} the revvard is promi{{ls}}ed to the true children of God, borne to him in the wombe of the Catholique Church.
+
+{{verse|chapter=126|verse=4|align=float}}† As {{sup|∷}} arrowes in the hand of the mightie: {{ls}}o are the {{sup|∷}} children of them that are {{ls}}haken.
+
+{{sup|∷}} Moreouer as a {{ls}}trong archer {{ls}}triketh deepe with his arrowes; {{ls}}o they that patiently {{ls}}uffer much in this world, {{sup|∷}} do multiplie good workes.
+
+{{verse|chapter=126|verse=5|align=float}}† {{sup|∷}} Ble{{ls}}{{ls}}ed is the man that hath filled his de{{ls}}ire of them: he shal {{sup|∷}} not be confounded when he shal {{ls}}peake to his enemies {{sup|∷}} in the gate.
+
+{{sup|∷}} Such shal be very happie, {{sup|∷}} & very ea{{ls}}ily an{{ls}}vver al that can be obiected again{{ls}}t them {{sup|∷}} in the day of Iudgement.
+
+<section end="psalms-ch126" /><section begin="psalms-ch127" />{{outside L|{{sc|Feare}} of God the way to happines.}}{{c|{{larger|{{sc|{{Chapter|127|Psalme CXXVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Happines both of this life and of the next, is obtayned by fearing, and {{ls}}incerely {{ls}}eruing God.''}}
+
+{{verse|chapter=127|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|B}}L{{sc|essed}} are al that feare our Lord, that walke in his wayes.
+
+{{verse|chapter=127|verse=2|align=float}}† Becau{{ls}}e thou shalt eate the labours of thy handes: ble{{ls}}{{ls}}ed art thou, and it shal be wel with thee.
+
+{{verse|chapter=127|verse=3|align=float}}† Thy {{sup|∷}} wife as a fruitful vine, in {{sup|∷}} the {{ls}}ides of thy hou{{ls}}e. {{sup|∷}} Thy children as young plantes of oliuetrees, round about thy table.
+
+{{sup|∷}} If {{ls}}uch {{ls}}eruants of God be maried, they shal ordinarily haue i{{ls}}{{ls}}ue, and {{ls}}ucce{{ls}}{{ls}}ion in their familie: but e{{ls}}pecially the {{ls}}oules of {{ls}}uch {{ls}}hal bring forth manie meritorious workes, {{sup|∷}} in the bo{{ls}}ome of the Catholique Church, vvhich vvas founded in Chri{{ls}}ts {{ls}}ide. {{sup|∷}} Children al{{ls}}o {{ls}}ignifie good workes.
+
+{{verse|chapter=127|verse=4|align=float}}† Behold {{ls}}o shal the man be ble{{ls}}{{ls}}ed, that feareth our Lord.
+
+{{verse|chapter=127|verse=5|align=float}}† Our Lord out of Sion ble{{ls}}{{ls}}e thee: and that thou may{{ls}}t {{ls}}ee the good thinges of Ieru{{ls}}alem al the dayes of thy life.
+
+{{verse|chapter=127|verse=6|align=float}}† And that thou may{{ls}}t {{ls}}ee thy {{sup|∷}} {{outside L|∷ Reward in heauen for good workes in earth.}} childrens children, peace vpon I{{ls}}rael.
+
+<section end="psalms-ch127" /><section begin="psalms-ch128" />{{outside L|{{sc|The}} Church {{ls}}til firme in per{{ls}}ecution.}}{{c|{{larger|{{sc|{{Chapter|128|Psalme CXXVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Church often (''3. ''and much) impugned, is not ouercome.'' 4. ''Her per{{ls}}ecuters are de{{ls}}troyed,'' 6. ''contemned,'' 8. ''and cur{{ls}}ed.''}}
+
+{{verse|chapter=128|verse=1|align=float}}† A gradual Canticle.{{sup|∷}}
+{{nop}}<section end="psalms-ch128" /><noinclude>{{continues|OFTEN}}
+{{sidenotes end}}</noinclude>

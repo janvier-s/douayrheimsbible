@@ -1,0 +1,27 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|217}}</noinclude><section begin="psalms-essay118" />la{{ls}}t, which in latin are Verba, Eloquia, Sermones, we tran{{ls}}late {{sc|Vvordes}} only, adding in the margen, Eloquia, and Sermones, when they occurre.
+
+Leauing therfore larger commentaries to others, we {{ls}}hal pro{{ls}}ecute our wonted maner of briefe glo{{ls}}{{ls}}es. Only here premoni{{ls}}hing the diligent readers, e{{ls}}pecially Clergimen (our {{ls}}elues and our brethren) who euerie day {{ls}}ing or read this whole P{{ls}}alme in the Canonical houres, to ob{{ls}}erue two particular pointes of Chri{{ls}}tian doctrine, euidently proued by manie places of this P{{ls}}alme. The{{outside R|Gods grace nece{{ls}}{{ls}}arie in euerie good vvorke.}} one again{{ls}}t the Pelagians here{{ls}}ie, denying the nece{{ls}}{{ls}}itie of Gods {{ls}}pecial grace in meritorious workes. For the P{{ls}}almi{{ls}}t often here inculcateth mans in{{ls}}ufficiencie, that of him{{ls}}elfe, and by natural forces, he can not kepe the commandments of God, but needeth alwayes the particular grace of God, as vvel to beleue in him, to repent for {{ls}}innes, and to beginne good vvorkes; as to procede, and per{{ls}}euere in good {{ls}}tate to the end. The other again{{ls}}t the here{{ls}}ie of{{outside R|It enableth freevvil to merite.}} our time, denying merite by grace & freewil. For here it is al{{ls}}o manife{{ls}}t, that Gods grace maketh man able, to kepe his commandments, and by keeping them to become iu{{ls}}t in this life, and {{ls}}o to merite eternal glorie. Sundrie other principal Articles of Chri{{ls}}tian Catholique Religion are likevvi{{ls}}e compri{{ls}}ed in this one P{{ls}}alme: but e{{ls}}pecially Moral doctrin.
+
+<section end="psalms-essay118" /><section begin="psalms-ch118" />{{outside R|{{sc|Perfect}} iu{{ls}}tice is in keping God's law.}}{{c|{{larger|{{sc|{{Chapter|118|Psalme CXVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''A perpetual recommendation of the {{ls}}ingular excellencie, ab{{ls}}olute nece{{ls}}{{ls}}itie, and eternal heauenlie profite of Gods law: with frequent a{{ls}}pirations to perfection, hatred of {{ls}}inne, loue of vertue, and feruent de{{ls}}ire to re{{ls}}t in God.''}}
+
+{{verse|chapter=118|verse=1|align=float}}† {{sup|∷}} {{outside R|∷ This title vvas added by the Septuagint, to admoni{{ls}}h vs that this P{{ls}}alme conteyneth that {{ls}}ingular maner of prai{{ls}}ing God, {{ls}}ignified by the two Hebrew vvordes Alleluia, as before. P{{ls}}al 104.}} Allelu ia.
+
+{{dropinitial|B}}L{{sc|essed}} {{sup|∷}} are {{sup|∷}} the immaculate in the vvay: which {{sup|∷}} walke in the law of our Lord.
+
+{{sup|∷}} Whereas al, without exception, de{{ls}}ire to be happie and ble{{ls}}{{ls}}ed; {{sup|∷}} they are in dede happie (according to the perfecte{{ls}}t happines of this life) that are immaculate: {{sup|∷}} and they are immaculate, that walke in the law of God. Where the holie P{{ls}}almi{{ls}}t pre{{ls}}uppo{{ls}}eth, that {{ls}}ome can and do kepe the law of God, and {{ls}}o are immaculate, and ble{{ls}}{{ls}}ed in the way of this life.
+
+{{verse|chapter=118|verse=2|align=float}}† Ble{{ls}}{{ls}}ed are they, {{sup|∷}} that {{ls}}earch his te{{ls}}timonies: that {{sup|∷}} {{ls}}eeke after him with al their hart.
+
+{{sup|∷}} Tho{{ls}}e that are immaculate, are againe ble{{ls}}{{ls}}ed, by {{ls}}earching Gods te{{ls}}timonies, that is, his lavv te{{ls}}tifying that the good {{ls}}hal be revvarded, and the vvicked punished, but {{ls}}earching the{{ls}}e te{{ls}}timonies, vvhiles one is contaminate vvith {{ls}}innes again{{ls}}t Gods law, maketh not ble{{ls}}{{ls}}ed: {{sup|∷}} neither doth euerie {{ls}}uperficial careles {{ls}}earch bring this ble{{ls}}{{ls}}ing, but {{ls}}earching with true affection of the hart.
+
+{{verse|chapter=118|verse=3|align=float}}† For {{sup|∷}} they that worke iniquitie, haue not walked in his {{sup|∷}} waies.
+
+{{sup|∷}} Contrariwi{{ls}}e they that vvorke iniquitie are not ble{{ls}}{{ls}}ed; {{sup|∷}} becau{{ls}}e they haue not walked in the vvayes of God, towitte, not kept his conmamdments and law, which are the vvay to happines.
+
+{{verse|chapter=118|verse=4|align=float}}† Thou ha{{ls}}t {{sup|∷}} very much commanded thy commandmentes to be kept.
+
+{{sup|∷}} For mans owne good, that he may come to true happines, God hath mo{{ls}}t {{ls}}eriou{{ls}}ly commanded vs to kepe his commandments, that is, to ob{{ls}}erue his Law commanded by mo{{ls}}t {{ls}}ufferaine diuine authoritie.
+{{nop}}<section end="psalms-ch118" /><noinclude>{{continues|Would}}
+{{sidenotes end}}</noinclude>

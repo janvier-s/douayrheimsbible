@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|260|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch144" />{{sup|‖}} Our Lord is faithful in al his wordes: and holie in al his workes.
+
+{{sup|∷}} Chri{{ls}}ts kingdom the militant Church is magnifical, but much more the triumphant vvhich is eternal.
+
+{{verse|chapter=144|verse=14|align=float}}† Our Lord {{sup|∷}} {{outside L|∷ God is readie of his part to lift vp al.}} lifteth vp al that fal: and {{ls}}etteth vp al that are brui{{ls}}ed.
+
+{{verse|chapter=144|verse=15|align=float}}† The eies of al hope in thee ô Lord: and thou geue{{ls}}t their meate in time conuenient.
+
+{{verse|chapter=144|verse=16|align=float}}† Thou opene{{ls}}t thy hand: and fille{{ls}}t {{sup|∷}} {{outside L|∷ He geueth nece{{ls}}{{ls}}arie thinges to al liuing creatures, euen to brute bea{{ls}}tes.}} euerie liuing creature with ble{{ls}}{{ls}}ing.
+
+{{verse|chapter=144|verse=17|align=float}}† Our Lord is iu{{ls}}t in al his wayes: and holie in al his workes.
+
+{{verse|chapter=144|verse=18|align=float}}† Our Lord is neere to al that inuocate him: to al that inuocate him in truth.
+
+{{verse|chapter=144|verse=19|align=float}}† He wil doe the wil of them that feare him, and wil heare their prayer; and {{ls}}aue them.
+
+{{verse|chapter=144|verse=20|align=float}}† Our Lord keepeth al that loue him: and he wil de{{ls}}troy al {{ls}}inners.
+
+{{verse|chapter=144|verse=21|align=float}}† My mouth shal {{ls}}peake the pray{{ls}}e of our Lord: and let al flesh ble{{ls}}{{ls}}e his holie name for euer, and for euer and euer.
+
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Psalme CXLIIII.}}}}
+
+1. ''I wil exalt thee.''] As this P{{ls}}alme is the fir{{ls}}t of the {{ls}}euen, vvhich conteyne more particular in{{ls}}truction of perpetually prai{{ls}}ing God: {{ls}}o{{outside L|The {{ls}}euen la{{ls}}t P{{ls}}almes perteyne more {{ls}}pecially to pray{{ls}}es. This P{{ls}}alme and other {{ls}}ix are compo{{ls}}ed in order of the Alphabet. It is probable that the Hebrew text now wanteth a ver{{ls}}e in this P{{ls}}alme. And therefore is not more certaine then the Greke or Latin.}} it is the {{ls}}euenth of tho{{ls}}e, vvhich are compo{{ls}}ed in order of the Alphabet, tovvitte, the 24. 33. 36. 110. 111. 118. and this 144, Of vvhich the three former vvant {{ls}}ome letters: {{ls}}ignifying (as Ca{{ls}}{{ls}}iodorus interpreteth) {{ls}}uch in Gods Church, as {{ls}}ing his prai{{ls}}es, but vvith {{ls}}ome imperfections: the other foure haue the perfect Alphabet, {{ls}}ignifying tho{{ls}}e, that {{ls}}ing Gods prai{{ls}}es vvith perfect deuotion. Which only foure S. Ierom calleth Alphabetical P{{ls}}almes. ''Epi{{ls}}t. ad Paulam Vrbicam, & Proæm. in Lament. Ierem''.
+
+13. ''Our Lord is faithful.''] This ver{{ls}}e is not novv in the ordinarie Hebrevv text, and therfore either the {{ls}}ame is defectiue, or els this P{{ls}}alme {{ls}}hould {{ls}}eme not to be compo{{ls}}ed vvith a perfect Alphabet in the fountaine tongue. For here it vvanteth the letter Nun. But {{ls}}eing S. Ierom counteth this one of the foure Alphabetical P{{ls}}almes, omitting the other three, vvhich con{{ls}}i{{ls}}t of vnperfect Alphabets, it is very probable that this ver{{ls}}e vvas once in the Hebrevv text, as it is both in Greke & Latin. Wherby among{{ls}}t other places, appeareth, that there is no certaintie, to correct the Greke, or Latin Bible by the Hebrevv, vvhich is novv extant; but rather by them that may be {{ls}}upplied, vvhich the Hebrevv vvanteth.
+
+<section end="psalms-ch144" /><section begin="psalms-ch145" />{{outside L|{{sc|Al}} are exhorted to prai{{ls}}e God and tru{{ls}}t in his a{{ls}}{{ls}}ured prouidence.}}{{c|{{larger|{{sc|{{Chapter|145|Psalme CXLV.}}}}}}}}
+
+{{c|class=dro-summary|1=''The P{{ls}}almi{{ls}}t exciteth him{{ls}}elf, and al others to prai{{ls}}e God for his {{ls}}ingular regard, and prouidence of al that tru{{ls}}t in him:'' 3. ''shewing that neither princes, nor other men are able to helpe,'' 5. ''but God can and doth continually releue al {{ls}}ortes of nece{{ls}}{{ls}}ities.''}}
+
+{{verse|chapter=145|verse=1|align=float}}† Alleluia, {{sup|∷}} of Aggæus, and Zacharie.
+{{nop}}<section end="psalms-ch145" /><noinclude>{{continues|The}}
+{{sidenotes end}}</noinclude>

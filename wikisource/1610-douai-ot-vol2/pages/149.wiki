@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|149}}</noinclude><section begin="psalms-ch77" />with de{{ls}}ire to eate fle{{ls}}h. Ibid. v. 4. 5 6. Tently, de{{ls}}paring{{outside R|9.}} to po{{ls}}{{ls}}e{{ls}}{{ls}}e the promi{{ls}}ed land of Chanaan, after that the di{{ls}}couerers had reported the difficulties, with the force of the people, and of the cities again{{ls}}t which they mu{{ls}}t fight. Nu. 14. v. 1. Al which and the re{{ls}}t, {{ls}}aith S. Paul, happened to them in figure of vs: and are written for our correption (or admonition) that we murmur not as they did. 1. Cor. 10.
+
+<section end="psalms-ch77" /><section begin="psalms-ch78" />{{outside R|{{sc|The}} Church {{ls}}uffereth verie great per{{ls}}ecutions.}}{{c|{{larger|{{sc|{{Chapter|78|Psalme LXXVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Prophet, in per{{ls}}on of the Church, lamenteth the crueltie of per{{ls}}ecutors (both in the old and new te{{ls}}tament)'' 5. ''prayeth for relea{{ls}}e, with iu{{ls}}t reuenge again{{ls}}t Gods enimies, that bla{{ls}}pheme his name,'' 3. ''and promi{{ls}}eth to be gratful in diuine prai{{ls}}es.''}}
+
+{{verse|chapter=78|verse=1|align=float}}† A P{{ls}}alme {{sup|∷}} to A{{ls}}aph.
+
+{{sup|∷}} to be {{ls}}ungue by A{{ls}}aph and his companie, in the behalfe of people vnited in faith.
+
+{{dropinitial|O}} God {{sup|∷}} the Gentiles are come into thine inheritance, they {{sup|∷}} haue polluted thy holie temple: they haue made Ieru{{ls}}alem {{sup|∷}} as a watch toure of fruits.
+
+{{sup|∷}} Cruel infidels haue inuaded tho{{ls}}e thinges, which perteyne to thy Church: {{sup|∷}} euen po{{ls}}{{ls}}e{{ls}}{{ls}}ed and prophaned the holie temple of the Iewes, and Churches of Catholique Chri{{ls}}tians. Fulfilled by Antiochus, in Ieru{{ls}}alem; by the Vandals in Afrike, by Prote{{ls}}tants, and Puritanes, in diuers partes of Europe, and wil be more vniuer{{ls}}ally by Antichri{{ls}}t in al Chri{{ls}}tendom. {{sup|∷}} In {{ls}}teed of great and fare Churches, Gods {{ls}}eruantes are fane to v{{ls}}e meane hou{{ls}}es, yea poore cotages.
+
+{{verse|chapter=78|verse=2|align=float}}† They haue made {{sup|∷}} the carca{{ls}}es of thy {{ls}}eruants, meats for the foules of the aire: the flesh of thy {{ls}}ainctes for the bea{{ls}}tes of the land.
+
+{{sup|∷}} Some per{{ls}}ecutors {{ls}}uffer not Martyrs bodies to be buried, but hang them on polles, and pinnacles, where birdes may eate them.
+
+{{verse|chapter=78|verse=3|align=float}}† They haue poured out their bloude as water round about Ieru{{ls}}alem: and there was none to burie them.
+
+{{verse|chapter=78|verse=4|align=float}}† We are {{sup|∷}} become a reproch to our neighboures: a {{ls}}corne and mocke to them that are round about vs.
+
+{{sup|∷}} Chri{{ls}}tianes Gallileans, Catholiques Homou{{ls}}ians, and now Papi{{ls}}tes, in {{ls}}pite and reproch.
+
+{{verse|chapter=78|verse=5|align=float}}† How long ô Lord wilt thou {{sup|∷}} be angrie for euer: shal thy zele be kindled as a fire?
+
+{{sup|∷}} Sinnes prouoking Gods wrath, are one cau{{ls}}e why he {{ls}}uffereth his people to be per{{ls}}ecuted.
+
+{{verse|chapter=78|verse=6|align=float}}† Poure out thy wrath vpon the Gentiles, {{sup|∷}} that haue not knowne thee: & vpon the kingdomes, that haue not inuocated thy name.
+
+{{sup|∷}} Though the faithful committe {{ls}}ome {{ls}}innes, yet in re{{ls}}pect that they beleue righly, haue zele in Gods cau{{ls}}e, and denie not God, they are nerer to grace and fauour.
+{{nop}}<section end="psalms-ch78" /><noinclude>{{continues|Becau{{ls}}e}}
+{{sidenotes end}}</noinclude>

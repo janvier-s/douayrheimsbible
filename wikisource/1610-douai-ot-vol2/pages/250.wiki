@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|250|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch137" />{{outside L|{{sc|Thankes}} to God for benefites.}}{{c|{{larger|{{sc|{{Chapter|137|Psalme CXXXVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The whole Church, or anie iu{{ls}}t per{{ls}}on, rendreth thankes to God for his benefites'' 4. ''praying that al kinges and kingdomes may do the {{ls}}ame,'' 4. ''becau{{ls}}e God being high re{{ls}}pecteth, and aduanceth the humble.''}}
+
+{{verse|chapter=137|verse=1|align=float}}† To {{sup|∷}} Dauid him {{ls}}elf.
+
+{{sup|∷}} This P{{ls}}alme is a fitte forme of thankes for Dauid, or anie other {{ls}}eruant of God. {{sup|∷}} I wil render thankes and prai{{ls}}e.
+
+{{dropinitial|I}} wil {{sup|∷}} confe{{ls}}{{ls}}e to thee ô Lord in my whole hart: {{sup|∷}} becau{{ls}}e thou ha{{ls}}t heard the wordes of my mouth. In {{sup|∷}} the {{ls}}ight of Angels I wil {{ls}}ing to thee:
+
+{{sup|∷}} God euer heareth the prayer that is rightly made, for which the {{ls}}upplicant is therfore to geue thankes.
+
+{{verse|chapter=137|verse=2|align=float}}† I wil adore {{sup|∷}} toward thy holie temple, and wil confe{{ls}}{{ls}}e to thy name. {{sup|∷}} {{outside L|∷ 1. ''Cor. v.'' 10. ''Tob.'' 12. ''Act.'' 10. ''P{{ls}}al.'' 24. ''v.'' 10.}} For thy mercie, and thy truth: becau{{ls}}e thou ha{{ls}}t magnified aboue euerie thing {{sup|∷}} thy holie name.
+
+{{sup|∷}} Angels are pre{{ls}}ent where the faithful pray, ob{{ls}}erue our prayers, and offer them to God, if they be {{ls}}incere, as the prayers of Tobias, and Cornelius. {{sup|∷}} VVhen there was not acce{{ls}}{{ls}}e to the Temple, yet the Iewes praying in captiuitie, turned them{{ls}}elues tovvards the Temple. {{sup|∷}} The Name and Maie{{ls}}tie of {{sc|God}}, The VVord (which is the Sonne of God) al{{ls}}o the name of {{sc|Iesvs}}, is magnified aboue al names, or temporal thinges:
+
+{{verse|chapter=137|verse=3|align=float}}† In what day {{ls}}oeuer I shal inuocate thee, heare me: thou wilt multiplie {{ls}}trength in my {{ls}}oule.
+
+{{verse|chapter=137|verse=4|align=float}}† Let {{sup|∷}} al the kinges of the earth ô Lord confe{{ls}}{{ls}}e to thee: becau{{ls}}e they haue heard al the wordes of thy mouth:
+
+{{sup|∷}} Sovvner or later Kinges and Princes of al kingdomes and nations, haue bene or {{ls}}hal be conuerted to Chri{{ls}}t.
+
+{{verse|chapter=137|verse=5|align=float}}† And let them {{ls}}ing in the wayes of our Lord: becau{{ls}}e great is the glorie of our Lord.
+
+{{verse|chapter=137|verse=6|align=float}}† Becau{{ls}}e our Lord is high, and he beholdeth low thinges: and high thinges he knoweth {{sup|∷}} far of.
+
+{{sup|∷}} God knovveth proud men, not as his freindes or {{ls}}eruants, but farre of, as {{ls}}trangers and enimies.
+
+{{verse|chapter=137|verse=7|align=float}}† If I shal walke in the middes of tribulation, thou wilt quicken me: and vpon the wrath of mine enimies thou ha{{ls}}t extended thy hand, and thy right hand hath {{ls}}aued me.
+
+{{verse|chapter=137|verse=8|align=float}}† Our Lord wil repay for me: ô Lord thy mercie is for euer: de{{ls}}pi{{ls}}e not the workes of thy handes.
+
+<section end="psalms-ch137" /><section begin="psalms-ch138" />{{outside L|{{sc|God's}} {{ls}}pecial prouidence of his {{ls}}eruantes.}}{{c|{{larger|{{sc|{{Chapter|138|Psalme CXXXVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Gods knowlege,'' 7. ''and pre{{ls}}ence (''10. ''without the helpe, or hinderance anie thing) extendeth to al thinges, times, and places.'' 17. ''he geueth exceeding great honour to his {{ls}}ainctes,'' 20. ''the wicked, as enimies to God are iu{{ls}}tly hated,'' 23. ''the iu{{ls}}t pray for Gods perpetual direction.''}}
+{{nop}}<section end="psalms-ch138" /><noinclude>{{continues|Vnto}}
+{{sidenotes end}}</noinclude>

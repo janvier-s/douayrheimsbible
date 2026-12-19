@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|46|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch20" />{{hwe|{{ls}}ed|deui{{ls}}ed|title=deuised}} coun{{ls}}els, which they could not e{{ls}}tablish.
+
+{{verse|chapter=20|verse=13|align=float}}† Becau{{ls}}e thou shalt put them backe: in thy remnantes thou shalt prepare their countenance.
+
+{{verse|chapter=20|verse=14|align=float}}† Be exalted Lord in thy powre: {{sup|∷}} {{outside L|∷ whiles the wicked perish, the iu{{ls}}t reioyce and prai{{ls}}e God in {{ls}}ongue and P{{ls}}alme.}} we wil chaunte and {{ls}}ing thy powers.
+
+<section end="psalms-ch20" /><section begin="psalms-ch21" />{{outside L|{{sc|Chri{{ls}}t's}} Pa{{ls}}{{ls}}ion & effectes therof.}}{{c|{{larger|{{sc|{{Chapter|21|Psalme XXI.}}}}}}}}
+
+{{c|class=dro-summary|1=''Chri{{ls}}t prayeth in his Pa{{ls}}{{ls}}ion,'' 7. ''de{{ls}}cribeth the acerbitie therof;'' 20. ''foresheweth by way of prayer his Re{{ls}}urection:'' 23. ''more clerly the fundation and propagation of his Church (''27. & 30. ''interpo{{ls}}ing the {{ls}}ingular foode of the mo{{ls}}t ble{{ls}}{{ls}}ed Sacrament) euen to the endes of the earth in al nations.''}}
+
+{{verse|chapter=21|verse=1|align=float}}† Vnto the end {{sup|‖}} for the {{sup|∷}} morning enterpri{{ls}}e, the P{{ls}}alme {{sup|∷}} of Dauid.
+
+{{sup|∷}} Redemptiō of mankind vndertakē by Chri{{ls}}t, and performed by his death, beganne to be shewed by his Re{{ls}}urrection in the morning of the third day. ''S. Aug''. {{sup|∷}} in figure of Chri{{ls}}t the ''beloued of God''.
+
+{{verse|chapter=21|verse=2|align=float}}{{dropinitial|G}}O{{sc|d}} {{sup|∷}} my God haue re{{ls}}pect to me: {{sup|∷}} why ha{{ls}}t thou for{{ls}}aken me?{{outside R|''v.'' 6. ''Mat.'' 27.}} {{sup|∷}} far from my {{ls}}aluation are the wordes of my {{ls}}innes.
+
+{{sup|∷}} God is God of al his creatures, but in more peculiar {{ls}}orte God of Chri{{ls}}t by per{{ls}}onal vnion. {{sup|∷}} Thou neither deliuere{{ls}}t me frō dying: nor yelde{{ls}}t me {{ls}}uch comforth, as thou vout{{ls}}afe{{ls}}t to other Sainctes. {{sup|∷}} I am neither deliuered from dying, nor comforted in my pa{{ls}}{{ls}}ion, hauing vndertaken to dye for the {{ls}}innes of mankind, & reputed them as myn owne wordes or factes.
+
+{{verse|chapter=21|verse=3|align=float}}† My God I shal crie {{sup|∷}} by day, {{sup|∷}} and {{sup|‖}} thou wilt not heare: and by night, and {{sup|∷}} not for follie vnto me.
+
+{{sup|∷}} Albeit I crie by day, {{sup|∷}} and by night, on the cro{{ls}}{{ls}}e and in the garden, to haue the chalice of death remoued from me, and shal not be heard, {{sup|∷}} Yet there is no follie, nor fault in this petition, which is with {{ls}}ubmi{{ls}}{{ls}}ion of mans wil to Gods wil.
+
+{{verse|chapter=21|verse=4|align=float}}† But {{sup|∷}} thou dwelle{{ls}}t in the holie place, {{sup|∷}} the pray{{ls}}e of I{{ls}}rael.
+
+{{sup|∷}} Thou from heauen wilt heare when it is conuenient. {{sup|∷}} Who{{ls}}e wi{{ls}}dome and goodnes the Church worthely prai{{ls}}eth.
+
+{{verse|chapter=21|verse=5|align=float}}† In thee {{sup|∷}} our fathers haue hoped: they hoped, and thou did{{ls}}t deliuer them.
+
+{{sup|∷}} Patriarkes, Prophets, and other holy mē praying in their di{{ls}}tre{{ls}}{{ls}}es obtained their reque{{ls}}tes.
+
+{{verse|chapter=21|verse=6|align=float}}† They cried to thee, and were {{sup|∷}} {{ls}}aued: they hoped in thee, and were {{sup|∷}} not confounded.
+
+{{sup|∷}} Were temporally deliuered by thy mightie hand from their per{{ls}}ecuters. {{sup|∷}} not fru{{ls}}trate of their humble prayers.
+
+{{verse|chapter=21|verse=7|align=float}}† {{sup|∷}} But I am a {{sup|∷}} worme and no man: a {{sup|∷}} reproch of men and {{sup|∷}} outca{{ls}}t of the people.
+
+{{sup|∷}} God that comforted his {{ls}}eruantes in their tribulations, leift Chri{{ls}}t without his ordinarie con{{ls}}olation, to {{ls}}uffer more then euer any other did. {{sup|∷}} wicked per{{ls}}ecuters re{{ls}}pected not Chri{{ls}}t as a man, but contemned him, as a very worme {{sup|∷}} as mo{{ls}}t reprochful of al men. {{sup|∷}} as the ba{{ls}}e{{ls}}t of al the people.
+{{nop}}<section end="psalms-ch21" /><noinclude>{{continues|Al}}
+{{sidenotes end}}</noinclude>

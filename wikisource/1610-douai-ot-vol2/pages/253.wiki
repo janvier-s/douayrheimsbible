@@ -1,0 +1,38 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|253}}</noinclude><section begin="psalms-ch139" />{{outside R|{{sc|Eternal}} paine of the wicked, and ioy of the ble{{ls}}{{ls}}ed.}}{{c|{{larger|{{sc|{{Chapter|139|Psalme CXXXIX.}}}}}}}}
+
+{{c|class=dro-summary|1=''The iu{{ls}}t diuer{{ls}}ly afflicted by the wicked, pray to be defended,'' 7. ''repo{{ls}}e their confidence in God,'' 10. ''who wil adiudge the reprobate to eternal punishment,'' 13. ''and reward the good with the fruition of him{{ls}}elf.''}}
+
+{{verse|chapter=139|verse=1|align=float}}† Vnto the end, a P{{ls}}alme of Dauid.
+
+{{verse|chapter=139|verse=2|align=float}}{{dropinitial|D}}E{{sc|liver}} me ô Lord from the euil man: from the vniu{{ls}}t man re{{ls}}cue me.
+
+{{verse|chapter=139|verse=3|align=float}}† Which {{sup|∷}} {{outside R|∷ Vnquiet euil di{{ls}}po{{ls}}ed men {{ls}}til deui{{ls}}e wicked plottes,}} haue deui{{ls}}ed iniquitie in their hart: {{sup|∷}} {{outside R|∷ and neuer cea{{ls}}e to make di{{ls}}cord, and debates.}} al the day they did appoint battels. They haue whet their tongues as that of a {{ls}}erpent:
+
+{{verse|chapter=139|verse=4|align=float}}† the venome of a{{ls}}pes is vnder their lippes.
+
+{{verse|chapter=139|verse=5|align=float}}† Kepe me ô Lord from the hand of the {{ls}}inner: and from vniu{{ls}}t men deliuer me.
+
+{{verse|chapter=139|verse=6|align=float}}† Who haue deui{{ls}}ed to {{ls}}upplant my {{ls}}teppes: the proude haue hid a {{ls}}nare for me: And they haue {{ls}}treched out ropes for a {{ls}}nare: they haue layd * {{outside L|* ''{{ls}}candalum''.}} a {{ls}}tumbling blocke for me nere the way.
+
+{{verse|chapter=139|verse=7|align=float}}† {{sup|∷}} {{outside R|∷ In time of tentation prayer is mo{{ls}}t nece{{ls}}{{ls}}arie.}} I {{ls}}ayd to our Lord: Thou art my God: heare ô Lord the voice of my petition.
+
+{{verse|chapter=139|verse=8|align=float}}† O Lord, Lord {{sup|∷}} {{outside R|∷ Man is not able to re{{ls}}i{{ls}}t tentations,}} the {{ls}}trength of my {{ls}}aluation: {{sup|∷}} {{outside R|∷ vnle{{ls}}{{ls}}e God by his grace, as by a helmet, defend him from yelding con{{ls}}ent.}} thou ha{{ls}}t ouershadowed my head in the day of battel.
+
+{{verse|chapter=139|verse=9|align=float}}† Yeld me not ô Lord from {{sup|∷}} my de{{ls}}ire, to the {{ls}}inner: they haue deui{{ls}}ed again{{ls}}t me, for{{ls}}ake me not, {{sup|∷}} le{{ls}}t they perhaps be proude.
+
+{{sup|∷}} Suffer me not to fal from that which I now de{{ls}}ire (which is to be con{{ls}}tant in vertue) not to con{{ls}}ent to {{ls}}inners per{{ls}}wa{{ls}}ions. {{sup|∷}} VVho then would triumph ouer me.
+
+{{verse|chapter=139|verse=10|align=float}}† {{sup|∷}} The head of their compa{{ls}}e: {{sup|∷}} the labour of their lippes {{sup|∷}} shal couer them.
+
+{{sup|∷}} The {{ls}}umme of their mi{{ls}}cheuous deui{{ls}}es, {{sup|∷}} con{{ls}}i{{ls}}ting in their {{ls}}uttle per{{ls}}ua{{ls}}ions with {{ls}}wete wordes, {{sup|∷}} {{ls}}hal ouerwhelme, and bring them{{ls}}elues to perdition.
+
+{{verse|chapter=139|verse=11|align=float}}† {{sup|∷}} {{outside R|∷ Hel fire shal be their lote;}} Coales shal fal vpon them, {{sup|∷}} {{outside R|∷ into which they shal fal,}} thou shalt ca{{ls}}t them downe into fyre: in mi{{ls}}eries {{sup|∷}} {{outside R|∷ & euer be in intolerable torments.}} they shal not {{ls}}tand vp.
+
+{{verse|chapter=139|verse=12|align=float}}† A man ful of tongue shal not be directed in the earth: euils shal take the vniu{{ls}}t man into de{{ls}}truction.
+
+{{verse|chapter=139|verse=13|align=float}}† {{sup|∷}} I haue knowne that our Lord wil do the iudgement of the needie: and the reuenge of the poore.
+
+{{sup|∷}} I haue lerned by good in{{ls}}tructions, and by experience, that in the end thou ô God wilt comfort the iu{{ls}}t, who are now afflicted, and punish the vniu{{ls}}t, that liue in temporal delightes, as it happened to Lazarus, and the glutton.
+
+{{verse|chapter=139|verse=14|align=float}}† But as for the iu{{ls}}t, they shal confe{{ls}}{{ls}}e to thy<section end="psalms-ch139" /><noinclude>{{continues|name:}}
+{{sidenotes end}}</noinclude>

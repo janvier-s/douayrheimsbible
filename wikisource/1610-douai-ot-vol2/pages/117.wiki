@@ -1,0 +1,44 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|117}}</noinclude><section begin="psalms-ch63" />{{verse|chapter=63|verse=7|align=float}}† They haue {{ls}}earched iniquities: they {{sup|∷}} haue failed {{ls}}earching with {{ls}}crutanie.
+
+{{sup|∷}} But as they haue failed: {{ls}}o they {{ls}}hal {{ls}}til faile, and be ouerreached in their bad coun{{ls}}els; as Achitophel. 2. ''Reg.'' 17.
+
+{{verse|chapter=63|verse=8|align=float}}† Man shal come to a deepe hart: and God shal be exalted. {{sup|∷}} Childrens arrowes are made their woundes:
+
+{{verse|chapter=63|verse=9|align=float}}† and their tongues are weakned again{{ls}}t them. Al that {{ls}}aw them {{sup|∷}} were trubled:
+
+{{sup|∷}} God hath cho{{ls}}en the weake of this world to confound the {{ls}}trong.
+
+{{verse|chapter=63|verse=10|align=float}}† and euerie man feared. And they shewed forth the workes of God: and they vnder{{ls}}tood his doinges.
+
+{{sup|∷}} much merueled, {{ls}}eing the wicked {{ls}}o punished.
+
+{{verse|chapter=63|verse=11|align=float}}† The iu{{ls}}t shal reioice in our Lord, and shal hope in him, and al the right of hart {{sup|∷}} shal be prai{{ls}}ed.
+
+{{sup|∷}} The iu{{ls}}t shal be prai{{ls}}ed, for rightly {{ls}}eruing God.
+
+<section end="psalms-ch63" /><section begin="psalms-ch64" />{{outside R|{{sc|Conuer{{ls}}ion}} of Gentiles.}}{{c|{{larger|{{sc|{{Chapter|64|Psalme LXIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''God is rightly prai{{ls}}ed in Sion and Ieru{{ls}}alem (in his Church only) for his benefites be{{ls}}towed and promi{{ls}}ed.'' 8. ''Vnto which al{{ls}}o in the time of grace, al nations shal be called.''}}
+
+{{verse|chapter=64|verse=1|align=float}}† To the end, a P{{ls}}alme of Dauid, {{sup|∷}} the Canticle of Ieremie, and Ezechiel, to the people of the tran{{ls}}migration, when they begane to goe forth.
+
+{{sup|∷}} The {{ls}}euentie Interpreters {{ls}}eing Dauid here prophecie of the peoples returne from Babylou, added the names of Ieremie and Ezechiel, who being in that captiuitie, prophecied the {{ls}}ame more largely. As likewi{{ls}}e the{{ls}}e and other Prophetes, fore{{ls}}aw in {{ls}}pirite, and more e{{ls}}pecially prophecied the going forth of al nations from Babylon, that is, for{{ls}}aking Idolatrie, and embracing true Religion in the Church of Chri{{ls}}t, {{ls}}o S. Augu{{ls}}tin, Eutymius, and others.
+
+{{verse|chapter=64|verse=2|align=float}}{{dropinitial|A}}N hymne ô God becometh thee {{sup|∷}} in Sion: & a vow shal be rendered to thee in Ieru{{ls}}alem.
+
+{{sup|∷}} Not in Babylon, nor els where, but only in the Church, prai{{ls}}es and vowes are gratful to God.
+
+{{verse|chapter=64|verse=3|align=float}}† Heare my prayer: {{sup|∷}} al flesh shal come to thee.
+
+{{sup|∷}} Al nations shal know thee.
+
+{{verse|chapter=64|verse=4|align=float}}† The wordes of the wicked {{sup|∷}} haue preuailed vpon vs: and thou wilt be {{sup|∷}} propitious to our impieties.
+
+{{sup|∷}} The wicked are in{{ls}}olent in threatning, {{sup|∷}} but thou mercifully pardoning our {{ls}}innes, they {{ls}}hal not hurt vs.
+
+{{verse|chapter=64|verse=5|align=float}}† {{sup|∷}} Ble{{ls}}{{ls}}ed is he, whom thou ha{{ls}}t cho{{ls}}en, and taken: he shal dwel in thy courtes.
+
+{{sup|∷}} They are happie to whom thou ha{{ls}}t prepared grace, and glorie.
+
+{{verse|chapter=64|verse=6|align=float}}† {{sup|∷}} We shal be replenished in the goods of thy hou{{ls}}e: holie is thy temple, {{sup|∷}} meruelous in equitie.<section end="psalms-ch64" /><noinclude>{{continues|Heare}}
+{{sidenotes end}}</noinclude>

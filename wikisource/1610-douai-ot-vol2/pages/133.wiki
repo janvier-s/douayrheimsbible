@@ -1,0 +1,41 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|133}}</noinclude><section begin="psalms-ch71" />{{verse|chapter=71|verse=18|align=float}}† Ble{{ls}}{{ls}}ed be our Lord the God of I{{ls}}rael, {{sup|∷}} who only doth meruelous thinges.
+
+{{sup|∷}} No miracles can be donne but by Gods powre.
+
+{{verse|chapter=71|verse=19|align=float}}† And ble{{ls}}{{ls}}ed be the name of his maie{{ls}}tie for euer: and al the earth shal be filled with his maie{{ls}}tie. {{sup|∷}} Be it, be it.
+
+{{sup|∷}} Aboue al other de{{ls}}ires the holie prophet wi{{ls}}hed Gods glorie, and prai{{ls}}es in al the earth, as it is in heauen.
+
+{{verse|chapter=71|verse=20|align=float}}† {{sup|∷}} The prai{{ls}}es of Dauid, {{sup|∷}} the {{ls}}onne of Ie{{ls}}{{ls}}e are ended.
+
+{{sup|∷}} It {{ls}}emeth by this appendix added by E{{ls}}dras, that this P{{ls}}alme was la{{ls}}t compo{{ls}}ed, though not put in the la{{ls}}t place, but as it came to his handes. {{sup|∷}} Dauid the natural {{ls}}onne of Ie{{ls}}{{ls}}e, made no more Hymnes, that is, no more mu{{ls}}ical prai{{ls}}es of God after this P{{ls}}alme, but the prefigured Dauid Chri{{ls}}t our Sauiour, the Sonne of God, in his bodie the Church, {{ls}}ingeth {{ls}}til new prai{{ls}}es. S. Aug. in enarrat. P{{ls}}al. {{ls}}equentis. 72.
+
+<section end="psalms-ch71" /><section begin="psalms-ch72" />{{outside R|{{sc|Affliction}} in this world is recompen{{ls}}ed in the end.}}{{c|{{larger|{{sc|{{Chapter|72|Psalme LXXII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The royal prophet, fir{{ls}}t profe{{ls}}{{ls}}ing the vn{{ls}}peakable goodnes of God,'' 2. ''in the per{{ls}}on of the weake complaineth, that the wicked pro{{ls}}per, and the iu{{ls}}t are afflicted.'' 15. ''reprehendeth the murmuration, for though we can not comprehend the {{ls}}ecrete iudgements of God.'' 18. ''yet they are mo{{ls}}t iu{{ls}}t.'' 25. ''So with de{{ls}}ire to re{{ls}}t in God, he promi{{ls}}eth euer to prai{{ls}}e him.''}}
+
+{{verse|chapter=72|verse=1|align=float}}† A P{{ls}}alme {{sup|∷}} to A{{ls}}aph.
+
+{{dropinitial|H}}Ow {{sup|∷}} good is God to I{{ls}}rael, to them, that are of a right hart!{{outside L|''P{{ls}}al.'' 39.}}
+
+{{sup|∷}} To be {{ls}}ongue by A{{ls}}aph the ma{{ls}}ter of mu{{ls}}ike, and his companie. {{sup|∷}} God is {{ls}}o excellent good, as no tongue can expre{{ls}}{{ls}}e, no hart can conceiue.
+
+{{verse|chapter=72|verse=2|align=float}}† But {{sup|∷}} my feete were almo{{ls}}t moued, my {{ls}}teppes almo{{ls}}t {{ls}}lipped.
+
+{{sup|∷}} The peace and pro{{ls}}peritie of the wicked tempted me, to leaue the right narrow way, and to goe the brode ea{{ls}}ie way with them.
+
+{{verse|chapter=72|verse=3|align=float}}† Becau{{ls}}e I haue had zele vpon the wicked, {{ls}}eing the peace of {{ls}}inners.
+
+{{verse|chapter=72|verse=4|align=float}}† Becau{{ls}}e there is {{sup|∷}} no re{{ls}}pect to their death: and {{sup|∷}} {{ls}}tabilitie in ther plague.
+
+{{sup|∷}} They neuer thincke of death; {{sup|∷}} and if they {{ls}}uffer {{ls}}ome affliction, they quickly remoue it from them.
+
+{{verse|chapter=72|verse=5|align=float}}† In {{sup|∷}} the labours of men they are not, and with men they shal not be {{ls}}courged.
+
+{{sup|∷}} They trauel not {{ls}}o much as good men do, neither are they {{ls}}o often punished.
+
+{{verse|chapter=72|verse=6|align=float}}† Therfore {{sup|∷}} hath pride helde them, they are couered with their iniquitie and impietie.
+
+{{sup|∷}} Which maketh them proud, and {{ls}}o they runne into al {{ls}}ortes of iniquitie.
+{{nop}}<section end="psalms-ch72" /><noinclude>{{continues|Their}}
+{{sidenotes end}}</noinclude>

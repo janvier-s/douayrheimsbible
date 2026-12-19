@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|237}}</noinclude><section begin="psalms-ch122" />{{verse|chapter=122|verse=2|align=float}}† Behold as the eies {{sup|∷}} of {{ls}}eruantes, are on the handes of their ma{{ls}}ters, As the eies {{sup|∷}} of the handmaide on the handes of her mi{{ls}}tre{{ls}}{{ls}}e: {{ls}}o are our eies to our Lord God vntil he haue mercie on vs.
+
+{{sup|∷}} Seruantes expecting nece{{ls}}{{ls}}aries at their ma{{ls}}ters handes, are commonly very attentiue to receiue that vvhich they hope for: {{ls}}o mu{{ls}}t the faithful praying God, be very attentiue, and not di{{ls}}tracted in their prayers. {{sup|∷}} An other example of handmaides, who generally are more diligent then men.
+
+{{verse|chapter=122|verse=3|align=float}}† Haue mercie on vs ô Lord, haue mercie on vs: becau{{ls}}e we are {{sup|∷}} much replenished with contempt.
+
+{{sup|∷}} Though God {{ls}}uffer his {{ls}}eruantes to {{ls}}u{{ls}}taine {{ls}}ome affliction and reproch, yet he heareth and deliuereth them before they be oppre{{ls}}{{ls}}ed.
+
+{{verse|chapter=122|verse=4|align=float}}† Becau{{ls}}e our {{ls}}oule is {{sup|∷}} much replenished: reproch to them that abund, and contempt to the prowde.
+
+{{sup|∷}} Seing per{{ls}}ecution {{ls}}til increa{{ls}}e, or continew long, the faithful are then {{ls}}pecially to conceiue hope of {{ls}}peedie reliefe.
+
+<section end="psalms-ch122" /><section begin="psalms-ch123" />{{outside R|{{sc|Gods}} protection.}}{{c|{{larger|{{sc|{{Chapter|123|Psalme CXXIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The whole Church, and euerie iu{{ls}}t per{{ls}}on, gratfully confe{{ls}}{{ls}}eth, that by Gods protection they are {{ls}}ecure, without which none could e{{ls}}cape ruine.''}}
+
+{{verse|chapter=123|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|B}}Vt that our Lord {{sup|∷}} {{outside R|∷ If God had not {{ls}}ent his helpe, and defence to vs,}} was in vs, let I{{ls}}rael now {{ls}}ay:
+
+{{verse|chapter=123|verse=2|align=float}}† but that our Lord was in vs, {{sup|∷}} When men ro{{ls}}e vp again{{ls}}t vs,
+
+{{sup|∷}} we could not haue e{{ls}}caped the force of our enimies.
+
+{{verse|chapter=123|verse=3|align=float}}† {{sup|∷}} perhaps they had {{ls}}walowed vs {{sup|∷}} aliue: When their furie was angrie again{{ls}}t vs,
+
+{{sup|∷}} The word [perhaps] doth not here import a doubt, or vncertanitie, but in mode{{ls}}t maner of a{{ls}}{{ls}}eueration, leaueth the iudgement of the euent that should hapen (if God did not protect his {{ls}}eruantes) to their ovvne con{{ls}}ideration: which is an v{{ls}}ual phra{{ls}}e in mo{{ls}}t langnages. {{sup|∷}} So {{ls}}udainly {{ls}}hould the weake, without Gods protection, be de{{ls}}troyed, as men are deuoured & {{ls}}walowed vp by rauening wild bea{{ls}}ts, euen before they be throughly dead. So vvas Ionas {{ls}}walowed into the vvhales bellie.
+
+{{verse|chapter=123|verse=4|align=float}}† perhaps {{sup|∷}} {{outside R|∷ Furious per{{ls}}ecution.}} water had {{ls}}walowed vs.
+
+{{verse|chapter=123|verse=5|align=float}}† Our {{ls}}oule hath pa{{ls}}{{ls}}ed through {{sup|∷}} {{outside R|∷ Suddaine great trubles.}} a torrent: perhaps our {{ls}}oule had pa{{ls}}{{ls}}ed through an intolerable water.
+
+{{verse|chapter=123|verse=6|align=float}}† Ble{{ls}}{{ls}}ed be our Lord which hath not geuen vs, for a pray to their teeth.
+
+{{verse|chapter=123|verse=7|align=float}}† Our {{ls}}oule as a {{ls}}parow is deliuered from the {{ls}}nare of the fowlers: The {{ls}}nare is {{sup|∷}} {{outside R|∷ Mans {{ls}}ubteltie often deceiueth an other man, but there is no coun{{ls}}el able to circumuent God.}} broken, and we are deliuered.
+
+{{verse|chapter=123|verse=8|align=float}}† Our helpe is in the name of our Lord, who made heauen and earth.
+{{nop}}<section end="psalms-ch123" /><noinclude>{{continues|PSALME.}}
+{{sidenotes end}}</noinclude>

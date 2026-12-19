@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|103}}</noinclude><section begin="psalms-ch52" />{{outside R|{{sc|The}} general Iudgement.}}{{c|{{larger|{{sc|{{Chapter|52|Psalme LII.}}}}}}}}
+
+{{c|class=dro-summary|1=''As in the thirtenth P{{ls}}alme, Chri{{ls}}ts Incarnation is prophecied, after that {{ls}}inne abunded in the world: {{ls}}o here is foreshewed that after general wickednes,'' 5. ''Christ wil come to iudge the bad,'' 7. ''and deliuer the good.''}}
+
+{{verse|chapter=52|verse=1|align=float}}† Vnto the end, for {{sup|∷}} Maeleth; {{sup|∷}} vnder{{ls}}tandings of Dauid.
+
+{{sup|∷}} Weakenes, or mourning, {{sup|∷}} S. Augu{{ls}}tin expoundeth this P{{ls}}alme as an in{{ls}}truction to tho{{ls}}e that {{ls}}uffer per{{ls}}ecution and iniuries, e{{ls}}pecially nere the end of the world.
+
+{{dropinitial|T}}H{{sc|e}} foole hath {{ls}}aid in his hart: There is no God.
+
+{{verse|chapter=52|verse=2|align=float}}† They are corrupte, and become abominable in iniquities: there is not that doth good.
+
+{{verse|chapter=52|verse=3|align=float}}† God hath looked forth from heauen, vpon the children of men: to {{ls}}ee if there be that vnder{{ls}}tandeth, or {{ls}}eeketh after God.
+
+{{verse|chapter=52|verse=4|align=float}}† Al haue declined, they are become vnprofitable together: there is not that doth good, no there is not one.
+
+{{verse|chapter=52|verse=5|align=float}}† Shal they not al know that worke iniquitie, that deuoure my people as food of bread?
+
+{{verse|chapter=52|verse=6|align=float}}† God they haue not inuocated: there haue they trembled for feare, where no feare was. Becau{{ls}}e God hath {{sup|∷}} di{{ls}}{{ls}}ipated the bones of them {{sup|∷}} that plea{{ls}}e men: they are confounded, becau{{ls}}e God hath de{{ls}}pi{{ls}}ed them.
+
+{{sup|∷}} God wil ouerthrow al the coun{{ls}}els, and forces {{sup|∷}} of worldlie politiques.
+
+{{verse|chapter=52|verse=7|align=float}}† {{sup|∷}} Who wil geue out of Sion the {{ls}}aluation of I{{ls}}rael? when God shal conuert the captiuitie of his people: Iacob shal reioyce, and I{{ls}}rael shal be glad.
+
+{{sup|∷}} The true Church afflicted de{{ls}}ireth Chri{{ls}}ts coming to deliuer the oppre{{ls}}{{ls}}ed.
+
+<section end="psalms-ch52" /><section begin="psalms-ch53" />{{outside R|{{sc|A}} prayer in di{{ls}}tre{{ls}}{{ls}}e.}}{{c|{{larger|{{sc|{{Chapter|53|Psalme LIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Dauid in di{{ls}}tre{{ls}}{{ls}}e crieth to God for helpe,'' 6. ''confidently tru{{ls}}ting therin,'' 8. ''and promi{{ls}}ing {{ls}}acrifice of thanke{{ls}}geuing.''}}
+
+{{verse|chapter=53|verse=1|align=float}}† Vnto {{sup|∷}} the end, {{sup|∷}} in {{ls}}ongs vnder{{ls}}tanding for Dauid
+
+{{sup|∷}} Though hi{{ls}}torically this P{{ls}}alme
+
+{{verse|chapter=53|verse=2|align=float}}† when the Zipheites were come, and {{ls}}aid to Saul: {{sup|∷}} Is not Dauid hid with vs? (1. Reg. 1. 23. & 26.) {{sup|∷}} {{outside R|∷ 1. ''Reg. c.'' 23. & 26.}}
+
+{{sup|∷}} was {{ls}}ong by Dauid the author therof, shewing how he prayd in danger, and rendered thankes for his deliuerie, {{sup|∷}} when vpon notice geuen that he abode in the mountaines, Saul {{ls}}traictly be{{ls}}eged him, with a great armie, but the Phili{{ls}}tims inuading the countrie, Saul was forced to leaue Dauid, and to turne his forces again{{ls}}t them, 1. ''Reg.'' 23. yet it perteyneth al{{ls}}o literally to al iu{{ls}}t men in di{{ls}}tre{{ls}}{{ls}}e, e{{ls}}pecially to the Church of Chri{{ls}}t, praying in like dangers, and God by his like prouidence, deliuering his {{ls}}eruantes in extremities.
+{{nop}}<section end="psalms-ch53" /><noinclude>{{continues|O}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,31 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||15}}</noinclude><section begin="psalms-ch1" />{{c|{{xx-larger|THE BOOKE OF}}}}
+{{c|{{xx-larger|PSALMES.}}}}
+
+{{outside R|{{sc|The}} right maner of {{ls}}eruing God.}}{{c|{{larger|{{sc|{{Chapter|1|Psalme I.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Royal prophet Dauid placed this P{{ls}}alme as a Preface to the re{{ls}}t, conteyning,'' 1 ''true happines, which con{{ls}}i{{ls}}teth in flying {{ls}}innes, and {{ls}}eruing God.'' 3. ''The good doe pro{{ls}}per,'' 5. ''not the Wicked:'' 6. ''as wil appeare in the end of this world.''}}
+
+{{verse|chapter=1|verse=1|align=float}}{{outside L|''Mat.'' 5.}}{{dropinitial|B}}L{{sc|essed}} {{sup|∷}} is the man, that {{sup|‖}} hath {{sup|∷}} not gone in the coun{{ls}}el of the impious, & hath {{sup|∷}} not {{ls}}toode in the way of {{ls}}inners, and hath {{sup|∷}} not {{ls}}itte in the chayre of pe{{ls}}tilence:
+
+{{sup|∷}} He is in the right way to eternal felicitie. {{sup|∷}} not con{{ls}}ented to euil {{ls}}ugge{{ls}}tions. {{sup|∷}} not continued in {{ls}}inne. {{sup|∷}} not finally per{{ls}}i{{ls}}ted in wicked life.
+
+{{verse|chapter=1|verse=2|align=float}}† But {{sup|∷}} {{sup|‖}} his wil is in the way of our Lord, and in his law he wil meditate day and night.{{outside L|''Ios.'' 1. 1. ''Hath not gone, not {{ls}}tood, not {{ls}}it.]''}}
+
+{{sup|∷}} He is wholly occupied & delighted in keeping Gods commandments.
+
+{{verse|chapter=1|verse=3|align=float}}† And he shal be as a tree, that is planted nigh to {{sup|∷}} the {{ls}}treames of waters, which shal geue his fruite in his time: And{{outside L|''Jere.'' 17.}} {{sup|∷}} his leafe shal not fal: and {{sup|∷}} al thinges what{{ls}}oeuer he shal doe, shal pro{{ls}}per.
+
+{{sup|∷}} To him that v{{ls}}eth Gods grace wel, more grace is continually geuen. {{sup|∷}} Through {{ls}}uch grace he shal per{{ls}}euer. {{sup|∷}} al thinges worke to the good of them that loue God {{ls}}incerely.
+
+{{verse|chapter=1|verse=4|align=float}}† The impious not {{ls}}o: but {{sup|∷}} as du{{ls}}t, which the winde driueth from the face of the earth.
+
+{{sup|∷}} The wicked are carried with euery light tentation.
+
+{{verse|chapter=1|verse=5|align=float}}† Therfore the impious shal {{sup|∷}} not ri{{ls}}e againe in iudgement: nor {{ls}}inners in the {{sup|∷}} councel of the iu{{ls}}t.
+
+{{sup|∷}} Al ry{{ls}}ing at the la{{ls}}t day, the wicked shal not ri{{ls}}e with hope nor comforth, but in de{{ls}}olation.
+
+{{verse|chapter=1|verse=6|align=float}}† For our Lord {{sup|∷}} knoweth the way of the iu{{ls}}t, and the way of the impious {{sup|∷}} shal perish.
+
+{{sup|∷}} the happie congregation of the ble{{ls}}{{ls}}ed. {{sup|∷}} approueth & rewardeth. {{sup|∷}} in eternal<section end="psalms-ch1" /><noinclude>{{continues|damnation.}}
+{{sidenotes end}}</noinclude>

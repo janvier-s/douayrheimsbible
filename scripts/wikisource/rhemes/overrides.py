@@ -242,6 +242,7 @@ PAGE_STARTS = {
     ('psalms', 77): '@summary_cont',
     ('psalms', 97): 'a psalme to asaph',
     ('psalms', 104): 'o god save me',
+    ('psalms', 161): '~{{verse|chapter=86|verse=1',  # p. 160 ends at the summary; the verse 1 "To" opens 161
     ('psalms', 204): 'ovr lord on thy righthand',
     ('psalms', 251): 'vnto the end a psalme os',
     # 1610 OT Vol. 2 (2026-12-12): the printed catchword (Vision), page-breaks --strict; not yet checked on a crop

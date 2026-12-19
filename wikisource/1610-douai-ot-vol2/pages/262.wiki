@@ -1,0 +1,26 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|262|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch146" />and other A{{ls}}tronomers numbereth certaine more notorious {{ls}}tarres, which {{ls}}erue e{{ls}}pecially for {{ls}}ome knowlege in the {{ls}}cience of A{{ls}}tronomie, numbering 349. {{ls}}uch in the Zodiach; 316. in the South part therof; and 360. on the North part, which are in al 1025. Yet al acknowlege that no man can come nere to anie probable coniecture of the whole number, nor is able to attaine anie perfect knovvlege of their natural influences, and {{ls}}pecial proprietes. And therfore the P{{ls}}almi{{ls}}t propo{{ls}}eth here the admirable, and vn{{ls}}earchable knowlege of God: who both mo{{ls}}t exactly knovveth the number, {{sup|∷}} and {{ls}}o perfectly their nature, that his diuine Omni{{ls}}cience geueth to euerie {{ls}}tarre a proper name, according to their {{ls}}ingular differences and proprieties.
+
+{{verse|chapter=146|verse=5|align=float}}† Great is our Lord, and great is his {{ls}}trength: and of his {{sup|∷}} {{outside L|∷ Thinges {{ls}}ubiect to Gods knowlege and wi{{ls}}dom are innumerable.}} wi{{ls}}dom there is no number.
+
+{{verse|chapter=146|verse=6|align=float}}† Our Lord receiuing the meeke: & humbling {{ls}}inners euen to the ground.
+
+{{verse|chapter=146|verse=7|align=float}}† Sing ye to our Lord in confe{{ls}}{{ls}}ion: {{ls}}ing ye to our God on harpe.
+
+{{verse|chapter=146|verse=8|align=float}}† Who {{sup|∷}} {{outside L|∷ Al the{{ls}}e and the like benefites do shew Gods imcomparable greatnes, wi{{ls}}dom, and goodnes.}} couereth the heauen with cloudes: and prepareth rayne for the earth. Who bringeth forth gra{{ls}}{{ls}}e in the mountaines: and herbe for the {{ls}}eruice of men.
+
+{{verse|chapter=146|verse=9|align=float}}† Who geueth to bea{{ls}}tes their foode: and to {{sup|∷}} {{outside L|∷ Both {{ls}}acred and prophane auctors te{{ls}}tifie, that rauens {{ls}}eing their yong ones, either without fethers, or to haue vvhiti{{ls}}h, vnlike to theirs, as {{ls}}u{{ls}}pecting that they are not their owne birdes, but of {{ls}}ome other kinde, leaue them de{{ls}}titute of meate; therfore God the auctor of nature, and con{{ls}}eruer of al kindes of creatures, by his {{ls}}pecial prouidence, feedeth them: either by a certaine dew hanging nere them in the ayre, as I{{ls}}idorus {{ls}}uppo{{ls}}eth; or by litle bea{{ls}}tes, or flees, {{ls}}ent by Gods prouidence, vvhich they catching into their mouthes, are nouri{{ls}}hed and brought vp, as S. Chry{{ls}}o{{ls}}tom teacheth, {{ls}}er. in Heliam; or by vvhat other meanes {{ls}}oeuer, al agree that yong rauens are neglected by their parents, and are fedde meruelou{{ls}}ly by Gods ordinance; by which example the P{{ls}}almi{{ls}}t {{ls}}hevveth, that much more God hath care of men: e{{ls}}pecially of {{ls}}uch men ({{ls}}aith S. Chry{{ls}}o{{ls}}tom.) as honour him vvith hymnes and prai{{ls}}es, whom al{{ls}}o he hath called to be his peculiar people, and his ovvne portion or inheritance.}} the young rauens that cal vpon him.
+
+{{verse|chapter=146|verse=10|align=float}}† He shal not haue plea{{ls}}ure in the {{ls}}trength of an hor{{ls}}e: nor in the legges of a man shal he be wel plea{{ls}}ed.
+
+{{verse|chapter=146|verse=11|align=float}}† Our Lord is wel plea{{ls}}ed toward them that feare him: and in them, that hope vpon his mercie.
+
+<section end="psalms-ch146" /><section begin="psalms-ch147" />{{outside L|{{sc|God's}} prouidence e{{ls}}pecially towards the Church.}}{{c|{{larger|{{sc|{{Chapter|147|Psalme CXLVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Againe God is to be prai{{ls}}ed for his goodnes towards his peculiar people,'' 4. ''yea towards al the world:'' 7. ''but mo{{ls}}t abundantly tovvards his Church.''}}
+
+{{verse|chapter=147|verse=1|align=float}}† Alleluia.
+
+{{dropinitial|O}} {{sup|∷}} Ieru{{ls}}alem prai{{ls}}e our Lord: prai{{ls}}e thy God ô Sion.{{outside L|The Hebrews ioyne this P{{ls}}alme with the precedent.}}
+
+{{sup|∷}} Ieru{{ls}}alem in the latter part of Dauids time, al the time of Salomon, and part of other kings reignes til the captiuitie, had peace & pro{{ls}}pered.<section end="psalms-ch147" /><noinclude>{{continues|Againe}}
+{{sidenotes end}}</noinclude>

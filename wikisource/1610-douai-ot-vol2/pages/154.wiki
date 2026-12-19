@@ -1,0 +1,43 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|154|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch80" />{{verse|chapter=80|verse=16|align=float}}† The enimies of our Lord haue lied to him: and {{sup|∷}} their time shal be for euer.
+
+{{sup|∷}} The wicked that promi{{ls}}e to {{ls}}erue God, and do it not shal be in eternal torments:
+
+{{verse|chapter=80|verse=17|align=float}}† And {{sup|∷}} he fedde them of the fatte of corne: and out of the rocke, with honie he filled them.
+
+{{sup|∷}} In the meane time God be{{ls}}towed the{{ls}}e benefites vpon them, for the iu{{ls}}ts {{ls}}ake.
+
+<section end="psalms-ch80" /><section begin="psalms-ch81" />{{outside L|{{sc|Admonition}} to Magi{{ls}}trates.}}{{c|{{larger|{{sc|{{Chapter|81|Psalme LXXXI.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Prophet declareth,'' 2. ''that God reprehendeth vniu{{ls}}t Iudges and Magi{{ls}}trates: premonisheth them of his {{ls}}euere & eternal punishment:'' 8. ''Wherto the prophet conforming his wil prayeth for the {{ls}}ame.''}}
+
+{{verse|chapter=81|verse=1|align=float}}† A P{{ls}}alme to A{{ls}}aph.
+
+{{dropinitial|G}}od {{ls}}tood in the a{{ls}}{{ls}}emblie {{sup|∷}} of goddes, and in the middes he {{sup|∷}} iudgeth goddes.
+
+{{sup|∷}} The wordes of the prophet, admoni{{ls}}hing al magi{{ls}}trates, that when they {{ls}}itte in iudgement, or determine anie cau{{ls}}e, God who is there, and euerie where pre{{ls}}ent, {{sup|∷}} attendeth their proce{{ls}}{{ls}}e: and therfore it behoneth them to be adui{{ls}}ed what they doe: euen as if they heard God {{ls}}peaking as here foloweth:
+
+{{verse|chapter=81|verse=2|align=float}}† {{sup|∷}} How long iudge ye iniquitie: and accept ye the per{{ls}}ons of {{ls}}inners.
+
+{{sup|∷}} The wordes of God, though not vttered {{ls}}en{{ls}}ibly, yet in effect intimated by his law, according:· wherto he wil procede in iudgement again{{ls}}t vniu{{ls}}t Iudges.
+
+{{verse|chapter=81|verse=3|align=float}}† Iudge ye for the needie and the pupil: iu{{ls}}tifie ye the humble, and the poore.
+
+{{verse|chapter=81|verse=4|align=float}}† Take away the poore: and deliuer the needie from the hand of the {{ls}}inner.
+
+{{verse|chapter=81|verse=5|align=float}}† They {{sup|∷}} knew not, neither did they vnder{{ls}}tand, they walke in darkene{{ls}}{{ls}}e: {{sup|∷}} al the fundations of the earth shal be moued.
+
+{{sup|∷}} Such iudges procede in gro{{ls}}{{ls}}e ignorance, not caring to vnder{{ls}}tand, but content to walke in darknes. {{sup|∷}} Ye are {{ls}}o euil di{{ls}}po{{ls}}ed, that you would turne al vp{{ls}}ide downe, in{{ls}}tifying the wicked, and condemning the iu{{ls}}t.
+
+{{verse|chapter=81|verse=6|align=float}}† I {{ls}}aide: Yow are {{sup|∷}} goddes, and the {{ls}}onnes of the highe{{ls}}t al.
+
+{{sup|∷}} For your office which you participate of me, you are certaine goddes vpon earth:
+
+{{verse|chapter=81|verse=7|align=float}}† {{sup|∷}} But you shal die as men: and fal {{sup|∷}} as one of the princes.{{outside R|''Sap.'' 6.}}
+
+{{sup|∷}} But when you die you shal find that you are men, {{ls}}ubiect to Gods iudgement. {{sup|∷}} yea your punishment wil be greuous, and importable: for the mightie shal mightely {{ls}}uffer torments. Sap. 6.
+
+{{verse|chapter=81|verse=8|align=float}}† {{sup|∷}} Ari{{ls}}e ô God, iudge the earth: {{sup|∷}} becau{{ls}}e thou shalt inherite in al the Gentiles.
+
+{{sup|∷}} Againe the wordes of the prophet praying God, {{sup|∷}} that eing he is Lord of al he wil iudge al.
+{{nop}}<section end="psalms-ch81" /><noinclude>{{continues|PSALME}}
+{{sidenotes end}}</noinclude>

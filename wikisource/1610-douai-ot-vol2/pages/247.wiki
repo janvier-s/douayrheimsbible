@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|247}}</noinclude><section begin="psalms-ch134" />{{verse|chapter=134|verse=18|align=float}}† Let them that make them become like to them: and al that haue confidence in them.
+
+{{verse|chapter=134|verse=19|align=float}}† Ye hou{{ls}}e of I{{ls}}rael ble{{ls}}{{ls}}e our Lord: ye hou{{ls}}e of Aaron ble{{ls}}{{ls}}e our Lord.
+
+{{verse|chapter=134|verse=20|align=float}}† Ye hou{{ls}}e of Leui ble{{ls}}{{ls}}e our Lord: you that feare our Lord, ble{{ls}}{{ls}}e ye our Lord.
+
+{{verse|chapter=134|verse=21|align=float}}† Ble{{ls}}{{ls}}ed be our Lord out of Sion, who dwelleth in Ieru{{ls}}alem.
+
+<section end="psalms-ch134" /><section begin="psalms-ch135" />{{outside R|{{sc|God's}} marvelous works.}}{{c|{{larger|{{sc|{{Chapter|135|Psalme CXXXV.}}}}}}}}
+
+{{c|class=dro-summary|1=''God being meruelous in him{{ls}}elf,'' 4. ''hath shewed his powre and goodnes in his workes, as wel in general to al the world,'' 10. ''as in particular towards his elected people.''}}
+
+{{verse|chapter=135|verse=1|align=float}}† Allelu ia.
+
+{{dropinitial|C}}O{{sc|nfesse}} ye to our Lord {{sup|∷}} becau{{ls}}e he is good: {{sup|∷}} becau{{ls}}e his mercie is for euer.
+
+{{sup|∷}} VVho{{ls}}e goodnes is incomparable. {{sup|∷}} This {{ls}}econd part of euerie ver{{ls}}e, fir{{ls}}t pronounced by the Prie{{ls}}tes, confe{{ls}}{{ls}}ing & prai{{ls}}ing Gods mercie aboue al his workes, was {{ls}}til repeted by mu{{ls}}icians, or other a{{ls}}{{ls}}i{{ls}}tants, in maner as now in Litanies [ ô Lord deliuer vs ] and [ VVe be{{ls}}ech thee to heare vs ] And as Gloria Patri &c. is added in the end of P{{ls}}almes, and our Lords prayer, and the Angelical {{ls}}alutation are often repeted in diuers Offices, and in the Ro{{ls}}arie.
+
+{{verse|chapter=135|verse=2|align=float}}† Confe{{ls}}{{ls}}e ye to {{sup|∷}} {{outside R|∷ VVho{{ls}}e diuine powre created al other thinges.}} the God of goddes: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=3|align=float}}† {{sup|∷}} Confe{{ls}}{{ls}}e ye to {{sup|∷}} the Lord of lordes: becau{{ls}}e his mercie is for euer.
+
+{{sup|∷}} By this inuitation to prai{{ls}}e our Lord God, thri{{ls}}e repeted, we profe{{ls}}{{ls}}e the Ble{{ls}}{{ls}}ed Trinitie, who is one God in {{ls}}ub{{ls}}tance, and three Diuine Per{{ls}}ons. {{sup|∷}} VVho{{ls}}e dominion is ouer al the world.
+
+{{verse|chapter=135|verse=4|align=float}}† Who {{sup|∷}} {{outside R|∷ Only God can do true miracles; to wit, workes aboue the cour{{ls}}e of al nature.}} onlie doth great meruels: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=5|align=float}}† Who made the heauen {{sup|∷}} {{outside R|∷ In admirable wi{{ls}}dom.}} in vnder{{ls}}tanding: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=6|align=float}}† Who e{{ls}}tablished {{sup|∷}} {{outside R|∷ Made the waters aboue nature to remaine vvithin their bondes, & not to couer the earth.}} the earth ouer the waters: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=7|align=float}}† Who made the great lightes: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=8|align=float}}† The {{ls}}unne to rule the day: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=9|align=float}}† The moone, and {{ls}}tarres to rule the night: becau{{ls}}e his mercie is for euer.
+
+{{verse|chapter=135|verse=10|align=float}}† Who {{ls}}troke Ægypt with their fir{{ls}}tbegotten: becau{{ls}}e his mercie is for euer.{{outside L|''Exo.'' 11.}}
+{{nop}}<section end="psalms-ch135" /><noinclude>{{continues|Who}}
+{{sidenotes end}}</noinclude>

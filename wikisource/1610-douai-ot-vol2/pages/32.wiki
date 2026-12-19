@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|32|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch11" />their whole mind on temporal thinges, or expect a reuolution of al, {{ls}}hal eternally walke without the kingdome of heauen, & neuer enter in; though {{ls}}ome may cal with the fooli{{ls}}h virgins, {{ls}}aith S. Ierom (or {{ls}}ome other learned author) vpon this place: ''Lord Lord, open'' (the dore) ''to vs: but he vvil an{{ls}}vver: that I know you not. Mat.'' 25.
+
+<section end="psalms-ch11" /><section begin="psalms-ch12" />{{outside L|{{sc|A}} prayer in tribulation.}}{{c|{{larger|{{sc|{{Chapter|12|Psalme XII.}}}}}}}}
+
+{{c|class=dro-summary|1=''A general prayer of the Church, in tribulation, either temporal or {{ls}}piritual.''}}
+
+{{verse|chapter=12|verse=1|align=float}}† Vnto {{sup|∷}} {{outside L|∷ It more perteyneth to the new te{{ls}}tament then to the old.}} the end, the P{{ls}}alme of Dauid.
+
+{{dropinitial|H}}Ow long ô Lord wilt thou forget me vnto the end? How long doe{{ls}}t thou turne away thy face from me?
+
+{{verse|chapter=12|verse=2|align=float}}† How long shal I put {{sup|∷}} coun{{ls}}els in my {{ls}}oule, {{ls}}orrow in my hart {{sup|∷}} by day?
+
+{{sup|∷}} Carful and almo{{ls}}t perplex cogitatios by rea{{ls}}on of long per{{ls}}ecution and mans weaknes. {{sup|∷}} Very often euerie day.
+
+{{verse|chapter=12|verse=3|align=float}}† How long shal mine enemies be exalted ouer me? Regard and heare me ô Lord my God.
+
+{{verse|chapter=12|verse=4|align=float}}† Illuminate mine eies that I {{ls}}leepe not {{sup|∷}} {{outside L|∷ fal not into mortal {{ls}}inne.}} in death at any time: le{{ls}}t {{ls}}ometime mine enemie {{ls}}ay: I haue preuailed again{{ls}}t him.
+
+{{verse|chapter=12|verse=5|align=float}}† They that truble me, wil reioyce if I be moued: but I haue hoped in thy mercie.
+
+{{verse|chapter=12|verse=6|align=float}}† My hart shal reioyce in thy {{ls}}aluation: I wil {{ls}}ing to our Lord which geueth me {{sup|∷}} {{outside L|∷ Patience in tribulation, and reward for victory.}} good thinges: and I wil {{ls}}ing to the name of our Lord mo{{ls}}t high.
+
+<section end="psalms-ch12" /><section begin="psalms-ch13" />{{outside L|{{sc|Of}} Chri{{ls}}t's Incarnation.}}{{c|{{larger|{{sc|{{Chapter|13|Psalme XIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''After general gro{{ls}}{{ls}}e ignorance and impiety in the World,'' 7. ''Chri{{ls}}t shal be incarnate, the Redemer of mankind.''}}
+
+{{verse|chapter=13|verse=1|align=float}}† Vnto the end, the P{{ls}}alme of Dauid.
+
+{{dropinitial|T}}H{{sc|e}} {{sup|∷}} foole hath {{ls}}aid in his hart: There is no God. They are corrupt, and are become {{sup|∷}} abominable in their {{ls}}tudies: there is {{sup|∷}} not that doth good {{sup|‖}} no not one.{{outside R|''P{{ls}}a.'' 52.}}
+
+{{sup|∷}} wicked men drowned in {{ls}}inne are at la{{ls}}t {{ls}}o be{{ls}}otted in their vnder{{ls}}tanding, that they thinke in their hart (though they dare not vtter it) that there is no God: that is, none that hath diuine prouidence in gouerning the world, nor that wil iudge al in the end. {{sup|∷}} defiled with al {{ls}}ortes of {{ls}}inne. {{sup|∷}} not only the mo{{ls}}t wicked, but al{{ls}}o al mankind were vnable without a Redemer to do good.
+
+{{verse|chapter=13|verse=2|align=float}}† Our Lord hath looked forth from heauen vpon the children of men, to {{ls}}ee if there be that vnder{{ls}}tandeth, and {{ls}}eeketh after God.
+{{nop}}<section end="psalms-ch13" /><noinclude>{{continues|Al}}
+{{sidenotes end}}</noinclude>

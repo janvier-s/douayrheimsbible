@@ -1,0 +1,38 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|200|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch106" />{{verse|chapter=106|verse=37|align=float}}† And they {{ls}}owed fildes, and planted vineyardes: and they made fruicte {{sup|∷}} {{outside L|∷ Made abundance of fruict to grow.}} of natiuitie.
+
+{{verse|chapter=106|verse=38|align=float}}† And he ble{{ls}}{{ls}}ed them, and they were multiplied excedingly: and their bea{{ls}}tes he le{{ls}}{{ls}}ened not.
+
+{{verse|chapter=106|verse=39|align=float}}† And {{sup|∷}} {{outside L|∷ Againe {{ls}}ome countries punished for {{ls}}innes.}} they were made fewe: and were vexed by the tribulation of euiles, and with {{ls}}orow.
+
+{{verse|chapter=106|verse=40|align=float}}† Contempt was powred out vpon princes: and he made them wander where was no way, and not in the way.
+
+{{verse|chapter=106|verse=41|align=float}}† And he {{sup|∷}} {{outside L|∷ An other change in releeuing the poore being humbled.}} did helpe the poore out of pouertie: and made families as sheepe.
+
+{{verse|chapter=106|verse=42|align=float}}† The iu{{ls}}t shal {{ls}}ee, and shal reioyce: & al iniquitie shal {{ls}}toppe her mouth.
+
+{{verse|chapter=106|verse=43|align=float}}† Who is wi{{ls}}e and wil keepe the{{ls}}e thinges? and wil vnder{{ls}}tand the mercies of our Lord?
+
+<section end="psalms-ch106" /><section begin="psalms-ch107" />{{outside L|{{sc|Dauid}} {{ls}}ingeth pray{{ls}}es for benefites receiued.}}{{c|{{larger|{{sc|{{Chapter|107|Psalme CVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The royal prophet promi{{ls}}eth,'' 5. ''and rendereth prai{{ls}}es to God,'' 7. ''for his deliuerie from trubles, and aduancement in the kingdom,'' 13. ''praying God {{ls}}til to helpe mans infirmitie.''}}
+
+{{verse|chapter=107|verse=1|align=float}}† A Canticle {{sup|∷}} of P{{ls}}alme, to Dauid him{{ls}}elfe.
+
+{{sup|∷}} This P{{ls}}alme was {{ls}}ongue with in{{ls}}truments beginning the mu{{ls}}ike, and voices folowing.
+
+{{verse|chapter=107|verse=2|align=float}}{{outside L|The former part of this P{{ls}}alme to the 7. ver{{ls}}e, is the {{ls}}ame in {{ls}}en{{ls}}e, and almo{{ls}}t in wordes, with the latter part of the 56 from the 8. ver{{ls}}e.}}{{dropinitial|M}}Y {{sc|hart}} is readie ô God, my hart is readie: I{{outside R|''P{{ls}}a.'' 56.}} wil chaunte, and wil {{ls}}ing in my glorie.
+
+{{verse|chapter=107|verse=3|align=float}}† Ari{{ls}}e my glorie, ari{{ls}}e p{{ls}}alter, and harpe: I wil ari{{ls}}e early.
+
+{{verse|chapter=107|verse=4|align=float}}† I {{sup|∷}} wil confe{{ls}}{{ls}}e to thee in peoples ô Lord: and I wil {{ls}}ing to thee {{sup|∷}} in the Nations.
+
+{{sup|∷}} King Dauid {{ls}}ubdued not only {{ls}}ome partes of Chanaan, not {{ls}}ubiect to the Iewes before (2. Reg. 5. 1. Par. 11.) but al{{ls}}o brought the Phili{{ls}}tims, Moabites, Ammonites, Idumeans, Amalechites, the kinges of Soba, Syria, and Emath, to pay tribute, 2. ''Reg.'' 8. 1. ''Par.'' 18. {{sup|∷}} Yet al the{{ls}}e victories and conque{{ls}}tes were but a figure of Chri{{ls}}ts powre, and dominion in al nations. And therfore, the re{{ls}}t of this P{{ls}}alme, by S. Augu{{ls}}tin, and other fathers iudgement, was rather prophetically vttered by Dauid, in the per{{ls}}on of Chri{{ls}}t, and more perfectly performed by Chri{{ls}}t in his Church, then hi{{ls}}torically auerred of Dauid him{{ls}}elfe.
+
+{{verse|chapter=107|verse=5|align=float}}† Becau{{ls}}e thy mercie is great aboue the heauens: and thy truth euen to the cloudes.
+
+{{verse|chapter=107|verse=6|align=float}}† Be exalted aboue the heauens ô God, and thy glorie ouer al the earth:{{outside R|''P{{ls}}a.'' 59. ''v.'' 7.}}
+
+{{verse|chapter=107|verse=7|align=float}}† {{sup|∷}} {{outside L|∷ The re{{ls}}t of this P{{ls}}alme is the {{ls}}ame with the latter part of the 59 from the 7. ver{{ls}}e.}} that thy beloued may be deliuered. Saue with thy righthand; and heare me:
+
+{{verse|chapter=107|verse=8|align=float}}† God {{ls}}pake in his holie: I<section end="psalms-ch107" /><noinclude>{{continues|wil}}
+{{sidenotes end}}</noinclude>

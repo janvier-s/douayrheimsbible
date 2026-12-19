@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|82|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch39" />{{verse|chapter=39|verse=18|align=float}}† But {{sup|∷}} I am a begger, and poore: Our Lord is careful of me. Thou art {{sup|∷}} my helper, & my protector: my God be not {{ls}}lacke.
+
+{{sup|∷}} Chri{{ls}}t {{ls}}peaketh in the name of {{ls}}inners truly repenting, who{{ls}}e {{ls}}innes he vndertaketh to redeme, and wash away by his pa{{ls}}{{ls}}ion. {{sup|∷}} The faithful of the old te{{ls}}tament pray for Chri{{ls}}ts fir{{ls}}t coming into this world, and the faithful now pray for his {{ls}}econd coming to purge his Church, and to reward the good.
+
+<section end="psalms-ch39" /><section begin="psalms-ch40" />{{outside L|{{sc|Chri{{ls}}t's}} Pa{{ls}}{{ls}}ion and Re{{ls}}urrection.}}{{c|{{larger|{{sc|{{Chapter|40|Psalme XL.}}}}}}}}
+
+{{c|class=dro-summary|1=''The prophet pronounceth them happie that wil beleue in Chri{{ls}}t, coming in humilitie and pouertie.'' 5. ''Chri{{ls}}t de{{ls}}cribeth his owne poore afflicted {{ls}}tate in this life, by rea{{ls}}on he is to {{ls}}atisfie for the {{ls}}innes of the world; the malice of his aduer{{ls}}aries,'' 10. ''e{{ls}}pecially of Iudas,'' 11. ''and by way of prayer, prophecieth his owne Re{{ls}}urrection.''}}
+
+{{verse|chapter=40|verse=1|align=float}}† Vnto {{sup|∷}} the end, a P{{ls}}alme to Dauid him {{ls}}elfe.{{outside R|''Io.'' 13. ''v.'' 18. ''This P{{ls}}alm is al{{ls}}o applied by the Church in the office of the {{ls}}ick, whom who{{ls}}oever a{{ls}}{{ls}}i{{ls}}teth in that ca{{ls}}e, may hope to have a{{ls}}{{ls}}i{{ls}}tance in their own like nece{{ls}}{{ls}}ity.''}}
+
+{{sup|∷}} Perteyning to the new te{{ls}}tament, as appeareth by the 10. ver{{ls}}e alleaged by our Sauiour. This P{{ls}}alme is al{{ls}}o applied by the Church in the office of the {{ls}}ick, whom who{{ls}}oeuer a{{ls}}{{ls}}i{{ls}}teth in that ca{{ls}}e, may hope to haue a{{ls}}{{ls}}i{{ls}}tance in their owne like nece{{ls}}{{ls}}itie.
+
+{{verse|chapter=40|verse=2|align=float}}{{dropinitial|B}}L{{sc|essed}} is the man that vnder{{ls}}tandeth concerning {{sup|∷}} the needie, and the poore: in {{sup|∷}} the euil day our Lord wil deliuer him.
+
+{{sup|∷}} He is happie that is not {{ls}}candalized in Chri{{ls}}t (Luc. 7 v. 23.) coming in pouertie, and {{ls}}uffering extreme afflictions. {{sup|∷}} He that tru{{ls}}teth in Chri{{ls}}t, notwith{{ls}}tanding the contrarie motiues of his wordlie mi{{ls}}erie, shal be deliuered by him in al di{{ls}}tre{{ls}}{{ls}}e.
+
+{{verse|chapter=40|verse=3|align=float}}† Our Lord {{sup|∷}} pre{{ls}}erue him, and geue him life, and make him ble{{ls}}{{ls}}ed in the land: and {{sup|∷}} deliuer him not vnto the wil of his enemies.
+
+{{sup|∷}} Our Lord wil geue to {{ls}}uch {{ls}}eruantes more grace in this life, and glorie in the next.
+
+{{verse|chapter=40|verse=4|align=float}}† Our Lord helpe him {{sup|∷}} vpon the bed of his {{ls}}orow: thou ha{{ls}}t turned al his couche in his infirmitie.
+
+{{sup|∷}} not {{ls}}uffer him to be ouercome in tentations. {{sup|∷}} When {{ls}}uch con{{ls}}tant {{ls}}eruantes are {{ls}}ick to death, Chri{{ls}}t wil mo{{ls}}t e{{ls}}pecially comforte and helpe them.
+
+{{verse|chapter=40|verse=5|align=float}}† I {{ls}}aid: {{sup|∷}} Lord haue haue mercie on me: heale my {{ls}}oule, becau{{ls}}e I haue {{ls}}inned to thee.
+
+{{sup|∷}} Chri{{ls}}t in the behalf of his my{{ls}}tical bodie confe{{ls}}{{ls}}eth their {{ls}}innes, and prayeth for them.
+
+{{verse|chapter=40|verse=6|align=float}}† Mine enemies haue {{ls}}poken euils to me: When shal he die, {{sup|∷}} and his name perish?
+
+{{sup|∷}} After death {{ls}}uffered for mankind Chri{{ls}}t ri{{ls}}eth, and his name and kingdom is glorious.
+
+{{verse|chapter=40|verse=7|align=float}}† And if {{sup|∷}} he came in to {{ls}}ee, he {{ls}}pake vayne thinges: his hart hath gathered together iniquitie to him {{ls}}elfe. He went forth. and {{ls}}pake together.
+
+{{sup|∷}} Tho{{ls}}e that came not of good wil, but of malice to ob{{ls}}erue Chri{{ls}}ts deedes and wordes, carped at both, {{ls}}ometimes {{ls}}aying, he taught again{{ls}}t the law, and again{{ls}}t Moy{{ls}}es; {{ls}}ometymes that he ca{{ls}}t out diuels in the powre of Beel{{ls}}ebub.
+{{nop}}<section end="psalms-ch40" /><noinclude>{{continues|Al}}
+{{sidenotes end}}</noinclude>

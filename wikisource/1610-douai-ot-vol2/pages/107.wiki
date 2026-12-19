@@ -1,0 +1,40 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|107}}</noinclude><section begin="psalms-ch55" />{{outside R|{{sc|Dauids}} prayer in danger.}}{{c|{{larger|{{sc|{{Chapter|55|Psalme LV.}}}}}}}}
+
+{{c|class=dro-summary|1=''Dauid being in danger before Achis king of Geth, confidently imploreth Gods helpe, again{{ls}}t the great malice and powre of his enimies;'' 8. ''foresheweth their ruine, his owne exaltation,'' 12. ''and offereth prai{{ls}}es and thankes.''}}
+
+{{verse|chapter=55|verse=1|align=float}}† Vnto {{sup|∷}} the end, {{sup|∷}} for a people, that is made far from the Sainctes, Dauid in {{sup|∷}} the in{{ls}}cription of the title, {{sup|∷}} when the foreners held him in Geth. (1. Reg. 12. v. 12.) {{outside L|1. ''Reg.'' 12. ''v.'' 12.}}
+
+{{sup|∷}} This P{{ls}}alme perteyneth al{{ls}}o to future times, {{sup|∷}} for the v{{ls}}e of anie iu{{ls}}t per{{ls}}ons, or people, that are again{{ls}}t their wil {{ls}}eparated from the publike diuine Seruice of holie Church: {{sup|∷}} mo{{ls}}t worthie to be noted with title, for perpetual memorie, {{sup|∷}} made by Dauid when the Phili{{ls}}tims detected him to their king in Geth.
+
+{{verse|chapter=55|verse=2|align=float}}{{dropinitial|H}}A{{sc|ve}} mercie on me ô God, becau{{ls}}e {{sup|∷}} man hath troden vpon me: {{sup|∷}} al the day impugning he hath afflicted me.
+
+{{sup|∷}} Now one {{ls}}orte of il di{{ls}}po{{ls}}ed men, now an other, {{sup|∷}} neuer cea{{ls}}e to {{ls}}eeke my de{{ls}}truction.
+
+{{verse|chapter=55|verse=3|align=float}}† Myne enimies haue troden vpon me al the day: becau{{ls}}e they are {{sup|∷}} manie that warre again{{ls}}t me.
+
+{{sup|∷}} Saul with his great armie, the Phili{{ls}}times, and other {{ls}}trangers, {{ls}}ome in manife{{ls}}t ho{{ls}}tilitie, others detecting and betraing me to myn aduer{{ls}}aries. So al that liue godly in Chri{{ls}}t haue manie enimies vi{{ls}}ible and inui{{ls}}ible,
+
+{{verse|chapter=55|verse=4|align=float}}† From {{sup|∷}} the height of the day I shal feare: {{sup|∷}} but I wil tru{{ls}}t in thee.
+
+{{sup|∷}} Of the{{ls}}e mo{{ls}}t eminent great dangers I am in deede afeard, {{sup|∷}} but {{ls}}o that my tru{{ls}}t and a{{ls}}{{ls}}ured confidence is in thee ô God.
+
+{{verse|chapter=55|verse=5|align=float}}† In God I wil prai{{ls}}e {{sup|∷}} my wordes, in God haue I hoped: I wil not feare what flesh may do to me.
+
+{{sup|∷}} Wordes and promi{{ls}}es made to me; or the good which I {{ls}}peake or do by Gods grace.
+
+{{verse|chapter=55|verse=6|align=float}}† Al the day did they {{sup|∷}} dete{{ls}}t my wordes; again{{ls}}t me, {{sup|∷}} al their cogitations are vnto euil.
+
+{{sup|∷}} They calumniate what{{ls}}oeuer I {{ls}}ay, {{sup|∷}} wre{{ls}}ting al my wordes to euil {{ls}}en{{ls}}e.
+
+{{verse|chapter=55|verse=7|align=float}}† They wil {{sup|∷}} inhabite and keepe {{ls}}ecret: they wil ob{{ls}}erue my heele. As they haue expected {{sup|∷}} my {{ls}}oule,
+
+{{sup|∷}} They meete together, and {{ls}}ecretly con{{ls}}pire to intrappe me or catch me tripping. {{sup|∷}} to take my life:
+
+{{verse|chapter=55|verse=8|align=float}}† {{sup|∷}} for nothing shalt thou {{ls}}aue them: {{sup|∷}} in wrath thou wilt breake peoples. O God,
+
+{{sup|∷}} for this their vaine purpo{{ls}}e to de{{ls}}troy me, thou wilt {{ls}}aue them, as they de{{ls}}erue, that is, {{sup|∷}} thou wilt breake them in peeces.
+
+{{verse|chapter=55|verse=9|align=float}}† I haue shewed my life to thee: thou ha{{ls}}t {{ls}}et my teares in thy {{ls}}ight. As al{{ls}}o in thy promi{{ls}}e:
+
+{{verse|chapter=55|verse=10|align=float}}† then shal mine enemies be turned backeward.<section end="psalms-ch55" /><noinclude>{{continues|In}}
+{{sidenotes end}}</noinclude>

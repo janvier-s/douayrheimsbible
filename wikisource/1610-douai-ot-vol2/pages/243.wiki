@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|243}}</noinclude><section begin="psalms-ch131" />{{outside R|{{sc|Chri{{ls}}t's}} coming to re{{ls}}tore man.}}{{c|{{larger|{{sc|{{Chapter|131|Psalme CXXXI.}}}}}}}}
+
+{{c|class=dro-summary|1=''The P{{ls}}almi{{ls}}t earne{{ls}}tly prayeth God to geue him leaue, & to shew him where, to build a Temple. But more e{{ls}}pecially prayeth for, and prophecieth the coming of Chri{{ls}}t, the promi{{ls}}ed Sonne of Dauid,'' 14. ''{{ls}}ignifying Gods promi{{ls}}e therof, and of e{{ls}}tablishing his Church.''}}
+
+{{verse|chapter=131|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|R}}E{{sc|member}} {{sup|∷}} Dauid ô Lord, and al his meekenes:
+
+{{sup|∷}} It is an v{{ls}}ual thing that Dauid, Moy{{ls}}es, & other Prophetes {{ls}}peake of them{{ls}}elues in the third per{{ls}}on.
+
+{{verse|chapter=131|verse=2|align=float}}† As he {{ls}}ware to our Lord, {{sup|∷}} vowed a vowe to the God of Iacob.
+
+{{sup|∷}} King Dauid de{{ls}}iring, and {{ls}}o farre as lay in him, promi{{ls}}ing to build a Temple to God, vvith great in{{ls}}tance prayed that he might performe the {{ls}}ame. But God di{{ls}}po{{ls}}ing othervvi{{ls}}e, that not he, but his {{ls}}onne {{ls}}hould build it, he neuertheles prepared the matter, workemen, and money, {{ls}}hevved the forme, and di{{ls}}po{{ls}}ed the Leuites how to {{ls}}erue therin.
+
+{{verse|chapter=131|verse=3|align=float}}† {{sup|∷}} If I shal enter into the tabernacle of my hou{{ls}}e, if I shal a{{ls}}cend into the bed of my couch.
+
+{{sup|∷}} Moreouer by vow depriued him{{ls}}elf of entering into his owne hou{{ls}}e, or taking his ordinarie re{{ls}}t, til he might (if it {{ls}}o plea{{ls}}ed God) know the place where it {{ls}}hould be built.
+
+{{verse|chapter=131|verse=4|align=float}}† If I shal geue {{ls}}leepe to mine eies, and {{ls}}lumbering to mine eie liddes:
+
+{{verse|chapter=131|verse=5|align=float}}† And re{{ls}}t to my temples: vntil I finde a place for our Lord, a tabernacle for the God of Iacob.
+
+{{verse|chapter=131|verse=6|align=float}}† Behold we haue heard of it {{sup|∷}} in Ephrata: we haue found it in {{sup|∷}} the fildes of the wood.
+
+{{sup|∷}} It vvas reueled to Dauid, that the Temple {{ls}}hould be built, in that part of Ieru{{ls}}alem, vvhich looketh tovvards Bethleem (othervvi{{ls}}e called Ephrata) vvhere our Sauiour vvas borne. {{sup|∷}} VVithin Ieru{{ls}}alem, which is compa{{ls}}{{ls}}ed with vvoodes. In this vi{{ls}}ion al{{ls}}o the whole forme of the Temple vvas reueled vnto him, as he te{{ls}}tifieth. 1. ''Par.'' 28. ''v.'' 19. Al thinges, quoth he, came vvritten with the hand of our Lord vnto me: that I might vnder{{ls}}tand al the vvorkes of the paterne.
+
+{{verse|chapter=131|verse=7|align=float}}† {{sup|∷}} We wil enter into his tabernacle: we wil {{sup|∷}} adore in the place where his feete {{ls}}tood.
+
+{{sup|∷}} Holie Dauid moued vvith exceding deuotion, repared to the place, vvhere Gods Temple should be built: {{sup|∷}} & adored God, vvhere the Propitiatorie, as a foot{{ls}}toole repre{{ls}}enting Gods pre{{ls}}ence, {{ls}}hould {{ls}}tand. What meruel then if deuotion moue Chri{{ls}}tians, to vi{{ls}}ite the holie places, vvhere our Sauiour, God and Man was Incarnate, vvas borne, {{ls}}uffered death, vvas buried, a{{ls}}cended into heauen, or anie other place where his feete {{ls}}tood.
+
+{{verse|chapter=131|verse=8|align=float}}† {{sup|∷}} Ari{{ls}}e Lord into thy re{{ls}}t, thou and {{sup|∷}} the arke of thy {{ls}}anctification.
+
+{{sup|∷}} O God, leauing Silo, Gabaon, and the like places, come into thy holie Temple. {{sup|∷}} With the Arke of couenant, vvhere thou {{ls}}anctifie{{ls}}t thy people. And here againe the Prophet illuminated vvith a higher My{{ls}}terie, and inflamed with more deuotion, prayeth for Chri{{ls}}tes coming into the world, and that after his Pa{{ls}}{{ls}}ion he wil ri{{ls}}e, not only in glorie of {{ls}}oule, but al{{ls}}o of bodie, prefigured by the Arke of te{{ls}}timonie, which vvas in the tabernacle, and after in the Temple.
+{{nop}}<section end="psalms-ch131" /><noinclude>{{continues|Let}}
+{{sidenotes end}}</noinclude>

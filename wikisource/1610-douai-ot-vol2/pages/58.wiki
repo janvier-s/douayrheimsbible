@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|58|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch27" />and I shal be like to them that goe downe into the lake.
+
+{{verse|chapter=27|verse=2|align=float}}† Heare ô Lord the voice of my petition whiles I pray to thee: whiles I lift vp my handes to thy holie temple.
+
+{{verse|chapter=27|verse=3|align=float}}† {{sup|∷}} {{outside L|∷ Suffer me not to be ouercome: for God tempteth none to euil. Iac. 1.}} Draw me not together with {{ls}}inners: and with them that worke iniquitie de{{ls}}troy me not. Which {{ls}}peake peace with their neighbour, but euils in their hartes.
+
+{{verse|chapter=27|verse=4|align=float}}† {{sup|∷}} {{outside L|∷ The iu{{ls}}t in zele of iu{{ls}}tice pray that {{ls}}inne may be punished.}} Geue them according to their workes, and according to the wickedne{{ls}}{{ls}}e of their inuentions. According to the workes of their handes geue vnto them: render them their retribution.
+
+{{verse|chapter=27|verse=5|align=float}}† Becau{{ls}}e they haue {{sup|∷}} not vnder{{ls}}tood the workes of our Lord, and in the workes of his handes thou shalt de{{ls}}troy them, and {{sup|∷}} not build them vp.
+
+{{sup|∷}} Ignorance doth not excu{{ls}}e when men may and wil not vnder{{ls}}tand. {{sup|∷}} God {{ls}}aueth not without our cooperation with his grace.
+
+{{verse|chapter=27|verse=6|align=float}}† Ble{{ls}}{{ls}}ed be our Lord: becau{{ls}}e he hath heard the voice of my petition.
+
+{{verse|chapter=27|verse=7|align=float}}† Our Lord is my helper, and my protectour: in him my hart hath hoped, and I was holpen. And {{sup|∷}} my flesh florished againe: and {{sup|∷}} with my wil I wil confe{{ls}}{{ls}}e to him.
+
+{{sup|∷}} being comforted in {{ls}}pirite my bodie is as it were refreshed. {{sup|∷}} freely and gladly.
+
+{{verse|chapter=27|verse=8|align=float}}† Our Lord is the {{ls}}trength of his people: and he is {{sup|∷}} the protector of the {{ls}}aluations of his annoynted.
+
+{{sup|∷}} God protecteth and pro{{ls}}pereth the kings good endeuoures for his people.
+
+{{verse|chapter=27|verse=9|align=float}}† Saue {{sup|∷}} thy people ô Lord, and ble{{ls}}{{ls}}e thine inheritance: and rule them, and extol them for euer.
+
+{{sup|∷}} As P{{ls}}al. 19. and often elswhere the {{ls}}ubiectes pray for their Superior: {{ls}}o mutually the {{ls}}uperior prayeth for the {{ls}}ubiectes.
+
+<section end="psalms-ch27" /><section begin="psalms-ch28" />{{outside L|{{sc|The}} Church of Chri{{ls}}t endowed with excellent my{{ls}}teries.}}{{c|{{larger|{{sc|{{Chapter|28|Psalme XXVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The royal prophet {{ls}}eing in {{ls}}pirite the mo{{ls}}t {{ls}}acred My{{ls}}teries, brought by Chri{{ls}}t into this world, inuiteth al to offer their be{{ls}}t thinges, euen them{{ls}}elues wholly, as {{ls}}acrifice of thankes, for {{ls}}o excellent benefites, preached with magnificence.'' 5. ''VVherby innumerable are gethered into his Church here replenished with grace, and in heauen with glorie.''}}
+
+{{verse|chapter=28|verse=1|align=float}}† The P{{ls}}alme of Dauid, {{sup|‖}} in the con{{ls}}ummation {{sup|∷}} {{outside L|∷ 2. ''Reg.'' 6. ''v.'' 17. 1. ''Par.'' 16. ''v.'' 1.}} of the tabernacle.
+{{nop}}<section end="psalms-ch28" /><noinclude>{{continues|ANNO-}}
+{{sidenotes end}}</noinclude>

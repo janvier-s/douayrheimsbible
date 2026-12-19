@@ -1,0 +1,48 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|61}}</noinclude><section begin="psalms-ch29" />At {{sup|∷}} euening shal weeping abide: and in the morning gladne{{ls}}{{ls}}e.
+
+{{sup|∷}} vvhen he is angrie, {{sup|∷}} yet he meaneth vvel vnto vs. {{sup|∷}} The {{ls}}tate of a iu{{ls}}t mans life is often changed from {{ls}}orovv to comforte, and from comforte to {{ls}}orovv.
+
+{{verse|chapter=29|verse=7|align=float}}† And I {{ls}}aid in my abundance: {{sup|∷}} I wil not be moued for euer.
+
+{{sup|∷}} Though vve {{ls}}uppo{{ls}}e our {{ls}}elues firmly e{{ls}}tablished:
+
+{{verse|chapter=29|verse=8|align=float}}† O Lord {{sup|∷}} in thy wil, thou ha{{ls}}t geuen {{ls}}trength to my beautie. Thou ha{{ls}}t {{sup|∷}} turned away thy face from me, and I became trubled.
+
+{{sup|∷}} yet God of his good vvil tovvardes vs {{ls}}ometimes geueth ''{{ls}}trength'', and corege, {{sup|∷}} {{ls}}ometimes {{ls}}uffereth vs to our ovvne vveakenes,
+
+{{verse|chapter=29|verse=9|align=float}}† To thee ô Lord {{sup|∷}} I wil crie: and I wil pray to my God.
+
+{{sup|∷}} therfore we mu{{ls}}t {{ls}}til ''crie and pray'' for Gods helpe,
+
+{{verse|chapter=29|verse=10|align=float}}† {{sup|∷}} {{outside R|∷ in manner here expre{{ls}}{{ls}}ed or the like.}} What profite is in my bloud, whiles I de{{ls}}cend into corruption? Shal du{{ls}}t confe{{ls}}{{ls}}e to thee, or declare thy truth?
+
+{{verse|chapter=29|verse=11|align=float}}† Our Lord hath heard, and had mercie on me: our Lord is become my helper.
+
+{{verse|chapter=29|verse=12|align=float}}† Thou ha{{ls}}t turned my mourning into ioy vnto me: thou ha{{ls}}t cut my {{ls}}ackcloth, and ha{{ls}}t compa{{ls}}{{ls}}ed me with gladnes.
+
+{{verse|chapter=29|verse=13|align=float}}† That {{sup|∷}} my glorie may {{ls}}ing to thee: and I be not compunct: Lord my God for euer {{sup|∷}} wil I confe{{ls}}{{ls}}e to thee.
+
+{{sup|∷}} finally in this my good {{ls}}tate {{sup|∷}} I shal alvvayes confe{{ls}}{{ls}}e and prai{{ls}}e thee.
+
+<section end="psalms-ch29" /><section begin="psalms-ch30" />{{outside R|{{sc|How}} to pray in affliction.}}{{c|{{larger|{{sc|{{Chapter|30|Psalme XXX.}}}}}}}}
+
+{{c|class=dro-summary|1=''A prayer of a iu{{ls}}t man excedingly afflicted {{ls}}til confident in God,'' 11. ''de{{ls}}cribing his manie calamities (in re{{ls}}pect of his enemies) vnde{{ls}}erued,'' 18. ''prayeth for his owne deliuerie, and their iu{{ls}}t punishment.'' 20. ''prai{{ls}}eth and thanketh God for his goodnes.'' 24. ''exhorteth al others to do the {{ls}}ame.''}}
+
+{{verse|chapter=30|verse=1|align=float}}† Vnto {{sup|∷}} the end, the P{{ls}}alme of Dauid, for {{sup|∷}} exce{{ls}}{{ls}}e of minde.
+
+{{sup|∷}} Perteyning to the new Te{{ls}}tament. {{sup|∷}} e{{ls}}pecially to the iu{{ls}}t trubled and almo{{ls}}t di{{ls}}tracted in mind in great affliction. ''See v.'' 23.
+
+{{verse|chapter=30|verse=2|align=float}}{{outside L|''P{{ls}}a.'' 70.}}{{dropinitial|I}}N {{sc|thee}} ô Lord {{sup|∷}} haue I hoped, {{sup|∷}} let me not be confounded for euer: in thy iu{{ls}}tice deliuer me.
+
+{{sup|∷}} How greuou{{ls}}ly {{ls}}oeuer I am afflicted yet I tru{{ls}}t in thee, {{sup|∷}} therfore I pray thus.
+
+{{verse|chapter=30|verse=3|align=float}}† Incline thine eare to me, make ha{{ls}}t to deliuer me. Be vnto me for a God protector: and for a hou{{ls}}e of refuge, that thou may{{ls}}t {{ls}}aue me.
+
+{{verse|chapter=30|verse=4|align=float}}† Becau{{ls}}e thou art my {{ls}}trength, and my refuge: and for thy name thou wilt conduct me, and wilt nourish me.
+
+{{verse|chapter=30|verse=5|align=float}}† Thou wilt bring me out of this {{ls}}nare, which they haue hid for me: becau{{ls}}e thou art my protector.
+
+{{verse|chapter=30|verse=6|align=float}}† Into {{sup|∷}} thy handes I commend my {{ls}}pirit: thou ha{{ls}}t {{sup|∷}} redeemed me ô Lord God of truth.{{outside L|''Luc.'' 23.}}
+
+{{sup|∷}} I offer and re{{ls}}igne my {{ls}}elfe to thee:<section end="psalms-ch30" /><noinclude>{{continues|Thou}}
+{{sidenotes end}}</noinclude>

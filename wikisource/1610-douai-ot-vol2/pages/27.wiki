@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|27}}</noinclude><section begin="psalms-ch8" />who was {{ls}}tretched on the Cro{{ls}}{{ls}}e, and al his {{ls}}acred bloud pre{{ls}}{{ls}}ed, and drawne out of his bodie. VVhich Metaphor I{{ls}}aias al{{ls}}o v{{ls}}eth, demanding of Chri{{ls}}t: VVhy{{outside L|''I{{ls}}a.'' 63.}} is thy clothing redde, and thy garments as theirs, that tread in the ''vine pre{{ls}}{{ls}}e''? and an{{ls}}wereth in Chri{{ls}}ts per{{ls}}on: I haue troden ''the pre{{ls}}{{ls}}e alone''. S. Augu{{ls}}tin al{{ls}}o applieth it morally to the Church, where{{outside R|Morally it {{ls}}ignifieth the trauels of the Church militant.}} Chri{{ls}}t is the vine, the Apo{{ls}}tles are the branches, & {{ls}}preaders (that is preachers) of the Gho{{ls}}pel, Chri{{ls}}tians are the grapes, Chri{{ls}}tian vertues are the wine. Namely patience, and fortitude in afflictions. VVherby the good are purified, and {{ls}}euered from a-middes the reprobate, as wine is pre{{ls}}{{ls}}ed out of the grapes, barreled, and laid vp in {{ls}}ellers, and the{{outside L|''vinacia''.}} huskes and carnels ca{{ls}}t to hogges, or other bea{{ls}}tes.
+
+<section end="psalms-ch8" /><section begin="psalms-ch9" />{{outside R|{{sc|God's}} providence in protecting the good and permitting evil.}}{{c|{{larger|{{sc|{{Chapter|9|Psalme IX.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Church pray{{ls}}eth God for her protection,'' 4. ''in repelling the enemies force,'' 8. ''in punishing the wicked, and rewarding the iu{{ls}}t.''}}
+
+{{verse|chapter=9|verse=1|align=float}}† Vnto the end, for the {{sup|∷}} {{ls}}ecrets of the {{ls}}onne, the P{{ls}}alme of Dauid.
+
+{{sup|∷}} Chri{{ls}}ts coming in humilitie, and Chri{{ls}}tians afflictions, are hidden from the world, in Gods prouidence.
+
+{{verse|chapter=9|verse=2|align=float}}{{dropinitial|I}} W{{sc|il}} {{sup|∷}} {{outside R|∷ geue thanks.}} confe{{ls}}{{ls}}e to thee ô Lord with al my hart: I wil tel al thy meruelous thinges.
+
+{{verse|chapter=9|verse=3|align=float}}† I wil be {{sup|∷}} {{outside R|∷ in mind.}} glad and {{sup|∷}} {{outside R|∷ and bodie.}} reioyce in thee: I wil {{ls}}ing to thy name ô mo{{ls}}t High.
+
+{{verse|chapter=9|verse=4|align=float}}† In {{sup|∷}} {{outside R|∷ God repelleth the enemie, when man is not able to re{{ls}}i{{ls}}t.}} turning mine enemie backward: they shal be weakened, and perish before thy face.
+
+{{verse|chapter=9|verse=5|align=float}}† Becau{{ls}}e thou ha{{ls}}t done {{sup|∷}} my iudgement and my cau{{ls}}e: thou ha{{ls}}t {{ls}}itte vpon the throne which iudge{{ls}}t iu{{ls}}tice.
+
+{{sup|∷}} A iu{{ls}}t man doth his endeuour, not of him {{ls}}elfe, but by Gods grace ouercometh the enemie.
+
+{{verse|chapter=9|verse=6|align=float}}† Thou ha{{ls}}t rebuked the {{sup|∷}} Gentiles, and the impious hath perished: their {{sup|∷}} name thou ha{{ls}}t de{{ls}}troyed for euer, and for euer and euer.
+
+{{sup|∷}} Al {{ls}}inners called gentils, becau{{ls}}e they were generally accounted wicked. {{sup|∷}} The vaine glorious fame of {{ls}}inners partly decayeth in this world but mo{{ls}}t e{{ls}}pecially in the world to come.
+
+{{verse|chapter=9|verse=7|align=float}}† The {{ls}}wordes of the enemie haue fayled vnto the end: and their cities thou ha{{ls}}t de{{ls}}troyed.
+
+{{verse|chapter=9|verse=8|align=float}}† Their memorie hath perished wirh a {{ls}}ound: and our Lord abideth for euer. He hath prepared his throne in {{sup|∷}} {{outside R|∷ Iudicial {{ls}}eates of men are often corrupted but Gods neuer.}} iudgement:
+
+{{verse|chapter=9|verse=9|align=float}}† & he wil iudge the whole world in equitie, he wil iudge the people in iu{{ls}}tice.
+
+{{verse|chapter=9|verse=10|align=float}}† And our Lord is made a refuge for the poore: an helper {{sup|∷}} {{outside R|∷ God doth not pre{{ls}}ently deliuer the good from afflictions: but when it is to their {{ls}}piritual profite.}} in opportunities, in tribulation.
+{{nop}}<section end="psalms-ch9" /><noinclude>{{continues|And}}
+{{sidenotes end}}</noinclude>

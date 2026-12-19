@@ -1,0 +1,41 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|242|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch129" />Let thine eares be intent, to the voice of my petition.
+
+{{verse|chapter=129|verse=3|align=float}}† If thou shalt ob{{ls}}erue iniquities ô Lord: Lord {{sup|∷}} {{outside L|∷ None is able to abide the rigour of Gods iu{{ls}}tice.}} who shal {{ls}}u{{ls}}teyne it?
+
+{{verse|chapter=129|verse=4|align=float}}† Becau{{ls}}e with thee there is {{sup|∷}} propiciation: and for {{sup|∷}} thy law I haue expected thee ô Lord. My {{ls}}oule hath expected in his word:
+
+{{sup|∷}} But al mu{{ls}}t relie vpon his mercie. {{sup|∷}} For thy promi{{ls}}es made in the law, that thou wilt remitte {{ls}}innes to the penitent, geue more grace to them that {{ls}}eeke it, and mitigate al{{ls}}o the paines due for {{ls}}innes.
+
+{{verse|chapter=129|verse=5|align=float}}† my {{ls}}oule hath hoped in our Lord.
+
+{{verse|chapter=129|verse=6|align=float}}† From {{sup|∷}} the morning watch euen vntil night: let I{{ls}}rael hope in our Lord.
+
+{{sup|∷}} The hope of penitents is like to the watches of the day time, from morning vntil night, which are more comfortable, then watches of the night:
+
+{{verse|chapter=129|verse=7|align=float}}† Becau{{ls}}e with our Lord there is mercie: and with him {{sup|∷}} plenteous redemption.
+
+{{sup|∷}} The greate{{ls}}t comforth is in Chri{{ls}}t our Redemer, vvho{{ls}}e plentiful Redemption bringeth more abundance of grace.
+
+{{verse|chapter=129|verse=8|align=float}}† And he shal redeme {{sup|∷}} I{{ls}}rael, from al his iniquities.
+
+{{sup|∷}} Chri{{ls}}ts Redemption being {{ls}}ufficient for al the vvorld, is effectual only to true liuing members of the Catholique Church.
+
+<section end="psalms-ch129" /><section begin="psalms-ch130" />{{outside L|{{sc|Confidence}} of innocencie.}}{{c|{{larger|{{sc|{{Chapter|130|Psalme CXXX.}}}}}}}}
+
+{{c|class=dro-summary|1=''Anie iu{{ls}}t {{ls}}oule in humble confidence offereth his innocencie, as a {{ls}}piritual and gratful {{ls}}acrifice to God,'' 3. ''exhorting al Gods {{ls}}eruants euer to hope in him.''}}
+
+{{verse|chapter=130|verse=1|align=float}}† A gradual Canticle of {{sup|∷}} Dauid.
+
+{{sup|∷}} Dauid by Gods {{ls}}pecial grace hauing a {{ls}}incere minde tovvards al men, euen towards his enimies, and an humble hart, not de{{ls}}iring anie thing ambiciou{{ls}}ly, but al to the honour of God, propo{{ls}}eth his owne example, for others to imitate: that they may vvith him offer the {{ls}}acrifice of humilitie, and innocencie vnto God, from whom al good thinges procede. {{sup|∷}} Al this vvith a thankful mind to God vvho gaue this grace.
+
+{{dropinitial|L}}O{{sc|rd}} my hart is not exalted: {{sup|∷}} neither are mine eies loftie. Neither haue I walked in great matters: nor in meruelous thinges aboue me.
+
+{{verse|chapter=130|verse=2|align=float}}† If I was not humbly mynded: but exalted my {{ls}}oule: As {{sup|∷}} the weaned childe is toward his mother, {{sup|∷}} {{ls}}o retribution in my {{ls}}oule.
+
+{{sup|∷}} As children after they are vveaned come {{ls}}til vvillingly to their mother, {{ls}}o doth the childe of God relie vpon Gods helpe, though he alwayes feele not the {{ls}}ame {{ls}}wetnes: {{sup|∷}} & according to his demaneur herein, he expecteth reward.
+
+{{verse|chapter=130|verse=3|align=float}}† {{sup|∷}} Let I{{ls}}rael hope in our Lord, from henceforth now and for euer.
+
+{{sup|∷}} King Dauid, or anie other being for his vertue aduanced, and revvarded by God, is a good example to moue others to do the like, {{ls}}o shal they receiue like reward.
+{{nop}}<section end="psalms-ch130" /><noinclude>{{continues|PSALME}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,41 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|186|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch101" />{{verse|chapter=101|verse=27|align=float}}† They {{sup|∷}} {{outside L|∷ Be changed in qualitie.}} shal perish, but thou art permanent: and they shal al waxe old as a garment. And{{outside R|''Heb.'' 1.}} as a ve{{ls}}ture thou shalt change them, and they shal be changed:
+
+{{verse|chapter=101|verse=28|align=float}}† but thou art the {{ls}}elfe {{ls}}ame, and thy yeares shal not faile.
+
+{{verse|chapter=101|verse=29|align=float}}† The children of thy {{ls}}eruantes shal inhabite: and {{sup|∷}} their {{ls}}eede shal be directed for euer.
+
+{{sup|∷}} The Church of Chri{{ls}}t perpetual.
+
+<section end="psalms-ch101" /><section begin="psalms-ch102" />{{outside L|{{sc|Gratitude}} for God's benefits.}}{{c|{{larger|{{sc|{{Chapter|102|Psalme CII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Thankes to God for priuate,'' 6. ''and publike benefites.'' 17. ''His mercie, iu{{ls}}tice, and other proprieties are immutable.'' 20. ''Angels, and al other creatures are inuited to prai{{ls}}e him.''}}
+
+{{verse|chapter=102|verse=1|align=float}}† To {{sup|∷}} Dauid him{{ls}}elf.
+
+{{dropinitial|M}}Y {{ls}}oule {{sup|∷}} ble{{ls}}{{ls}}e thou our Lord: and {{sup|∷}} al thinges, that are within me, his holie name.
+
+{{sup|∷}} In{{ls}}pired to Dauid, and written by him. {{sup|∷}} Shew forth prai{{ls}}es, and thankes: {{sup|∷}} al my cogitations, affections, {{ls}}en{{ls}}es, and powres.
+
+{{verse|chapter=102|verse=2|align=float}}† My {{ls}}oule ble{{ls}}{{ls}}e thou our Lord: and forget not al his retributions.
+
+{{verse|chapter=102|verse=3|align=float}}† Who is {{sup|∷}} propitious to al thine iniquities: who {{sup|∷}} healeth al thine infirmities.
+
+{{sup|∷}} The fir{{ls}}t benefite of grace is remi{{ls}}{{ls}}ion of {{ls}}innes: {{sup|∷}} the {{ls}}econd, is curing euil habites, or di{{ls}}po{{ls}}itions.
+
+{{verse|chapter=102|verse=4|align=float}}† Who {{sup|∷}} redemeth thy life from deadly falling: who {{sup|∷}} crowneth thee in mercie and commi{{ls}}erations.
+
+{{sup|∷}} The third, to con{{ls}}erue from falling againe: {{sup|∷}} the fourth, to geue victorie and reward in abundant mea{{ls}}ure.
+
+{{verse|chapter=102|verse=5|align=float}}† Who {{sup|∷}} replenisheth thy de{{ls}}ire in good thinges: {{sup|‖}} thy youth {{sup|∷}} shal be rewed as the eagles.
+
+{{sup|∷}} The fifth, to grant al lawful petitions temporal and {{ls}}piritual, which are good for the {{ls}}oule, {{sup|∷}} the {{ls}}ixth, re{{ls}}urrection of flesh in glorie.
+
+{{verse|chapter=102|verse=6|align=float}}† Our Lord {{sup|∷}} doth mercies: and {{sup|∷}} iudgement to al that {{ls}}uffer wrong.
+
+{{sup|∷}} Our Lord, who{{ls}}e {{ls}}pecial propertie is to shew mercie, {{sup|∷}} when the {{ls}}ame is neglected, he reuengeth the wrongs, deliuering the oppre{{ls}}{{ls}}ed, and puni{{ls}}hing the oppre{{ls}}{{ls}}ors.
+
+{{verse|chapter=102|verse=7|align=float}}† He made his waies {{sup|∷}} knowne to Moy{{ls}}es, his willes to the children of I{{ls}}rael.
+
+{{sup|∷}} By geuing them a written law.
+{{nop}}<section end="psalms-ch102" /><noinclude>{{continues|Our}}
+{{sidenotes end}}</noinclude>

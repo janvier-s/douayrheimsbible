@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|22|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch5" />{{outside L|{{sc|The}} general iudgement.}}{{c|{{larger|{{sc|{{Chapter|5|Psalme V.}}}}}}}}
+
+{{c|class=dro-summary|1=''Iu{{ls}}t men in affliction appeale to God, the reuenger of iniuries.'' 5. ''knowing and profe{{ls}}{{ls}}ing that God hateth iniquity.'' 9. ''therfore remitte their cau{{ls}}e to him.'' 11. ''recite certaine enormious vices of the wicked.'' 13. ''and expect Gods final iudgement of the good and bad.''}}
+
+{{verse|chapter=5|verse=1|align=float}}† Vnto the end, for {{sup|∷}} {{outside L|∷ The faithful iu{{ls}}t {{ls}}oule that ouercometh her enimies by vertue.}} her that obtaineth the {{sup|∷}} {{outside L|∷ eternal glorie.}} inheritance. The P{{ls}}alme of Dauid.
+
+{{verse|chapter=5|verse=2|align=float}}{{outside L|∷ The praier of the whole Church, or of anie faithful (euer beloued) {{ls}}oule.}}{{dropinitial|R}}E{{sc|ceive}} ô Lord {{sup|∷}} my wordes with thine eares, vnder{{ls}}tand my crie.
+
+{{verse|chapter=5|verse=3|align=float}}† Attend to the voice of my prayer, my king and my God.
+
+{{verse|chapter=5|verse=4|align=float}}† Becau{{ls}}e I wil pray to thee: Lord in {{sup|∷}} {{outside L|∷ Gods helpe is pre{{ls}}ently granted of his part, though it be {{ls}}ometimes differred for the more good of his {{ls}}eruantes.}} the morning thou wilt heare my voice.
+
+{{verse|chapter=5|verse=5|align=float}}† In {{sup|∷}} {{outside L|∷ Before al other affayres we mu{{ls}}t pray to God. S. Ciprian. in fine orat. Dominicæ.}} the morning I wil {{ls}}tand by thee and wil {{ls}}ee: becau{{ls}}e thou art {{sup|‖}} not a God that wilt iniquitie.
+
+{{verse|chapter=5|verse=6|align=float}}† Neither shal the malignant {{sup|∷}} dwel neere thee: neither shal the vniu{{ls}}t abide {{sup|∷}} before thine eies.
+
+{{sup|∷}} The wicked and wickednes haue noe conuer{{ls}}ation with God. {{sup|∷}} in the day of iudgement.
+
+{{verse|chapter=5|verse=7|align=float}}† Thou hate{{ls}}t al that worke iniquitie: thou wilt {{sup|∷}} {{outside L|∷ by final {{ls}}entence of eternal damnation.}} de{{ls}}troy al that {{ls}}peake lie.
+
+{{verse|chapter=5|verse=8|align=float}}† The bloudie and deceitful man our Lord wil abhorre:
+
+{{verse|chapter=5|verse=9|align=float}}† But I in the multitude of {{sup|∷}} thy mercy. I wil enter into thy hou{{ls}}e: I wil adore toward {{sup|∷}} thy holie temple in thy {{sup|∷}} feare. Lord conduct me in thy iu{{ls}}tice: becau{{ls}}e of mine enimies direct my way in thy {{ls}}ight.
+
+{{sup|∷}} Not in mans powre, but in Gods mercie mu{{ls}}t the iu{{ls}}t man tru{{ls}}t. {{sup|∷}} In the Church of God. {{sup|∷}} with reuerential feare as in Gods pre{{ls}}ence.
+
+{{verse|chapter=5|verse=10|align=float}}† Becau{{ls}}e there is {{sup|∷}} no truth in their mouth: their hart is {{sup|∷}} vayne.
+
+{{sup|∷}} No true nor {{ls}}olide goodnes in the wicked. {{sup|∷}} They thinke nothing but vanitie, and mi{{ls}}chiefe.
+
+{{verse|chapter=5|verse=11|align=float}}† Their{{outside R|''P{{ls}}al.'' 13. ''Rom.'' 3.}} throte is an {{sup|∷}} open {{ls}}epulchre, they did {{sup|∷}} deceitfully with their tongues, {{sup|∷}} iudge them o God.
+
+{{sup|∷}} yelding loth{{ls}}ome {{ls}}tinch, bitternes, and rancor, {{sup|∷}} yet they flatter with feaned good wordes. {{sup|∷}} Albeit the iu{{ls}}t de{{ls}}ire the conuer{{ls}}ion of the wicked, yet if they wil not repēt, then the iu{{ls}}t conforme their de{{ls}}ires to Gods iu{{ls}}t iudgement: which shal be manife{{ls}}ted in the end of the world.
+{{nop}}<section end="psalms-ch5" /><noinclude>{{continues|Let}}
+{{sidenotes end}}</noinclude>

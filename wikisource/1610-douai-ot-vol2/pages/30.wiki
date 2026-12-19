@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|30|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch9" />21. ''None''] After the 21. ver{{ls}}e the late Hebrew Doctors diuide this P{{ls}}alme, beginning{{outside L|Some diuide this P{{ls}}alme into two.}} there the tenth, without anie new title: but only this word ''Sela'': VVhich{{outside L|Sela a note of change, or of re{{ls}}t in mu{{ls}}ike, or rather of attention. Al the P{{ls}}almes are iu{{ls}}t 150.}} the Septuagint, Theodotion, and Symmachus tran{{ls}}late ''Diap{{ls}}alma'', that is, change of meeter, or mu{{ls}}ike, al{{ls}}o pau{{ls}}e or re{{ls}}t in {{ls}}inging. Aquila whom S. Ierom rather approueth, tran{{ls}}lateth ''{{ls}}emper'' euer. Some{{outside R|''Epi{{ls}}t. ad Marcel.''}} Engli{{ls}}h Bibles omitte it, others{{outside R|''Anno.'' 1577. 1552. 1603.}} leaue it in the text, not tran{{ls}}lating it into Engli{{ls}}h. It {{ls}}emeth to mo{{ls}}t Interpreters to be added as a note to {{ls}}turre vp attention. And it occureth often, not only in the end of P{{ls}}almes, but al{{ls}}o in other places. For it is thri{{ls}}e in the third P{{ls}}alme. And therefore maketh no argument, that this P{{ls}}alme should be diuided. And{{outside L|All the P{{ls}}alms are iu{{ls}}t 150.}} tho{{ls}}e which diuide this into two, ioyne two in the 147. P{{ls}}alme. So that al agree in the number of 150. P{{ls}}almes in the whole P{{ls}}alter.
+
+<section end="psalms-ch9" /><section begin="psalms-ch10" />{{outside L|{{sc|God's}} provident care of the iu{{ls}}t.}}{{c|{{larger|{{sc|{{Chapter|10|Psalme X.}}}}}}}}
+
+{{c|class=dro-summary|1=''Dauids freindes adui{{ls}}ing him to flee from the per{{ls}}ecution of Saul, he an{{ls}}wereth, that his tru{{ls}}t is in Gods protection.'' 2. ''Though the per{{ls}}ecutor be very malitious,'' 4. ''yet God wil ouerthrow him,'' 5. ''and deliuer the iu{{ls}}t.''}}
+
+{{verse|chapter=10|verse=1|align=float}}† Vnto {{sup|∷}} the end the p{{ls}}alme of Dauid
+
+{{dropinitial|I}} T{{sc|rvst}} in our Lord: how {{ls}}ay {{sup|∷}} ye to my {{ls}}oule: Pa{{ls}}{{ls}}e ouer vnto the mountayne as a {{ls}}parrow?
+
+{{sup|∷}} S. Augu{{ls}}tin applieth it to heretikes, per{{ls}}wading Catholiques to repare vnto their {{ls}}eparate congregation, fal{{ls}}ly calling it the montayne. {{sup|∷}} Ye my freindes {{ls}}ay thus.
+
+{{verse|chapter=10|verse=2|align=float}}† For behold {{ls}}inners {{sup|∷}} haue bent the bow, they haue prepared their arrowes in the quiuer, that they may shoote in {{sup|∷}} the darke, at them that be right of hart.
+
+{{sup|∷}} Per{{ls}}ecuters v{{ls}}ing al rigor and force, {{sup|∷}} fal{{ls}}ly pretēd other cau{{ls}}es again{{ls}}t the innocent to de{{ls}}troy them.
+
+{{verse|chapter=10|verse=3|align=float}}† For they haue {{sup|∷}} de{{ls}}troyed the thinges, which thou did{{ls}}t perfite: but the iu{{ls}}t what hath he done?
+
+{{sup|∷}} It is the maner of per{{ls}}ecuters, and e{{ls}}pecially of heretikes, to de{{ls}}troy and pul downe that others haue built.
+
+{{verse|chapter=10|verse=4|align=float}}† Our Lord is in his holie temple, our Lord his {{ls}}eate is in heauen.{{outside R|''Abac.'' 2.}}
+
+{{verse|chapter=10|verse=5|align=float}}† His eies haue re{{ls}}pect vnto the poore: his {{sup|∷}} eieliddes examine the {{ls}}onnes of men.
+
+{{sup|∷}} Though God {{ls}}eme to winke or {{ls}}leepe, yet his prouidence {{ls}}til watcheth, and ob{{ls}}erueth al mens actions.
+
+{{verse|chapter=10|verse=6|align=float}}† Our Lord {{sup|∷}} examineth the iu{{ls}}t, and the impious: but he that {{sup|∷}} loueth iniquity, hateth his owne {{ls}}oule.
+
+{{sup|∷}} Proueth by tribulations. {{sup|∷}} Continuāce in {{ls}}inne bringeth damnation to the {{ls}}oule.
+
+{{verse|chapter=10|verse=7|align=float}}† {{sup|∷}} {{outside L|∷ God {{ls}}paring for the time at la{{ls}}t mu{{ls}}t needes of iu{{ls}}tice punish {{ls}}euerely.}} He shal rayne {{ls}}nares vpon {{ls}}inners: fyre and brim{{ls}}tone, and bla{{ls}}t of {{ls}}tormes the portion of their cuppe.
+{{nop}}<section end="psalms-ch10" /><noinclude>{{continues|Becau{{ls}}e}}
+{{sidenotes end}}</noinclude>

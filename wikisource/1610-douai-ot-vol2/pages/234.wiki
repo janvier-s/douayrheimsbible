@@ -1,0 +1,21 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|234|{{sc|The Booke}}|}}</noinclude><section begin="psalms-essay119" />{{c|{{larger|A {{sc|Briefe note concerning}} the Gradual P{{ls}}almes.}}}}
+
+{{dropinitial|H}}ere folow in order fifetene P{{ls}}almes intitled Gradual Canticles. The Hebrew word Mahaloth {{ls}}ignifieth Steppes, or A{{ls}}cen{{ls}}ions. The rea{{ls}}on wherof Aadias,{{outside L|VVhy the 15. P{{ls}}almes folowing are called Gradual Canticles.}} and {{ls}}ome other Rabbins yeld, for that they were {{ls}}ongue with hieghe{{ls}}t eleuated notes, that can be in Mu{{ls}}ike The Talmud {{ls}}aith they are {{ls}}o called, becau{{ls}}e they were {{ls}}ongue in the fifetene {{ls}}teppes going vp into the Temple. But S Augu{{ls}}tin, S. Ba{{ls}}il, and other Chri{{ls}}tian Fathers expound them according to the hi{{ls}}torie, and immediate prophetical {{ls}}ense, of the deliuerie of the Iewes from captiuitie of Babylon, a{{ls}}cending into Ieru{{ls}}alem: which is {{ls}}o {{ls}}ituated on montaines,{{outside L|The hi{{ls}}torical {{ls}}en{{ls}}e.}} that the way from al partes was by a{{ls}}cending vnto it. According to the My{{ls}}tical {{ls}}en{{ls}}e, of a{{ls}}cending {{ls}}piritually by vertues to perfection, and to eternal felicitie. For the way tending to vertue ({{ls}}aith S. Ba{{ls}}il) is like to certaine {{ls}}teppes{{outside L|The my{{ls}}tical {{ls}}en{{ls}}e.}} (or degrees) by litle and litle bringing the mon that loueth wi{{ls}}dome vnto heauen. The{{ls}}e Canticles therefore are prayers, mixed with con{{ls}}olations, for the ioyful deliuerie of Gods people, from that great captiuitie in Babylon, which the P{{ls}}almi{{ls}}t King Dauid {{ls}}aw in prophetical {{ls}}piritie, and which his po{{ls}}teritie felt, and {{ls}}ometime indured. VVhich againe as a figure {{ls}}ignifieth the returne and a{{ls}}cending of mankind from {{ls}}inne to grace, and from the mi{{ls}}erable {{ls}}tate of this world into heauen. VVherupon S. Augu{{ls}}tin interpreteth this prophecie of the a{{ls}}cen{{ls}}ion, or eleuation of the hart, from the vaile of teares. In the meane time, whiles we are in this world, the{{ls}}e P{{ls}}almes are{{outside L|The{{ls}}e P{{ls}}almes are con{{ls}}olatorie prayers and prophecies.}} con{{ls}}olatorie prayers, and prophetical a{{ls}}{{ls}}urance, that Gods people, Catholique Chri{{ls}}tian {{ls}}hal be deliuered from thraldom, and per{{ls}}ecution of Paganes, Turkes, and Heretikes As partly we {{ls}}ee by the deliuerie from the Romane per{{ls}}ecuting Emperors from the Vandals, Gothes, and Hunnes: & therfore with a{{ls}}{{ls}}ured confidence we hope and expect the like deliuerie from Turkes, and al Heretikes of Luthers broode.
+
+<section end="psalms-essay119" /><section begin="psalms-ch119" />{{outside L|{{sc|Prayer}} in tribulation.}}{{c|{{larger|{{sc|{{Chapter|119|Psalme CXIX.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Iewes in captiuitie of Babylon, Chri{{ls}}tians in per{{ls}}ecution, or other great tribulation, pray with confidence to be deliuered from danger, and {{ls}}clander of wicked tongues,'' 5. ''lamenting their long indurance.''}}
+
+{{verse|chapter=119|verse=1|align=float}}† A gradual Canticle.
+
+{{dropinitial|W}}H{{sc|en}} I was in tribulation I cried to our Lord: and {{sup|∷}} he heard me.
+
+{{sup|∷}} Former experience of Gods mercie in hearing the prayers of tho{{ls}}e that inuocated him, geueth hope that he wil heare in like ca{{ls}}e.
+
+{{verse|chapter=119|verse=2|align=float}}† O Lord deliuer my {{ls}}oule from {{sup|∷}} vniu{{ls}}t lippes, and from a deceiptful tongue.
+
+{{sup|∷}} Nothing is more dangerous then vntrue and deceiptful tongues, nothing more damage then to diminish, and detract from the good fame of the iu{{ls}}t: and therfore this is a mo{{ls}}t nece{{ls}}{{ls}}arie prayer, that God wil deliuer vs, from the wicked tongues of Turkes, Heretikes, and other wicked men.
+
+{{verse|chapter=119|verse=3|align=float}}† {{sup|∷}} {{outside L|∷ What punishment is great ynough for wicked tongues?}} What may be geuen thee, or what may be added vnto thee, to a deceiptful tongue?
+{{nop}}<section end="psalms-ch119" /><noinclude>{{continues|The}}
+{{sidenotes end}}</noinclude>

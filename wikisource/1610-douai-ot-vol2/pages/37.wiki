@@ -1,0 +1,32 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|37}}</noinclude><section begin="psalms-ch15" />text, alwayes peruert the {{ls}}en{{ls}}e{{outside R|Prote{{ls}}tants denying that Chri{{ls}}t de{{ls}}cended into limbus, tran{{ls}}late ''graue'' for ''hell''.}}, and mo{{ls}}t ab{{ls}}urdly oppo{{ls}}e them {{ls}}elues again{{ls}}t al ancient holie Fathers, concerning the Article of Chri{{ls}}ts de{{ls}}cending in {{ls}}oule into that part of hel called ''Limbus patrū'', is largely noted ''Gen.'' 37. ''Act.'' 2. & 1 ''Pet.'' 3. Only here we may not omitte to aduerti{{ls}}e the reader, that {{ls}}ome Prote{{ls}}tants Bibles permitting the word ''hel'' to remaine in the text{{outside R|1552. 1577. 1603.}}, a latter Edition for ''hel'', putteth ''graue'', with this only note in the former place, that ''this is chiefly meant of Chri{{ls}}t, by who{{ls}}e Re{{ls}}urrection al his members haue immortality'' And Act. 2. they repete their new text by this paraphra{{ls}}is: ''Thou shlat not leaue me in the graue.'' wre{{ls}}ting that which perteineth to the bodie, ri{{ls}}ing from the graue, to the {{ls}}oule, which was not at al in the graue, al the time the bodie lay there.
+
+<section end="psalms-ch15" /><section begin="psalms-ch16" />{{outside R|{{sc|God's}} prouidence protecting the iu{{ls}}t.}}{{c|{{larger|{{sc|{{Chapter|16|Psalme XVI.}}}}}}}}
+
+{{c|class=dro-summary|1=''A iu{{ls}}t mans prayer in tribulation,'' 10. ''de{{ls}}cribing his enemies cruelty,'' 13. ''by way of imprecation foresheweth their de{{ls}}truction,'' 15. ''and declareth that the iu{{ls}}t shal be {{ls}}atisfied in glorie.''}}
+
+{{verse|chapter=16|verse=1|align=float}}† The {{sup|‖}} prayer of Dauid.
+
+{{dropinitial|H}}E{{sc|are}} ô Lord my {{sup|∷}} iu{{ls}}tice: attend my petition: With thine eares heare my prayer, {{sup|∷}} not in deceitful lippes.
+
+{{sup|∷}} in my iu{{ls}}t cau{{ls}}e heare my petition. {{sup|∷}} {{ls}}eing I pray {{ls}}incerly, not in feaned affection.
+
+{{verse|chapter=16|verse=2|align=float}}† From {{sup|∷}} {{outside R|∷ Thou that {{ls}}ee{{ls}}t al thinge declare my right again{{ls}}t mine aduer{{ls}}aries.}} thy countenanee let my iudgement procede: let thine eies {{ls}}ee equities.
+
+{{verse|chapter=16|verse=3|align=float}}† Thou ha{{ls}}t proued {{sup|∷}} my hart, and vi{{ls}}ited it {{sup|∷}} by night: {{sup|∷}} by fire thou ha{{ls}}t examined me, {{sup|∷}} and there is no iniquitie found in me.
+
+{{sup|∷}} my intētion {{sup|∷}} mo{{ls}}t {{ls}}ecret cogitations. {{sup|∷}} by tribulations {{sup|∷}} who{{ls}}e con{{ls}}cience is pure from greuous {{ls}}inne, may pray with this confidence, otherwi{{ls}}e repentance is fir{{ls}}t nece{{ls}}{{ls}}arie. But the whole Church may euer pray in this maner, becau{{ls}}e there be alwayes {{ls}}ome iu{{ls}}t and holy, in re{{ls}}pect of whom it is truly called holy.
+
+{{verse|chapter=16|verse=4|align=float}}† That my mouth {{ls}}peake not the workes of men: for the {{sup|∷}} {{outside R|∷ for thy precepts.}} wordes of thy lippes I haue kept the {{sup|∷}} {{outside R|∷ the narrow way of vertue.}} hard wayes.
+
+{{verse|chapter=16|verse=5|align=float}}† {{sup|∷}} Perfite my pa{{ls}}es in thy pathes: that my {{ls}}teppes be not moued.
+
+{{sup|∷}} none can of them {{ls}}elues walke rightly, but by Gods helpe.
+
+{{verse|chapter=16|verse=6|align=float}}† I haue cried, becau{{ls}}e thou ha{{ls}}t heard me ô God: incline thyne eare to me, and heare my wordes.
+
+{{verse|chapter=16|verse=7|align=float}}† Make thy mercies meruelous, which {{ls}}aue{{ls}}t them that hope in thee.
+
+{{verse|chapter=16|verse=8|align=float}}† From them that re{{ls}}i{{ls}}t {{sup|∷}} {{outside R|∷ again{{ls}}t thy omnipotent powre.}} thy right hand keepe me, as the apple of the eie. Vnder the shadowe of thy winges protect me:
+
+{{verse|chapter=16|verse=9|align=float}}† from the {{sup|∷}} {{outside R|∷ from their cruel and furious countenance.}} face of the impious, that haue afflicted me.<section end="psalms-ch16" /><noinclude>{{continues|Mine}}
+{{sidenotes end}}</noinclude>

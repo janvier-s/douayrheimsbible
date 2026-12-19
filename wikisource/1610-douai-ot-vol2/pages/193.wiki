@@ -1,0 +1,39 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|193}}</noinclude><section begin="psalms-ch104" />{{verse|chapter=104|verse=29|align=float}}† He turned their {{sup|∷}} {{outside R|∷ The fir{{ls}}t plague.}} waters into bloud: and killed their fishes.
+
+{{verse|chapter=104|verse=30|align=float}}† Their land broughtforth {{sup|∷}} {{outside R|∷ The {{ls}}econd plague.}} frogges in {{sup|∷}} {{outside R|∷ Dauid knew this by reuelation, or by tradition for it is not in Exodus.}} the inner chambers of their kinges.
+
+{{verse|chapter=104|verse=31|align=float}}† He {{ls}}ayd, and {{sup|∷}} {{outside R|∷ The fourth plague.}} the * {{outside L|* p ''A {{ls}}vvarme of flies''.}} cænomyia came: and the {{sup|∷}} {{outside R|∷ The third plague.}} cinifes in al their coa{{ls}}tes.
+
+{{verse|chapter=104|verse=32|align=float}}† He made theyr raynes {{sup|∷}} {{outside R|∷ The {{ls}}euenth plague.}} haile: fire burning in their land.
+
+{{verse|chapter=104|verse=33|align=float}}† And he {{ls}}troke their vines, and their figtrees: and he de{{ls}}troyed the wood of their coa{{ls}}tes.
+
+{{verse|chapter=104|verse=34|align=float}}† He {{ls}}aid, & {{sup|∷}} {{outside R|∷ The eight plague.}} the locu{{ls}}t came, and the {{sup|∷}} {{outside R|∷ A worme that {{ls}}poyleth corne, gra{{ls}}{{ls}}e, and fruict.}} bruchus wherof there was no number.
+
+{{verse|chapter=104|verse=35|align=float}}† And it did eate al the gra{{ls}}{{ls}}e in their land: and it did eate al the fruicte of their land.
+
+{{verse|chapter=104|verse=36|align=float}}† And he {{ls}}troke euerie {{sup|∷}} {{outside R|∷ The tenth plague.}} fir{{ls}}t begotten in their land: the fir{{ls}}t fruictes of al their labour.
+
+{{verse|chapter=104|verse=37|align=float}}† And he brought them forth with gold and {{ls}}iluer, and there was not in their tribes a feeble per{{ls}}on.
+
+{{verse|chapter=104|verse=38|align=float}}† Ægypt was glad at their departure: becau{{ls}}e the feare of them lay vpon them.
+
+{{verse|chapter=104|verse=39|align=float}}† He {{ls}}pred a cloude for their protection, and fire to shine {{sup|∷}} {{outside R|∷ The fifth & {{ls}}ixt of pe{{ls}}tilence and boyles are omitted.}} vnto them by night.{{outside L|''Exod.'' 13. ''v.'' 21. ''Exod.'' 16. ''v.'' 13. ''Exod.'' 17. ''v.'' 6. ''Gen.'' 12.}}
+
+{{verse|chapter=104|verse=40|align=float}}† They made petition, and the quaile came: and he filled them with the bread of heauen.
+
+{{verse|chapter=104|verse=41|align=float}}† He diuided the rocke, and waters flowed: riuers ranne in the drie ground.
+
+{{verse|chapter=104|verse=42|align=float}}† Becau{{ls}}e he was mindful of his holie word, which he had vttered to Abraham his {{ls}}eruant.
+
+{{verse|chapter=104|verse=43|align=float}}† And he broughtforth his people in exultation, and his elect in ioy.
+
+{{verse|chapter=104|verse=44|align=float}}† And he gaue them the countries of the Nations: and they po{{ls}}{{ls}}e{{ls}}{{ls}}ed the labours of peoples:{{outside L|''Io{{ls}}ue'' 6. ''& {{ls}}eq.''}}
+
+{{verse|chapter=104|verse=45|align=float}}† That they might keepe his iu{{ls}}tifications, and {{ls}}eeke after his lawe.
+
+<section end="psalms-ch104" /><section begin="psalms-ch105" />{{outside R|{{sc|The}} I{{ls}}raelites often {{ls}}inned, and were mercifully punished.}}{{c|{{larger|{{sc|{{Chapter|105|Psalme CV.}}}}}}}}
+
+{{c|class=dro-summary|1=''The prophet exhorteth the people to render thankes and prai{{ls}}es to God,'' 6. ''for remitting their manifold {{ls}}innes, in the de{{ls}}ert.'' 34. ''and in the conquered land:'' 38. ''foreshewing like {{ls}}innes to come, Gods wrath and punishment for the {{ls}}ame.'' 44. ''and that he wil geue grace of repentance: to {{ls}}ome'' 47. ''for which he prayeth, and prai{{ls}}eth God.''}}
+{{nop}}<section end="psalms-ch105" /><noinclude>{{continues|Alleluia.}}
+{{sidenotes end}}</noinclude>

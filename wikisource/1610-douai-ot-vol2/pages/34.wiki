@@ -1,0 +1,30 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|34|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch13" />weake, that grace might cure the wil, and the wil being cured might fulfil the law, not being vnder the law, nor needing the law. VVherto we may here adde (and {{ls}}o {{ls}}aue labour of repeting this in other places) an other document of the {{ls}}ame Doctor, in the {{ls}}ame booke (de {{ls}}pirit & lit. c. 27.) that{{outside L|Venial {{ls}}innes exclude not from heauen.}} the iu{{ls}}t do not liue without {{ls}}ome {{ls}}innes, and yet remaine in {{ls}}tate of {{ls}}aluation: the wicked do {{ls}}omtimes certaine good workes, {{outside L|Good workes done in mortal {{ls}}innes auail not to {{ls}}aluation.}}& {{ls}}til remaine in {{ls}}tate of damnation. For euen as ({{ls}}aith he) venial {{ls}}innes without which this life is not ledde, do not exclude the iu{{ls}}t from eternal life: {{ls}}o certaine good workes, without which the life of the very wor{{ls}}t is hardly found, profite nothing the vniu{{ls}}t man to eternal {{ls}}aluation, but in euerla{{ls}}ting damnation, {{ls}}ome {{ls}}hal haue more and {{ls}}o endle{{ls}}{{ls}}e torment.
+
+<section end="psalms-ch13" /><section begin="psalms-ch14" />{{outside L|{{sc|Of}} eternal Beatitude.}}{{c|{{larger|{{sc|{{Chapter|14|Psalme XIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''For attayning eternal glorie in heauen, it is nece{{ls}}{{ls}}arie to flee from {{ls}}innes, and do good workes.''}}
+
+{{verse|chapter=14|verse=1|align=float}}† The {{sup|‖}} P{{ls}}alme of Dauid.
+
+{{dropinitial|L}}O{{sc|rd}} who shal dwel in {{sup|∷}} {{outside L|∷ In heauē, as appeareth by the la{{ls}}t ver{{ls}}e.}} thy tabernacle? or who shal re{{ls}}t in thy holie hil?
+
+{{verse|chapter=14|verse=2|align=float}}† He that walketh {{sup|∷}} without {{ls}}pot, and {{sup|∷}} worketh iu{{ls}}tice.
+
+{{sup|∷}} One requi{{ls}}ite thing is to be free, or clean{{ls}}ed from {{ls}}inne. {{sup|∷}} the {{ls}}econd is to do good.
+
+{{verse|chapter=14|verse=3|align=float}}† He that {{ls}}peaketh truth in his {{sup|∷}} hart, that hath not done guile in his {{sup|∷}} tongue. Nor hath {{sup|∷}} done euil to his neighbour, and hath not taken {{sup|∷}} reproch again{{ls}}t his neighbour,
+
+{{sup|∷}} Sincerely in thought, {{sup|∷}} word, and {{sup|∷}} dede: {{sup|∷}} nor harkened to detraction.
+
+{{verse|chapter=14|verse=4|align=float}}† The malignant is brought to nothing in his {{ls}}ight; but them that feare our Lord, he {{sup|∷}} {{outside L|∷ Glorie is the reward of good workes.}} glorifieth: he that {{ls}}weareth to his neighbour, and deceiueth not,
+
+{{verse|chapter=14|verse=5|align=float}}† that hath not geuen his money to {{sup|∷}} v{{ls}}urie, and hath not taken {{sup|∷}} giftes vpon the innocent: {{sup|‖}} He that doeth the{{ls}}e thinges, {{sup|‖}} shal not be moued for euer.
+
+{{sup|∷}} V{{ls}}urie excludeth from heauen. {{sup|∷}} Likewise doing wrong for bribes.
+
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Psalme XIIII.}}}}
+
+1. ''The P{{ls}}alme of Dauid.''] As the appropriating of the general name of P{{ls}}alme vnto {{ls}}ome, doth not preiudice{{outside L|VVhy this and certaine others are called the P{{ls}}almes of Dauid.}}, but that the re{{ls}}t are al{{ls}}o P{{ls}}almes, though they be called Prayers, Canticles, Te{{ls}}timonies, and the like: {{ls}}o the application of Dauids name to certaine P{{ls}}almes, proueth not other authores of the re{{ls}}t. But the name of P{{ls}}alme {{ls}}heweth a {{ls}}piritual {{ls}}ongue, apt for mu{{ls}}ical in{{ls}}trument; and the name of ''Dauid'' by interpretation {{ls}}ignifieth, that it particularly perteyneth to the ''beloued''.
+
+5. ''He that doth the{{ls}}e thinges.''] wheras this, or{{outside L|Both faith and good workes nece{{ls}}{{ls}}arie to {{ls}}aluation.}} anie other place of holie Scripture, attributeth {{ls}}aluation to certaine good workes, neither faith, nor other workes are therby excluded, but pre{{ls}}uppo{{ls}}ed as no le{{ls}}{{ls}}e nece{{ls}}{{ls}}arie, then tho{{ls}}e which are mentioned. E{{ls}}pecially faith is alwayes requi{{ls}}ite, without{{outside R|''Heb.'' 11.}} which it is<section end="psalms-ch14" /><noinclude>{{continues|impo{{ls}}{{ls}}ible}}
+{{sidenotes end}}</noinclude>

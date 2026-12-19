@@ -1,0 +1,43 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|205}}</noinclude><section begin="psalms-ch110" />{{verse|chapter=110|verse=2|align=float}}† The workes of our Lord are great: exqui{{ls}}ite according {{sup|∷}} to al his willes.
+
+{{sup|∷}} Gods wil is the whole cau{{ls}}e of al his workes.
+
+{{verse|chapter=110|verse=3|align=float}}† {{sup|∷}} Confe{{ls}}{{ls}}ion and magnificence his worke: and his iu{{ls}}tice contineweth for euer and euer.
+
+{{sup|∷}} Euerie worke of his is prai{{ls}}e worthie, and magnifical.
+
+{{verse|chapter=110|verse=4|align=float}}† He hath made {{sup|∷}} a memorie of his meruelous workes; a merciful and pittiful Lord:
+
+{{sup|∷}} God hath leift one mo{{ls}}t {{ls}}pecial and beneficial memorie of al other benefites, his owne bodie and bloud, in memorie of his Pa{{ls}}{{ls}}ion, and our redemption,
+
+{{verse|chapter=110|verse=5|align=float}}† he hath geuen {{sup|∷}} meate to them that feare him. He wil be mindful for euer {{sup|∷}} of his te{{ls}}tament:
+
+{{sup|∷}} the {{ls}}piritual foode and {{ls}}u{{ls}}tinance of al the {{ls}}oules that rightly feare him.
+
+{{verse|chapter=110|verse=6|align=float}}† {{sup|∷}} the force of his workes he wil shew forth to his people:
+
+{{sup|∷}} Of his promi{{ls}}e to con{{ls}}erue his Church perpetually. {{sup|∷}} the powrable operation of his death, and of al his my{{ls}}teries.
+
+{{verse|chapter=110|verse=7|align=float}}† To geue them the inheritance of the gentiles: the workes of his handes truth, and iudgement.
+
+{{verse|chapter=110|verse=8|align=float}}† Al his commandmentes {{sup|∷}} {{outside R|∷ Gods commandments do iu{{ls}}tifie al that kepe them.}} are faithful: confirmed for euer and euer, made in truth and equitie.
+
+{{verse|chapter=110|verse=9|align=float}}† He {{ls}}ent {{sup|∷}} {{outside R|∷ He al{{ls}}o of his mercie redemed man; that he might be able to kepe his precepts.}} redemption to his people: he commanded his te{{ls}}tament for euer. Holie, and terrible is his name:
+
+{{verse|chapter=110|verse=10|align=float}}† {{sup|∷}} the feare of our Lord is the beginning of wi{{ls}}edom. Vnder{{ls}}tanding is good to al that doe it: his pray{{ls}}e remaineth for euer and euer.
+
+{{sup|∷}} Begingning with feare of God, bringeth at la{{ls}}t by other degrees to true wi{{ls}}dom, which two are the fir{{ls}}t and la{{ls}}t of the {{ls}}euen giftes of the Holie Gho{{ls}}t.
+
+<section end="psalms-ch110" /><section begin="psalms-ch111" />{{outside R|{{sc|The}} meanes to be happie.}}{{c|{{larger|{{sc|{{Chapter|111|Psalme CXI.}}}}}}}}
+
+{{c|class=dro-summary|1=''True happines con{{ls}}i{{ls}}teth in fearing God, keping his commandments,'' 5. ''and in doing workes of mercie.'' 10. ''The contrarie bringeth to mi{{ls}}erie.''}}
+
+{{verse|chapter=111|verse=1|align=float}}† Alleluia, {{sup|∷}} Of the returne of Aggeus, and Zacharie.{{outside L|''P{{ls}}al.'' 1.}}
+
+{{sup|∷}} The Septuagint Interpreters added this mention of Aggeus and Zacharie, returning from captiuitie, to {{ls}}ignifie that this P{{ls}}alme was very proper, & meete to be comended to the people at that time, wherby they might lerne, that their {{ls}}innes were the cau{{ls}}e of their captiuitie, and of al their mi{{ls}}eries: and if they de{{ls}}ired temporal, or {{ls}}piritual pro{{ls}}peritie, they mu{{ls}}t ob{{ls}}erue the meanes here pre{{ls}}cribed to obtayne the {{ls}}ame.
+
+{{dropinitial|B}}L{{sc|essed}} is the man that feareth our Lord: {{sup|∷}} he shal haue great delight in his commandmentes.{{sup|∷}} {{outside R|∷ This P{{ls}}alme is al{{ls}}o compo{{ls}}ed by the Alphabet, as the next before.}}
+
+{{sup|∷}} He that {{ls}}incerly feareth God, wil take great delight in keping his commandments.
+{{nop}}<section end="psalms-ch111" /><noinclude>{{continues|His}}
+{{sidenotes end}}</noinclude>

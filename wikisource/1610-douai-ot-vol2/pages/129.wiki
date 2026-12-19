@@ -1,0 +1,31 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|129}}</noinclude><section begin="psalms-ch69" />{{verse|chapter=69|verse=3|align=float}}† Let them be confounded, and be ashamed, that {{ls}}eeke my {{ls}}oule.{{outside L|''P{{ls}}al.'' 39.}}
+
+{{verse|chapter=69|verse=4|align=float}}† Let them be turned away backeward, and be ashamed that wil me euils. Let them be turned away forthwith ashamed, that {{ls}}ay to me: Wel, wel.
+
+{{verse|chapter=69|verse=5|align=float}}† Let al that {{ls}}eeke thee reioyce, and be glad in thee, and let them {{ls}}ay alwayes: Our Lord be magnified: which loue thy {{ls}}aluation.
+
+{{verse|chapter=69|verse=6|align=float}}† But I am needie and poore: ô God helpe me thou art my helper, and deliuerer: ô Lord be not {{ls}}lacke.
+
+<section end="psalms-ch69" /><section begin="psalms-ch70" />{{outside R|{{sc|A}} prayer for per{{ls}}euerance in vertue.}}{{c|{{larger|{{sc|{{Chapter|70|Psalme LXX.}}}}}}}}
+
+{{c|class=dro-summary|1=''King Dauid, or anie other iu{{ls}}t per{{ls}}on, prayeth God to continew his grace, and protection again{{ls}}t the malice of the enimie.'' 5. ''Recounteth Gods mercie in deliuering him from falling into tentations.'' 6. ''prayeth for the {{ls}}ame in old age, or weakenes of bodie and {{ls}}pirite,'' 20. ''and promi{{ls}}eth perpetual gratitude and prai{{ls}}es.''}}
+
+{{verse|chapter=70|verse=1|align=float}}† A P{{ls}}alme {{sup|∷}} for Dauid, {{sup|∷}} of the {{ls}}onnes of Ionadab, and {{sup|∷}} the former captiues.
+
+{{sup|∷}} Though this P{{ls}}alme (as al{{ls}}o diuers others) is intitled to, or for Dauid, it proueth not that {{ls}}ome other was the author therof, but the Seuentie Interpreters in{{ls}}inuate hereby, that it perteyneth in more particular {{ls}}orte to Dauid, growing old; {{sup|∷}} they adde al{{ls}}o the {{ls}}onnes of Ionadab a mo{{ls}}t holie familie, {{sup|∷}} who for their {{ls}}ingular pietie, were {{ls}}uffered to remaine in Ieru{{ls}}alem, in the fir{{ls}}t captiuitie. Ierem. 35.
+
+{{dropinitial|I}}N thee ô Lord {{sup|∷}} I haue hoped, let me not be confounded for euer:
+
+{{verse|chapter=70|verse=2|align=float}}† in {{sup|∷}} thy iu{{ls}}tice deliuer me, and receiue me. Incline thine eare to me, and {{ls}}aue me.
+
+{{sup|∷}} The wordes of Dauid, or anie faithful iu{{ls}}t per{{ls}}on. {{sup|∷}} God of his iu{{ls}}tice reuengeth the iniuries done to his {{ls}}eruantes.
+
+{{verse|chapter=70|verse=3|align=float}}† Be vnto me for a God protector, and for a fen{{ls}}ed place: that thou mai{{ls}}t {{ls}}aue me: Becau{{ls}}e thou art my firmament, and my refuge.
+
+{{verse|chapter=70|verse=4|align=float}}† My God deliuer me out of the hand of the {{ls}}inner, and out of the hand of him that doth agan{{ls}}t the law, and of the vniu{{ls}}t.
+
+{{verse|chapter=70|verse=5|align=float}}† Becau{{ls}}e thou art {{sup|∷}} my patience ô Lord: ô Lord my hope from my youth.
+
+{{sup|∷}} Through thy grace I haue patience to expect thy plea{{ls}}ure, when I shal be releeued.
+{{nop}}<section end="psalms-ch70" /><noinclude>{{continues|Vpon}}
+{{sidenotes end}}</noinclude>

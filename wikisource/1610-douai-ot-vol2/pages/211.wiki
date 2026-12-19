@@ -1,0 +1,45 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|211}}</noinclude><section begin="psalms-ch115" />{{ls}}aid {{sup|∷}} in mine exce{{ls}}{{ls}}e: Euerie man is a lyer.
+
+{{sup|∷}} In the middes of my great affliction I profe{{ls}}{{ls}}ed, that al mans helpe is vaine, fal{{ls}}e, deceipful, and defectiue, and therfore our tru{{ls}}t mu{{ls}}t be in God only.
+
+{{verse|chapter=115|verse=3|align=float}}† What {{sup|∷}} shal I render to our Lord, for al thinges that he {{sup|∷}} hath rendred to me?
+
+{{sup|∷}} Con{{ls}}idering that God hath not only geuen, and be{{ls}}towed manie great benefites vpon me, and al mankind, but al{{ls}}o hath rendered good for euil, mercie for our {{ls}}innes, we hauing rendered euil for good: what now {{ls}}hal I render, {{ls}}ayth a true penitent, for al that he hath thus rendered to me, de{{ls}}eruing {{ls}}o euil? {{sup|∷}} See previous note
+
+{{verse|chapter=115|verse=4|align=float}}† I {{sup|∷}} wil take the chalice of {{ls}}aluation: and {{sup|∷}} I wil inuocat the name of our Lord.
+
+{{sup|∷}} Seing I am not able to render anie thing worthie of Gods fauoure to me, yet I wil do that I can: I wil gratfully accept his great benefite. the cuppe of Chri{{ls}}ts pa{{ls}}{{ls}}ion, which he druunke for mankind, {{sup|∷}} and wil prai{{ls}}e, and cal vpon his name.
+
+{{verse|chapter=115|verse=5|align=float}}† I wil {{sup|∷}} render my vowes to our Lord {{sup|∷}} before al his people:
+
+{{sup|∷}} I wil pay voluntarie vowes,
+
+{{verse|chapter=115|verse=6|align=float}}† {{sup|∷}} precious in the {{ls}}ight of our Lord is the death of his Sainctes.
+
+{{sup|∷}} for Gods glorie, and edification of others. {{sup|∷}} yea I wil offer my life, and {{ls}}uffer death, when Gods glorie shal require it, in who{{ls}}e {{ls}}ight, the death of Sainctes is precious, and mo{{ls}}t highly e{{ls}}teemed.
+
+{{verse|chapter=115|verse=7|align=float}}† O Lord becau{{ls}}e {{sup|∷}} I am thy {{ls}}eruant: I am thy {{ls}}eruant, and {{sup|∷}} the {{ls}}onne of thy handmaide. Thou ha{{ls}}t {{sup|∷}} broken my bondes:
+
+{{sup|∷}} Alvvayes vnder{{ls}}tood, that {{ls}}uch as {{ls}}uffer per{{ls}}ecution, be in good {{ls}}tate of their {{ls}}oules, the true {{ls}}eruantes of God, {{sup|∷}} the children of the Church his handmaide. {{sup|∷}} Deliuered me from captiuitie of {{ls}}inne.
+
+{{verse|chapter=115|verse=8|align=float}}† I wil {{ls}}acrifice to thee the hoa{{ls}}t of prai{{ls}}e, and I wil inuocate the name of our Lord.
+
+{{verse|chapter=115|verse=9|align=float}}† I wil render my vowes to our Lord in the {{ls}}ight of al his people:
+
+{{verse|chapter=115|verse=10|align=float}}† in the courtes of the hou{{ls}}e of our Lord, in the middes of {{sup|∷}} {{outside R|∷ In the Church of the faithful.}} thee ô Ieru{{ls}}alem.
+
+<section end="psalms-ch115" /><section begin="psalms-ch116" />{{outside R|{{sc|The}} Church of Chri{{ls}}t in al nations.}}{{c|{{larger|{{sc|{{Chapter|116|Psalme CXVI.}}}}}}}}
+
+{{c|class=dro-summary|1=''Gods mercie is largely extended to al Gentiles by Chri{{ls}}t, and his promi{{ls}}e withal is performed to the Iewes.''}}
+
+{{verse|chapter=116|verse=1|align=float}}† Allelu ia.
+
+{{dropinitial|P}}R{{sc|ayse}} our Lord {{sup|∷}} al ye Gentiles: pray{{ls}}e him {{sup|∷}} al ye peoples.{{outside L|''Rom.'' 15. ''v.'' 11.}}
+
+{{sup|∷}} Not only {{ls}}ome, but al nations of the Gentiles: {{sup|∷}} and al Ievves, (Chri{{ls}}ts Redemption being abundantly {{ls}}ufficient for al) are inuited to prai{{ls}}e God.
+
+{{verse|chapter=116|verse=2|align=float}}† Becau{{ls}}e {{sup|∷}} his mercie is confirmed vpon vs: and his {{sup|∷}} truth remaineth for euer.
+
+{{sup|∷}} Becau{{ls}}e he hath multiplied his mercie to vs Gentiles, to vvhom he made no promi{{ls}}e: {{sup|∷}} and mo{{ls}}t truly performed his promi{{ls}}e made to the Iewes,
+{{nop}}<section end="psalms-ch116" /><noinclude>{{continues|PSALME}}
+{{sidenotes end}}</noinclude>

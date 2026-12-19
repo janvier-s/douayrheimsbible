@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|131}}</noinclude><section begin="psalms-ch70" />{{verse|chapter=70|verse=20|align=float}}† How great tribulations ha{{ls}}t thou shewed me, manie and euil: and turning thou {{sup|∷}} ha{{ls}}t quickened me: and from the depthes of the earth thou ha{{ls}}t brought me backe againe.
+
+{{sup|∷}} After tribulations recreated me.
+
+{{verse|chapter=70|verse=21|align=float}}† Thou ha{{ls}}t multiplied thy magnificence: and being turned thou ha{{ls}}t comforted me.
+
+{{verse|chapter=70|verse=22|align=float}}† For I al{{ls}}o wil confe{{ls}}{{ls}}e to thee in the in{{ls}}truments of P{{ls}}alme thy truth: ô God I wil {{ls}}ing to thee on the harpe, holie one of I{{ls}}rael.
+
+{{verse|chapter=70|verse=23|align=float}}† My {{sup|∷}} lippes shal reioyce when I shal {{ls}}ing to thee; and my {{ls}}oule, which thou ha{{ls}}t redemed.
+
+{{sup|∷}} I wil prai{{ls}}e thee with mouth and hart.
+
+{{verse|chapter=70|verse=24|align=float}}† Yea and my tongue al the day shal meditate thy iu{{ls}}tice: when they shal be confounded and ashamed that {{ls}}eeke euils to me.
+
+<section end="psalms-ch70" /><section begin="psalms-ch71" />{{outside R|{{sc|Chri{{ls}}t}} our King & Iudge.}}{{c|{{larger|{{sc|{{Chapter|71|Psalme LXXI.}}}}}}}}
+
+{{c|class=dro-summary|1=''By way of prayer the P{{ls}}almi{{ls}}t prophecieth Chri{{ls}}ts coming, our King and Iudge:'' 4. ''the deliuerer of mankind from the thraldom of the diuel.'' 8. ''the greatnes of his {{ls}}piritual kingdom in the Gentiles.'' 16. ''and his continual glorie and prai{{ls}}e.''}}
+
+{{verse|chapter=71|verse=1|align=float}}† {{sup|∷}} Concerning Salomon.
+
+{{sup|∷}} This P{{ls}}alme is of Chri{{ls}}t, perfigured by Salomon, who{{ls}}e kingdom was mo{{ls}}t glorious of al the kinges of Gods people; for of king Salomon him{{ls}}elfe manie thinges in this P{{ls}}alme can not be truly vnder{{ls}}tood. S. Aug.
+
+{{verse|chapter=71|verse=2|align=float}}{{dropinitial|O}} God giue thy iudgement to {{sup|∷}} the king: and thy iu{{ls}}tice to {{sup|∷}} the {{ls}}onne of the king. To iudge thy people in {{sup|∷}} iu{{ls}}tice, and thy poore in iudgement.
+
+{{sup|∷}} O God mo{{ls}}t ble{{ls}}{{ls}}ed Trinitie, geue powre and authoritie, to the Sonne of Man, God incarnate, King of al kinges, {{sup|∷}} the Sonne of king Dauid, to iudge for mankind again{{ls}}t the diuel. {{sup|∷}} Chri{{ls}}t paying ran{{ls}}om for al mankind, and {{ls}}o man renouncing the diuel, and {{ls}}eruing God is iu{{ls}}tly, not iniuriou{{ls}}ly deliuered from captiuitie of {{ls}}inne, and of the diuel.
+
+{{verse|chapter=71|verse=3|align=float}}† Let {{sup|∷}} the mountains receiue peace for the people: and {{sup|∷}} the litle hilles iu{{ls}}tice.
+
+{{sup|∷}} A prophecie of the Apo{{ls}}tles receiuing powre to preach Chri{{ls}}ts Go{{ls}}pel, of peace and reconciliation of men to God by penance;
+
+{{verse|chapter=71|verse=4|align=float}}† He {{sup|∷}} shal iudge the poore of the people, and shal {{ls}}aue the children of the poore: and he shal humble the calumniator.
+
+{{sup|∷}} and of other Apo{{ls}}tolical men that folow their {{ls}}teppes.
+{{nop}}<section end="psalms-ch71" /><noinclude>{{continues|And}}
+{{sidenotes end}}</noinclude>

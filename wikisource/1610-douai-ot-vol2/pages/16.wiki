@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|16|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch1" />damnation.
+
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Psalme I.}}}}
+
+1. ''Hath not gone, not {{ls}}tood, not {{ls}}itte.''] The{{outside L|They are happie (in hope) that decline from euil.}} Hebrew {{ls}}tile, and maner of di{{ls}}cour{{ls}}e differeth here from other nations, in mentioning fir{{ls}}t the le{{ls}}{{ls}}e euil, and the greate{{ls}}t la{{ls}}t. VVhereas we would {{ls}}ay in the contrary order: He is happie that hath not ''{{ls}}itte'', that is, hath not {{ls}}etled him{{ls}}elfe in wickednes, nor finally per{{ls}}i{{ls}}ted ob{{ls}}tinate: more happie, that hath not ''{{ls}}tood'', anie notable time continued in {{ls}}inne: and mo{{ls}}t happie, that hath not ''gone'', not geuen anie con{{ls}}ent at al to euil {{ls}}ugge{{ls}}tions.
+
+2. ''His wil in the vvay of our Lord.''] As one part of happines con{{ls}}i{{ls}}teth in declining from euil: {{ls}}o the other is in doing good; the{{outside L|Iu{{ls}}tice con{{ls}}i{{ls}}teth in fleing euil and doing good.}} wil de{{ls}}iring, and diligently endeuoring to walke in the way of vertue, and law of God. VVhich is true iu{{ls}}tice, and right forme of good life, propo{{ls}}ed in this P{{ls}}alme, for attayning eternal beatitude.
+
+<section end="psalms-ch1" /><section begin="psalms-ch2" />{{outside L|{{sc|Of}} Chri{{ls}}t,}}{{c|{{larger|{{sc|{{Chapter|2|Psalme II.}}}}}}}}
+
+{{c|class=dro-summary|1=''Chri{{ls}}ts glorie, the World repining therat,'' 4. ''shal be propagated in al the world.'' 7. ''His diuine powre as wel {{ls}}piritual in conuerting mens hartes, as external, in {{ls}}euere iu{{ls}}tice, is prophecied.''}}
+
+{{verse|chapter=2|verse=1|align=float}}{{outside L|∷ Both gētiles.{{br}}∷ and Iewes {{ls}}triue invaine again{{ls}}t Chri{{ls}}t.}}{{dropinitial|W}}H{{sc|y}} did the {{sup|∷}} Gentiles rage, and {{sup|∷}} peoples meditate vaine things?{{outside R|''Act.'' 4.}}
+
+{{verse|chapter=2|verse=2|align=float}}† The {{sup|∷}} {{outside L|∷ Pilate and Herod.}} {{sup|‖}} kings of the earth {{ls}}tood vp, and the {{sup|∷}} {{outside L|∷ Annas and Caiphas.}} princes came together in one again{{ls}}t our Lord, and again{{ls}}t his Chri{{ls}}t.
+
+{{verse|chapter=2|verse=3|align=float}}† Let {{sup|∷}} vs breake their bondes a {{ls}}under: and let vs ca{{ls}}t away their {{sup|∷}} yoke from vs.
+
+{{sup|∷}} The voice of wicked men, {{sup|∷}} & e{{ls}}pecially libertines {{ls}}triuing to shake of al di{{ls}}cipline.
+
+{{verse|chapter=2|verse=4|align=float}}† He that dwelleth in the heauens, shal {{sup|∷}} {{outside L|∷ God for al this wil turne the hartes of manie.}} laugh at them: and our Lord shal {{ls}}corne them.
+
+{{verse|chapter=2|verse=5|align=float}}† Then shal he {{ls}}peake to them in his {{sup|∷}} wrath, & in his {{sup|∷}} furie he shal truble them.
+
+{{sup|∷}} {{ls}}euerly reprehend, {{sup|∷}} and iu{{ls}}tly punish the ob{{ls}}tinate.
+
+{{verse|chapter=2|verse=6|align=float}}† But {{sup|∷}} {{outside L|∷ Chri{{ls}}t shal reigne in his kingdome the Church.}} I am appoynted king by him ouer Sion his holie hil, preaching his precept.
+
+{{verse|chapter=2|verse=7|align=float}}† The {{sup|∷}} {{outside L|∷ God the Father {{ls}}peaketh to}} Lord {{ls}}aid to me; Thou art my {{sup|∷}} {{outside L|∷ God the Sonne.}} Sonne, I this day haue begotten thee.{{outside R|''Act.'' 13. ''Heb.'' 1. & 5.}}
+
+{{verse|chapter=2|verse=8|align=float}}† Aske of me, and I wil geue {{sup|∷}} thee {{sup|‖}} the Gentiles, for thyne inheritance, and thy po{{ls}}{{ls}}e{{ls}}{{ls}}ion {{sup|∷}} the endes of the earth.
+
+{{sup|∷}} Chri{{ls}}t as man hath the Church for his inheritance. {{sup|∷}} Spred through the whole world.
+{{nop}}<section end="psalms-ch2" /><noinclude>{{continues|Thou}}
+{{sidenotes end}}</noinclude>

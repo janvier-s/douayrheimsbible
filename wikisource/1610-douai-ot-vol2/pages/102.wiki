@@ -1,0 +1,41 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|102|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch50" />{{ls}}piritual {{ls}}acrifices, this of a contrite {{ls}}pirite is fir{{ls}}t in order, and maketh the way to the {{ls}}acrifice of iu{{ls}}tice, becau{{ls}}e iu{{ls}}tice pre{{ls}}uppo{{ls}}eth repentance, and finally {{ls}}uccedeth {{ls}}acrifice of prai{{ls}}e, and thanke{{ls}}geuing.
+
+<section end="psalms-ch50" /><section begin="psalms-ch51" />{{outside L|{{sc|Dauids}} inuectiue again{{ls}}t Doeg.}}{{c|{{larger|{{sc|{{Chapter|51|Psalme LI.}}}}}}}}
+
+{{c|class=dro-summary|1=''Holie Dauid inueigheth against wicked Doeg a traitor.'' 7. ''prophecieth his ruine.'' 10. ''and his owne exaltation.''}}
+
+{{verse|chapter=51|verse=1|align=float}}† Vnto the end, vnder{{ls}}tanding to Dauid,
+
+{{verse|chapter=51|verse=2|align=float}}† when Doeg {{sup|∷}} the Idumeite came and told Saul: Dauid is come into the hou{{ls}}e of {{sup|∷}} Achimelech. (1. Reg. 22.) {{sup|∷}} {{outside L|∷ (1. Reg. 22.)}}
+
+{{sup|∷}} Of the race of E{{ls}}au, half a Iew, but either an Infidel, or fautor of Infidels, a {{ls}}pie for Saul, a per{{ls}}ecutor of Dauid, & a murderer of Innocents. 2. Reg. 22. v. 9. 18. {{sup|∷}} High prie{{ls}}t, {{ls}}laine with 84. more Prie{{ls}}tes and others, becau{{ls}}e they were {{ls}}uppo{{ls}}ed to fauour Dauid. ibidem.
+
+{{verse|chapter=51|verse=3|align=float}}{{dropinitial|W}}H{{sc|y}} doe{{ls}}t thou {{sup|∷}} glorie in malice, which art mightie in iniquitie?
+
+{{sup|∷}} Thou per{{ls}}ecutor Doeg, why art thou {{ls}}o malicious, to abu{{ls}}e thy credite with king Saul, to the murdering of innocents?
+
+{{verse|chapter=51|verse=4|align=float}}† Al the day hath thy tongue thought iniu{{ls}}tice: as a sharp ra{{ls}}or thou {{sup|∷}} ha{{ls}}t done guile.
+
+{{sup|∷}} playing the part of a {{ls}}pie, in betraying to Saul, that I was with Achimelech?
+
+{{verse|chapter=51|verse=5|align=float}}† Thou ha{{ls}}t loued malice more then benignitie: {{sup|∷}} iniquitie rather then to {{ls}}peake equitie.
+
+{{sup|∷}} Though he told a truth, yet it was iniquitie to betray innocents.
+
+{{verse|chapter=51|verse=6|align=float}}† Thou ha{{ls}}t loued al wordes of precipitation, a deceitful tongue.
+
+{{verse|chapter=51|verse=7|align=float}}† Therfore Wil God de{{ls}}troy thee for euer, he wil {{sup|∷}} {{outside L|∷ Thou shalt vtterly be de{{ls}}troyed.}} plucke thee out, & remoue thee out of thy tabernacle: & {{sup|∷}} {{outside L|∷ & al thy race.}} thy roote out of the land of the liuing.
+
+{{verse|chapter=51|verse=8|align=float}}† The iu{{ls}}t shal {{ls}}ee, and feare, and shal laugh at him, and they shal {{ls}}ay:
+
+{{verse|chapter=51|verse=9|align=float}}† Behold the man, that hath not put God for his helper. But hath hoped in the multitude of his riches, and hath {{sup|∷}} {{outside L|∷ for a short time in this world.}} preualed in his vanitie.
+
+{{verse|chapter=51|verse=10|align=float}}† But I as {{sup|∷}} a fruitful oliue tree in the hou{{ls}}e of God, haue hoped in the mercie of God for euer: and for euer and euer.
+
+{{sup|∷}} Dauid prophecieth his owne exaltation, and con{{ls}}eruation of his {{ls}}eede in the kingdom of I{{ls}}rael.
+
+{{verse|chapter=51|verse=11|align=float}}† I wil {{sup|∷}} confe{{ls}}{{ls}}e to thee for euer, becau{{ls}}e thou ha{{ls}}t done it: and I wil expect thy {{sup|∷}} name, becau{{ls}}e it is good in the {{ls}}ight of thy {{ls}}aints:
+
+{{sup|∷}} sing prai{{ls}}e, and thankes to thee. {{sup|∷}} thy Goodnes, which agreeth to thy name.
+{{nop}}<section end="psalms-ch51" /><noinclude>{{continues|PSALME•}}
+{{sidenotes end}}</noinclude>

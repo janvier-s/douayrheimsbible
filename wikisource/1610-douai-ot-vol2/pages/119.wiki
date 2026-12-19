@@ -1,0 +1,27 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|119}}</noinclude><section begin="psalms-ch64" />{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Psalme LXIIII.}}}}
+
+12. ''God wil ble{{ls}}{{ls}}e the crowne.''] Vnder the Allegorie of the land of Iurie, vvherunto{{outside R|Perpetuitie of the Church.}} the people of God vvere to be re{{ls}}tored, after their captiuitie in Babylon, the P{{ls}}almi{{ls}}t here prophecieth greater thinges, then can be verified of the temporal {{ls}}tate of the Iewes, that{{outside L|''S. Aug. Eutym.''}} the militant Church {{ls}}hal {{ls}}til be ble{{ls}}{{ls}}ed from the beginning to the end, yelding expected fruict; and al the iu{{ls}}t, that per{{ls}}euere to the end of their liues, {{ls}}hal receiue mo{{ls}}t happie and glorious revvardes of their laboures. As{{outside R|Reward of the iu{{ls}}t.}} S. Paul after his meritorious trauels confidently expected his glorious revvard, when he {{ls}}aide (2. Tim. 4.) I haue fought a good fight, I haue con{{ls}}ummate my cour{{ls}}e, I haue kept my faith. Concerning the re{{ls}}t, there is layde vp for me, a Crowne of iu{{ls}}tice, which{{outside R|Sainctes crownes are of Gods benignitie.}} our Lord wil render to me in that day, a iu{{ls}}t Iudge. And not only to me, but to them al{{ls}}o that loue his coming. And this is called the crovvne of the yeare of Gods benignitie, becau{{ls}}e God of his ovvne benignitie, vvithout mans former de{{ls}}ert geueth grace, and in the end for merite folowing, geueth a crowne of glorie. So our Ble{{ls}}{{ls}}ed Sauiour according to his fulnes of grace, which vvas in his {{ls}}oule, and infinite merite, receiued a crowne of glorie, in the con{{ls}}ummation of his temporal life; after the {{ls}}pace of thirtie three yeares. And our Ble{{ls}}{{ls}}ed Ladie the mother of God, receiued an an{{ls}}werable crowne to her excellent grace and merites, in the con{{ls}}ummation of her life, at the end of {{ls}}ixtie three yeares. In memorie of which numbers of yeares, deuout men haue piou{{ls}}ly in{{ls}}tituted certaine formes of prayers, called the Crownes, or Corones of our Sauiour, and{{outside R|The Corones of our Lord, and our Ladie.}} of our Ladie.
+
+<section end="psalms-ch64" /><section begin="psalms-ch65" />{{outside R|{{sc|Gentils}} {{ls}}uccede the Iewes.}}{{c|{{larger|{{sc|{{Chapter|65|Psalme LXV.}}}}}}}}
+
+{{c|class=dro-summary|1=''The prophet inuiteth al men to prai{{ls}}e God for his meruelous workes, and benefites donne to the Iewes.'' 7. ''Who being vngratful,'' 8. ''Gentiles are called,'' 16. ''and bring forth better fruict.''}}
+
+{{verse|chapter=65|verse=1|align=float}}† Vnto the end, a Canticle {{sup|∷}} of re{{ls}}urrection.
+
+{{sup|∷}} My{{ls}}tical re{{ls}}urrection, Gentiles {{ls}}ucceding in place of the Iewes.
+
+{{dropinitial|M}}Ake ye {{sup|∷}} iubilation to God al the earth,
+
+{{verse|chapter=65|verse=2|align=float}}† {{ls}}ay a p{{ls}}alme to his name: geue glorie to his prai{{ls}}e.
+
+{{sup|∷}} Shew your internal ioy by external wordes and deedes.
+
+{{verse|chapter=65|verse=3|align=float}}† Say ye to God: {{sup|∷}} How terrible are thy workes ô Lord! in the multitude of thy {{ls}}trength thine enimies {{sup|∷}} shal lie to thee.
+
+{{sup|∷}} In drovvning the vvorld, in confounding the tongues in Babel, in burning Sodom and Gomorrha with brim{{ls}}ton, in plaging the Ægyptians, in drovvning Pharao and his vvhole armie in the read {{ls}}ea; in de{{ls}}troying the Chananites and other infideles, in puni{{ls}}hing the tenne tribes, and aftervvards the other tvvo by captiuitie, and innumerable other puni{{ls}}hments, al for {{ls}}innes, {{sup|∷}} for vvhich euen the vvicked, though not {{ls}}incerly conuerted, yet of {{ls}}eruile feare, feaned and fal{{ls}}ly promi{{ls}}ed to amend, but performed it not: as Pharao afflicted vvith plagues, vvas forced to promi{{ls}}e libertie to the children of I{{ls}}rael, vvhich he aftervvards denied.
+
+{{verse|chapter=65|verse=4|align=float}}† Let al the earth adore thee, and {{ls}}ing to thee: let it {{ls}}ing a p{{ls}}alme to thy name.
+
+{{verse|chapter=65|verse=5|align=float}}† Come ye, and {{ls}}ee the workes of God: terrible in coun{{ls}}els ouer the chidren of men.
+{{nop}}<section end="psalms-ch65" /><noinclude>{{continues|Who}}
+{{sidenotes end}}</noinclude>

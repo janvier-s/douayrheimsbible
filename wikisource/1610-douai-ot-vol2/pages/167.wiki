@@ -1,0 +1,23 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|167}}</noinclude><section begin="psalms-ch88" />promi{{ls}}e concerning Dauids {{ls}}eede, {{ls}}eemed to be fulfilled in him. But Salomon fell, and gaue place of expecting Chri{{ls}}t; that becau{{ls}}e God neither can be deceiued, nor deceiue, he put not his promi{{ls}}e in him, whom he knew would fall, but thou {{ls}}houlde{{ls}}t relie vpon God, and exact his promi{{ls}}e. A{{outside R|Defectes in the Iewes {{ls}}upplied in the Gentiles.}} litle after Thou {{ls}}eeke{{ls}}t the kingdom of the Iewes, it is not: thou {{ls}}eeke{{ls}}t the altar of the Iewes, it is not: thou {{ls}}eeke{{ls}}t the {{ls}}acrifice of the Iewes, it is not: thou {{ls}}eeke{{ls}}t the prie{{ls}}thood of the Ievves, it is not. VVherupon he concludeth: Al the{{ls}}e defectes came to the Ievves: yet vvas not Chri{{ls}}t taken from them, but differred. Some Ievves beleued in him, and manie Gentiles. As the P{{ls}}almi{{ls}}t prophecieth from the 47. ver{{ls}}e to the end of this P{{ls}}alme.
+
+<section end="psalms-ch88" /><section begin="psalms-ch89" />{{outside R|{{sc|Man}} rightly created fel by {{ls}}inne into mi{{ls}}eries.}}{{c|{{larger|{{sc|{{Chapter|89|Psalme LXXXIX.}}}}}}}}
+
+{{c|class=dro-summary|1=''Vnder the forme of prayer, the P{{ls}}almi{{ls}}t de{{ls}}cribeth the shortnes of mans life and other calamites.'' 7. ''Gods {{ls}}trict iudgement.'' 13. ''but fir{{ls}}t his comfortable mercie:'' 16. ''and perpetual regard of his owne worke.''}}
+
+{{verse|chapter=89|verse=1|align=float}}† A prayer {{sup|∷}} of Moy{{ls}}es the man of God.
+
+{{sup|∷}} Some Expo{{ls}}itors thincke Moy{{ls}}es was the author of this P{{ls}}alme, and of the tenne next folowing. But others hold that Dauid vvas author of al, and that Moy{{ls}}es his name is here put in the title by E{{ls}}dras, becau{{ls}}e this P{{ls}}alme is like to the prayer of Moy{{ls}}es, when the people prouoked Gods wrath by their {{ls}}innes in the de{{ls}}ert. And becau{{ls}}e mans creation, fal, puni{{ls}}hmēt, and Gods mercie towards him, are here de{{ls}}cribed: which Moy{{ls}}es fir{{ls}}t writte, as going before the vvritten law. And that Moy{{ls}}es made not this P{{ls}}alme is probably gethered by the 10. ver{{ls}}e, where the ordinarie age of men is de{{ls}}cribed to be (in {{ls}}treingth and vigore) {{ls}}enentie yeares, or of {{ls}}ome four{{ls}}core: and the greater part (of the one or the other) is in labour and {{ls}}orow. And it is euident (Deut. 34.) that Moy{{ls}}es liued in al an hundred and tvventie yeares, and his eye was not dimme, neither were his teeth moued. So Aaron, Io{{ls}}ue, and others commonly liued longer then is here mentioned. But Dauid was old and impotent at {{ls}}euentie yeares. 3. ''Reg.'' 1. S. Hilarion, liuing neere {{ls}}euentie yeares in his heremitage, S. Remigius gouerning the Church of Rhemes, {{ls}}euentie yeares, and the like are accounted to haue bene ful of dayes, and {{ls}}uch as liued longer are reputed extraordinarie. Agane it is more euidenly proued that Moy{{ls}}es vvas not author of the 94. and 95. P{{ls}}almes.
+
+{{dropinitial|L}}ord, thou art made a refuge for vs: {{sup|∷}} from generation vnto generation.
+
+{{sup|∷}} Alwayes from the beginning of the world to the end.
+
+{{verse|chapter=89|verse=2|align=float}}† Before {{sup|∷}} the mountaines were made, or the earth and the world formed: {{sup|∷}} from euerla{{ls}}ting euen vnto euerla{{ls}}ting thou art God.
+
+{{sup|∷}} The Prophet sheweth that the world was created in and with time, not eternal. {{sup|∷}} And that only God is eternal.
+
+{{verse|chapter=89|verse=3|align=float}}† {{sup|∷}} Turne not away man into humiliation: thou {{ls}}aid{{ls}}t: Be conuerted ye children of men.
+
+{{sup|∷}} God hath often {{ls}}aide, that he vvould not the death of {{ls}}inners, but rather that they be conuerted and liue for euer.
+{{nop}}<section end="psalms-ch89" /><noinclude>{{continues|Becau{{ls}}e}}
+{{sidenotes end}}</noinclude>

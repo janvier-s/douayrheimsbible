@@ -1,0 +1,40 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|261}}</noinclude><section begin="psalms-ch145" />{{sup|∷}} The Septuagint added the names of the{{ls}}e tuo Prophetes, for the like rea{{ls}}on as they added Ieremie, ''P{{ls}}al.'' 136. becau{{ls}}e Aggæus and Zacharias prophecying in the reduction of the people from captiuitie, exhorted them, as here the P{{ls}}almi{{ls}}t doth, to tru{{ls}}t in Gods prouidence, and preferre his {{ls}}eruice before vvorldlie cares.
+
+{{verse|chapter=145|verse=2|align=float}}{{dropinitial|M}}Y {{ls}}oule pray{{ls}}e thou our Lord, I wil prai{{ls}}e our Lord in my life: I wil {{ls}}ing to my God as long as I shal be. Put not confidence in princes:
+
+{{verse|chapter=145|verse=3|align=float}}† in {{sup|∷}} the {{ls}}onnes of men, in whom there is no {{ls}}aluation.
+
+{{sup|∷}} In one Sonne of Man [Chri{{ls}}t] is {{ls}}aluation ({{ls}}aith S. Augu{{ls}}tin) and in him, not becau{{ls}}e he is the {{ls}}onne of man, but becau{{ls}}e he is the Sonne of God.
+
+{{verse|chapter=145|verse=4|align=float}}† His {{ls}}pirit shal goe forth, and he shal returne into {{sup|∷}} {{outside R|∷ He {{ls}}aith not, that the {{ls}}pirit or {{ls}}oule shal turne into the earth, but the {{ls}}oule shal depart from the bodie, and {{ls}}o euerie one (in whom worldlie men put their tru{{ls}}t) shal according to the bodie, returne into his earth.}} his earth: in that day al their cogitations shal perish.
+
+{{verse|chapter=145|verse=5|align=float}}† Ble{{ls}}{{ls}}ed is he, who{{ls}}e helper is the God of Iacob, his hope in our Lord his God:
+
+{{verse|chapter=145|verse=6|align=float}}† who made heauen and earth, the {{ls}}ea, and al thinges, that are in them.
+
+{{verse|chapter=145|verse=7|align=float}}† Which keepeth truth for euer, doth iudgement for them that {{ls}}uffer wrong: geueth foode to the hungrie. Our Lord loo{{ls}}eth the fettered:
+
+{{verse|chapter=145|verse=8|align=float}}† our Lord illuminateth the blind. Our Lord lifteth vp the brui{{ls}}ed, our Lord loueth the iu{{ls}}t.
+
+{{verse|chapter=145|verse=9|align=float}}† Our Lord keepeth {{ls}}trangers, the pupil, and widow he wil receiue: and the wayes of {{ls}}inners he wil de{{ls}}troy.
+
+{{verse|chapter=145|verse=10|align=float}}† Our Lord wil reigne for euer thy God ô Sion, in generation and generation.
+
+<section end="psalms-ch145" /><section begin="psalms-ch146" />{{outside R|{{sc|God's}} excellencie in creating and gouerning the world.}}{{c|{{larger|{{sc|{{Chapter|146|Psalme CXLVI.}}}}}}}}
+
+{{c|class=dro-summary|1=''God is al{{ls}}o to be prai{{ls}}ed by his peculiar people, for particular benefites.'' 4. ''& for his omnipotent powre, wi{{ls}}dom, goodnes, in creating, and gouerning this whole world,'' 11. ''and mo{{ls}}t {{ls}}pecial benignitie towards tho{{ls}}e that tru{{ls}}t in him.''}}
+
+{{verse|chapter=146|verse=1|align=float}}† Alleluia.
+
+{{dropinitial|P}}R{{sc|ayse}} ye our Lord becau{{ls}}e P{{ls}}alme {{sup|∷}} {{outside R|∷ It is good to {{ls}}ing P{{ls}}almes of prai{{ls}}e to God.}} is good: to our God let there be plea{{ls}}ant, and comelie prai{{ls}}e.
+
+{{verse|chapter=146|verse=2|align=float}}† Our Lord building vp Ieru{{ls}}alem: {{sup|∷}} wil gather together the di{{ls}}per{{ls}}ions of I{{ls}}rael.
+
+{{sup|∷}} A prophecie of the re{{ls}}tauration of Ieru{{ls}}alem after the captiuitie.
+
+{{verse|chapter=146|verse=3|align=float}}† Who {{sup|∷}} {{outside R|∷ Remitteth {{ls}}innes to the penitent.}} healeth the contrite of hart: and bindeth vp their {{ls}}ores.
+
+{{verse|chapter=146|verse=4|align=float}}† Who {{sup|∷}} numbereth the multitude of {{ls}}tarres: and {{sup|∷}} geueth names to them al.
+
+{{sup|∷}} Be{{ls}}ides experience of euerie one, that shal behold the firmament in a clere night, the holie Scripture ''(Gen.'' 15. ''v.'' 5.) {{ls}}heweth, that the {{ls}}tarres are innumerable to man. For albeit Ptolomæy<section end="psalms-ch146" /><noinclude>{{continues|and}}
+{{sidenotes end}}</noinclude>

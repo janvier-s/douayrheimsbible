@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|179}}</noinclude><section begin="psalms-ch96" />{{verse|chapter=96|verse=2|align=float}}† {{sup|∷}} Cloude, and mi{{ls}}t round about him: iu{{ls}}tice, and iudgement {{sup|∷}} the correction of his {{ls}}eat.
+
+{{sup|∷}} As in a cloud with terror God gaue his law to the Iewes: {{ls}}o in a cloud with greater terror and maie{{ls}}tie, he wil iudge the world; {{sup|∷}} not as manie corrupted {{ls}}eates of iudgement, in this world, but as a corrected tribunal, where iu{{ls}}tice and right iudgement {{ls}}hal be practi{{ls}}ed.
+
+{{verse|chapter=96|verse=3|align=float}}† Fire shal goe before him, and shal inflame his enimies round about.
+
+{{verse|chapter=96|verse=4|align=float}}† His lightninges {{sup|∷}} {{outside R|∷ The{{ls}}e thinges are denounced as if they were alredy donne, for the a{{ls}}{{ls}}ured certaintie therof.}} shined to the round world, the earth {{ls}}awe, and was moued,
+
+{{verse|chapter=96|verse=5|align=float}}† The mountaines melted as waxe, before the face of our Lord: before the face of our Lord al the earth.
+
+{{verse|chapter=96|verse=6|align=float}}† The heauens haue shewed forth his iu{{ls}}tice: and al peoples haue {{ls}}eene his glorie.
+
+{{verse|chapter=96|verse=7|align=float}}† Let them al be confounded, that adore {{sup|∷}} {{ls}}culptils: and that glorie in their idoles. Adore him al ye his Angels:
+
+{{sup|∷}} As wel the wor{{ls}}hippers of grauen, or painted images of Iupiter, Mars, Bacchus and the like, as the wor{{ls}}hippers of the {{ls}}ame imagined fal{{ls}}e goddes shal be confounded.
+
+{{verse|chapter=96|verse=8|align=float}}† {{sup|∷}} Sion heard, and was glad. And {{sup|∷}} the daughters of Iuda reioyced, becau{{ls}}e of thy iudgements ô Lord.
+
+{{sup|∷}} The Catholique Church. {{sup|∷}} And al particular Churches, members of the vniuer{{ls}}al.
+
+{{verse|chapter=96|verse=9|align=float}}† Becau{{ls}}e thou Lord mo{{ls}}t high ouer al the earth: thou art exalted excedingly aboue al goddes.
+
+{{verse|chapter=96|verse=10|align=float}}† You that loue our Lord, hate ye euil: our Lord keepeth the {{ls}}oules of his {{ls}}aintes, out of the hand of the {{ls}}inner he wil deliuer them.
+
+{{verse|chapter=96|verse=11|align=float}}† Light is ri{{ls}}en to the iu{{ls}}t, and ioy to the right of hart.
+
+{{verse|chapter=96|verse=12|align=float}}† Be glad ye iu{{ls}}t in our Lord: and confe{{ls}}{{ls}}e ye to the memorie {{sup|∷}} of his {{ls}}anctification.
+
+{{sup|∷}} Prai{{ls}}e our Lord Chri{{ls}}t who is {{ls}}anctitie it {{ls}}elfe, and {{ls}}anctifieth others.
+
+<section end="psalms-ch96" /><section begin="psalms-ch97" />{{outside R|{{sc|The}} Church in al nations. The 6. key.}}{{c|{{larger|{{sc|{{Chapter|97|Psalme XCVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Al men are againe inuited ioyfully to celebrate the meruelous conque{{ls}}t of Chri{{ls}}t in al nations,'' 4. ''with hart, voice, and in{{ls}}truments.'' 8. ''al creatures acknowledging his coming to iudge the world.''}}
+
+{{verse|chapter=97|verse=1|align=float}}† A p{{ls}}alme {{sup|∷}} to Dauid him{{ls}}elfe.
+{{nop}}<section end="psalms-ch97" /><noinclude>{{continues|SING}}
+{{sidenotes end}}</noinclude>

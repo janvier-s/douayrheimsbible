@@ -1,0 +1,43 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|155}}</noinclude><section begin="psalms-ch82" />{{outside R|{{sc|Per{{ls}}ecuters}} of the Church confounded or conuerted}}{{c|{{larger|{{sc|{{Chapter|82|Psalme LXXXII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Church impugned by al {{ls}}ortes of enimies'' 10. ''prayeth God to confound them, as the hath donne diuers the like,'' 17. ''wherby {{ls}}ome shal be conuerted.''}}
+
+{{verse|chapter=82|verse=1|align=float}}† A Canticle of P{{ls}}alme to A{{ls}}aph.
+
+{{verse|chapter=82|verse=2|align=float}}{{dropinitial|O}} God {{sup|∷}} who shal be like to thee? {{sup|∷}} hold not thy peace, {{sup|∷}} neither be thou appea{{ls}}ed ô God:
+
+{{sup|∷}} Seing none is like to thee ô God, {{sup|∷}} shew thy powre and maie{{ls}}tie, {{sup|∷}} be not {{ls}}ilent.
+
+{{verse|chapter=82|verse=3|align=float}}† For behold {{sup|∷}} thine enimies haue made a {{ls}}ound: they that hate thee, {{sup|∷}} haue lifted vp the head.
+
+{{verse|chapter=82|verse=4|align=float}}† They haue taken malignant coun{{ls}}el vpon thy people: and they haue deui{{ls}}ed again{{ls}}t thy {{ls}}aincts.
+
+{{sup|∷}} The cruel per{{ls}}ecuters are mo{{ls}}t in{{ls}}olent, {{sup|∷}} and proud.
+
+{{verse|chapter=82|verse=5|align=float}}† They haue {{ls}}aide: Come, and let vs de{{ls}}troy them out of {{sup|∷}} the nation: and let {{sup|∷}} the name of I{{ls}}rael be remembred no more.
+
+{{sup|∷}} That there be no more anie faithful people, {{sup|∷}} anie Catholiques leift aliue.
+
+{{verse|chapter=82|verse=6|align=float}}† Becau{{ls}}e they haue deui{{ls}}ed with one con{{ls}}ent: they haue together made a couenant again{{ls}}t thee.
+
+{{verse|chapter=82|verse=7|align=float}}† The tabernacles of {{sup|∷}} the Idumeians, and {{sup|∷}} the I{{ls}}mahelites {{sup|∷}} Moab, and {{sup|∷}} the Agarens.
+
+{{sup|∷}} The progenie of E{{ls}}au, {{sup|∷}} the {{ls}}eede of I{{ls}}mael. {{sup|∷}} de{{ls}}cending from the elder {{ls}}onne of Lot. {{sup|∷}} the i{{ls}}{{ls}}ue of Abraham by Agar, who fal{{ls}}ly cal them{{ls}}elues Sara{{ls}}cens, as if they were of Sara.
+
+{{verse|chapter=82|verse=8|align=float}}† {{sup|∷}} Gebal, and {{sup|∷}} Ammon, and {{sup|∷}} Amalec: {{sup|∷}} the foreners, with {{sup|∷}} the inhabitantes of Tyre.
+
+{{sup|∷}} People of Gebal a citie of Syria, {{sup|∷}} of the other {{ls}}onne of Lot. {{sup|∷}} tho{{ls}}e that fir{{ls}}t oppugned the I{{ls}}raelites, after they were parted from Ægypt. ''Exo.'' 17. {{sup|∷}} The Phili{{ls}}tians, {{sup|∷}} and Tyrians, al nere neighboures, and {{ls}}ome of them nere akine to the I{{ls}}raelites, were their great enimies.
+
+{{verse|chapter=82|verse=9|align=float}}† Yea and {{sup|∷}} A{{ls}}{{ls}}ur al{{ls}}o is come with them: they are made an aide to the children of Lot.
+
+{{sup|∷}} Others al{{ls}}o coming further of, ioyned again{{ls}}t Gods people, in figure that al heretikes, and other infidels con{{ls}}pire together again{{ls}}t Catholiques.
+
+{{verse|chapter=82|verse=10|align=float}}† Doe to them as {{sup|∷}} to Madian, and {{sup|∷}} Si{{ls}}ara: as to {{sup|∷}} Iabin in the torrent Ci{{ls}}{{ls}}on.
+
+{{sup|∷}} The P{{ls}}almi{{ls}}t therfore prayeth (and withal prophecieth) that God wil at la{{ls}}t de{{ls}}troy them, as he did Madian. Num 31. Iudic. 6. & 7. {{sup|∷}} Si{{ls}}ara captaine general, {{sup|∷}} for Iabin king of A{{ls}}or nere Ci{{ls}}{{ls}}on. Iudic. 4. ''v.'' 7. & 23.
+
+{{verse|chapter=82|verse=11|align=float}}† They perished {{sup|∷}} in Endor: they were made as {{sup|∷}} the dung of the earth.
+
+{{sup|∷}} Within the territorie of Mana{{ls}}{{ls}}es ''(Ios.'' 17.) which they inuaded. {{sup|∷}} {{ls}}laine and not buried.
+{{nop}}<section end="psalms-ch82" /><noinclude>{{continues|Put}}
+{{sidenotes end}}</noinclude>

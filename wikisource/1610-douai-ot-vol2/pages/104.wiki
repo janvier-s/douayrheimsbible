@@ -1,0 +1,47 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|104|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch53" />{{verse|chapter=53|verse=3|align=float}}{{dropinitial|O}} G{{sc|od}} {{ls}}aue me {{sup|∷}} in thy name: and in thy {{ls}}trength {{sup|∷}} iudge me.
+
+{{sup|∷}} For the glorie of thy name {{sup|∷}} for the iu{{ls}}tnes of my cau{{ls}}e defend me.
+
+{{verse|chapter=53|verse=4|align=float}}† O God heare my prayer with thine eares: receiue the words of my mouth.
+
+{{verse|chapter=53|verse=5|align=float}}† Becau{{ls}}e {{sup|∷}} {{ls}}trāgers haue ri{{ls}}en vp again{{ls}}t me, & the {{ls}}trong haue {{ls}}ought my {{ls}}oule: and they haue not {{ls}}et God before their eies.
+
+{{sup|∷}} Barbarous highland men haue betraide the place of myne abode to the per{{ls}}ecuters.
+
+{{verse|chapter=53|verse=6|align=float}}† For {{sup|∷}} behold God helpeth me: and our Lord is the receiuer of my {{ls}}oule.
+
+{{sup|∷}} But I feare them not, becau{{ls}}e I am in Gods protection.
+
+{{verse|chapter=53|verse=7|align=float}}† {{sup|∷}} Turne away the euils to mine enimies: and in {{sup|∷}} thy truth de{{ls}}troy them.
+
+{{sup|∷}} A iu{{ls}}t prayer, that God wil turne intended mi{{ls}}chief, vpon the deui{{ls}}ers heades, {{sup|∷}} according to his promi{{ls}}e, that he wil defend the innocent.
+
+{{verse|chapter=53|verse=8|align=float}}† {{sup|∷}} I wil voluntarily {{ls}}acrifice to thee, and {{sup|∷}} wil confe{{ls}}{{ls}}e to thy name ô Lord, becau{{ls}}e it is good:
+
+{{sup|∷}} Offering voluntarie {{ls}}acrifice, more then is commanded: {{sup|∷}} and prai{{ls}}e thee ô God,
+
+{{verse|chapter=53|verse=9|align=float}}† {{sup|∷}} Becau{{ls}}e thou ha{{ls}}t deliuered me out of al tribulation: and {{sup|∷}} mine eie hath looked downe vpon mine enimies.
+
+{{sup|∷}} as I am bond {{sup|∷}} I reioyce in thy iu{{ls}}t iudgements against the wicked.
+
+<section end="psalms-ch53" /><section begin="psalms-ch54" />{{outside L|{{sc|God's}} prouidence towards the good and bad.}}{{c|{{larger|{{sc|{{Chapter|54|Psalme LIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The prophet (as wel in his owne, as other iu{{ls}}t mens per{{ls}}on) de{{ls}}cribeth great calamities {{ls}}uffered,'' 10. ''prayeth against the wicked,'' 13. ''Lamenting e{{ls}}pecially that tho{{ls}}e which profe{{ls}}{{ls}}e frendshipe, are aduer{{ls}}aries.'' 17. ''and declareth Gods prouidence in protecting the good, and de{{ls}}troying the bad.''}}
+
+{{verse|chapter=54|verse=1|align=float}}† Vnto {{sup|∷}} the end, {{sup|∷}} in {{ls}}onges, {{sup|∷}} vnder{{ls}}tanding to Dauid.
+
+{{sup|∷}} A {{ls}}ong as wel for king Dauid him{{ls}}elfe, as others of al times; {{sup|∷}} to {{ls}}ing, {{sup|∷}} and con{{ls}}ider Gods prouidence, in {{ls}}uffering one man to afflict an other in this life.
+
+{{verse|chapter=54|verse=2|align=float}}{{dropinitial|H}}E{{sc|are}} my prayer ô God, de{{ls}}pi{{ls}}e not my petition,
+
+{{verse|chapter=54|verse=3|align=float}}† Attend to me; and heare me.
+
+{{verse|chapter=54|verse=4|align=float}}† I am made {{ls}}orowful in my {{sup|∷}} exerci{{ls}}e: and am trubled at the voice of the enimie: and at the tribulation of the {{ls}}inner. Becau{{ls}}e they haue {{sup|∷}} wre{{ls}}ted iniquities vpon me: & {{sup|∷}} in anger they were truble{{ls}}ome to me.
+
+{{sup|∷}} This life is a warefare, and a continual combate. {{sup|∷}} calumniated me, {{sup|∷}} and per{{ls}}ecuted me in great furie.
+
+{{verse|chapter=54|verse=5|align=float}}† My hart is trubled in me: and {{sup|∷}} the feare of death is falne vpon me.
+
+{{sup|∷}} {{ls}}o inwardly afflicted, as if death were at hand.
+{{nop}}<section end="psalms-ch54" /><noinclude>{{continues|Feare}}
+{{sidenotes end}}</noinclude>

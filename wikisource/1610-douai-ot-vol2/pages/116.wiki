@@ -1,0 +1,43 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|116|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch62" />{{verse|chapter=62|verse=6|align=float}}† As with {{sup|∷}} marrow and fatnes let my {{ls}}oule be filled: {{sup|∷}} and my mouth shal prai{{ls}}e with lippes of exultation.
+
+{{sup|∷}} Replenish my {{ls}}oul ô God, with the aboundance of thy grace, {{sup|∷}} {{ls}}o {{ls}}hal I be more able to prai{{ls}}e thee.
+
+{{verse|chapter=62|verse=7|align=float}}† {{sup|∷}} If I haue bene mindful of thee vpon my bedde, {{sup|∷}} in the morning I wil meditate on thee:
+
+{{verse|chapter=62|verse=8|align=float}}† becau{{ls}}e thou ha{{ls}}t bene my helper.
+
+{{sup|∷}} Seing in the night, al{{ls}}o in my bed I meditate of thee; {{sup|∷}} I wil more diligently do the {{ls}}ame in the morning.
+
+{{verse|chapter=62|verse=9|align=float}}† And in the couert of thy winges I wil reioice, my {{ls}}oule hath cleaued after thee: thy right hand hath receiued me.
+
+{{verse|chapter=62|verse=10|align=float}}† But {{sup|∷}} they in vaine haue {{ls}}ought my {{ls}}oule, {{sup|∷}} they shal enter into the inferiour partes of the earth.
+
+{{sup|∷}} My temporal and {{ls}}piritual enimies: {{sup|∷}} and they shal be damned for their {{ls}}innes.
+
+{{verse|chapter=62|verse=11|align=float}}† They {{sup|∷}} shal be deliuered into the handes of the {{ls}}worde, they shal be {{sup|∷}} the portions of foxes.
+
+{{sup|∷}} It happened literally to Saul, that he was {{ls}}laine in battle, which he made again{{ls}}t his enimies; {{sup|∷}} and his dead bodie was hung on a wall (1. ''Reg.'' 31.) expo{{ls}}ed to wilde bea{{ls}}tes, or birdes, though it was afterwards burnt and buried.
+
+{{verse|chapter=62|verse=12|align=float}}† But {{sup|∷}} the king shal reioice in God, al shal be prai{{ls}}ed that {{ls}}weare by him: becau{{ls}}e the mouth is {{ls}}topped of tho{{ls}}e that {{ls}}peake wicked thinges.
+
+{{sup|∷}} Dauid was pre{{ls}}ently after Sauls death exalted to the kingdome, in figure of Chri{{ls}}t, who{{ls}}e name and glorie was exalted, after the de{{ls}}truction of the Iewes by Pagane Emperours.
+
+<section end="psalms-ch62" /><section begin="psalms-ch63" />{{outside L|{{sc|A}} confident prayer in tribulation.}}{{c|{{larger|{{sc|{{Chapter|63|Psalme LXIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''A prayer of the iu{{ls}}t repo{{ls}}ing their whole tru{{ls}}t in God:'' 7. ''and reioycing that the enimies machinations are fru{{ls}}trate.''}}
+
+{{verse|chapter=63|verse=1|align=float}}† Vnto the end, a P{{ls}}alme of Dauid.
+
+{{verse|chapter=63|verse=2|align=float}}{{dropinitial|H}}E{{sc|are}} ô God my prayer when I make petition: from the feare of my enimie deliuer my {{ls}}oule.
+
+{{verse|chapter=63|verse=3|align=float}}† Thou {{sup|∷}} ha{{ls}}t protected me from the {{sup|∷}} a{{ls}}{{ls}}emblie of the malignant: from the multitude of them that worke iniquitie.
+
+{{sup|∷}} By example of thy former protection, {{sup|∷}} from the con{{ls}}piracie of wicked men, I tru{{ls}}t mo{{ls}}t a{{ls}}{{ls}}uredly in thy helpe.
+
+{{verse|chapter=63|verse=4|align=float}}† Becau{{ls}}e they haue sharpned their tongues as a {{ls}}worde: they haue bent the bow a bitter thing,
+
+{{verse|chapter=63|verse=5|align=float}}† that they may shoote in {{ls}}ecretes at the immaculate.
+
+{{verse|chapter=63|verse=6|align=float}}† Sodanely they wil shoote at him, and wil not feare: they {{sup|∷}} {{outside L|∷ They are re{{ls}}olued to intrappe me,}} haue confirmed to them{{ls}}elues a wicked worde. They haue talked to hide {{ls}}nares: they haue {{ls}}aide, who shal {{ls}}ee them?
+{{nop}}<section end="psalms-ch63" /><noinclude>{{continues|They}}
+{{sidenotes end}}</noinclude>

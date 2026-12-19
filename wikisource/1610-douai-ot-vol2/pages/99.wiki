@@ -1,0 +1,31 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|99}}</noinclude><section begin="psalms-ch50" />{{outside R|{{sc|The}} fourth penitential P{{ls}}alme.}}{{c|{{larger|{{sc|{{Chapter|50|Psalme L.}}}}}}}}
+
+{{c|class=dro-summary|1=''King Dauid in great {{ls}}orow for his {{ls}}innes of adultrie and murder, most {{ls}}eriou{{ls}}ly prayeth God of his manifold mercies to remitte and purge al his offences, and paines due for them.'' 12. ''to re{{ls}}tore vnto him the grace of the Holie Ghost, lost by his {{ls}}innes;'' 15. ''that he may teach others (as in deede his {{ls}}ingular example may teach the whole world true penance)'' 19. ''contrition of hart, worthely to offer {{ls}}acrifice, for the whole Church.''}}
+
+{{verse|chapter=50|verse=1|align=float}}† Vnto {{sup|∷}} the end, a P{{ls}}alme of Dauid,{{outside L|2. ''Reg.'' 12.}}
+
+{{verse|chapter=50|verse=2|align=float}}† {{sup|‖}} when Nathan the Prophet came to him, after that he had {{ls}}inned with Beth{{ls}}abee. (2. Reg. 12.)
+
+{{sup|∷}} Pertayning not only to Dauid, but al{{ls}}o to al penitentes, e{{ls}}pecially of the new te{{ls}}tament
+
+{{verse|chapter=50|verse=3|align=float}}{{dropinitial|H}}A{{sc|ve}} mercie on me ô God, {{sup|∷}} according to thy great mercie. And according {{sup|∷}} to the multitude of thy commi{{ls}}erations, take away myne iniquitie.
+
+{{sup|∷}} My {{ls}}innes being very great, nede thy great mercie. {{sup|∷}} Yea manie {{ls}}ortes of thy mercies: not only remi{{ls}}{{ls}}ion of the crimes, but al{{ls}}o mitigation of the paines due for the {{ls}}ame. Thy merciful grace to be truly {{ls}}orie, to make {{ls}}ome part of {{ls}}atisfaction, to beware hereafter not to fal againe, to geue better example of penance, and of vertuous life, and to per{{ls}}euer to the end.
+
+{{verse|chapter=50|verse=4|align=float}}† Wash me {{sup|∷}} more amply from mine iniquitie: & {{sup|∷}} clean{{ls}}e me from my {{ls}}inne.
+
+{{sup|∷}} O God thou ha{{ls}}t forgeuen me, and taken away my {{ls}}innes, as thy prophet hath told me (2. ''Reg.'' 12. ''v.'' 13.) but my {{ls}}oule {{ls}}o fouly polluted, nedeth yet more wa{{ls}}hing. {{sup|∷}} clean{{ls}}e al{{ls}}o the dregges that remaine, and al habites and inclinations to {{ls}}inne. So our Sauiour afterwards taught. ''(Ioan.'' 13. ''v.'' 10.) He that is wa{{ls}}hed nedeth not {{ls}}auing to wash his feete (il affections and reliques of former {{ls}}innes) but is cleane wholy.
+
+{{verse|chapter=50|verse=5|align=float}}† {{sup|∷}} Becau{{ls}}e I do know myne iniquitie: and my {{ls}}inne is {{sup|∷}} before me alwaies.
+
+{{sup|∷}} VVhiles I did not know; not con{{ls}}ider nor acknowledge my {{ls}}innes, I could not be forgeuen, but now I know and acknowledge them: {{sup|∷}} and I cea{{ls}}e not to con{{ls}}ider of them with {{ls}}orow.
+
+{{verse|chapter=50|verse=6|align=float}}† To thee {{sup|∷}} onely haue I {{ls}}inned, and haue done euil before thee: that thou may{{ls}}t {{sup|∷}} be iu{{ls}}tified in thy words, and may{{ls}}t {{sup|∷}} ouercome when thou art iudged.
+
+{{sup|∷}} Principally (for {{ls}}o this particle [only] here {{ls}}ignifieth) the enormities of my {{ls}}innes con{{ls}}i{{ls}}t, in that I haue offended thy Diuine Goodnes and Maie{{ls}}tie, the King of the worldes, immortal, inui{{ls}}ible, onlie God, to whom is due al honour and glorie for euer and euer. 1. ''Tim.'' 1. ''v.'' 17. {{sup|∷}} Thou which ha{{ls}}t promi{{ls}}ed forgeuenes to al {{ls}}inners that truly conuert, {{ls}}hal herein be iu{{ls}}tified by receiuing me againe to grace: {{sup|∷}} and ouerthrow thy calumniators, that iudge wickedly of thy proceedings, as if either thy iu{{ls}}tice or mercie were peruerted.
+
+{{verse|chapter=50|verse=7|align=float}}† For behold {{sup|‖}} I {{sup|∷}} was conceiued in iniquities: & my mother conceiued me in {{ls}}innes.
+
+{{sup|∷}} I and al are borne in original {{ls}}inne, the reliques wherof, concupi{{ls}}cence and weakenes incline vs to other {{ls}}innes, which we haue added. In regard of which our infirmitie, thy mercie is readie to recal vs, and help vs.
+{{nop}}<section end="psalms-ch50" /><noinclude>{{continues|For}}
+{{sidenotes end}}</noinclude>

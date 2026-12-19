@@ -1,0 +1,43 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|23}}</noinclude><section begin="psalms-ch5" />{{verse|chapter=5|verse=12|align=float}}† Let them faile of their cogitations, according to the multitude of their impieties expel them, becau{{ls}}e they haue prouoked thee ô Lord.
+
+{{verse|chapter=5|verse=13|align=float}}† And let al be glad, that hope in thee, they shal reioyce for euer: and thou shalt dwel in them. And al that loue thy name shal glorie in thee, becau{{ls}}e thou wilt {{sup|∷}} {{outside R|∷ The iu{{ls}}t shal receiue {{ls}}entence of eternal glorie.}} ble{{ls}}{{ls}}e the iu{{ls}}t.
+
+{{verse|chapter=5|verse=14|align=float}}† Lord, as with a shield of thy good wil, thou ha{{ls}}t crowned vs.
+
+{{c|{{larger|A N N O T A T I O N S}}}}{{c|class=dro-annot-head|{{sc|Psalme V.}}}}
+
+5. ''Not a God that wilt iniquitie.''] Seing ''God wil not iniquitie'', as{{outside R|God is not author nor cau{{ls}}e of {{ls}}inne.}} the{{ls}}e wordes te{{ls}}tifie in plaine termes, it foloweth nece{{ls}}{{ls}}arily, that he is not author, nor cau{{ls}}e of anie {{ls}}inne. For God doth nothing contrarie to his owne wil. But he hateth iniquitie, and in re{{ls}}pect therof ''hateth al that vvorke iniquities'', as the authours of iniquity, though he loueth them as his creatures and of his part requireth their {{ls}}aluation.
+
+<section end="psalms-ch5" /><section begin="psalms-ch6" />{{outside R|{{sc|A}} pathetical praier of a {{ls}}inner & the fir{{ls}}t penitential P{{ls}}alme.}}{{c|{{larger|{{sc|{{Chapter|6|Psalme VI.}}}}}}}}
+
+{{c|class=dro-summary|1=''Dauids earne{{ls}}t and hartie praier after he had grieuou{{ls}}ly {{ls}}inned.'' 5. ''which being grounded in filial, not {{ls}}eruil feare,'' 9. ''concludeth with a{{ls}}{{ls}}ured hope, and confidence in Gods mercie.''}}
+
+{{verse|chapter=6|verse=1|align=float}}† Vnto {{sup|∷}} the end in {{ls}}ongs, the P{{ls}}alme of Dauid {{sup|‖}} for the octaue.{{outside L|''P{{ls}}a.'' 37.}}
+
+{{sup|∷}} This P{{ls}}alme perteyneth al{{ls}}o to penitentes in the new te{{ls}}tament.
+
+{{verse|chapter=6|verse=2|align=float}}{{dropinitial|L}}O{{sc|rd}}, {{sup|∷}} rebuke me not {{sup|‖}} in thy furie; nor {{sup|∷}} cha{{ls}}ti{{ls}}e me in thy wrath.
+
+{{sup|∷}} condemne me not eternally {{sup|∷}} Spare me al{{ls}}o for part of the temporal paine, which I de{{ls}}erue.
+
+{{verse|chapter=6|verse=3|align=float}}† Haue mercie on me Lord, becau{{ls}}e I am weake: {{sup|∷}} heale me Lord, becau{{ls}}e al {{sup|∷}} my bones be trubled.
+
+{{sup|∷}} Geue me the medicine of grace. {{sup|∷}} My {{ls}}orow hath inwardly pearced me euen to the bones.
+
+{{verse|chapter=6|verse=4|align=float}}† And my {{ls}}oule is {{sup|∷}} trubled exceedingly: but thou Lord {{sup|∷}} how long?
+
+{{sup|∷}} with feare of thy iu{{ls}}t wrath. {{sup|∷}} leaue{{ls}}t thou me in this calamitie?
+
+{{verse|chapter=6|verse=5|align=float}}† {{sup|∷}} Turne thee o Lord, and {{sup|∷}} deliuer my {{ls}}oule: {{ls}}aue me for {{sup|∷}} thy mercie.
+
+{{sup|∷}} Shew againe thy fauorable contenance. {{sup|∷}} from this fearful affliction. {{sup|∷}} Though my {{ls}}innes haue de{{ls}}erued the contrary yet shew thy mercy.
+
+{{verse|chapter=6|verse=6|align=float}}† Becau{{ls}}e there is not in {{sup|∷}} death, that is mindful of thee: and in {{sup|∷}} hel who shal confe{{ls}}{{ls}}e to thee?
+
+{{sup|∷}} This life is the time of repentance, after death no cenuer{{ls}}ion. {{sup|∷}} In hel nothing but bla{{ls}}phemie.
+
+{{verse|chapter=6|verse=7|align=float}}† I {{sup|∷}} haue labored in my {{ls}}ighing, I {{sup|∷}} wil euerie night washe my bed; I wil {{sup|∷}} water my couche with my teares.
+
+{{sup|∷}} I haue in part lamēted. {{sup|∷}} I wil adde more {{ls}}orow & penance. {{sup|∷}} I wil per{{ls}}i{{ls}}t in my penance, til I be throughly watered with thy grace.
+{{nop}}<section end="psalms-ch6" /><noinclude>{{continues|My}}
+{{sidenotes end}}</noinclude>

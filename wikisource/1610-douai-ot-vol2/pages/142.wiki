@@ -1,0 +1,31 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|142|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch76" />{{verse|chapter=76|verse=18|align=float}}† A {{sup|∷}} multitude of the {{ls}}ounding of waters: the cloudes gaue a voice. For in deede arrowes doe pa{{ls}}{{ls}}e:
+
+{{sup|∷}} Noi{{ls}}e of vvaters meeting after the I{{ls}}raelites vvere pa{{ls}}{{ls}}ed, thunders and lightninges al{{ls}}o hapened, to the terror of the per{{ls}}ecutors, though not mentioned in Exodus.
+
+{{verse|chapter=76|verse=19|align=float}}† the voice of thy thunder in a wheele. Thy lightenings shined to the rounde world: the earth was moued and trubled.
+
+{{verse|chapter=76|verse=20|align=float}}† Thy way in the {{ls}}ea, and thy pathes in many waters: and thy {{ls}}teppes shal not be knowne.{{outside R|''Exo.'' 14.}}
+
+{{verse|chapter=76|verse=21|align=float}}† Thou ha{{ls}}t conducted thy people as sheepe: {{sup|∷}} {{outside L|∷ By the mini{{ls}}terie of Moy{{ls}}es and Aaron.}} in the hand of moy{{ls}}es and Aaron.
+
+<section end="psalms-ch76" /><section begin="psalms-ch77" />{{outside L|{{sc|Gods}} great Benefites be{{ls}}tovved vpon the levves, and their ingratitude.}}{{c|{{larger|{{sc|{{Chapter|77|Psalme LXXVII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The royal prophet exhorting the people to attend,'' 5. ''reciteth manie great benefites of God towards their forefathers (who{{ls}}e ingratitude, often rebellion, and chati{{ls}}ement he {{ls}}til noteth)'' 9. ''as in their entrance into the land of Chanaan:'' 12. ''al{{ls}}o before the {{ls}}ame in Ægypt, and in the de{{ls}}ert.'' 42. ''How God plagued the Ægyptians:'' 52. ''protected, and conducted his people into the promi{{ls}}ed land.'' 56. ''where likewise they often offended, were punished:'' 65. ''yet were {{ls}}til con{{ls}}erued:'' 69. ''and the tribe of Iuda exalted in king Dauid.''}}
+
+{{verse|chapter=77|verse=1|align=float}}† Vnder{{ls}}tanding {{sup|∷}} to A{{ls}}aph.
+
+{{sup|∷}} Commended to A{{ls}}aph a chiefe mu{{ls}}itian, that the people might vnder{{ls}}tand and con{{ls}}ider Gods benefites.
+
+{{dropinitial|M}}Y people attend ye to {{sup|∷}} my law: incline your eare vnto the wordes of my mouth.
+
+{{sup|∷}} Neither the law, nor the people vvas Dauids, but pre{{ls}}enting Gods per{{ls}}on, he {{ls}}peaketh in his name or authoritie, with who{{ls}}e in{{ls}}piration he was repleni{{ls}}hed. S. Greg. Prefat: in Iob. c. 2.
+
+{{verse|chapter=77|verse=2|align=float}}† I wil open my mouth in {{sup|∷}} parables: I wil {{ls}}peake {{sup|∷}} propo{{ls}}itions from the beginning.
+
+{{sup|∷}} Albeit the prophet reciteth hi{{ls}}torically thinges donne, yet the {{ls}}ame were parables, {{ls}}imilitudes, and figures of other thinges: {{sup|∷}} yea of {{ls}}ecret hidden My{{ls}}teries, ob{{ls}}curly {{ls}}ignified in the old Te{{ls}}tament, and reueled in the new.
+
+{{verse|chapter=77|verse=3|align=float}}† How great thinges haue we heard and {{sup|∷}} haue knowne them, and {{sup|∷}} our fathers haue told vs.
+
+{{sup|∷}} Which partly we know by written holie Sriptures: {{sup|∷}} partly by Traditions.
+{{nop}}<section end="psalms-ch77" /><noinclude>{{continues|They}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,35 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|108|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch55" />In what day {{ls}}oeuer I shal inuocate thee: loe I haue knowne that thou art my God.
+
+{{verse|chapter=55|verse=11|align=float}}† In God I wil prai{{ls}}e {{sup|∷}} the word, in our Lord wil I prai{{ls}}e thee {{ls}}aying, I haue hoped in God, I wil not feare what man can do to me.
+
+{{sup|∷}} I wil alwayes gratfully acknowlege thy promi{{ls}}es, and {{ls}}ayings, for they are a{{ls}}{{ls}}ured.
+
+{{verse|chapter=55|verse=12|align=float}}† In me, ô God {{sup|∷}} are thy vowes, which I wil render, prai{{ls}}es to thee.
+
+{{sup|∷}} I haue purpo{{ls}}ed and vowed to offer {{ls}}acrifice of prai{{ls}}e, and by thy helpe wil performe it.
+
+{{verse|chapter=55|verse=13|align=float}}† Becau{{ls}}e thou ha{{ls}}t deliuered my {{ls}}oule from death, and my feete from falling: that I may {{sup|∷}} plea{{ls}}e before God, in {{sup|∷}} the light of the liuing.
+
+{{sup|∷}} do that plea{{ls}}eth God, {{sup|∷}} in true faith and pious workes.
+
+<section end="psalms-ch55" /><section begin="psalms-ch56" />{{outside L|{{sc|Dauids}} great patience.}}{{c|{{larger|{{sc|{{Chapter|56|Psalme LVI.}}}}}}}}
+
+{{c|class=dro-summary|1=''The Prophet prayeth in tribulation,'' 4. ''te{{ls}}tifieth Gods helpe,'' 6. ''prai{{ls}}eth his greatnes:'' 8. ''promi{{ls}}ing, and inuiting al nations to prai{{ls}}e him.''}}
+
+{{verse|chapter=56|verse=1|align=float}}† Vnto {{sup|∷}} the end, {{sup|∷}} de{{ls}}troy not, to Dauid in {{sup|∷}} the in{{ls}}cription of the title; {{sup|∷}} when he fled from the face of Saul into the caue. (1.Reg.22.24.){{outside R|1. ''Reg.'' 22. 24.}}
+
+{{sup|∷}} The heroical facts of Dauid are for examples to al Chri{{ls}}tians. {{sup|∷}} Innocent Dauid hauing opportunitie to kil his vniu{{ls}}t per{{ls}}ecutor, obeyed the motion of God, {{ls}}ugge{{ls}}ting vnto him, not to de{{ls}}troy his enimie; contrarie to the coun{{ls}}el of his freindes: {{sup|∷}} a thing mo{{ls}}t worthie to be recorded for perpetual memorie, {{sup|∷}} being in {{ls}}o great and vniu{{ls}}t truble, as to lye in the caue of a mountaine, yet {{ls}}pared to kil, or hurt him, that driue him into {{ls}}uch {{ls}}traictes. See the hi{{ls}}torie 1. Reg. 24.
+
+{{verse|chapter=56|verse=2|align=float}}{{dropinitial|H}}A{{sc|ve}} mercie on me ô God, haue mercie on me: becau{{ls}}e my {{ls}}oule hath tru{{ls}}ted in thee. And I wil hope in the shadow of thy winges, vntil iniquitie pa{{ls}}{{ls}}e.
+
+{{verse|chapter=56|verse=3|align=float}}† I wil crie to God the highe{{ls}}t: God that hath done me good.
+
+{{verse|chapter=56|verse=4|align=float}}† He {{ls}}ent {{sup|∷}} from heauen, and deliuered me: he hath geuen into {{sup|∷}} reproche them that trode vpon me. God hath {{ls}}ent his mercie, and his truth,
+
+{{sup|∷}} Extraordinarie diuine helpe, pa{{ls}}{{ls}}ing mans powre. {{sup|∷}} It fel reprochfully to Saul, that Dauid might haue {{ls}}laine him if he would, yet did neither hurt him, nor in{{ls}}ult vpon him, but meekely and piou{{ls}}ly admonished him of his error, and iniurious per{{ls}}ecution.
+
+{{verse|chapter=56|verse=5|align=float}}† and hath deliuered my {{sup|∷}} {{ls}}oule out of the middes of {{sup|∷}} Lions whelpes: I {{ls}}lept trubled. The {{ls}}onnes of men, their {{sup|∷}} teeth are weapons and arrowes: and their {{sup|∷}} tongue a sharpe {{ls}}word.
+
+{{sup|∷}} my life. {{sup|∷}} from mo{{ls}}t mightie and rauenous per{{ls}}ecuters. {{sup|∷}} Though they haue not lions natural teeth, yet they exerci{{ls}}e crueltie by artificial weapons, {{sup|∷}} and with their cruel tongues incite their folowers to the {{ls}}ame furie. 1. Reg. 22. 7. 16.
+{{nop}}<section end="psalms-ch56" /><noinclude>{{continues|Be}}
+{{sidenotes end}}</noinclude>

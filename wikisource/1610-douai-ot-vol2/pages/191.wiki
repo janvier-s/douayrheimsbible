@@ -1,0 +1,33 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|191}}</noinclude><section begin="psalms-ch103" />{{verse|chapter=103|verse=35|align=float}}† {{sup|∷}} Let {{ls}}inners faile from the earth, and the vniu{{ls}}t, {{ls}}o that they be not: my {{ls}}oule ble{{ls}}{{ls}}e thou our Lord.
+
+{{sup|∷}} A prediction that impenitent {{ls}}inners {{ls}}hal be damned, wherin the Prophet conforming his wil to Gods, vttereth it in forme of a prayer.
+
+<section end="psalms-ch103" /><section begin="psalms-ch104" />{{outside R|{{sc|God's}} {{ls}}pecial benefites towards the Iewes.}}{{c|{{larger|{{sc|{{Chapter|104|Psalme CIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''The I{{ls}}raelites are exhorted to {{ls}}ing prai{{ls}}es to God,'' 5. ''for his meruelous benefites towards Abraham, I{{ls}}aac, and Iacob.'' 11. ''who{{ls}}e particular familie, being then {{ls}}mal, went from Chanaan into Ægypt (''17. ''Whither Io{{ls}}eph by Gods prouidence was caried before) there increa{{ls}}ed in number, was per{{ls}}ecuted,'' 26. ''deliuered by Moy{{ls}}es and Aaron, working manie great miracles,'' 36. ''protected, and fedde in the de{{ls}}ert,'' 44. ''and finally po{{ls}}{{ls}}e{{ls}}{{ls}}ed Chanaan.''}}
+
+{{verse|chapter=104|verse=1|align=float}}† {{sup|∷}} Alleluia.
+
+{{dropinitial|C}}O{{sc|nfesse}} ye to our Lord, and inuocate his name: {{sup|∷}} shew forth his workes among the Gentiles.{{outside R|For an expo{{ls}}ition of this P{{ls}}alme read the places quoted in the inner margen.}}
+
+{{sup|∷}} Alleluia {{ls}}ignifieth more then Laudate Dominum, Prai{{ls}}e ye our Lord. For by the{{ls}}e two hebrew wordes, Allelu a, the Prophet inuiterh al men to prai{{ls}}e God, with gladnes, and iubilation, with hart, voice, and ge{{ls}}ture, with in{{ls}}truments, and how{{ls}}oeuer we are able. And therfore S Ierom, S. Augu{{ls}}tin, and al Catholique writers kepe the {{ls}}ame worde, and tran{{ls}}late it not, neither in the titles of P{{ls}}almes, not ordinarily in anie place of holie Scripture. This is the fir{{ls}}t P{{ls}}alme thus titled, and is the {{ls}}ame P{{ls}}alme in {{ls}}en{{ls}}e, and in good part of the wordes, which the royal Prophet made, and cau{{ls}}ed to be {{ls}}ongue, when he brought the Arke of God from the hou{{ls}}e of Obededom into his owne hou{{ls}}e. 1. Par. 16. v. 8. {{sup|∷}} How much more gratful is it now to God, that we celebrate the greater my{{ls}}teries of the new Te{{ls}}tament.
+
+{{verse|chapter=104|verse=2|align=float}}† Chaunt to him, and {{ls}}ing to him: tel ye al his meruelous workes.
+
+{{verse|chapter=104|verse=3|align=float}}† Pray{{ls}}e ye him in his holie name: let the hart of them reioice that {{ls}}eeke our Lord.
+
+{{verse|chapter=104|verse=4|align=float}}† Seeke ye our Lord, and be confirmed: {{ls}}eeke {{sup|∷}} {{outside R|∷ His pre{{ls}}ent helpe.}} his face alwayes.
+
+{{verse|chapter=104|verse=5|align=float}}† Remember ye his meruelous workes, which he hath done: his wonders, and the iudgments of his mouth.
+
+{{verse|chapter=104|verse=6|align=float}}† The {{ls}}eede of Abraham, his {{ls}}eruantes: the children of Iacob his elect.
+
+{{verse|chapter=104|verse=7|align=float}}† He is the Lord our God: in {{sup|∷}} {{outside R|∷ not only in I{{ls}}rael, but in al the world.}} al the earth are his iudgementes.
+
+{{verse|chapter=104|verse=8|align=float}}† He hath bene mindeful for euer of his te{{ls}}tament: of the word, which he commanded {{sup|∷}} {{outside R|∷ For euer, to the end of the world.}} vnto a thou{{ls}}and generations.{{outside L|''Gen.'' 12. ''v.'' 7. ''Gen.'' 17. ''v.'' 4. ''Gen.'' 26. ''v.'' 3. ''Gen.'' 28. ''v.'' 13. ''Gen.'' 46. ''v.'' 26. 27.}}
+
+{{verse|chapter=104|verse=9|align=float}}† Which he di{{ls}}po{{ls}}ed to Abraham: and of his oath to I{{ls}}aac.
+
+{{verse|chapter=104|verse=10|align=float}}† And he appointed it to Iacob for a precept: and to I{{ls}}rael for an eternal te{{ls}}tament.
+{{nop}}<section end="psalms-ch104" /><noinclude>{{continues|Saying:}}
+{{sidenotes end}}</noinclude>

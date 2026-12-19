@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|139}}</noinclude><section begin="psalms-ch75" />{{outside R|{{sc|God's}} prouidence towards his people.}}{{c|{{larger|{{sc|{{Chapter|75|Psalme LXXV.}}}}}}}}
+
+{{c|class=dro-summary|1=''The royal prophet {{ls}}ingeth Gods prai{{ls}}es, for his particular prouidence towards the Iewes:'' 10. ''further to be extended to al the meeke of the whole earth.''}}
+
+{{verse|chapter=75|verse=1|align=float}}† Vnto the end, in pray{{ls}}es, a P{{ls}}alme {{sup|∷}} to A{{ls}}aph, a Canticle to {{sup|∷}} the A{{ls}}{{ls}}irians.
+
+{{sup|∷}} For the congregation of faithful and godlie people. {{sup|∷}} Among{{ls}}t others, one notorious example of Gods prouidence is recorded of an hundred foure{{ls}}core & fiue thou{{ls}}and A{{ls}}{{ls}}irians, {{ls}}laine in one night by an Angel. 4.Reg.19.
+
+{{verse|chapter=75|verse=2|align=float}}{{dropinitial|G}}od is knowne {{sup|∷}} in Iewrie: in I{{ls}}rael his name is great.
+
+{{sup|∷}} God was not only knowen in general, as to pagane Philo{{ls}}ophers, and {{ls}}ome others, but more particularly to the Iewes, the i{{ls}}{{ls}}ue of Abraham, I{{ls}}aac, and Iacob, by his {{ls}}pecial benefites towards them.
+
+{{verse|chapter=75|verse=3|align=float}}† And {{sup|∷}} his place is made in peace: and {{sup|∷}} his habitation in Sion.
+
+{{sup|∷}} God {{ls}}uffering al other nations to erre for their {{ls}}innes, in their fond phante{{ls}}ies of fal{{ls}}e goddes, re{{ls}}erued the I{{ls}}raelites for his Church, {{sup|∷}} e{{ls}}tablishing the principalitie therof in Sion.
+
+{{verse|chapter=75|verse=4|align=float}}† {{sup|∷}} There he brake the powres of bowes, the shilde, the {{ls}}word, and the battle.
+
+{{sup|∷}} For obtaining and con{{ls}}eruing of Sion from wicked Infidels, God ouerthrewe al {{ls}}ortes of contrarie forces.
+
+{{verse|chapter=75|verse=5|align=float}}† Thou {{sup|∷}} doe{{ls}}t illuminate meruelou{{ls}}ely from the eternal mountaynes:
+
+{{sup|∷}} God not only gaue his people temporal victories ouer their enimies, but al{{ls}}o illuminated their mindes with knowlege of true religion:
+
+{{verse|chapter=75|verse=6|align=float}}† al the foolish of hart {{sup|∷}} were trubled. They {{sup|∷}} {{ls}}lept their {{ls}}leepe: and al the men of riches found nothing in their handes.
+
+{{sup|∷}} others are often trubled in mind, hearing the truth, but are not conuerted through their ob{{ls}}tinate follie. {{sup|∷}} VVorldlie men in {{ls}}upine carle{{ls}}nes as in a {{ls}}leepe, pa{{ls}}{{ls}}e ouer this life, and afterwards find them{{ls}}elues excluded from heauen, for lacke of merites, and good workes, with the foolish virgins.
+
+{{verse|chapter=75|verse=7|align=float}}† At {{sup|∷}} thy reprehen{{ls}}ion ô God of Iacob, they {{sup|∷}} haue al {{ls}}lumbered that mounted on hor{{ls}}es.
+
+{{sup|∷}} God vndertaking the defence of his people, and threatning the aduer{{ls}}e part, {{sup|∷}} they failed in courage, as men ouercome with drow{{ls}}ines of {{ls}}leepe.
+
+{{verse|chapter=75|verse=8|align=float}}† Thou art terrible, and who shal re{{ls}}i{{ls}}t thee? {{sup|∷}} from that time thy wrath.
+
+{{sup|∷}} Euen from the fir{{ls}}t notice of thy wil, the aduer{{ls}}aries were deiected, fearing thy potent wrath.
+{{nop}}<section end="psalms-ch75" /><noinclude>{{continues|From}}
+{{sidenotes end}}</noinclude>

@@ -1,0 +1,43 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|159}}</noinclude><section begin="psalms-ch84" />{{verse|chapter=84|verse=10|align=float}}† But yet his {{ls}}aluation is nigh to them that {{sup|∷}} feare him: that glorie may inhabite in our land.
+
+{{sup|∷}} Though al be not {{ls}}aued (becau{{ls}}e manie wil not cooperate to Gods grace) yet very manie hauing the feare of God, which is the beginning of godlie wi{{ls}}dom, freely accept of Gods mercie, and {{ls}}o the Church is gloriou{{ls}}ly propagated.
+
+{{verse|chapter=84|verse=11|align=float}}† {{sup|∷}} Mercie and truth haue met each other: {{sup|∷}} iu{{ls}}tice and peace haue ki{{ls}}{{ls}}ed.
+
+{{sup|∷}} VVheras Gods mercie would {{ls}}aue al, and his truth, or iu{{ls}}tice requireth that {{ls}}innes be duly punished, by Chri{{ls}}ts Pa{{ls}}{{ls}}ion and death, {{ls}}ufficient {{ls}}atisfaction is offered for al {{ls}}innes, and tho{{ls}}e that wil be partakers by penance, and conformitie to Gods law, may haue remi{{ls}}{{ls}}ion, {{sup|∷}} and {{ls}}o iu{{ls}}tice is ob{{ls}}erued, and peace made betwen God and his {{ls}}ubiects.
+
+{{verse|chapter=84|verse=12|align=float}}† {{sup|∷}} Truth is ri{{ls}}en out of the earth: {{sup|∷}} and iu{{ls}}tice hath looked downe from heauen.
+
+{{sup|∷}} Integritie of con{{ls}}cience reigneth in good men, {{sup|∷}} God {{ls}}ending iu{{ls}}t meanes from heauen to {{ls}}aue them.
+
+{{verse|chapter=84|verse=13|align=float}}† For {{sup|∷}} our Lord certes wil geue benignitie: and {{sup|∷}} our land shal giue her fruite.
+
+{{sup|∷}} God geueth grace, {{sup|∷}} and {{ls}}o men yeld fruict.
+
+{{verse|chapter=84|verse=14|align=float}}† {{sup|∷}} Iu{{ls}}tice shal walke before him: and shal {{ls}}et his {{ls}}teppes in the way.
+
+{{sup|∷}} Yea they walke in iu{{ls}}tice, and right path of Gods law.
+
+<section end="psalms-ch84" /><section begin="psalms-ch85" />{{outside R|{{sc|A}} prayer for continual grace.}}{{c|{{larger|{{sc|{{Chapter|85|Psalme LXXXV.}}}}}}}}
+
+{{c|class=dro-summary|1=''In con{{ls}}ideration of his owne imperfections, the royal prophet, or other faithful per{{ls}}on prayeth God,'' 5. ''according to his mercie and goodnes,'' 9. ''shewed in conuerting Gentiles,'' 13. ''and in deliuering the {{ls}}upplicant him {{ls}}elf from the {{ls}}tate of damnation,'' 16. ''that he wil {{ls}}til direct and defend him again{{ls}}t al enimies.''}}
+
+{{verse|chapter=85|verse=1|align=float}}† A praier {{sup|∷}} to Dauid him {{ls}}elfe.
+
+{{sup|∷}} A forme of prayer for king Dauid, and for anie faithful per{{ls}}on.
+
+{{dropinitial|I}}ncline thine eare ô Lord, and {{sup|∷}} heare me: {{sup|∷}} becau{{ls}}e I am needie and poore.
+
+{{sup|∷}} There be {{ls}}undrie iu{{ls}}t cau{{ls}}es which moue God to heare our prayers: {{sup|∷}} fir{{ls}}t our nece{{ls}}{{ls}}itie requireth Gods helpe.
+
+{{verse|chapter=85|verse=2|align=float}}† Keepe my {{ls}}oule, becau{{ls}}e {{sup|∷}} I am holie: {{ls}}aue thy {{ls}}eruant my God, that {{sup|∷}} hopeth in thee.
+
+{{sup|∷}} Secondly becau{{ls}}e we profe{{ls}}{{ls}}e, and promi{{ls}}e to lead a holie life. {{sup|∷}} Thirdly, becau{{ls}}e we tru{{ls}}t and hope in God.
+
+{{verse|chapter=85|verse=3|align=float}}† Haue mercie on me ô Lord, becau{{ls}}e I haue cried to thee {{sup|∷}} al the day:
+
+{{verse|chapter=85|verse=4|align=float}}† make ioyful the {{ls}}oule of thy {{ls}}eruant, becau{{ls}}e to thee ô Lord haue I {{sup|∷}} lifted vp my {{ls}}oule.
+
+{{sup|∷}} Fourtly, becau{{ls}}e we per{{ls}}euere in prayer. {{sup|∷}} Fiftly, if we pray with attention of mind.
+{{nop}}<section end="psalms-ch85" /><noinclude>{{continues|Becau{{ls}}e}}
+{{sidenotes end}}</noinclude>

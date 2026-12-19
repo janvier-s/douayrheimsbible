@@ -1,0 +1,41 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|246|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch134" />{{outside L|{{sc|God's}} perfection and goodne{{ls}}s.}}{{c|{{larger|{{sc|{{Chapter|134|Psalme CXXXIIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''God who only is omnipotent, and fountaine of al goodnes, is of al to be prai{{ls}}ed,'' 3. ''He is the {{ls}}pecial protector of his elected people.'' 15. ''Contrariwi{{ls}}e fal{{ls}}e goddes are impotent, vaine, and can not helpe tho{{ls}}e that {{ls}}erue them.'' 19. ''Only the Church doth rightly prai{{ls}}e him.''}}
+
+{{verse|chapter=134|verse=1|align=float}}† Allelu ia.
+
+{{dropinitial|P}}R{{sc|ayse}} ye the name of our Lord, {{sup|∷}} {{outside L|∷ Gods {{ls}}eruantes.}} ye {{ls}}eruantes pray{{ls}}e our Lord.
+
+{{verse|chapter=134|verse=2|align=float}}† Ye {{sup|∷}} {{outside L|∷ Clergie that {{ls}}erue in the Temple,}} that {{ls}}tand in the hou{{ls}}e of our Lord, in {{sup|∷}} {{outside L|∷ and ye Laitie that attend to his {{ls}}eruice, mu{{ls}}t prai{{ls}}e him for the{{ls}}e cau{{ls}}es.}} the courtes of the hou{{ls}}e of our God.
+
+{{verse|chapter=134|verse=3|align=float}}† Pray{{ls}}e ye our Lord, becau{{ls}}e our Lord is {{sup|∷}} {{outside L|∷ his goodnes.}} good: {{ls}}ing ye to his name, becau{{ls}}e it is {{sup|∷}} {{outside L|∷ his benignitie.}} {{ls}}weete.
+
+{{verse|chapter=134|verse=4|align=float}}† Becau{{ls}}e our Lord {{sup|∷}} {{outside L|∷ he hath adopted vs his children.}} hath cho{{ls}}en Iacob to him{{ls}}elf, I{{ls}}rael for his owne po{{ls}}{{ls}}e{{ls}}{{ls}}ion.
+
+{{verse|chapter=134|verse=5|align=float}}† Becau{{ls}}e I haue knowne that our Lord is {{sup|∷}} {{outside L|∷ he is omnipotent, as appeareth by his workes, here and el{{ls}}vvhere recited: and manie wayes knovvne to the world.}} great, and our God aboue al goddes.
+
+{{verse|chapter=134|verse=6|align=float}}† Al thinges what{{ls}}oeuer our Lord would he hath done, in heauen, in earth, in the {{ls}}ea, and in al the depthes.
+
+{{verse|chapter=134|verse=7|align=float}}† Bringing forth clowdes from the vttermo{{ls}}t of the earth: lightenings he hath turned into rayne. Who bringeth forth the windes out of his trea{{ls}}ures:
+
+{{verse|chapter=134|verse=8|align=float}}† who {{ls}}troke the fir{{ls}}t begotten of Ægypt from man euen to bea{{ls}}t.
+
+{{verse|chapter=134|verse=9|align=float}}† He {{ls}}ent forth {{ls}}ignes, and wonders in the middes of thee ô Ægypt: vpon Pharao, and vpon al his {{ls}}eruantes.{{outside R|''Exo.'' 11.}}
+
+{{verse|chapter=134|verse=10|align=float}}† Who {{ls}}troke manie nations: and {{ls}}lew {{ls}}trong kinges:
+
+{{verse|chapter=134|verse=11|align=float}}† Sehon the king of the Amorrheites, & Og the king of Ba{{ls}}an, and al the kingdomes of Chanaan.{{outside R|''Ios.'' 12. ''Num.'' 21. ''Ios.'' 13.}}
+
+{{verse|chapter=134|verse=12|align=float}}† And he gaue their land for inheritance, for an inheritance to I{{ls}}rael his people.
+
+{{verse|chapter=134|verse=13|align=float}}† Lord thy name is for euer: Lord thy memorial is vnto generation and generation.
+
+{{verse|chapter=134|verse=14|align=float}}† Becau{{ls}}e our Lord shal iudge his people: and wil be intreated toward his {{ls}}eruantes.
+
+{{verse|chapter=134|verse=15|align=float}}† The idoles of the Gentiles are {{ls}}iluer, and gold, the workes of mens handes.
+
+{{verse|chapter=134|verse=16|align=float}}† They haue mouth, and shal not {{ls}}peake: they haue eies, and shal not {{ls}}ee.
+
+{{verse|chapter=134|verse=17|align=float}}† They haue eares, and shal not heare: for neither is there breath in their mouth.
+{{nop}}<section end="psalms-ch134" /><noinclude>{{continues|Let}}
+{{sidenotes end}}</noinclude>

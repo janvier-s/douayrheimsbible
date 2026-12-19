@@ -1,0 +1,37 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|201}}</noinclude><section begin="psalms-ch107" />wil reioyce, and wil diuide Sichem; and I wil me{{ls}}ure the vale of tabernacles.
+
+{{verse|chapter=107|verse=9|align=float}}† Galaad is mine, and Mana{{ls}}{{ls}}es is mine: and Ephraim the protection of my head. Iuda is my king:
+
+{{verse|chapter=107|verse=10|align=float}}† Moab the potte of my hope. Vpon Idumea I wil extend my shoe: the {{ls}}trangers are made my freindes.
+
+{{verse|chapter=107|verse=11|align=float}}† Who wil conduct me into a fen{{ls}}ed citie? who wil conduct me into Idumea?
+
+{{verse|chapter=107|verse=12|align=float}}† Wilt not thou ô God, which ha{{ls}}t repelled vs, and wilt not thou goeforth ô God in our hoa{{ls}}tes?
+
+{{verse|chapter=107|verse=13|align=float}}† Geue vs helpe out of tribulation: becau{{ls}}e mans {{ls}}aluation is vayne.
+
+{{verse|chapter=107|verse=14|align=float}}† In God we shal doe {{ls}}trength: and he wil bring our enemies to nothing.
+
+<section end="psalms-ch107" /><section begin="psalms-ch108" />{{outside R|{{sc|Chri{{ls}}t}} per{{ls}}ecuted & his enimies punished.}}{{c|{{larger|{{sc|{{Chapter|108|Psalme CVIII.}}}}}}}}
+
+{{c|class=dro-summary|1=''Chri{{ls}}t (by the mouth of Dauid) reque{{ls}}teth of God to be iu{{ls}}tly declared innocent, and his enimies punished,'' 6. ''particularly de{{ls}}cribing Iudas the traitors malice,'' 21. ''and his owne temporal afflictions,'' 26. ''prayeth,'' 30. ''and prai{{ls}}eth God for his deliuerie.''}}
+
+{{verse|chapter=108|verse=1|align=float}}† Vnto the end, a P{{ls}}alme of Dauid.
+
+{{verse|chapter=108|verse=2|align=float}}{{dropinitial|O}} {{sup|∷}} God conceale not my pray{{ls}}e: becau{{ls}}e the mouth of the {{ls}}inner, and the mouth of {{sup|∷}} the deceitful man is open vpon me.
+
+{{sup|∷}} The wordes of Chri{{ls}}t. {{sup|∷}} The Phari{{ls}}ees and Herodians (''Mat.'' 22.) with their mouth acknowleged Chri{{ls}}t a true {{ls}}peaker, and a teacher of the way of God in truth, therby to draw him into danger, and to {{ls}}heede his bloud.
+
+{{verse|chapter=108|verse=3|align=float}}† They {{sup|∷}} haue {{ls}}poken again{{ls}}t me with deceitful tongue, and with wordes of hatred they haue compa{{ls}}{{ls}}ed me: and they haue impugned me without cau{{ls}}e.
+
+{{sup|∷}} At other times they accu{{ls}}ed him of great crimes, la{{ls}}tly of trea{{ls}}on again{{ls}}t Cæ{{ls}}ar.
+
+{{verse|chapter=108|verse=4|align=float}}† For that they should loue me, they backbited me: but I prayed.
+
+{{verse|chapter=108|verse=5|align=float}}† And they {{ls}}et again{{ls}}t me euil thinges for good: and hatred for my loue.
+
+{{verse|chapter=108|verse=6|align=float}}† Appoint {{sup|∷}} a {{ls}}inner ouer him: and {{sup|∷}} let the diuel {{ls}}tand on his righthand.
+
+{{sup|∷}} A prediction that Iudas would not make recour{{ls}}e to anie good coun{{ls}}eller, but complaine of his mi{{ls}}erable tormented con{{ls}}cience to the wicked, who gaue him no comfort at al, {{sup|∷}} and {{ls}}o de{{ls}}paring, the diuel per{{ls}}waded him to hang him{{ls}}elfe.
+{{nop}}<section end="psalms-ch108" /><noinclude>{{continues|When}}
+{{sidenotes end}}</noinclude>
