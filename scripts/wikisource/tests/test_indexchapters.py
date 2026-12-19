@@ -17,3 +17,13 @@ def test_rebuild_never_relists_a_front_matter_page(tmp_path):
     text = "* [[Page:P.pdf/4|Argument]]\n'''Ruth'''\n*: {{smaller|Chapters: [[Page:P.pdf/4|1]]}}"
     new, _ = rebuild(text, 'P.pdf', {'ruth': {'first': 4, 'last': 4}}, tmp_path, {'ruth': 'Ruth'})
     assert '[[Bible (Douay-Rheims Original)/Ruth/Chapter 1|1]]' in new
+
+
+def test_rebuild_finds_chapter_on_shared_previous_page(tmp_path):
+    (tmp_path / '3.wiki').write_text(
+        '<section begin="judges-ch21" />{{Chapter|21|x}}'
+        '<section begin="ruth-ch1" />{{Chapter|1|y}}')
+    (tmp_path / '4.wiki').write_text('{{Chapter|2|z}}')
+    text = "'''Ruth'''\n*: {{smaller|Chapters: }}"
+    new, _ = rebuild(text, 'P.pdf', {'ruth': {'first': 4, 'last': 4}}, tmp_path, {'ruth': 'Ruth'})
+    assert new.endswith('Chapters: [[Page:P.pdf/3|1]] · [[Page:P.pdf/4|2]]}}')

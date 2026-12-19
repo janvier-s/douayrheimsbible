@@ -15,15 +15,31 @@ from . import mainspace, paths, volume
 
 PAGE = 'Page:{title}/{n}'
 SUB = 'Bible (Douay-Rheims Original)/{name}/Chapter {c}'
-ALIAS = {'iob': 'job', 'iosue': 'josue'}
+ALIAS = {'iob': 'job', 'iosue': 'josue', 'isaias': 'isaie', 'ieremie': 'jeremie',
+         'ioel': 'joel', 'ionas': 'jonas'}
 
 
-def chapter_heads(pages, first, last):
-    """{chapter: first page with its {{Chapter|N|…}} heading} for a book's pages."""
+def chapter_heads(pages, first, last, key=None):
+    """{chapter: first page with its {{Chapter|N|…}} heading} for a book's pages.
+
+    A book that starts mid-page has its chapter 1 heading on the previous book's last page
+    (with its own section label, e.g. <section begin="micheas-ch1" />); include that page
+    only when `key` matches its section label."""
     heads = {}
-    for n in range(first, last + 1):
-        for m in re.finditer(r'\{\{Chapter\|(\d+)\|', (pages / f'{n}.wiki').read_text()):
-            heads.setdefault(int(m[1]), n)
+    for n in range(max(1, first - 1), last + 1):
+        path = pages / f'{n}.wiki'
+        if not path.exists():
+            continue
+        text = path.read_text()
+        own = set()
+        if n == first - 1 and key:
+            own = {int(c) for c in re.findall(re.escape(key) + r'-ch(\d+)"', text)}
+        for m in re.finditer(r'\{\{Chapter\|(\d+)\|', text):
+            c = int(m[1])
+            if n == first - 1:
+                if not key or c not in own:
+                    continue
+            heads.setdefault(c, n)
     return heads
 
 
@@ -43,7 +59,7 @@ def rebuild(text, pdf, books, pages, names):
         if 'Chapters:' not in line or cur not in books:
             continue
         b = books[cur]
-        heads = chapter_heads(pages, b['first'], b['last'])
+        heads = chapter_heads(pages, b['first'], b['last'], cur)
         old = {int(c): t for t, c in re.findall(r'\[\[([^|\]]+)\|(\d+)\]\]', line)}
         links = []
         for c in sorted(heads):
