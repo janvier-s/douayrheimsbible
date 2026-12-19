@@ -304,6 +304,11 @@ def check(book, pages_dir, tk_dir=None, strict=False):
     tk = Path(tk_dir) if tk_dir else sources._tk_dir()
     pages = sources.transkribus_pages(book, tk)
     E = [edges(vision_tsv(p['src'], tk)) for p in pages]
+    from .overrides import CATCHWORDS
+    for i, e in enumerate(E):
+        cw_override = CATCHWORDS.get((book, first + i))
+        if e is not None and cw_override is not None:
+            E[i] = {**e, 'catch': cw_override}
     out = []
     for i in range(len(pages) - 1):
         n = first + i

@@ -11,8 +11,17 @@
 	"tk_split": "~/facsimiles/transkribus-ot/split",
 	"xml_gaps_work": "~/facsimiles/xml-gaps-ot",
 	"kraken_alto": "~/facsimiles/kraken-spike/ot2/alto/ot2-{wiki}.xml",
-	"midpage_starts": {},
-	"midpage_resets": [],
+	"midpage_starts": {
+		"846": [1, 4],
+		"858": [1, 9],
+		"862": [1, 5],
+		"866": [1, 2],
+		"1007": [1, 4],
+		"1033": [1, 11]
+	},
+	"midpage_resets": [
+		333, 342, 372, 674, 809, 829, 841, 845, 853, 857, 861, 865, 868, 883, 946, 1006, 1032
+	],
 	"running_overrides": {
 		"4": "4|{{sc|Proemial Annotations}}|",
 		"5": "|{{sc|Vpon the Psalmes.}}|5",

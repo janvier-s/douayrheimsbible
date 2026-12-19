@@ -648,6 +648,7 @@ PAGE_STARTS = {
 CATCHWORDS = {
     # 1610 OT Vol. 2: Vision reads CHAF. on the Commons scan of p. 810 (Kraken: the page ends under the summary)
     ('osee', 810): 'CHAP.',
+    ('ezechiel', 748): 'the',  # Vision misreads the catchword as 'chapters.' (p. 749 opens 'the true ſenſe')
     ('2-machabees', 987): 'gliſh',  # En-gliſh (SPLIT_WORDS)
     # 1609 OT Vol. 1, whole-volume page-break pass (2026-11-28): Vision OCR of each page image, checked on
     # catchword crops of the scans

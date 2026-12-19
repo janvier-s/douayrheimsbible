@@ -107,7 +107,8 @@ def test_1610_tome_2_volume():
     assert vol.name == '1610-douai-ot-vol2' and vol.index_pdf == '1610_Douai_Old_Testament.pdf'
     assert vol.xml_path.name == 'A11777.xml' and vol.tk_dir and vol.tk_split
     assert (vol.printed(15), vol.printed(1004), vol.printed(1006)) == (15, 1004, 1002)
-    assert json.loads((d / 'manifest.json').read_text()) == {}
+    manifest = json.loads((d / 'manifest.json').read_text())
+    assert isinstance(manifest, dict) and manifest.get('267', {}).get('status') == 'posted'
 
 
 def test_load_books_from_a_volume_outside_the_repo(tmp_path):

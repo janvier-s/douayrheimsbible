@@ -1,0 +1,16 @@
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||1005}}</noinclude><section begin="prayer-of-manasses-intro" />{{c|{{|''The prayer of Mana{{ls}}{{ls}}es, vvith the {{ls}}econd & third''}}}}
+{{c|{{|''Bookes of E{{ls}}dras, extant in mo{{ls}}t Latin and vulgare''}}}}
+{{c|{{|''Bibles, are here placed after al the Canonical bookes,''}}}}
+{{c|{{|''of the old Te{{ls}}tament: becau{{ls}}e they are not receiued''}}}}
+{{c|{{|''into the Canon of Diuine Scriptures''}}}}
+{{c|{{|''by the Catholique Church.''}}}}
+{{c|{{x-larger|THE PRAYER OF MANASSES}}}}
+{{c|{{larger|KING OF IVDA, WHEN HE}}}}
+{{c|{{larger|WAS HELD CAPTIVE IN BABYLON.}}}}
+
+<section end="prayer-of-manasses-intro" /><section begin="prayer-of-manasses-ch1" />{{Chapter|1|}}
+
+{{c|class=dro-summary|1=''King of Iuda, when he was held captiue in Babylon.''}}
+
+{{verse|chapter=1|verse=1|align=float}}{{outside L|2. ''Paral.'' 33. ''v.'' 12.}}{{dropinitial|L}}O{{sc|rd}} omnipotent God of our fathers, Abraham, & I{{ls}}aac, and Iacob, and of their iu{{ls}}t {{ls}}ede, {{verse|chapter=1|verse=2|align=float}}† which did{{ls}}t make heauen and earth: with al the ornamentes of them, {{verse|chapter=1|verse=3|align=float}}† which ha{{ls}}t bound the {{ls}}ea with the word of thy precept, which ha{{ls}}t shut vp the depth, and {{ls}}ealed it with thy terrible and laudable name: {{verse|chapter=1|verse=4|align=float}}† whom al thinges dread, & tremble at the countinance of thy powre, {{verse|chapter=1|verse=5|align=float}}† becau{{ls}}e the magnificence of thy glorie is importable, & the wrath of thy threatning vpon {{ls}}inners is intollerable: {{verse|chapter=1|verse=6|align=float}}† but the mercie of thy promi{{ls}}e is infinite and vn{{ls}}earchable: {{verse|chapter=1|verse=7|align=float}}† becau{{ls}}e thou art our Lord, mo{{ls}}t high, benigne, long {{ls}}uffering, and very merciful, and penitent vpon the wickednes of men. Thou Lord according to the multitude of thy goodnes ha{{ls}}t promi{{ls}}ed penance, and remi{{ls}}{{ls}}ion to them that haue {{ls}}inned to thee, and by the multitude of thy mercies thou ha{{ls}}t decreed penance to {{ls}}inners, vnto {{ls}}aluation. {{verse|chapter=1|verse=8|align=float}}† Thou therfore Lord God of the iu{{ls}}t, ha{{ls}}t not appointed penance to the iu{{ls}}t, Abraham, & I{{ls}}aac and Iacob, them that haue not {{ls}}inned to thee, but ha{{ls}}t appointed penance for me a {{ls}}inner: {{verse|chapter=1|verse=9|align=float}}† becau{{ls}}e I haue {{ls}}inned aboue the number of the {{ls}}and of the {{ls}}ea. Myne iniquities Lord be multiplied, mine iniquities be multiplied, and I am not worthie to behold, & looke vpon the height of heauen, for the multitude of mine iniquities. {{verse|chapter=1|verse=10|align=float}}† I am made crooked with manie a band of yron, that I can not lift vp my head, and I haue not re{{ls}}piration: becau{{ls}}e I haue {{ls}}tirred vp thy wrath, and haue done euil before thee: I haue not done thy wil, and thy commandmentes I haue not kept: I haue {{ls}}et vp abominations, and multiplied offen{{ls}}es.<section end="prayer-of-manasses-ch1" /><noinclude>{{continues|And}}
+{{sidenotes end}}</noinclude>
