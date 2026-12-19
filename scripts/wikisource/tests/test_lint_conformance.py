@@ -195,6 +195,7 @@ def test_pipeline_guard_rules(tmp_path):
     assert 'E-longs' in codes(tmp_path, 'Chri{{ls}}t i{{ls}} Gods.')
     assert 'E-longs' in codes(tmp_path, '{{ls}}pake a{{ls}} a dragon.')
     assert 'E-longs' not in codes(tmp_path, 'tran{{ls}}gre{{ls}}{{ls}}eth and is as')
+    assert 'E-longs' not in codes(tmp_path, 'S{{ls}}{{ls}}{{ls}} 746.')  # capital S has no long-s form
     # E-lang: bare Greek / Hebrew / Aramaic outside {{lang|…}}
     assert 'E-lang' in codes(tmp_path, 'in Greeke λόγος here')
     assert 'E-lang' in codes(tmp_path, 'in Hebrue חטאת here')
