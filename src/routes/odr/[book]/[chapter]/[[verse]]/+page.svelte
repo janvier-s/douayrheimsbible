@@ -9,6 +9,7 @@
 
 	let { data }: Props = $props();
 
+	let shareImage = $derived(`https://thedouayrheims.com/images/og/${data.bookMeta.slug}.jpg`);
 	let pageUrl = $derived(
 		`https://thedouayrheims.com/odr/${data.bookMeta.slug}/${data.chapter.chapter}`
 	);
@@ -106,11 +107,11 @@
 	<meta property="og:description" content={shareDesc} />
 	<meta property="og:url" content={shareUrl} />
 	<meta property="og:site_name" content="Douay-Rheims Bible" />
-	<meta property="og:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
+	<meta property="og:image" content={shareImage} />
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:title" content={shareTitle} />
 	<meta name="twitter:description" content={shareDesc} />
-	<meta name="twitter:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
+	<meta name="twitter:image" content={shareImage} />
 	{@html jsonLdTag}
 </svelte:head>
 
