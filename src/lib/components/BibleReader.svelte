@@ -662,6 +662,7 @@
 
 	<!-- Sticky panel on desktop; fixed full-screen slide-up overlay on mobile -->
 	<div
+		inert={$prefs.readingMode !== 'study'}
 		class="shrink-0 flex [overflow:clip]"
 		class:sticky={!mobileStudyMode}
 		style:position={mobileStudyMode ? 'fixed' : undefined}

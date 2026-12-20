@@ -280,6 +280,7 @@
 
 {#if showNav && (prevNav || nextNav)}
 	<nav
+		aria-label="Chapter navigation"
 		class="flex justify-between items-center mb-lg font-ui chapter-quicknav"
 		data-home-pending={!navRevealed}
 	>

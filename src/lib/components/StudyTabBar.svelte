@@ -105,7 +105,7 @@
 	}
 
 	.tab-active {
-		color: var(--color-accent);
+		color: var(--color-accent-text);
 	}
 
 	.tab-slider {

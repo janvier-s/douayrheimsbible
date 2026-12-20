@@ -1779,7 +1779,7 @@
 		padding-bottom: 15px;
 		border-bottom: 1px solid var(--color-border);
 		font-weight: 400;
-		color: var(--color-accent);
+		color: var(--color-accent-text);
 		margin-bottom: 20px;
 	}
 
