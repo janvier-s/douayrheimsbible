@@ -529,7 +529,7 @@
 		align-items: center;
 		gap: 8px;
 		padding: 11px 20px;
-		background: var(--color-accent);
+		background: var(--color-accent-fill, var(--color-accent));
 		color: #fff;
 		text-decoration: none;
 		font-family: var(--font-ui);
@@ -545,7 +545,7 @@
 	}
 
 	.prose-body :global(.cta-btn:hover) {
-		background: color-mix(in srgb, var(--color-accent) 82%, black);
+		background: color-mix(in srgb, var(--color-accent-fill, var(--color-accent)) 82%, black);
 		color: #fff;
 		text-decoration: none;
 	}

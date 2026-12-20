@@ -224,8 +224,13 @@
 	}
 
 	.article-link--planned {
-		opacity: 0.45;
 		cursor: default;
+	}
+
+	/* Not yet written: quieter, but still readable (opacity would drop it below 4.5:1). */
+	.article-link--planned .article-title {
+		color: var(--color-subtle);
+		font-weight: 600;
 	}
 
 	.article-title {

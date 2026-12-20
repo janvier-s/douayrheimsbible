@@ -289,6 +289,9 @@
 			{#if content.subtitle}
 				<p class="ref-page-subtitle">{content.subtitle}</p>
 			{/if}
+		{:else}
+			<!-- The title page is typeset as the book's own title page; keep a heading for outline and SEO. -->
+			<h1 class="sr-only">{article.title}</h1>
 		{/if}
 		<div class="ref-rule"></div>
 	</header>
@@ -1154,7 +1157,7 @@
 		display: inline-flex;
 		align-items: center;
 		padding: 13px 32px;
-		background: var(--color-accent);
+		background: var(--color-accent-fill, var(--color-accent));
 		color: #fff;
 		text-decoration: none;
 		font-family: var(--font-ui);
@@ -1167,7 +1170,7 @@
 	}
 
 	.ref-cta-btn:hover {
-		background: color-mix(in srgb, var(--color-accent) 82%, black);
+		background: color-mix(in srgb, var(--color-accent-fill, var(--color-accent)) 82%, black);
 	}
 
 	.ref-article-nav-arrow {

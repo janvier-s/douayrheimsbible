@@ -536,7 +536,7 @@
 
 	.mark-odr {
 		background: color-mix(in srgb, var(--color-accent) 18%, transparent);
-		color: var(--color-accent-text);
+		color: var(--color-text);
 		font-weight: 600;
 		padding: 0 2px;
 		border-radius: 2px;
