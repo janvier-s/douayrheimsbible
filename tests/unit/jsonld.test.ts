@@ -35,7 +35,11 @@ describe('jsonld helpers', () => {
 		});
 		expect(a.author.name).toBeTruthy();
 		expect(a.publisher.logo.url).toContain('favicon');
-		expect(a.dateModified).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+		expect(a.dateModified).toMatch(/^\d{4}-\d{2}-\d{2}T00:00:00Z$/);
+		expect(
+			articleNode({ headline: 'h', description: 'd', url: 'u', datePublished: '2026-03-27' })
+				.datePublished
+		).toBe('2026-03-27T00:00:00Z');
 		expect(a.isPartOf).toMatchObject({ '@id': BOOK_ID, name: 'The Douay-Rheims Bible' });
 	});
 });

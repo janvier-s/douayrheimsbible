@@ -11,6 +11,11 @@ export const BOOK_ID = `${SITE}/#douay-rheims-bible`;
 /** When the site's text/content last changed. Also the sitemap <lastmod> for content pages. */
 export const CONTENT_DATE = '2026-05-18';
 
+/** Google's Article validation wants a full ISO 8601 datetime with a timezone, not a bare date. */
+export function isoDateTime(date: string): string {
+	return /^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T00:00:00Z` : date;
+}
+
 export interface Crumb {
 	name: string;
 	/** Absolute URL. */
@@ -100,8 +105,8 @@ export function articleNode(o: ArticleOptions) {
 		description: o.description,
 		url: o.url,
 		image: o.image ?? OG_IMAGE,
-		...(o.datePublished ? { datePublished: o.datePublished } : {}),
-		dateModified: o.dateModified ?? CONTENT_DATE,
+		...(o.datePublished ? { datePublished: isoDateTime(o.datePublished) } : {}),
+		dateModified: isoDateTime(o.dateModified ?? CONTENT_DATE),
 		author: { '@type': 'Organization', name: SITE_NAME, url: SITE },
 		publisher: PUBLISHER,
 		...(o.partOfBible ? { isPartOf: BIBLE_WORK_REF } : {}),
