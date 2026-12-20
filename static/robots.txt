@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 # /data/ must stay crawlable: pages fetch it while rendering. It is noindexed via _headers.
-Disallow: /search?
+# /search?q=… is crawlable on purpose: Google must fetch it to see its noindex meta tag.
 
 Sitemap: https://thedouayrheims.com/sitemap.xml

@@ -1,6 +1,7 @@
 import { ALL_BOOKS } from '$lib/data/books';
 import { TRANSLATION_CONFIGS } from '$lib/data/reference';
 import { CONTENT_DATE } from '$lib/seo/jsonld';
+import odrLastmod from '$lib/seo/odr-lastmod.json';
 import fathersManifest from '../../../static/data/fathers/manifest.json';
 
 // Translation prefixes with live data — all books (OT + NT)
@@ -31,7 +32,12 @@ export function GET() {
 		for (const book of ALL_BOOKS) {
 			if (book.navSkip && !TRANSLATIONS_WITH_APPENDIX.has(prefix)) continue;
 			for (let ch = 1; ch <= book.chapters; ch++) {
-				urls.push(entry(`/${prefix}/${book.slug}/${ch}`, priority, 'yearly', DATE_BIBLE_TEXT));
+				// ODR has per-book dates from git (scripts/build-sitemap-lastmod.ts); the rest share one.
+				const lastmod =
+					prefix === 'odr'
+						? ((odrLastmod as Record<string, string>)[book.slug] ?? DATE_BIBLE_TEXT)
+						: DATE_BIBLE_TEXT;
+				urls.push(entry(`/${prefix}/${book.slug}/${ch}`, priority, 'yearly', lastmod));
 			}
 		}
 	}
