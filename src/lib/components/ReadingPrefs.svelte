@@ -430,7 +430,7 @@
 						class="accent-accent"
 					/>
 					<SettingHint
-						text="Shows the animated welcome page when you open the site, instead of jumping straight to Genesis 1."
+						text="Shows the animated welcome page when you open the site, instead of jumping straight to where you left off."
 					>
 						<span>Show intro page</span>
 					</SettingHint>
@@ -539,6 +539,14 @@
 					</div>
 				</div>
 			{/if}
+
+			<button
+				type="button"
+				class="w-full py-xs border border-border rounded-sm text-xs text-foreground hover:text-accent transition-colors duration-fast"
+				onclick={() => window.print()}
+			>
+				Print or save as PDF
+			</button>
 		</div>
 	{/if}
 
