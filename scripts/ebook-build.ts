@@ -201,7 +201,7 @@ export async function buildEbooks(
 	const tag = `${editionName}-${layout}`;
 	try {
 		const cover = join(work, 'cover.jpg');
-		await makeCover(join(root, 'static', 'images', 'dr-1582-rheims.webp'), cover);
+		await makeCover(join(root, 'static', 'images', 'rheims-1582-title-800.webp'), cover);
 		const css = join(root, 'scripts', 'assets', 'epub.css');
 		copyFileSync(join(root, 'scripts', 'assets', 'odr.css'), join(work, 'odr.css'));
 		const template = join(root, 'scripts', 'assets', 'odr.html');
