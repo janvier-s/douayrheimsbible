@@ -1,5 +1,6 @@
 import { ALL_BOOKS } from '$lib/data/books';
 import { TRANSLATION_CONFIGS } from '$lib/data/reference';
+import { CONTENT_DATE } from '$lib/seo/jsonld';
 import fathersManifest from '../../../static/data/fathers/manifest.json';
 
 // Translation prefixes with live data — all books (OT + NT)
@@ -12,8 +13,8 @@ const LIVE_TRANSLATIONS_NT_ONLY = ['conf'] as const;
 const SITE = 'https://thedouayrheims.com';
 
 // Static content published / last significantly updated
-const DATE_BIBLE_TEXT = '2026-05-18';
-const DATE_CONTENT = '2026-05-18';
+const DATE_BIBLE_TEXT = CONTENT_DATE;
+const DATE_CONTENT = CONTENT_DATE;
 const DATE_TODAY = new Date().toISOString().slice(0, 10);
 
 export const prerender = true;

@@ -36,7 +36,7 @@
 <ProseLayout
 	title="From the Authentic Latin to the Original Tongues"
 	subtitle="How the Church moved, over four centuries, from requiring the Vulgate as the basis for all translation to mandating direct use of the Hebrew and Greek originals."
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 	faqItems={FAQ}
 >
 	<h2>What Trent Actually Said</h2>

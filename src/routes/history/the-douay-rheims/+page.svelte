@@ -41,7 +41,7 @@
 	title="About the Douay-Rheims Bible"
 	subtitle="The first complete English Catholic translation of Sacred Scripture, rendered faithfully from the Latin Vulgate by English scholars in exile."
 	faqItems={ABOUT_FAQ}
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 >
 	<h2>What Is the Douay-Rheims Bible?</h2>
 

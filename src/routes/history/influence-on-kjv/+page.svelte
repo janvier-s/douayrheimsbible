@@ -36,7 +36,7 @@
 <ProseLayout
 	title="How the Douay-Rheims Shaped the King James Bible"
 	subtitle="The specific debt the King James Version owes to the Catholic Bible, in phrases, in vocabulary, and in scholarly precision."
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 	faqItems={FAQ}
 >
 	<h2>How the KJV Translators Accessed the Rheims Text</h2>

@@ -8,6 +8,7 @@
 	import { parseOsis } from '$lib/search/osis';
 	import type { OsisRange } from '$lib/search/osis';
 	import { allcapsToSmallcaps } from '$lib/utils/text';
+	import { SITE, articleNode, jsonLdScript } from '$lib/seo/jsonld';
 
 	interface Props {
 		data: PageData;
@@ -244,6 +245,24 @@
 			`the ${data.config.label} (${data.config.year})`;
 		return `${desc} Read it online, as reproduced in ${where}.`;
 	});
+	let jsonLd = $derived(
+		jsonLdScript(
+			articleNode({
+				headline: data.article.title,
+				description: pageDesc,
+				url: `${SITE}/reference/${data.translation}/${data.article.section}/${data.article.slug}`,
+				breadcrumb: [
+					{ name: 'Home', item: `${SITE}/` },
+					{ name: 'Reference Material', item: `${SITE}/reference` },
+					{ name: data.config.label, item: `${SITE}/reference/${data.config.id}` },
+					{
+						name: data.article.title,
+						item: `${SITE}/reference/${data.translation}/${data.article.section}/${data.article.slug}`
+					}
+				]
+			})
+		)
+	);
 </script>
 
 <svelte:head>
@@ -253,6 +272,7 @@
 		rel="canonical"
 		href="https://thedouayrheims.com/reference/{translation}/{section}/{article.slug}"
 	/>
+	{@html jsonLd}
 </svelte:head>
 
 <main

@@ -3,6 +3,7 @@
 	import { page } from '$app/stores';
 	import { browser } from '$app/environment';
 	import { prefs } from '$lib/stores/prefs';
+	import { SITE, articleNode, breadcrumbList, jsonLdScript } from '$lib/seo/jsonld';
 
 	interface Props {
 		title: string;
@@ -23,8 +24,6 @@
 		navItems = undefined,
 		children
 	}: Props = $props();
-
-	const SITE = 'https://thedouayrheims.com';
 
 	const PATH_LABELS: Record<string, string> = {
 		about: 'About',
@@ -69,46 +68,9 @@
 		})()
 	);
 
-	const scriptOpen = '<' + 'script type="application/ld+json">';
-	const scriptClose = '</' + 'script>';
-
-	let articleSchema = $derived({
-		'@context': 'https://schema.org',
-		'@type': 'Article',
-		headline: title,
-		description: subtitle || title,
-		url: canonicalUrl,
-		image: ogImage,
-		...(datePublished ? { datePublished } : {}),
-		author: {
-			'@type': 'Organization',
-			name: 'Douay-Rheims Bible',
-			url: SITE
-		},
-		publisher: {
-			'@type': 'Organization',
-			name: 'Douay-Rheims Bible',
-			url: SITE,
-			logo: { '@type': 'ImageObject', url: SITE + '/favicon-96x96.png' }
-		},
-		isPartOf: { '@type': 'WebSite', name: 'Douay-Rheims Bible', url: SITE }
-	});
-
-	let breadcrumbSchema = $derived({
-		'@context': 'https://schema.org',
-		'@type': 'BreadcrumbList',
-		itemListElement: breadcrumbItems.map((item, i) => ({
-			'@type': 'ListItem',
-			position: i + 1,
-			name: item.name,
-			item: item.item
-		}))
-	});
-
 	let faqSchema = $derived(
 		faqItems.length > 0
 			? {
-					'@context': 'https://schema.org',
 					'@type': 'FAQPage',
 					mainEntity: faqItems.map(({ q, a }) => ({
 						'@type': 'Question',
@@ -120,13 +82,19 @@
 	);
 
 	let jsonLdHtml = $derived(
-		scriptOpen +
-			JSON.stringify(articleSchema) +
-			scriptClose +
-			scriptOpen +
-			JSON.stringify(breadcrumbSchema) +
-			scriptClose +
-			(faqSchema ? scriptOpen + JSON.stringify(faqSchema) + scriptClose : '')
+		[
+			jsonLdScript(
+				articleNode({
+					headline: title,
+					description: subtitle || title,
+					url: canonicalUrl,
+					image: ogImage,
+					datePublished
+				})
+			),
+			jsonLdScript(breadcrumbList(breadcrumbItems)),
+			faqSchema ? jsonLdScript(faqSchema) : ''
+		].join('')
 	);
 
 	const NAV_ARTICLES = [

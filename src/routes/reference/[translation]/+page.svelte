@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import { TRANSLATION_CONFIGS } from '$lib/data/reference';
+	import { SITE, breadcrumbList, jsonLdScript } from '$lib/seo/jsonld';
 
 	interface Props {
 		data: PageData;
@@ -25,12 +26,23 @@
 	);
 
 	let allTranslations = TRANSLATION_CONFIGS;
+
+	let jsonLd = $derived(
+		jsonLdScript(
+			breadcrumbList([
+				{ name: 'Home', item: `${SITE}/` },
+				{ name: 'Reference Material', item: `${SITE}/reference` },
+				{ name: config.label, item: `${SITE}/reference/${config.id}` }
+			])
+		)
+	);
 </script>
 
 <svelte:head>
 	<title>{config.label}: Reference Material</title>
 	<meta name="description" content={config.desc} />
 	<link rel="canonical" href="https://thedouayrheims.com/reference/{config.id}" />
+	{@html jsonLd}
 </svelte:head>
 
 <main id="main-content" class="ref-index">

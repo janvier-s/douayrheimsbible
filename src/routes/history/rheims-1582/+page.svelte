@@ -37,7 +37,7 @@
 	title="Published in a Time of Crisis"
 	subtitle="The political world that greeted the Rheims New Testament in 1582, and the Protestant refutation that spread it further than its authors could have imagined."
 	faqItems={FAQ}
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 >
 	<h2>England in 1582</h2>
 

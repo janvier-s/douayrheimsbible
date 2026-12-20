@@ -39,7 +39,7 @@
 <ProseLayout
 	title="After Challoner: A Bible in Dispute"
 	subtitle="The proliferation of competing editions after Challoner, and why Cardinal Wiseman declared the name Douay-Rheims an abuse of terms."
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 	faqItems={FAQ}
 >
 	<h2>Multiple Editions, No Single Text</h2>

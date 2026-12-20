@@ -54,7 +54,7 @@
 	title="The Challoner Revision"
 	subtitle="How Bishop Richard Challoner transformed the Douay-Rheims Bible in the eighteenth century, and why the distinction between the original and the revision matters."
 	faqItems={FAQ}
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 >
 	<h2>Bishop Richard Challoner</h2>
 

@@ -41,7 +41,7 @@
 	title="Born in Exile: The Origins of the Douay-Rheims Bible"
 	subtitle="How a community of English Catholic exiles, driven from their homeland by persecution, produced the first complete English Catholic translation of Sacred Scripture."
 	faqItems={ORIGINS_FAQ}
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 >
 	<h2>The English Reformation</h2>
 

@@ -36,7 +36,7 @@
 <ProseLayout
 	title="A Bible Forbidden to Its Own Readers"
 	subtitle="Catholics who produced the English New Testament at Rheims were forbidden to read it without a special license. The history of the Church's restrictions on vernacular Scripture, and the theology that lay behind them."
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 	faqItems={FAQ}
 >
 	<h2>Two Prohibitions</h2>

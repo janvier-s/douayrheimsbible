@@ -1,5 +1,13 @@
 <script lang="ts">
 	import { TRANSLATION_CONFIGS } from '$lib/data/reference';
+	import { SITE, breadcrumbList, jsonLdScript } from '$lib/seo/jsonld';
+
+	const jsonLd = jsonLdScript(
+		breadcrumbList([
+			{ name: 'Home', item: `${SITE}/` },
+			{ name: 'Reference Material', item: `${SITE}/reference` }
+		])
+	);
 </script>
 
 <svelte:head>
@@ -9,6 +17,7 @@
 		content="Front and back matter from Catholic Bible translations: prefaces, approvals, historical tables, glossaries, scholarly articles, and liturgical calendars."
 	/>
 	<link rel="canonical" href="https://thedouayrheims.com/reference" />
+	{@html jsonLd}
 </svelte:head>
 
 <main id="main-content" class="ref-index">

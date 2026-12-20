@@ -1,10 +1,23 @@
 <script lang="ts">
 	import type { PageData } from './$types';
+	import { SITE, breadcrumbList, jsonLdScript } from '$lib/seo/jsonld';
 	interface Props {
 		data: PageData;
 	}
 
 	let { data }: Props = $props();
+
+	let jsonLd = $derived(
+		jsonLdScript(
+			breadcrumbList([
+				{ name: 'Home', item: `${SITE}/` },
+				{
+					name: data.label,
+					item: `${SITE}/books/${data.testament === 'OT' ? 'old-testament' : 'new-testament'}`
+				}
+			])
+		)
+	);
 </script>
 
 <svelte:head>
@@ -20,6 +33,7 @@
 			? 'old-testament'
 			: 'new-testament'}"
 	/>
+	{@html jsonLd}
 </svelte:head>
 
 <main id="main-content" class="max-w-[750px] mx-auto px-md pt-[40px] pb-xl font-ui">

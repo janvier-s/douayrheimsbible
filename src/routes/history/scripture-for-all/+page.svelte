@@ -40,7 +40,7 @@
 	title="A Bible Open to All"
 	subtitle="How the Catholic Church encourages all the faithful to read Scripture, and the guidance it offers for reading well."
 	faqItems={FAQ}
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 >
 	<h2>From Caution to Invitation</h2>
 

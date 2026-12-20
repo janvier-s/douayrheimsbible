@@ -15,6 +15,7 @@
 	import PageFooter from '$lib/components/PageFooter.svelte';
 	import { fade } from 'svelte/transition';
 	import { stripTags, allcapsToSmallcaps } from '$lib/utils/text';
+	import { breadcrumbList, chapterCrumbs, jsonLdScript } from '$lib/seo/jsonld';
 
 	interface Props {
 		data: PageData;
@@ -42,6 +43,12 @@
 	});
 
 	let { bookMeta, chapter, rows, redivided, verseMaps, kjvPsalmLabel } = $derived(data);
+
+	let jsonLd = $derived(
+		jsonLdScript(
+			breadcrumbList(chapterCrumbs('compare', bookMeta.slug, bookMeta.odrName, chapter.chapter))
+		)
+	);
 
 	let prevChapter = $derived(chapter.chapter > 1 ? chapter.chapter - 1 : null);
 	let nextChapter = $derived(chapter.chapter < bookMeta.chapters ? chapter.chapter + 1 : null);
@@ -134,6 +141,7 @@
 		rel="canonical"
 		href="https://thedouayrheims.com/compare/{bookMeta.slug}/{chapter.chapter}"
 	/>
+	{@html jsonLd}
 	<meta property="og:type" content="article" />
 	<meta property="og:title" content="{bookMeta.odrName} {chapter.chapter} · Compare Translations" />
 	<meta

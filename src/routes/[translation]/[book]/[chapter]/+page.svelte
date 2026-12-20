@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { PageData } from './$types';
+	import { articleNode, chapterCrumbs, jsonLdScript } from '$lib/seo/jsonld';
 	import BibleReader from '$lib/components/BibleReader.svelte';
 	import { prefs } from '$lib/stores/prefs';
 
@@ -36,38 +37,23 @@
 			: `${SITE}/${data.translationId}/${data.bookMeta.slug}/1`
 	);
 
-	const scriptOpen = '<' + 'script type="application/ld+json">';
-	const scriptClose = '</' + 'script>';
-	const bookId = SITE + '/#douay-rheims-bible';
 	let jsonLdTag = $derived(
 		data.chapter && !data.ntOnly
-			? `${scriptOpen}${JSON.stringify({
-					'@context': 'https://schema.org',
-					'@type': 'Article',
-					headline: pageTitle,
-					description: pageDesc,
-					url: pageUrl,
-					image: OG_IMAGE,
-					isPartOf: { '@id': bookId },
-					breadcrumb: {
-						'@type': 'BreadcrumbList',
-						itemListElement: [
-							{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' },
-							{
-								'@type': 'ListItem',
-								position: 2,
-								name: data.bookMeta.odrName,
-								item: `${SITE}/${data.translationId}/${data.bookMeta.slug}/1`
-							},
-							{
-								'@type': 'ListItem',
-								position: 3,
-								name: `Chapter ${data.chapter.chapter}`,
-								item: pageUrl
-							}
-						]
-					}
-				})}${scriptClose}`
+			? jsonLdScript(
+					articleNode({
+						headline: pageTitle,
+						description: pageDesc,
+						url: pageUrl,
+						image: OG_IMAGE,
+						partOfBible: true,
+						breadcrumb: chapterCrumbs(
+							data.translationId,
+							data.bookMeta.slug,
+							data.bookMeta.odrName,
+							data.chapter.chapter
+						)
+					})
+				)
 			: ''
 	);
 </script>

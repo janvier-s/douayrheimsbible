@@ -36,7 +36,7 @@
 <ProseLayout
 	title="A Bible of Arguments: The Annotations"
 	subtitle="The notes that accompanied the Rheims New Testament were a sustained, scholarly engagement with Protestant readings of Scripture, and they changed everything about how the book was received."
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 	faqItems={FAQ}
 >
 	<h2>The Notes as Purpose</h2>

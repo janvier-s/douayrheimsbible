@@ -39,7 +39,7 @@
 <ProseLayout
 	title="The Douay-Rheims in America"
 	subtitle="From Maryland in 1634 to the Catholic communities of the nineteenth century, how this Bible crossed the Atlantic and took root in a new world."
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 	faqItems={FAQ}
 >
 	<h2>Maryland, 1634</h2>

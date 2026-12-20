@@ -36,7 +36,7 @@
 <ProseLayout
 	title="A Translation from the Authentic Latin"
 	subtitle="Why the Douay-Rheims translators chose Saint Jerome's Vulgate over the original Greek and Hebrew, and what their fierce fidelity to that choice gave and cost them."
-	datePublished="2024-01-01"
+	datePublished="2026-03-27"
 	faqItems={FAQ}
 >
 	<h2>The Choice That Defined the Translation</h2>
