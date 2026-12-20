@@ -15,7 +15,7 @@
 	);
 
 	const SITE = 'https://thedouayrheims.com';
-	const OG_IMAGE = SITE + '/images/dr-1582-rheims.webp';
+	const OG_IMAGE = SITE + '/images/og-douay-rheims.jpg';
 
 	let pageTitle = $derived(
 		`${data.bookMeta.odrName} ${data.chapter?.chapter ?? ''} in the ${data.seoName ?? data.translationLabel}`

@@ -201,7 +201,7 @@
 		content="The first complete English Catholic translation of Sacred Scripture, faithfully rendered from the Latin Vulgate. Read the original pre-Challoner text online."
 	/>
 	<meta property="og:url" content="https://thedouayrheims.com/" />
-	<meta property="og:image" content="https://thedouayrheims.com/images/dr-1582-rheims.webp" />
+	<meta property="og:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
 	<meta property="og:site_name" content="Original Douay-Rheims Bible" />
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta
@@ -212,7 +212,7 @@
 		name="twitter:description"
 		content="The first complete English Catholic translation of Sacred Scripture, faithfully rendered from the Latin Vulgate. Read the original pre-Challoner text online."
 	/>
-	<meta name="twitter:image" content="https://thedouayrheims.com/images/dr-1582-rheims.webp" />
+	<meta name="twitter:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
 	{@html websiteSchema}
 </svelte:head>
 

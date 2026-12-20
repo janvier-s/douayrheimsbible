@@ -18,7 +18,7 @@
 	let {
 		title,
 		subtitle = '',
-		ogImage = 'https://thedouayrheims.com/images/dr-1582-rheims.webp',
+		ogImage = 'https://thedouayrheims.com/images/og-douay-rheims.jpg',
 		datePublished = undefined,
 		faqItems = [],
 		navItems = undefined,

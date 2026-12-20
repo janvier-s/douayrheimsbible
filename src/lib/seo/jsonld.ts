@@ -5,7 +5,7 @@
 
 export const SITE = 'https://thedouayrheims.com';
 export const SITE_NAME = 'Douay-Rheims Bible';
-export const OG_IMAGE = `${SITE}/images/dr-1582-rheims.webp`;
+export const OG_IMAGE = `${SITE}/images/og-douay-rheims.jpg`;
 export const BOOK_ID = `${SITE}/#douay-rheims-bible`;
 
 /** When the site's text/content last changed. Also the sitemap <lastmod> for content pages. */

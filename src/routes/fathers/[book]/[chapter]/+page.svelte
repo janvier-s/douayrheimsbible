@@ -13,7 +13,7 @@
 	let { data }: Props = $props();
 
 	const SITE = 'https://thedouayrheims.com';
-	const OG_IMAGE = SITE + '/images/dr-1582-rheims.webp';
+	const OG_IMAGE = SITE + '/images/og-douay-rheims.jpg';
 
 	let refName = $derived(chapterRefBookName(data.bookMeta.slug, data.bookMeta.odrName));
 	let pageTitle = $derived(`${refName} ${data.chapter.chapter} according to the Church Fathers`);

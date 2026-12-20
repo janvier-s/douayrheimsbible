@@ -153,7 +153,7 @@
 		content="https://thedouayrheims.com/compare/{bookMeta.slug}/{chapter.chapter}"
 	/>
 	<meta property="og:site_name" content="Douay-Rheims Bible" />
-	<meta property="og:image" content="https://thedouayrheims.com/images/dr-1582-rheims.webp" />
+	<meta property="og:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta
 		name="twitter:title"
@@ -163,7 +163,7 @@
 		name="twitter:description"
 		content="Compare {bookMeta.odrName} Chapter {chapter.chapter} across multiple Bible translations."
 	/>
-	<meta name="twitter:image" content="https://thedouayrheims.com/images/dr-1582-rheims.webp" />
+	<meta name="twitter:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
 </svelte:head>
 
 <CompareBar {bookMeta} chapterNum={chapter.chapter} />
