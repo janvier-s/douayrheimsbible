@@ -180,10 +180,10 @@
 </script>
 
 <svelte:head>
-	<title>The Original Pre-Challoner Douay-Rheims Bible, 1582–1610</title>
+	<title>Douay-Rheims Bible Online · Original 1582–1610 Text</title>
 	<meta
 		name="description"
-		content="Read the Original Douay-Rheims Bible online · the first complete English Catholic translation from the Latin Vulgate, 1582–1610. Compare translations, search Scripture, and explore the original pre-Challoner text."
+		content="Read the Douay-Rheims Bible online free: the original pre-Challoner text (1582–1610), the first complete English Catholic Bible from the Latin Vulgate. Search, compare translations, or download the PDF."
 	/>
 	<link rel="canonical" href="https://thedouayrheims.com/" />
 	<meta property="og:type" content="website" />

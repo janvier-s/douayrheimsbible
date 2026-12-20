@@ -4,10 +4,10 @@
 </script>
 
 <svelte:head>
-	<title>Downloads · The Original Douay-Rheims Bible</title>
+	<title>Douay-Rheims Bible PDF Download · Original 1582–1610 Text</title>
 	<meta
 		name="description"
-		content="Download the Original Douay-Rheims Bible as structured JSON, USFM, Markdown, plain text, CSV, SQLite, or PDF. All files are public domain under CC0 1.0."
+		content="Free Douay-Rheims Bible PDF download of the original 1582–1610 text, plus JSON, USFM, Markdown, plain text, CSV and SQLite. All files are public domain (CC0 1.0)."
 	/>
 	<link rel="canonical" href="https://thedouayrheims.com/download" />
 </svelte:head>
