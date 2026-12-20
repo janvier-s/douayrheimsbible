@@ -12,7 +12,7 @@
 
 <section end="psalms-ch105" /><section begin="psalms-ch106" />{{outside R|{{sc|God'{{ls}}}} perpetual prouidence towards al men.}}{{c|{{larger|{{sc|{{Chapter|106|Psalme CVI.}}}}}}}}
 
-{{c|class=dro-summary|1=''Againe the P{{ls}}almi{{ls}}t inuiteth al men to render thankes to God for their deliuerie from dangers, or euils in general:'' 4. ''particularly from dangers in iorney,'' 10. ''in pri{{ls}}on, or captiuitie,'' 17. ''in {{ls}}icknes {{ls}}piritual and corporal,'' 23. ''in nauigation,'' 33. ''de{{ls}}cribing the changeable course of thinges in this world,'' 38. ''e{{ls}}pecially of mens {{ls}}tates,'' 42. ''for al which the iu{{ls}}t wil prai{{ls}}e God.''}}
+{{c|class=dro-summary|1=''Againe the P{{ls}}almi{{ls}}t inuiteth al men to render thankes to God for their deliuerie from dangers, or euils in general:'' 4. ''particularly from dangers in iorney,'' 10. ''in pri{{ls}}on, or captiuitie,'' 17. ''in {{ls}}icknes {{ls}}piritual and corporal,'' 23. ''in nauigation,'' 33. ''de{{ls}}cribing the changeable cour{{ls}}e of thinges in this world,'' 38. ''e{{ls}}pecially of mens {{ls}}tates,'' 42. ''for al which the iu{{ls}}t wil prai{{ls}}e God.''}}
 
 {{verse|chapter=106|verse=1|align=float}}† Alleluia.
 

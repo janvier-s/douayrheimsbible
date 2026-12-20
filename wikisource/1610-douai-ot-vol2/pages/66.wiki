@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|66|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch31" />is {{ls}}atisfactorie for the paine due for {{ls}}innes, and{{outside L|After remi{{ls}}{{ls}}ion it is {{ls}}atisfactorie and meritorious.}} meritorious of glorie. According as S. Augu{{ls}}tin here teacheth {{ls}}aying Good (or meritorious) workes goe not before faith, and remi{{ls}}{{ls}}ion, but folow the {{ls}}ame.
 
-<section end="psalms-ch31" /><section begin="psalms-ch32" />{{outside L|{{sc|The}} perfection of God's workes de{{ls}}cribed.}}{{c|{{larger|{{sc|{{Chapter|32|Psalme XXXII.}}}}}}}}
+<section end="psalms-ch31" /><section begin="psalms-ch32" />{{outside L|{{sc|The}} perfectiō of God's workes de{{ls}}cribed.}}{{c|{{larger|{{sc|{{Chapter|32|Psalme XXXII.}}}}}}}}
 
 {{c|class=dro-summary|1=''The prophet exhorteth to prai{{ls}}e God,'' 4. ''de{{ls}}cribing his powre, prouidence, mercie, and wi{{ls}}dom.'' 16. ''no {{ls}}aluation but by him.'' 20. ''and therfore prayeth for his helpe.''}}
 

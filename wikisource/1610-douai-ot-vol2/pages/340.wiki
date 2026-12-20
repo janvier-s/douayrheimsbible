@@ -4,7 +4,7 @@
 
 {{verse|chapter=6|verse=2|align=float}}† I to my beloued, and my beloued to me, who feedeth among the lilies.
 
-{{verse|chapter=6|verse=3|align=float}}† {{sup|∷}} {{outside L|∷ Chri{{ls}}t againe commendeth his Church, wel compo{{ls}}ed of di{{ls}}tinct orders ({{ls}}ome gouerning, {{ls}}ome retired in cloi{{ls}}ters from this world, the re{{ls}}t al{{ls}}o exerci{{ls}}ing workes of mercie, in the trubles of this life) al together making a complete armie, terrible to al enimies.}} Thou art fayre ô my loue, {{ls}}weete, and comelie as Hieru{{ls}}alem: terrible as the armie of a campe {{ls}}et in aray.
+{{verse|chapter=6|verse=3|align=float}}† {{sup|∷}} {{outside L|∷ Chri{{ls}}t againe commendeth his Church, wel compo{{ls}}ed of di{{ls}}tinct orders ({{ls}}ome gouerning, {{ls}}ome retired in cloi{{ls}}ters from this world, the re{{ls}}t al{{ls}}o exerci{{ls}}ing vvorkes of mercie, in the trubles of this life) al together making a complete armie, terrible to al enimies.}} Thou art fayre ô my loue, {{ls}}weete, and comelie as Hieru{{ls}}alem: terrible as the armie of a campe {{ls}}et in aray.
 
 {{verse|chapter=6|verse=4|align=float}}† {{sup|∷}} {{outside L|∷ The more anie contemplate Gods Maie{{ls}}tie, the better they perceiue that he is incomprehen{{ls}}ible.}} Turne away thine eies from me, becau{{ls}}e they haue made me flee away. Thy heares as a flocke of goates, which haue appeared from Galaad.
 
@@ -26,7 +26,7 @@
 
 <section end="canticle-of-canticles-ch6" /><section begin="canticle-of-canticles-ch7" />{{c|{{larger|{{sc|{{Chapter|7|Chap. VII.}}}}}}}}
 
-{{verse|chapter=7|verse=1|align=float}}{{outside L|∷ Chri{{ls}}t interpo{{ls}}eth his commendation of the Ievves, who at la{{ls}}t shal returne to him vvith great feruoure of faith and deuotion.}}{{dropinitial|V}}V{{sc|hat}} {{sup|∷}} shalt thou {{ls}}ee in the Sulamite{{ls}}{{ls}}e but the companies of campes? How beautiful are thy pa{{ls}}es in shoes, ô princes daughter! {{sup|∷}} {{outside L|∷ And {{ls}}o iointly prai{{ls}}eth his Church con{{ls}}i{{ls}}ting of both peoples.}} the ioyntes of thy thighes are as iewels, that are made by the hand of the artificer.
+{{verse|chapter=7|verse=1|align=float}}{{outside L|∷ Chri{{ls}}t interpo{{ls}}eth his commendation of the Ievves, vvho at la{{ls}}t shal returne to him vvith great feruoure of faith and deuotion.}}{{dropinitial|V}}V{{sc|hat}} {{sup|∷}} shalt thou {{ls}}ee in the Sulamite{{ls}}{{ls}}e but the companies of campes? How beautiful are thy pa{{ls}}es in shoes, ô princes daughter! {{sup|∷}} {{outside L|∷ And {{ls}}o iointly prai{{ls}}eth his Church con{{ls}}i{{ls}}ting of both peoples.}} the ioyntes of thy thighes are as iewels, that are made by the hand of the artificer.
 
 {{verse|chapter=7|verse=2|align=float}}† Thy nauel as à round bowle, neuer wanting cuppes. Thy bellie as an heape of wheate, compa{{ls}}{{ls}}ed about with lilies.
 

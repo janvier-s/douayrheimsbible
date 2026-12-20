@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|103}}</noinclude><section begin="psalms-ch52" />{{outside R|{{sc|The}} general Iudgement.}}{{c|{{larger|{{sc|{{Chapter|52|Psalme LII.}}}}}}}}
 
-{{c|class=dro-summary|1=''As in the thirtenth P{{ls}}alme, Chri{{ls}}ts Incarnation is prophecied, after that {{ls}}inne abunded in the world: {{ls}}o here is foreshewed that after general wickednes,'' 5. ''Christ wil come to iudge the bad,'' 7. ''and deliuer the good.''}}
+{{c|class=dro-summary|1=''As in the thirtenth P{{ls}}alme, Chri{{ls}}ts Incarnation is prophecied, after that {{ls}}inne abunded in the world: {{ls}}o here is foreshewed that after general wickednes,'' 5. ''Chri{{ls}}t wil come to iudge the bad,'' 7. ''and deliuer the good.''}}
 
 {{verse|chapter=52|verse=1|align=float}}† Vnto the end, for {{sup|∷}} Maeleth; {{sup|∷}} vnder{{ls}}tandings of Dauid.
 

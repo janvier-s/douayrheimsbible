@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|87}}</noinclude>{{verse|chapter=43|verse=7|align=float}}† For I wil not hope in my bowe: and my {{ls}}word wil not {{ls}}aue me.
 
-{{verse|chapter=43|verse=8|align=float}}† For thou ha{{ls}}t {{ls}}aued vs from them that afflict vs: and them that hate vs thou ha{{ls}}t confounded.{{outside L|''Ios.'' 24. 1. ''Reg.'' 17. 2. ''Reg.'' 8.}}
+{{verse|chapter=43|verse=8|align=float}}† For thou ha{{ls}}t {{ls}}aued vs from them that afflict vs: and them that hate vs thou ha{{ls}}t confounded.{{outside L|''Io{{ls}}.'' 24. 1. ''Reg.'' 17. 2. ''Reg.'' 8.}}
 
 {{verse|chapter=43|verse=9|align=float}}† In God we shal be pray{{ls}}ed al the day: and in thy name we wil confe{{ls}}{{ls}}e for euer.
 

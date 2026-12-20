@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|32|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch11" />their whole mind on temporal thinges, or expect a reuolution of al, {{ls}}hal eternally walke without the kingdome of heauen, & neuer enter in; though {{ls}}ome may cal with the fooli{{ls}}h virgins, {{ls}}aith S. Ierom (or {{ls}}ome other learned author) vpon this place: ''Lord Lord, open'' (the dore) ''to vs: but he vvil an{{ls}}vver: that I know you not. Mat.'' 25.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|32|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch11" />their whole mind on temporal thinges, or expect a reuolution of al, {{ls}}hal eternally walke without the kingdome of heauen, & neuer enter in; though {{ls}}ome may cal with the fooli{{ls}}h virgins, {{ls}}aith S. Ierom (or {{ls}}ome other learned author) vpon this place: ''Lord Lord, open'' (the dore) ''to vs: but he vvil an{{ls}}vver: that I knovv you not. Mat.'' 25.
 
 <section end="psalms-ch11" /><section begin="psalms-ch12" />{{outside L|{{sc|A}} prayer in tribulation.}}{{c|{{larger|{{sc|{{Chapter|12|Psalme XII.}}}}}}}}
 

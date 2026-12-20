@@ -10,7 +10,7 @@
 
 <section end="psalms-ch76" /><section begin="psalms-ch77" />{{outside L|{{sc|Gods}} great Benefites be{{ls}}tovved vpon the levves, and their ingratitude.}}{{c|{{larger|{{sc|{{Chapter|77|Psalme LXXVII.}}}}}}}}
 
-{{c|class=dro-summary|1=''The royal prophet exhorting the people to attend,'' 5. ''reciteth manie great benefites of God towards their forefathers (who{{ls}}e ingratitude, often rebellion, and chati{{ls}}ement he {{ls}}til noteth)'' 9. ''as in their entrance into the land of Chanaan:'' 12. ''al{{ls}}o before the {{ls}}ame in Ægypt, and in the de{{ls}}ert.'' 42. ''How God plagued the Ægyptians:'' 52. ''protected, and conducted his people into the promi{{ls}}ed land.'' 56. ''where likewise they often offended, were punished:'' 65. ''yet were {{ls}}til con{{ls}}erued:'' 69. ''and the tribe of Iuda exalted in king Dauid.''}}
+{{c|class=dro-summary|1=''The royal prophet exhorting the people to attend,'' 5. ''reciteth manie great benefites of God towards their forefathers (who{{ls}}e ingratitude, often rebellion, and chati{{ls}}ement he {{ls}}til noteth)'' 9. ''as in their entrance into the land of Chanaan:'' 12. ''al{{ls}}o before the {{ls}}ame in Ægypt, and in the de{{ls}}ert.'' 42. ''How God plagued the Ægyptians:'' 52. ''protected, and conducted his people into the promi{{ls}}ed land.'' 56. ''where likewi{{ls}}e they often offended, were punished:'' 65. ''yet were {{ls}}til con{{ls}}erued:'' 69. ''and the tribe of Iuda exalted in king Dauid.''}}
 
 {{verse|chapter=77|verse=1|align=float}}† Vnder{{ls}}tanding {{sup|∷}} to A{{ls}}aph.
 
@@ -18,11 +18,11 @@
 
 {{dropinitial|M}}Y people attend ye to {{sup|∷}} my law: incline your eare vnto the wordes of my mouth.
 
-{{sup|∷}} Neither the law, nor the people vvas Dauids, but pre{{ls}}enting Gods per{{ls}}on, he {{ls}}peaketh in his name or authoritie, with who{{ls}}e in{{ls}}piration he was repleni{{ls}}hed. S. Greg. Prefat: in Iob. c. 2.
+{{sup|∷}} Neither the lavv, nor the people vvas Dauids, but pre{{ls}}enting Gods per{{ls}}on, he {{ls}}peaketh in his name or authoritie, vvith vvho{{ls}}e in{{ls}}piration he vvas repleni{{ls}}hed. S. Greg. Prefat: in Iob. c. 2.
 
 {{verse|chapter=77|verse=2|align=float}}† I wil open my mouth in {{sup|∷}} parables: I wil {{ls}}peake {{sup|∷}} propo{{ls}}itions from the beginning.
 
-{{sup|∷}} Albeit the prophet reciteth hi{{ls}}torically thinges donne, yet the {{ls}}ame were parables, {{ls}}imilitudes, and figures of other thinges: {{sup|∷}} yea of {{ls}}ecret hidden My{{ls}}teries, ob{{ls}}curly {{ls}}ignified in the old Te{{ls}}tament, and reueled in the new.
+{{sup|∷}} Albeit the prophet reciteth hi{{ls}}torically thinges donne, yet the {{ls}}ame vvere parables, {{ls}}imilitudes, and figures of other thinges: {{sup|∷}} yea of {{ls}}ecret hidden My{{ls}}teries, ob{{ls}}curly {{ls}}ignified in the old Te{{ls}}tament, and reueled in the nevv.
 
 {{verse|chapter=77|verse=3|align=float}}† How great thinges haue we heard and {{sup|∷}} haue knowne them, and {{sup|∷}} our fathers haue told vs.
 

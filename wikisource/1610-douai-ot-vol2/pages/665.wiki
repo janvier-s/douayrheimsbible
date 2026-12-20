@@ -2,7 +2,7 @@
 
 <section end="baruch-ch2" /><section begin="baruch-ch3" />{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
-{{c|class=dro-summary|1=''With further confe{{ls}}{{ls}}ion of their {{ls}}innes,'' 8. ''they acknowlege their iu{{ls}}t captiuitie:'' 12. ''because they haue left true wi{{ls}}dome:'' 16. ''which was geuen to their fathers:'' 23. ''not to rich men, or mightie giants,'' 29. ''but to tho{{ls}}e that {{ls}}erue God.'' 34. ''whom the {{ls}}tarres obey.'' 36. ''with a cleare prophecie of Christ.''}}
+{{c|class=dro-summary|1=''VVith further confe{{ls}}{{ls}}ion of their {{ls}}innes,'' 8. ''they acknowlege their iu{{ls}}t captiuitie:'' 12. ''becau{{ls}}e they haue left true wi{{ls}}dome:'' 16. ''which was geuen to their fathers:'' 23. ''not to rich men, or mightie giants,'' 29. ''but to tho{{ls}}e that {{ls}}erue God.'' 34. ''whom the {{ls}}tarres obey.'' 36. ''with a cleare prophecie of Christ.''}}
 
 {{verse|chapter=3|verse=1|align=float}}{{dropinitial|A}}N{{sc|d}}<section end="baruch-ch3" /><noinclude>{{continues|now}}
 {{sidenotes end}}</noinclude>

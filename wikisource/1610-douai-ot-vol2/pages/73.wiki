@@ -28,7 +28,7 @@
 
 {{sup|∷}} The fir{{ls}}t {{ls}}inne, tovvit of diuels, vvas pride, and mans {{ls}}inne vvas by per{{ls}}vva{{ls}}ion of the diuel. {{sup|∷}} neither of which could e{{ls}}cape punishment.
 
-<section end="psalms-ch35" /><section begin="psalms-ch36" />{{outside R|{{sc|An}} exhortation to contempt of this world.}}{{c|{{larger|{{sc|{{Chapter|36|Psalme XXXVI.}}}}}}}}
+<section end="psalms-ch35" /><section begin="psalms-ch36" />{{outside R|{{sc|An}} exhortatiō to contempt of this vvorld.}}{{c|{{larger|{{sc|{{Chapter|36|Psalme XXXVI.}}}}}}}}
 
 {{c|class=dro-summary|1=''An exhortation not to enuie nor imitate the euil, who for mo{{ls}}t part pro{{ls}}per in this world, and are damned eternally: but to flee euil and doe good, duly con{{ls}}idering that God diuer{{ls}}ly permitteth and punisheth the wicked, and likewi{{ls}}e comforteth and afflicteth the iu{{ls}}t, al for their good.''}}
 {{nop}}<section end="psalms-ch36" /><noinclude>{{continues|This}}

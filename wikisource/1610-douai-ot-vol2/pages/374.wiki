@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|374||}}</noinclude><section begin="ecclesiasticus-ch1" />{{c|{{xxx-larger|ECCLESIASTICVS.}}}}
 
-{{outside L|{{sc|The}} 1. part. Prai{{ls}}es and precepts of wi{{ls}}dom.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
+{{outside L|{{sc|The}} 1. part. Prai{{ls}}es and precepts of vvi{{ls}}dom.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|class=dro-summary|1=''Wi{{ls}}dom procedeth from God, appeareth in his creatures.'' 10. ''and is geuen in competent mea{{ls}}ure to al that feare God,'' 16. ''it bringeth al vertues,'' 27. ''excludeth al vices,'' 33. ''and is to be {{ls}}ought in {{ls}}implicitie of hart.''}}
 

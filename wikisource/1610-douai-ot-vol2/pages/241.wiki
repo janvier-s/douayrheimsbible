@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|241}}</noinclude><section begin="psalms-ch128" />{{dropinitial|O}}F{{sc|ten}} haue they impugned me {{sup|∷}} from my youth, let I{{ls}}rael now {{ls}}ay:
 
-{{sup|∷}} I{{ls}}rael which is the Church of God, reioycing {{ls}}aith: that enimies haue often, {{sup|∷}} euen from the beginning of the world, per{{ls}}ecuted me, as when Cain per{{ls}}ecuted Abel, other wicked per{{ls}}ecuted Seth, Enoch, Noe: the Chalders per{{ls}}ecuted Abraham: the Ægyptians per{{ls}}ecuted the I{{ls}}raelites: and {{ls}}o in other generations.
+{{sup|∷}} I{{ls}}rael vvhich is the Church of God, reioycing {{ls}}aith: that enimies haue often, {{sup|∷}} euen from the beginning of the world, per{{ls}}ecuted me, as when Cain per{{ls}}ecuted Abel, other wicked per{{ls}}ecuted Seth, Enoch, Noe: the Chalders per{{ls}}ecuted Abraham: the Ægyptians per{{ls}}ecuted the I{{ls}}raelites: and {{ls}}o in other generations.
 
 {{verse|chapter=128|verse=2|align=float}}† Often haue they impugned me from my youth: {{sup|∷}} but they haue not preuailed again{{ls}}t me.
 

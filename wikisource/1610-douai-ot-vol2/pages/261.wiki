@@ -20,7 +20,7 @@
 
 {{verse|chapter=145|verse=10|align=float}}† Our Lord wil reigne for euer thy God ô Sion, in generation and generation.
 
-<section end="psalms-ch145" /><section begin="psalms-ch146" />{{outside R|{{sc|God's}} excellencie in creating and gouerning the world.}}{{c|{{larger|{{sc|{{Chapter|146|Psalme CXLVI.}}}}}}}}
+<section end="psalms-ch145" /><section begin="psalms-ch146" />{{outside R|{{sc|God's}} excellencie in creating and gouerning the vvorld.}}{{c|{{larger|{{sc|{{Chapter|146|Psalme CXLVI.}}}}}}}}
 
 {{c|class=dro-summary|1=''God is al{{ls}}o to be prai{{ls}}ed by his peculiar people, for particular benefites.'' 4. ''& for his omnipotent powre, wi{{ls}}dom, goodnes, in creating, and gouerning this whole world,'' 11. ''and mo{{ls}}t {{ls}}pecial benignitie towards tho{{ls}}e that tru{{ls}}t in him.''}}
 

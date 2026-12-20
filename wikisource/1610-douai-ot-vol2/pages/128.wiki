@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|128|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch68" />{{verse|chapter=68|verse=29|align=float}}† {{sup|∷}} Let them be put out of the booke of the liuing: and with the iu{{ls}}t let them not be written.
 
-{{sup|∷}} In the end of their liues, they shal not be found in the booke of life, where they {{ls}}uppo{{ls}}e them{{ls}}eelues to be written.
+{{sup|∷}} In the end of their liues, they shal not be found in the booke of life, vvhere they {{ls}}uppo{{ls}}e them{{ls}}eelues to be vvritten.
 
 {{verse|chapter=68|verse=30|align=float}}† {{sup|∷}} I am poore and {{ls}}orowful: {{sup|∷}} thy {{ls}}aluation ô God hath receiued me.
 
@@ -10,7 +10,7 @@
 
 {{verse|chapter=68|verse=32|align=float}}† And {{sup|∷}} it shal plea{{ls}}e God more then a young calfe: that bringeth forth hornes and hoofes.
 
-{{sup|∷}} Deuout prai{{ls}}e and thanke{{ls}}geuing plea{{ls}}e God more then {{ls}}acrifices of the mo{{ls}}t tender calues, which were othervvi{{ls}}e al{{ls}}o gratful {{ls}}acrifices.
+{{sup|∷}} Deuout prai{{ls}}e and thanke{{ls}}geuing plea{{ls}}e God more then {{ls}}acrifices of the mo{{ls}}t tender calues, which vvere othervvi{{ls}}e al{{ls}}o gratful {{ls}}acrifices.
 
 {{verse|chapter=68|verse=33|align=float}}† Let the poore {{ls}}ee and reioyce: {{ls}}eeke ye God, and your {{ls}}oule shal liue.
 
@@ -24,7 +24,7 @@
 
 {{verse|chapter=68|verse=36|align=float}}† {{sup|∷}} Becau{{ls}}e God wil {{ls}}aue Sion: and {{sup|∷}} the cities of Iuda shal be built vp. And they shal inhabite there, & by inheritance they shal get it.
 
-{{sup|∷}} God wil alwayes e{{ls}}tablish and protect the Catholique Church: {{sup|∷}} and particular Churches, members of the vniuer{{ls}}al {{ls}}hal al{{ls}}o pro{{ls}}per.
+{{sup|∷}} God wil alvvayes e{{ls}}tablish and protect the Catholique Church: {{sup|∷}} and particular Churches, members of the vniuer{{ls}}al {{ls}}hal al{{ls}}o pro{{ls}}per.
 
 {{verse|chapter=68|verse=37|align=float}}† And {{sup|∷}} the {{ls}}eede of his {{ls}}eruants shal po{{ls}}{{ls}}e{{ls}}{{ls}}e it, and they that loue his name shal dwel in it.
 
