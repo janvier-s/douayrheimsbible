@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 58
+ | previous = [[../Chapter 57|Chapter 57]]
+ | next     = [[../Chapter 59|Chapter 59]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=110 to=112 fromsection="psalms-ch58" tosection="psalms-ch58" />
+</div>
+{{sidenotes end}}

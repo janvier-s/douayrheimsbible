@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Isaias]], Chapter 57
+ | previous = [[../Chapter 56|Chapter 56]]
+ | next     = [[../Chapter 58|Chapter 58]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=531 to=533 fromsection="isaie-ch57" tosection="isaie-ch57" />
+</div>
+{{sidenotes end}}

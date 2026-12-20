@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 36
+ | previous = [[../Chapter 35|Chapter 35]]
+ | next     = [[../Chapter 37|Chapter 37]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=73 to=76 fromsection="psalms-ch36" tosection="psalms-ch36" />
+</div>
+{{sidenotes end}}

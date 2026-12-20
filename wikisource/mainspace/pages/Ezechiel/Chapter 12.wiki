@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 12
+ | previous = [[../Chapter 11|Chapter 11]]
+ | next     = [[../Chapter 13|Chapter 13]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=692 to=694 fromsection="ezechiel-ch12" tosection="ezechiel-ch12" />
+</div>
+{{sidenotes end}}

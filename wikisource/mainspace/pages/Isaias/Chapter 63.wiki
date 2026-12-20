@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Isaias]], Chapter 63
+ | previous = [[../Chapter 62|Chapter 62]]
+ | next     = [[../Chapter 64|Chapter 64]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=540 to=542 fromsection="isaie-ch63" tosection="isaie-ch63" />
+</div>
+{{sidenotes end}}

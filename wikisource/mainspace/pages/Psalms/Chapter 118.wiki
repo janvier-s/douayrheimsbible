@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 118
+ | previous = [[../General Annotations vpon the 118. Psalme|General Annotations vpon the 118. Psalme]]
+ | next     = [[../A Briefe Note Concerning the Gradual Psalmes|A Briefe Note Concerning the Gradual Psalmes]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=217 to=233 fromsection="psalms-ch118" />
+</div>
+{{sidenotes end}}

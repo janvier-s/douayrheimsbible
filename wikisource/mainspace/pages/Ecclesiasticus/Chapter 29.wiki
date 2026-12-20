@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ecclesiasticus]], Chapter 29
+ | previous = [[../Chapter 28|Chapter 28]]
+ | next     = [[../Chapter 30|Chapter 30]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=415 to=416 fromsection="ecclesiasticus-ch29" tosection="ecclesiasticus-ch29" />
+</div>
+{{sidenotes end}}

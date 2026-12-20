@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Isaias]], Chapter 46
+ | previous = [[../Chapter 45|Chapter 45]]
+ | next     = [[../Chapter 47|Chapter 47]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=517 to=518 fromsection="isaie-ch46" tosection="isaie-ch46" />
+</div>
+{{sidenotes end}}

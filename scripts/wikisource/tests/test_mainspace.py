@@ -144,8 +144,8 @@ def test_print_order_and_coverage():
     titles = [e.title for e in cfg]
     assert titles[0] == 'Preface to the Old Testament' and titles[-1] == 'Errata (1582)'
     assert titles.index('Job') < titles.index('To the Courteous Reader') < titles.index('Censure and Approbation') < titles.index('Matthew')
-    assert len(cfg) == 20 + 27 + 17  # 6 OT items (the fifth-age essay, between 2 Paralipomenon and 1 Esdras) + 11 NT
-    for vol, total, title_pages in (('1609', 1135, {1, 2}), ('1582', 800, {1})):
+    assert len(cfg) == 26 + 36 + 38  # 26 Tome 1, 36 Tome 2, 38 NT entries
+    for vol, total, title_pages in (('1609', 1135, {1, 2}), ('1610', 1129, {1}), ('1582', 800, {1})):
         seen = {}
         for e in (x for b in cfg for x in (b, *b.subpages)):  # a chapter_pages book's chapters cover its pages
             if e.volume != vol:
@@ -180,17 +180,19 @@ def test_root_lists_every_entry_in_order():
     links = re.findall(r'\[\[/([^|\]]+)\|', root)
     assert links == [e.title for e in cfg]
     assert root.startswith('{{other versions|Bible (Douay-Rheims)}}\n{{header\n')
-    assert '[[Index:1610 Douai Old Testament.pdf|' in root
     assert '<pages index="1609 Doway Old Testament.pdf" from=1 to=2 />' in root
+    assert '<pages index="1610 Douai Old Testament.pdf" from=1 to=1 />' in root
     assert '<pages index="1582 Rhemes New Testament.pdf" from=1 to=1 />' in root
+    assert '[[Index:1610 Douai Old Testament.pdf|' not in root
     assert root.rstrip().endswith('[[Category:Bible]]')
 
 
 def test_build_writes_every_page(tmp_path):
     mainspace.build(tmp_path)
     files = sorted(p.name for p in tmp_path.glob('*.wiki'))
-    assert len(files) == 66
+    assert len(files) == 102  # 100 entries + root + NT redirect; chapter subpages are in subdirectories
     assert '_root.wiki' in files and '_nt1582.wiki' in files and '2 John.wiki' in files
+    assert (tmp_path / 'Psalms' / 'Chapter 13.wiki').exists()
     assert mainspace.title_of('_root') == 'Bible (Douay-Rheims Original)'
     assert mainspace.title_of('_nt1582') == 'The New Testament of Iesus Christ (1582)'
     assert mainspace.title_of('2 John') == 'Bible (Douay-Rheims Original)/2 John'
@@ -289,12 +291,13 @@ def test_dry_run_posts_nothing(ms_env):
     assert not (ms_env / 'manifest.json').exists()
 
 
-def test_neighbours_link_to_the_empty_1610_tome_while_it_has_no_books():
+def test_neighbours_link_across_all_three_volumes():
     cfg = load_config()
     links = {e.title: (prev, nxt) for e, prev, nxt in mainspace.neighbours(cfg)}
-    tome2 = '[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]'
-    assert links['To the Courteous Reader'][1] == tome2
-    assert links['Censure and Approbation'][0] == tome2
+    assert links['To the Courteous Reader'][1].title == 'Approbatio'
+    assert links['Approbatio'][0].title == 'To the Courteous Reader'
+    assert links['Errata (1610)'][1].title == 'Censure and Approbation'
+    assert links['Censure and Approbation'][0].title == 'Errata (1610)'
     assert links['Job'][1].title == 'To the Courteous Reader'
 
 
@@ -311,6 +314,7 @@ def with_tome2(tmp_path, monkeypatch):
         (vol / 'pages' / f'{n}.wiki').write_text(t)
     cfg = json.loads(mainspace.CONFIG.read_text())
     cfg['volumes']['1610']['dir'] = str(vol)
+    cfg['entries'] = [item for item in cfg['entries'] if item['volume'] != '1610']
     i = next(i for i, it in enumerate(cfg['entries']) if it['volume'] == '1582')
     cfg['entries'][i:i] = [{'book': 'psalms', 'volume': '1610'}, {'book': 'proverbs', 'volume': '1610'}]
     conf = tmp_path / 'mainspace.json'

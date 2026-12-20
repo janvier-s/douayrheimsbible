@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Wisdom]], Chapter 19
+ | previous = [[../Chapter 18|Chapter 18]]
+ | next     = [[../../Ecclesiasticus|Ecclesiasticus]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=371 to=372 fromsection="wisdom-ch19" tosection="wisdom-ch19" />
+</div>
+{{sidenotes end}}

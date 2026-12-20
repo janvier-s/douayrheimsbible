@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Proverbs]], Chapter 19
+ | previous = [[../Chapter 18|Chapter 18]]
+ | next     = [[../Chapter 20|Chapter 20]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=296 to=298 fromsection="proverbs-ch19" tosection="proverbs-ch19" />
+</div>
+{{sidenotes end}}

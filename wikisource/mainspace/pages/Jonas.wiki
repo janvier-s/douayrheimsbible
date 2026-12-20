@@ -1,0 +1,16 @@
+{{other versions|Jonah (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Jonas
+ | previous = [[../Abdias|Abdias]]
+ | next     = [[../Micheas|Micheas]]
+ | year     = 1610
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]]}}
+}}
+__NOTOC__
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+* [[/Chapter 3|Chapter 3]]
+* [[/Chapter 4|Chapter 4]]
+}}

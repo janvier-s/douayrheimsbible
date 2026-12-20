@@ -1,0 +1,15 @@
+{{other versions|Joel (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Joel
+ | previous = [[../Osee|Osee]]
+ | next     = [[../Amos|Amos]]
+ | year     = 1610
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]]}}
+}}
+__NOTOC__
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+* [[/Chapter 3|Chapter 3]]
+}}

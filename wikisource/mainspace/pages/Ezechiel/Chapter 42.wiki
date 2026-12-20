@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 42
+ | previous = [[../Chapter 41|Chapter 41]]
+ | next     = [[../Chapter 43|Chapter 43]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=755 to=756 fromsection="ezechiel-ch42" tosection="ezechiel-ch42" />
+</div>
+{{sidenotes end}}

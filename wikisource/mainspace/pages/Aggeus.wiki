@@ -1,0 +1,14 @@
+{{other versions|Haggai (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Aggeus
+ | previous = [[../Sophonias|Sophonias]]
+ | next     = [[../Zacharias|Zacharias]]
+ | year     = 1610
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]]}}
+}}
+__NOTOC__
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+}}

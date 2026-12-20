@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Zacharias]], Chapter 9
+ | previous = [[../Chapter 8|Chapter 8]]
+ | next     = [[../Chapter 10|Chapter 10]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=876 to=878 fromsection="zacharias-ch9" tosection="zacharias-ch9" />
+</div>
+{{sidenotes end}}

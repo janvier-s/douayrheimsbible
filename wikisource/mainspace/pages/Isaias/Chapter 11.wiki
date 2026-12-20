@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Isaias]], Chapter 11
+ | previous = [[../Chapter 10|Chapter 10]]
+ | next     = [[../Chapter 12|Chapter 12]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=467 to=468 fromsection="isaie-ch11" tosection="isaie-ch11" />
+</div>
+{{sidenotes end}}

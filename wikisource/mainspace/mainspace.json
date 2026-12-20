@@ -112,6 +112,10 @@
 		"genesis-essay12": "The Church and Religion in the Second Age",
 		"exodus-essay16": "The Church and Religion in the Third Age",
 		"3-kings-essay7": "The Church and Religion in the Fourth Age",
+		"psalms-essay118": "General Annotations vpon the 118. Psalme",
+		"psalms-essay119": "A Briefe Note Concerning the Gradual Psalmes",
+		"proverbs-essay10": "The Parables of Salomon",
+		"ezechiel-essay40": "Annotations on Ezechiel's Last Vision",
 		"2-machabees-essay16": "The Church and Religion in the Sixth Age"
 	},
 	"entries": [
@@ -232,6 +236,165 @@
 			"volume": "1609",
 			"first": 1135,
 			"last": 1135
+		},
+		{
+			"title": "Approbatio",
+			"volume": "1610",
+			"first": 2,
+			"last": 2
+		},
+		{
+			"title": "Proemial Annotations vpon the Booke of Psalmes",
+			"volume": "1610",
+			"first": 3,
+			"last": 14
+		},
+		{
+			"book": "psalms",
+			"volume": "1610",
+			"first": 15
+		},
+		{
+			"book": "proverbs",
+			"volume": "1610"
+		},
+		{
+			"book": "ecclesiastes",
+			"volume": "1610"
+		},
+		{
+			"book": "canticle-of-canticles",
+			"volume": "1610"
+		},
+		{
+			"book": "wisdom",
+			"volume": "1610"
+		},
+		{
+			"book": "ecclesiasticus",
+			"volume": "1610"
+		},
+		{
+			"book": "isaie",
+			"volume": "1610"
+		},
+		{
+			"book": "jeremie",
+			"volume": "1610"
+		},
+		{
+			"book": "lamentations",
+			"volume": "1610"
+		},
+		{
+			"book": "baruch",
+			"volume": "1610"
+		},
+		{
+			"book": "ezechiel",
+			"volume": "1610"
+		},
+		{
+			"book": "daniel",
+			"volume": "1610"
+		},
+		{
+			"book": "osee",
+			"volume": "1610"
+		},
+		{
+			"book": "joel",
+			"volume": "1610"
+		},
+		{
+			"book": "amos",
+			"volume": "1610"
+		},
+		{
+			"book": "abdias",
+			"volume": "1610"
+		},
+		{
+			"book": "jonas",
+			"volume": "1610"
+		},
+		{
+			"book": "micheas",
+			"volume": "1610"
+		},
+		{
+			"book": "nahum",
+			"volume": "1610"
+		},
+		{
+			"book": "habacuc",
+			"volume": "1610"
+		},
+		{
+			"book": "sophonias",
+			"volume": "1610"
+		},
+		{
+			"book": "aggeus",
+			"volume": "1610"
+		},
+		{
+			"book": "zacharias",
+			"volume": "1610"
+		},
+		{
+			"book": "malachie",
+			"volume": "1610"
+		},
+		{
+			"book": "1-machabees",
+			"volume": "1610"
+		},
+		{
+			"book": "2-machabees",
+			"volume": "1610"
+		},
+		{
+			"book": "prayer-of-manasses",
+			"volume": "1610"
+		},
+		{
+			"book": "3-esdras",
+			"volume": "1610"
+		},
+		{
+			"book": "4-esdras",
+			"volume": "1610"
+		},
+		{
+			"title": "Table of the Epistles",
+			"volume": "1610",
+			"first": 1076,
+			"last": 1076
+		},
+		{
+			"title": "Historical Table of the Times",
+			"volume": "1610",
+			"first": 1077,
+			"last": 1100
+		},
+		{
+			"title": "Particular Table of the Most Principal Thinges",
+			"volume": "1610",
+			"first": 1101,
+			"last": 1127
+		},
+		{
+			"title": "Censura trium Theologorum Anglorum",
+			"volume": "1610",
+			"first": 1128,
+			"last": 1128
+		},
+		{
+			"title": "Errata (1610)",
+			"volume": "1610",
+			"first": 1129,
+			"last": 1129
 		},
 		{
 			"title": "Censure and Approbation",

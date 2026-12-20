@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 36
+ | previous = [[../Chapter 35|Chapter 35]]
+ | next     = [[../Chapter 37|Chapter 37]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=740 to=742 fromsection="ezechiel-ch36" tosection="ezechiel-ch36" />
+</div>
+{{sidenotes end}}

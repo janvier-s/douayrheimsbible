@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 14
+ | previous = [[../Chapter 13|Chapter 13]]
+ | next     = [[../Chapter 15|Chapter 15]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=696 to=698 fromsection="ezechiel-ch14" tosection="ezechiel-ch14" />
+</div>
+{{sidenotes end}}

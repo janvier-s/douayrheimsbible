@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Errata (1610)
+ | previous = [[../Censura trium Theologorum Anglorum|Censura trium Theologorum Anglorum]]
+ | next     = [[../Censure and Approbation|Censure and Approbation]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=1129 to=1129 />
+</div>
+{{sidenotes end}}

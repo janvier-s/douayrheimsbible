@@ -2,7 +2,7 @@
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = To the Courteous Reader
  | previous = [[../Job|Job]]
- | next     = [[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]
+ | next     = [[../Approbatio|Approbatio]]
  | year     = 1609
  | notes    = 
 }}

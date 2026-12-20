@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 119
+ | previous = [[../A Briefe Note Concerning the Gradual Psalmes|A Briefe Note Concerning the Gradual Psalmes]]
+ | next     = [[../Chapter 120|Chapter 120]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=234 to=235 fromsection="psalms-ch119" tosection="psalms-ch119" />
+</div>
+{{sidenotes end}}

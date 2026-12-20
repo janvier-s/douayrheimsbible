@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Joel]], Chapter 3
+ | previous = [[../Chapter 2|Chapter 2]]
+ | next     = [[../../Amos|Amos]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=828 to=829 fromsection="joel-ch3" tosection="joel-ch3" />
+</div>
+{{sidenotes end}}

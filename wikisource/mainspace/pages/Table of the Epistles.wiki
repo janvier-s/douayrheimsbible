@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Table of the Epistles
+ | previous = [[../4 Esdras|4 Esdras]]
+ | next     = [[../Historical Table of the Times|Historical Table of the Times]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=1076 to=1076 />
+</div>
+{{sidenotes end}}

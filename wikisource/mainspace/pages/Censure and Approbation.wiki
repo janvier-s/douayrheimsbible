@@ -1,7 +1,7 @@
 {{header
  | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
  | section  = Censure and Approbation
- | previous = [[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]
+ | previous = [[../Errata (1610)|Errata (1610)]]
  | next     = [[../Preface|Preface]]
  | year     = 1582
  | notes    = 

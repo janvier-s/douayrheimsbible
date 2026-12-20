@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 86
+ | previous = [[../Chapter 85|Chapter 85]]
+ | next     = [[../Chapter 87|Chapter 87]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=160 to=161 fromsection="psalms-ch86" tosection="psalms-ch86" />
+</div>
+{{sidenotes end}}

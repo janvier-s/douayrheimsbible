@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Machabees]], Chapter 15
+ | previous = [[../Chapter 14|Chapter 14]]
+ | next     = [[../The Church and Religion in the Sixth Age|The Church and Religion in the Sixth Age]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=984 to=988 fromsection="2-machabees-ch15" tosection="2-machabees-ch15" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ecclesiastes]], Chapter 12
+ | previous = [[../Chapter 11|Chapter 11]]
+ | next     = [[../../Canticle of Canticles|Canticle of Canticles]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=332 to=333 fromsection="ecclesiastes-ch12" tosection="ecclesiastes-ch12" />
+</div>
+{{sidenotes end}}

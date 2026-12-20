@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ecclesiasticus]], Chapter 35
+ | previous = [[../Chapter 34|Chapter 34]]
+ | next     = [[../Chapter 36|Chapter 36]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=423 to=424 fromsection="ecclesiasticus-ch35" tosection="ecclesiasticus-ch35" />
+</div>
+{{sidenotes end}}

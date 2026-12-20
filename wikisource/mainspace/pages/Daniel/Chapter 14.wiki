@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Daniel]], Chapter 14
+ | previous = [[../Chapter 13|Chapter 13]]
+ | next     = [[../../Osee|Osee]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=807 to=809 fromsection="daniel-ch14" tosection="daniel-ch14" />
+</div>
+{{sidenotes end}}

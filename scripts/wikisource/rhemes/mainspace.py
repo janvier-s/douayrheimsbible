@@ -361,7 +361,11 @@ def _manifest():
 
 def post(w, stems, summary, really=False, delay=12):
     """Create or update the given pages. Checks every page before editing any."""
-    ours = w.login().split('@')[0] if really else OWNER
+    if really:
+        user = getattr(w, 'user', None) or w.login()
+        ours = user.split('@')[0]
+    else:
+        ours = OWNER
     manifest = _manifest()
     plan = []
     for stem in stems:

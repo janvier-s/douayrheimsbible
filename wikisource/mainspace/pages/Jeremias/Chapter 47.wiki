@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Jeremias]], Chapter 47
+ | previous = [[../Chapter 46|Chapter 46]]
+ | next     = [[../Chapter 48|Chapter 48]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=633 to=634 fromsection="jeremie-ch47" tosection="jeremie-ch47" />
+</div>
+{{sidenotes end}}

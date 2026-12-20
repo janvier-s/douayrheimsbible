@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 39
+ | previous = [[../Chapter 38|Chapter 38]]
+ | next     = [[../Annotations on Ezechiel's Last Vision|Annotations on Ezechiel's Last Vision]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=746 to=748 fromsection="ezechiel-ch39" tosection="ezechiel-ch39" />
+</div>
+{{sidenotes end}}

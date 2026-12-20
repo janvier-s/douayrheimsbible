@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Malachias]], Chapter 4
+ | previous = [[../Chapter 3|Chapter 3]]
+ | next     = [[../../1 Machabees|1 Machabees]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=888 to=888 fromsection="malachie-ch4" tosection="malachie-ch4" />
+</div>
+{{sidenotes end}}

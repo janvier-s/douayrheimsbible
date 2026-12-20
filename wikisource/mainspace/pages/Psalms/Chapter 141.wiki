@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 141
+ | previous = [[../Chapter 140|Chapter 140]]
+ | next     = [[../Chapter 142|Chapter 142]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=255 to=256 fromsection="psalms-ch141" tosection="psalms-ch141" />
+</div>
+{{sidenotes end}}

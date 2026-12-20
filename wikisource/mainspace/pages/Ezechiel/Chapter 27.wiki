@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 27
+ | previous = [[../Chapter 26|Chapter 26]]
+ | next     = [[../Chapter 28|Chapter 28]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=723 to=725 fromsection="ezechiel-ch27" tosection="ezechiel-ch27" />
+</div>
+{{sidenotes end}}

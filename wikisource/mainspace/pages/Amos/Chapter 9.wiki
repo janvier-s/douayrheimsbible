@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Amos]], Chapter 9
+ | previous = [[../Chapter 8|Chapter 8]]
+ | next     = [[../../Abdias|Abdias]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=838 to=839 fromsection="amos-ch9" />
+</div>
+{{sidenotes end}}

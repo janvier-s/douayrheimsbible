@@ -47,7 +47,48 @@ __NOTOC__
 * [[/To the Courteous Reader|To the Courteous Reader]]
 
 == Tome 2 (1610) ==
-{{c|[[Index:1610 Douai Old Testament.pdf|The Second Tome (1610)]]}}
+<pages index="1610 Douai Old Testament.pdf" from=1 to=1 />
+
+* [[/Approbatio|Approbatio]]
+* [[/Proemial Annotations vpon the Booke of Psalmes|Proemial Annotations vpon the Booke of Psalmes]]
+
+{{div col|colwidth=11em}}
+* [[/Psalms|Psalms]]
+* [[/Proverbs|Proverbs]]
+* [[/Ecclesiastes|Ecclesiastes]]
+* [[/Canticle of Canticles|Canticle of Canticles]]
+* [[/Wisdom|Wisdom]]
+* [[/Ecclesiasticus|Ecclesiasticus]]
+* [[/Isaias|Isaias]]
+* [[/Jeremias|Jeremias]]
+* [[/Lamentations|Lamentations]]
+* [[/Baruch|Baruch]]
+* [[/Ezechiel|Ezechiel]]
+* [[/Daniel|Daniel]]
+* [[/Osee|Osee]]
+* [[/Joel|Joel]]
+* [[/Amos|Amos]]
+* [[/Abdias|Abdias]]
+* [[/Jonas|Jonas]]
+* [[/Micheas|Micheas]]
+* [[/Nahum|Nahum]]
+* [[/Habacuc|Habacuc]]
+* [[/Sophonias|Sophonias]]
+* [[/Aggeus|Aggeus]]
+* [[/Zacharias|Zacharias]]
+* [[/Malachias|Malachias]]
+* [[/1 Machabees|1 Machabees]]
+* [[/2 Machabees|2 Machabees]]
+* [[/Prayer of Manasses|Prayer of Manasses]]
+* [[/3 Esdras|3 Esdras]]
+* [[/4 Esdras|4 Esdras]]
+{{div col end}}
+
+* [[/Table of the Epistles|Table of the Epistles]]
+* [[/Historical Table of the Times|Historical Table of the Times]]
+* [[/Particular Table of the Most Principal Thinges|Particular Table of the Most Principal Thinges]]
+* [[/Censura trium Theologorum Anglorum|Censura trium Theologorum Anglorum]]
+* [[/Errata (1610)|Errata (1610)]]
 
 == The New Testament (1582) ==
 <pages index="1582 Rhemes New Testament.pdf" from=1 to=1 />

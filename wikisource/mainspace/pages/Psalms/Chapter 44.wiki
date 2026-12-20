@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 44
+ | previous = [[../Chapter 43|Chapter 43]]
+ | next     = [[../Chapter 45|Chapter 45]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=88 to=91 fromsection="psalms-ch44" tosection="psalms-ch44" />
+</div>
+{{sidenotes end}}

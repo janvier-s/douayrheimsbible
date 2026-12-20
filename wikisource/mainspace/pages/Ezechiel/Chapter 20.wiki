@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 20
+ | previous = [[../Chapter 19|Chapter 19]]
+ | next     = [[../Chapter 21|Chapter 21]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=708 to=711 fromsection="ezechiel-ch20" tosection="ezechiel-ch20" />
+</div>
+{{sidenotes end}}

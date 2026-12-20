@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|2 Machabees]], The Church and Religion in the Sixth Age
+ | previous = [[../Chapter 15|Chapter 15]]
+ | next     = [[../../Prayer of Manasses|Prayer of Manasses]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=988 to=1004 fromsection="2-machabees-essay16" />
+</div>
+{{sidenotes end}}

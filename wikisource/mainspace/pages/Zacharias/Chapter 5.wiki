@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Zacharias]], Chapter 5
+ | previous = [[../Chapter 4|Chapter 4]]
+ | next     = [[../Chapter 6|Chapter 6]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=872 to=873 fromsection="zacharias-ch5" tosection="zacharias-ch5" />
+</div>
+{{sidenotes end}}

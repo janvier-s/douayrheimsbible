@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 147
+ | previous = [[../Chapter 146|Chapter 146]]
+ | next     = [[../Chapter 148|Chapter 148]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=262 to=263 fromsection="psalms-ch147" />
+</div>
+{{sidenotes end}}

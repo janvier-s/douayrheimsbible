@@ -1,0 +1,30 @@
+{{other versions|Ecclesiastes (Bible)}}
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = Ecclesiastes
+ | previous = [[../Proverbs|Proverbs]]
+ | next     = [[../Canticle of Canticles|Canticle of Canticles]]
+ | year     = 1610
+ | notes    = {{c|{{sc|Chapters}}<br>[[/Chapter 1|1]] · [[/Chapter 2|2]] · [[/Chapter 3|3]] · [[/Chapter 4|4]] · [[/Chapter 5|5]] · [[/Chapter 6|6]] · [[/Chapter 7|7]] · [[/Chapter 8|8]] · [[/Chapter 9|9]] · [[/Chapter 10|10]] · [[/Chapter 11|11]] · [[/Chapter 12|12]]}}
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=317 to=317 tosection="ecclesiastes-intro" />
+</div>
+{{sidenotes end}}
+{{hidden export TOC|
+* [[/Chapter 1|Chapter 1]]
+* [[/Chapter 2|Chapter 2]]
+* [[/Chapter 3|Chapter 3]]
+* [[/Chapter 4|Chapter 4]]
+* [[/Chapter 5|Chapter 5]]
+* [[/Chapter 6|Chapter 6]]
+* [[/Chapter 7|Chapter 7]]
+* [[/Chapter 8|Chapter 8]]
+* [[/Chapter 9|Chapter 9]]
+* [[/Chapter 10|Chapter 10]]
+* [[/Chapter 11|Chapter 11]]
+* [[/Chapter 12|Chapter 12]]
+}}

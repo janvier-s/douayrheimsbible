@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 44
+ | previous = [[../Chapter 43|Chapter 43]]
+ | next     = [[../Chapter 45|Chapter 45]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=758 to=760 fromsection="ezechiel-ch44" tosection="ezechiel-ch44" />
+</div>
+{{sidenotes end}}

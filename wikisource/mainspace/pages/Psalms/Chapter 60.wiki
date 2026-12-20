@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 60
+ | previous = [[../Chapter 59|Chapter 59]]
+ | next     = [[../Chapter 61|Chapter 61]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=113 to=114 fromsection="psalms-ch60" tosection="psalms-ch60" />
+</div>
+{{sidenotes end}}

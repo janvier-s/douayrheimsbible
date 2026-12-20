@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 109
+ | previous = [[../Chapter 108|Chapter 108]]
+ | next     = [[../Chapter 110|Chapter 110]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=203 to=204 fromsection="psalms-ch109" tosection="psalms-ch109" />
+</div>
+{{sidenotes end}}

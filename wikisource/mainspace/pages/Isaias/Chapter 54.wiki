@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Isaias]], Chapter 54
+ | previous = [[../Chapter 53|Chapter 53]]
+ | next     = [[../Chapter 55|Chapter 55]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=527 to=528 fromsection="isaie-ch54" tosection="isaie-ch54" />
+</div>
+{{sidenotes end}}

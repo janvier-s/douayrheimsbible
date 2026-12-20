@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 26
+ | previous = [[../Chapter 25|Chapter 25]]
+ | next     = [[../Chapter 27|Chapter 27]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=56 to=57 fromsection="psalms-ch26" tosection="psalms-ch26" />
+</div>
+{{sidenotes end}}

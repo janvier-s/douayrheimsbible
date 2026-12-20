@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Ezechiel]], Chapter 40
+ | previous = [[../Annotations on Ezechiel's Last Vision|Annotations on Ezechiel's Last Vision]]
+ | next     = [[../Chapter 41|Chapter 41]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=750 to=753 fromsection="ezechiel-ch40" tosection="ezechiel-ch40" />
+</div>
+{{sidenotes end}}

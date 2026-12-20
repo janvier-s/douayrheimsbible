@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 98
+ | previous = [[../Chapter 97|Chapter 97]]
+ | next     = [[../Chapter 99|Chapter 99]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=180 to=182 fromsection="psalms-ch98" tosection="psalms-ch98" />
+</div>
+{{sidenotes end}}

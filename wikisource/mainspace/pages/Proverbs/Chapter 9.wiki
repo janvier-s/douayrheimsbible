@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Proverbs]], Chapter 9
+ | previous = [[../Chapter 8|Chapter 8]]
+ | next     = [[../The Parables of Salomon|The Parables of Salomon]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=280 to=281 fromsection="proverbs-ch9" tosection="proverbs-ch9" />
+</div>
+{{sidenotes end}}

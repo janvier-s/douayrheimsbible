@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 28
+ | previous = [[../Chapter 27|Chapter 27]]
+ | next     = [[../Chapter 29|Chapter 29]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=58 to=60 fromsection="psalms-ch28" tosection="psalms-ch28" />
+</div>
+{{sidenotes end}}

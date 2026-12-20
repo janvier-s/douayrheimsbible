@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Aggeus]], Chapter 2
+ | previous = [[../Chapter 1|Chapter 1]]
+ | next     = [[../../Zacharias|Zacharias]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=866 to=868 fromsection="aggeus-ch2" tosection="aggeus-ch2" />
+</div>
+{{sidenotes end}}

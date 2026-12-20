@@ -1,7 +1,7 @@
 {
  "Bible (Douay-Rheims Original)": {
-  "revid": 16517079,
-  "sha1": "c4ce8b723a33e4c225e1b8dbc3fbac6beda9cd88",
+  "revid": 16563368,
+  "sha1": "5cbbd9a4857dfc689e6ae100274f7c3d7e48899c",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/1 Corinthians": {
@@ -332,6 +332,91 @@
  "Bible (Douay-Rheims Original)/1 Kings/Chapter 9": {
   "revid": 16506406,
   "sha1": "3af073999a0f879f89389a8a78343fb9aa7e3130",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees": {
+  "revid": 16563285,
+  "sha1": "108931b5da8008f971bd77e6600f73cacb98cd92",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 1": {
+  "revid": 16563288,
+  "sha1": "b22e89fd8b23c07b3c7ec573f1cf06493b120447",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 10": {
+  "revid": 16563299,
+  "sha1": "be62c94643658f00ee4a4eb33d243a9dbebdf0b0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 11": {
+  "revid": 16563300,
+  "sha1": "405dfecfbd6a72845ba023d78e59f9f9b6e3f949",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 12": {
+  "revid": 16563302,
+  "sha1": "c3672ed10f5bf6ef834cef8afcea04076cfb2f25",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 13": {
+  "revid": 16563303,
+  "sha1": "79582e107e45e0fbfb995acbda9bb32e4afc4139",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 14": {
+  "revid": 16563304,
+  "sha1": "54ee6108f417899e1689a8a9cc1995c2f2076748",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 15": {
+  "revid": 16563305,
+  "sha1": "0ba200787db3ba5e58e0216cd6ff88fbbc852454",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 16": {
+  "revid": 16563306,
+  "sha1": "3c884b9ee1b764b31895e501d25632c85d8f02e5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 2": {
+  "revid": 16563290,
+  "sha1": "32eb690a00a388c0f74bbc8f5c66a4f723f9cd41",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 3": {
+  "revid": 16563291,
+  "sha1": "b4b0c861ef96890903c36b8d0ede8f2e3948d544",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 4": {
+  "revid": 16563292,
+  "sha1": "d6340af8ccdb0ec9f720584606dc1c9f1e5ed173",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 5": {
+  "revid": 16563294,
+  "sha1": "12f97b9cc391e841fd6dab753e69f5a80228c12b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 6": {
+  "revid": 16563295,
+  "sha1": "3d888ec3c7bb5deb67259f5cc18cd13cf2442ca4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 7": {
+  "revid": 16563296,
+  "sha1": "d0ae47019737696b098184a9d23c36fc6423b4b4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 8": {
+  "revid": 16563297,
+  "sha1": "de3c972ed8e62e7432b8671ad5cf36eb04c7283b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/1 Machabees/Chapter 9": {
+  "revid": 16563298,
+  "sha1": "5aaba94ca8f3132ae6fbc7615848ce6c466f8274",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/1 Paralipomenon": {
@@ -849,6 +934,91 @@
   "sha1": "e32e15beb0842cf5e76b35be830058045db349a1",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/2 Machabees": {
+  "revid": 16563307,
+  "sha1": "44448463d3446d3ab1d1cf058ba8f246bf32df63",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 1": {
+  "revid": 16563309,
+  "sha1": "19c584f19e252c42c389b45a1ccd72068267b7b8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 10": {
+  "revid": 16563320,
+  "sha1": "e905bca1d4bc8fb630eb3be3afa91d0b886cd65c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 11": {
+  "revid": 16563321,
+  "sha1": "fce26bb7271d64f63a1342388170383db976f6d9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 12": {
+  "revid": 16563322,
+  "sha1": "25009c597eae929c21db3dd65208205365b58d17",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 13": {
+  "revid": 16563323,
+  "sha1": "5be1d128b16956f8f40cc2332020558e9f912998",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 14": {
+  "revid": 16563324,
+  "sha1": "763c461570b8c61636bc9f5c825300a96afbeac1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 15": {
+  "revid": 16563325,
+  "sha1": "f1592d9029130494f19b0d37b887f6b6cad66913",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 2": {
+  "revid": 16563310,
+  "sha1": "2d45d26b0453a0dfae2b49d39066e20e97de4e9d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 3": {
+  "revid": 16563311,
+  "sha1": "aef6723d2be20b238581c639471b7366c2836bbc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 4": {
+  "revid": 16563312,
+  "sha1": "ae9bac4234143fbfcdf6a12d2c3531437a4472bc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 5": {
+  "revid": 16563313,
+  "sha1": "9880dde03cf6b299e9d113d7962b18d39ffd1dc9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 6": {
+  "revid": 16563315,
+  "sha1": "7b8587df9c92d4e0dfaf5f9477a788f7a782264d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 7": {
+  "revid": 16563316,
+  "sha1": "1b4896f8116d0891190b14b70ab613ced1698763",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 8": {
+  "revid": 16563318,
+  "sha1": "313b2577beae254f583735156518d5d3fa876ad2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/Chapter 9": {
+  "revid": 16563319,
+  "sha1": "4d22f6fe7290d87e56b19dc8127a4e866dae5e60",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/2 Machabees/The Church and Religion in the Sixth Age": {
+  "revid": 16563326,
+  "sha1": "293eb85eabe51fe025347168c2b19b5d0d044b43",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/2 Paralipomenon": {
   "revid": 16517066,
   "sha1": "b1321e57f6da6f38cf0b17fa951ae923c7ecc09f",
@@ -1099,6 +1269,56 @@
   "sha1": "7649895002219491e6453ff2bf74bfedf4705996",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/3 Esdras": {
+  "revid": 16563328,
+  "sha1": "99793b15549c5820c74ccf25377d643585042935",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 1": {
+  "revid": 16563329,
+  "sha1": "ae1e488798fb41a165ca52256c85b58c8671d058",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 2": {
+  "revid": 16563330,
+  "sha1": "7f3ac55a73db95d2b7195d892ee681f9754ddc00",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 3": {
+  "revid": 16563331,
+  "sha1": "aadaae9d0fcbf37f4e61caf8b37ffb05798acbfb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 4": {
+  "revid": 16563332,
+  "sha1": "47d34711ec42c810579c71162bf2a88f3aac391b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 5": {
+  "revid": 16563333,
+  "sha1": "70611bc3f9a5120cc8461e0aaf5028fa0542c5dd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 6": {
+  "revid": 16563334,
+  "sha1": "e60a02df6d7a050d43b857eeba8514e90174f946",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 7": {
+  "revid": 16563335,
+  "sha1": "94a444ae90a1f9797804db40f582f71e04ddc1b6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 8": {
+  "revid": 16563336,
+  "sha1": "5c53024e3444ceb1c25dca0e19b71aa7e578c3a5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/3 Esdras/Chapter 9": {
+  "revid": 16563337,
+  "sha1": "f596d0ac3a17a881d1140adad0735b55cd040c22",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/3 John": {
   "revid": 16506541,
   "sha1": "d19ac2db03da646d8f12f14f2e5a304b69369810",
@@ -1222,6 +1442,91 @@
  "Bible (Douay-Rheims Original)/3 Kings/The Church and Religion in the Fourth Age": {
   "revid": 16517080,
   "sha1": "a9ac64236aae30fa85f263bbdf0379d1fdbdb58f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras": {
+  "revid": 16563338,
+  "sha1": "912d0eb269b5b9517293fdf322f27e4616fabbe2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 1": {
+  "revid": 16563339,
+  "sha1": "638e66845b390b1b24f4348402cd0ae6843b63cf",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 10": {
+  "revid": 16563351,
+  "sha1": "cb1097954142e959491654af86df4a33d1bb5bc8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 11": {
+  "revid": 16563353,
+  "sha1": "1473e70e731bcda4e76e6638b0a927667b0bb4f1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 12": {
+  "revid": 16563354,
+  "sha1": "f4ea38bfde744c5ce721fa448094cfeeb921790d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 13": {
+  "revid": 16563355,
+  "sha1": "f20749da38611625ef5ee984b5e16d939ed2dae6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 14": {
+  "revid": 16563356,
+  "sha1": "b85b9bca310925616a4009c245ffe5730bd8aa2d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 15": {
+  "revid": 16563357,
+  "sha1": "46af0ba33cebd4123bac7ea1a9a25830726eed00",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 16": {
+  "revid": 16563358,
+  "sha1": "0ffbf70142b42069a214d0638766fd9772a889d6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 2": {
+  "revid": 16563341,
+  "sha1": "b34758a2ededfbbaf62aaaccb1943a13110ec111",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 3": {
+  "revid": 16563343,
+  "sha1": "fc638630de54d8becd0c67ce1002c941daa691a8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 4": {
+  "revid": 16563344,
+  "sha1": "262ccd6efba55912d99faa08dacdf69096729422",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 5": {
+  "revid": 16563345,
+  "sha1": "78f6d8ad219e1eeeff9d97385d82a9de2cd6ee08",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 6": {
+  "revid": 16563347,
+  "sha1": "023a634ea9bbed084bcc65a2219ce31544457cf1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 7": {
+  "revid": 16563348,
+  "sha1": "c5e8021e09147338045d2b608e3e8b7d659c3c69",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 8": {
+  "revid": 16563349,
+  "sha1": "c48fff90774f81a74258e28595a133cf25c44cea",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/4 Esdras/Chapter 9": {
+  "revid": 16563350,
+  "sha1": "8cdeb8001a9dc3364879c623150a4485e3bc6367",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/4 Kings": {
@@ -1352,6 +1657,11 @@
  "Bible (Douay-Rheims Original)/4 Kings/Chapter 9": {
   "revid": 16506652,
   "sha1": "76a2cfd1ebea648a8a2bb44ddfe892b1c13ca063",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Abdias": {
+  "revid": 16563218,
+  "sha1": "35b933b052fd0a49eb030412597aeabc1c0e6351",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Acts": {
@@ -1499,6 +1809,71 @@
   "sha1": "c3b8de5bba76a2d75b344f80aaeec4a33d53fedc",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Aggeus": {
+  "revid": 16563253,
+  "sha1": "d3744fa958b43a20b302ee5a48a17bef980cc80e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Aggeus/Chapter 1": {
+  "revid": 16563254,
+  "sha1": "a38f805c6e3b6ec5f4004b38de25a0bee994fed6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Aggeus/Chapter 2": {
+  "revid": 16563255,
+  "sha1": "0c4bdeaa5ee007a6925e75192e2f644666b70f5a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos": {
+  "revid": 16563201,
+  "sha1": "71ab612eb2a1d77bb6f32f32a9625154c49e15e0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 1": {
+  "revid": 16563205,
+  "sha1": "ce7463508702ea2e1afd5ad5289d6685a3bbe11c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 2": {
+  "revid": 16563206,
+  "sha1": "826207d01b07ac546ead7efe9441750e221178d2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 3": {
+  "revid": 16563207,
+  "sha1": "d95a816841e3f10724bf4b386480291c91abfc65",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 4": {
+  "revid": 16563209,
+  "sha1": "277db82a0f0d3be9841a2b1ae631b2955719852f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 5": {
+  "revid": 16563211,
+  "sha1": "0ef95c46fc63bbf45e6024999a003f2aa3ff3884",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 6": {
+  "revid": 16563212,
+  "sha1": "3b6ccb8c6eadeafddb3dd606dffdb33b4f51fb56",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 7": {
+  "revid": 16563214,
+  "sha1": "673532a8d9bbb0a47fd088d0c4a6747b3ca86c8a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 8": {
+  "revid": 16563215,
+  "sha1": "9a8cd24f4d64405f82cecd6947a65ab8b0e92c5c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Amos/Chapter 9": {
+  "revid": 16563216,
+  "sha1": "eb713d5f60ecff08df8382e120cc70dd70a07a7c",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Apocalypse": {
   "revid": 16508185,
   "sha1": "2fd2992a0fa857fbd6bd3ae23e1867b621760149",
@@ -1614,14 +1989,104 @@
   "sha1": "6ee0003a2792ddf881762b36ceddee29806c7c17",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Approbatio": {
+  "revid": 16562559,
+  "sha1": "7f9cbcb47c6926a50f740044c893b33c796fbd15",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Baruch": {
+  "revid": 16563091,
+  "sha1": "acba91ee601fc53aa48945baed0d403cd531d90a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Baruch/Chapter 1": {
+  "revid": 16563092,
+  "sha1": "f32b3061a216668515019c4d866ead5f05aa74d6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Baruch/Chapter 2": {
+  "revid": 16563093,
+  "sha1": "52552b8fdcc82f52a677cf666aadcbf65e2aba0a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Baruch/Chapter 3": {
+  "revid": 16563094,
+  "sha1": "fdd2c96af50f1f6735668b4259a4075dfd5830b5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Baruch/Chapter 4": {
+  "revid": 16563095,
+  "sha1": "9c6b7c5318d831a60ace436647727b86c478a28d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Baruch/Chapter 5": {
+  "revid": 16563097,
+  "sha1": "a1ab3028c8938b50925c6261e63da34d77bf87fc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Baruch/Chapter 6": {
+  "revid": 16563098,
+  "sha1": "3655450ee68dbe55cf1ac6aa7f4430280459ee78",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Books of the New Testament": {
   "revid": 16506657,
   "sha1": "9c02cd7de75fc7b4fa310c1a59636be3a78a790a",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles": {
+  "revid": 16562798,
+  "sha1": "e99e039b085f2f6cfcc5e7b67a0dd29d7ccb69ac",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 1": {
+  "revid": 16562799,
+  "sha1": "49351c6078b66a07fedeae9ee7ad316328ff0e76",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 2": {
+  "revid": 16562801,
+  "sha1": "8c775e2455a66e08d9f2e137b8367fdaced6e0d7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 3": {
+  "revid": 16562802,
+  "sha1": "7e32080c3ea0c61aa774ca6234cf045f63df0819",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 4": {
+  "revid": 16562804,
+  "sha1": "6e5e217cc81bdfd8f6328e627eab7705b4954edd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 5": {
+  "revid": 16562805,
+  "sha1": "a25d7a75ee9b2cb0a140b075d94dfda5e41ebb16",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 6": {
+  "revid": 16562806,
+  "sha1": "0bfbcefa795fdd39de006f1b9650227b52a6e3b1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 7": {
+  "revid": 16562808,
+  "sha1": "9a14d486cdcbefe3a295d7f453348a7e7652f64a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Canticle of Canticles/Chapter 8": {
+  "revid": 16562809,
+  "sha1": "507ea0f038fe41c10829624733b08664180129b0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Censura trium Theologorum Anglorum": {
+  "revid": 16563363,
+  "sha1": "1b4f960ad97f0b4edf861f831636031ffae78171",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Censure and Approbation": {
-  "revid": 16506661,
-  "sha1": "1529dd57f9b1c9cc8965097ce3b60231748f0784",
+  "revid": 16563367,
+  "sha1": "129b03e5833a67a0046a4cb3cb3807687bdb2d7c",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Colossians": {
@@ -1647,6 +2112,81 @@
  "Bible (Douay-Rheims Original)/Colossians/Chapter 4": {
   "revid": 16507831,
   "sha1": "2c975704bcaa4b2fa8e6394abc8172a8894c099f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel": {
+  "revid": 16563161,
+  "sha1": "ef08c6a9cbe45fa43da853a114204c31eb4cd0d8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 1": {
+  "revid": 16563162,
+  "sha1": "33b9d093b62cb349ba7797f95f9d431e5962645a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 10": {
+  "revid": 16563172,
+  "sha1": "1df90b3cfe38659007d77c69b7c6d4a262cfd1c8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 11": {
+  "revid": 16563173,
+  "sha1": "ef7a1e3892277a1a22ecb60cb337823a00dfc22e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 12": {
+  "revid": 16563174,
+  "sha1": "93dcc2a1b837eb0a840750f33928f7ff7569855d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 13": {
+  "revid": 16563175,
+  "sha1": "1925ff76a60d5cb5108906553b267e949eac82d4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 14": {
+  "revid": 16563176,
+  "sha1": "fe0ead98ff15deebb7071fb40eacb139e280d05e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 2": {
+  "revid": 16563163,
+  "sha1": "4def89a74fb22b48622d805b5d03249e6f859d9e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 3": {
+  "revid": 16563165,
+  "sha1": "d54a39f3ad3edda08051dccbc025ba89fa1347dc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 4": {
+  "revid": 16563166,
+  "sha1": "478fca2f070d71c815a80937c9b90977105cd297",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 5": {
+  "revid": 16563167,
+  "sha1": "d91216b9cd4bdbb4815686ab2a3ad8cd641844a7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 6": {
+  "revid": 16563168,
+  "sha1": "f2e4d4af16f4596dad5de3a21bdb6644d41b3e84",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 7": {
+  "revid": 16563169,
+  "sha1": "c0d88c8a522c2aa900eafc2865a50a438a834536",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 8": {
+  "revid": 16563170,
+  "sha1": "86db3164c21e504e344ec891daf28a813b17dbf5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Daniel/Chapter 9": {
+  "revid": 16563171,
+  "sha1": "8ff6e707966a873cb77f9e79310600223f20748c",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Deuteronomy": {
@@ -1824,6 +2364,331 @@
   "sha1": "98fcbc8004d0b5dab10864b5047f59ae16b39fd4",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Ecclesiastes": {
+  "revid": 16562777,
+  "sha1": "43ed085e6c2b0776e6bedd4ce40b031ca9e88e00",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 1": {
+  "revid": 16562778,
+  "sha1": "55c050adbcd499aae31b654dd9273790d01c2c5d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 10": {
+  "revid": 16562792,
+  "sha1": "b7935c81f75056d45ad8e4487ec14774d5e9b305",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 11": {
+  "revid": 16562794,
+  "sha1": "9deed5b6b2944105f38da8a0d66651b8d3c2b739",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 12": {
+  "revid": 16562797,
+  "sha1": "38599f87d8ceb6e0e4664c855c7d19e0cb58e0c6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 2": {
+  "revid": 16562780,
+  "sha1": "a4f8ec356dc91ecc9a65154af07adb8a47035f32",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 3": {
+  "revid": 16562782,
+  "sha1": "723a565666280626ff9ce3b901921b45cc27b32c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 4": {
+  "revid": 16562783,
+  "sha1": "5d1053d693111423bdaf1ff8ada1f109c03b0d26",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 5": {
+  "revid": 16562785,
+  "sha1": "6cbcbd354f4a8f97b5b9c6ab06568cef685e4837",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 6": {
+  "revid": 16562786,
+  "sha1": "cfb98a28ca3a6bc5bbe52a58cc49df3cb7d54cf6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 7": {
+  "revid": 16562787,
+  "sha1": "2a572d4fd0226868254c4bec84b278282e964552",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 8": {
+  "revid": 16562790,
+  "sha1": "b43d2d7a4cae4d82a798512234ba073e03546f29",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiastes/Chapter 9": {
+  "revid": 16562791,
+  "sha1": "3d0e1bf53590fbf9c995ea85efc1ba6202a62d62",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus": {
+  "revid": 16562845,
+  "sha1": "20f838145f5ef5ec49f8ebc2acb20c7fd229bfe4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 1": {
+  "revid": 16562847,
+  "sha1": "42d6c5385dc492f15e110d6dd3ba56c804c67125",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 10": {
+  "revid": 16562863,
+  "sha1": "085c652f4c9b2e17b071fea1f3f4b4b76129001a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 11": {
+  "revid": 16562864,
+  "sha1": "fc0abce4c90f8f6bef08233e066a1596d71eb03d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 12": {
+  "revid": 16562866,
+  "sha1": "a33c62f021cdb5b1c51b6a346710ec5bb893779c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 13": {
+  "revid": 16562867,
+  "sha1": "f02dcb891cd0c52ce88727fbb28205e6a26c6c87",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 14": {
+  "revid": 16562869,
+  "sha1": "c7c58174f4750b21609a3bef7878ccc44e5b9dc1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 15": {
+  "revid": 16562871,
+  "sha1": "f717c90f207238001ad765a5c7d3de81eef3eab5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 16": {
+  "revid": 16562872,
+  "sha1": "0fada225474c09ac7fe50771410a81d7cb3a6ff7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 17": {
+  "revid": 16562875,
+  "sha1": "93a0614bdc892543389ddd3d697de316b6b34d72",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 18": {
+  "revid": 16562877,
+  "sha1": "ffe4e4c355c64472790070bf4dc22059dcf3c3a8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 19": {
+  "revid": 16562878,
+  "sha1": "c75865a239d0e0f673680418466543fe3e750e2a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 2": {
+  "revid": 16562848,
+  "sha1": "47b04f9601093a7a7c3a3060f7f16428b1c4988b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 20": {
+  "revid": 16562882,
+  "sha1": "6d0d784dafe06ffc65eb77fad0f5e6134b37951b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 21": {
+  "revid": 16562884,
+  "sha1": "51c28db28e56f1538f22c22cbb7a500ebaaa12a8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 22": {
+  "revid": 16562885,
+  "sha1": "fab4323ea29c68bea7a5762de6971f3b54fce16d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 23": {
+  "revid": 16562887,
+  "sha1": "5a967cde430b9d698b0f3ed88f87be4949bbdcda",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 24": {
+  "revid": 16562888,
+  "sha1": "8153b799a9a8982d50510cdd35947e5419c07283",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 25": {
+  "revid": 16562889,
+  "sha1": "de4ced98ea3e9fe53a56ed0eb7ead5d8a960353f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 26": {
+  "revid": 16562891,
+  "sha1": "e54335e2d84bcb1f9abc46f2a2f2b6aead0f71cd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 27": {
+  "revid": 16562892,
+  "sha1": "488c964792a99d88086abadf18b34e3e6f7948eb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 28": {
+  "revid": 16562895,
+  "sha1": "1f449b5f3cc5b2eeec334133eccc883d34623b35",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 29": {
+  "revid": 16562897,
+  "sha1": "69ee8b36b9bee2141eb5199e66c95439ef7dd2dd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 3": {
+  "revid": 16562850,
+  "sha1": "f336d4f8c365c28fbb1f2951ae0e6e8809a8619c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 30": {
+  "revid": 16562899,
+  "sha1": "cbcae9206b1a7dcd2e5cb632433ad3c72907c3e7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 31": {
+  "revid": 16562900,
+  "sha1": "045328493a7082172c0d4244ffbb65fc4b1b9365",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 32": {
+  "revid": 16562901,
+  "sha1": "ab5b6d1b26d8e6799befc968deb17de237a91a40",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 33": {
+  "revid": 16562903,
+  "sha1": "a91eb8c6c9a18fa090db2ff150ecfd525afb7f8d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 34": {
+  "revid": 16562904,
+  "sha1": "bce5fba9033fc3c9d358a7c6edfd3bc757b1ad55",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 35": {
+  "revid": 16562906,
+  "sha1": "4fd19f10e06b95f7a5e799d887cfc28d232f3b4b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 36": {
+  "revid": 16562909,
+  "sha1": "59b39391330c79745e25999559bd908aabf61cc1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 37": {
+  "revid": 16562911,
+  "sha1": "4fda8ff8eb265544a3867d5f7072a61e6dc6c1e3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 38": {
+  "revid": 16562912,
+  "sha1": "50475971498a02aa6d6901954d6a636340b008db",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 39": {
+  "revid": 16562913,
+  "sha1": "157f0a906f88e7a56820df339f2fde91155d269e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 4": {
+  "revid": 16562852,
+  "sha1": "0b352f9c822b4b0702cd3337b23a3f1575a737af",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 40": {
+  "revid": 16562915,
+  "sha1": "4cdb68772a5ca1ea9b03d5e1d268df5eeca6ef13",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 41": {
+  "revid": 16562916,
+  "sha1": "f00be50d0ebdd29db28ea73ea28b27f4aaf11948",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 42": {
+  "revid": 16562917,
+  "sha1": "de276c3b3ac630666095c6aaae031f6c559360c0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 43": {
+  "revid": 16562919,
+  "sha1": "cf68aaa668a994f2749451a3b5bfc76cf3a92ccc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 44": {
+  "revid": 16562920,
+  "sha1": "26137af14b828e8d44a01fd855cf7195710c1c75",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 45": {
+  "revid": 16562922,
+  "sha1": "1720de917378883f72a52d10b057ef238f1094bb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 46": {
+  "revid": 16562923,
+  "sha1": "3ebb21c44677f06769b4816f9cef73b7d7ac3aba",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 47": {
+  "revid": 16562924,
+  "sha1": "75ee6fc10cce9fd4e5beeb6e942c8a84026e3788",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 48": {
+  "revid": 16562925,
+  "sha1": "b103210fc5a819fe5959250cc2cc4d912cc16b7a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 49": {
+  "revid": 16562927,
+  "sha1": "ffbdf5d28635ee9d56f9c20e3a3246d99fa0bff7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 5": {
+  "revid": 16562853,
+  "sha1": "5c2b01a7ea26f8e7522a631e02ff21b0e1fab70f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 50": {
+  "revid": 16562928,
+  "sha1": "4a49fe49cd677a99c7306881658fa103bd02bf12",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 51": {
+  "revid": 16562930,
+  "sha1": "0054f6f297fbeeceb579399125587b765e529f89",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 6": {
+  "revid": 16562856,
+  "sha1": "435121995bc6cd9b3f72cdfd3d0a87c97e2bc284",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 7": {
+  "revid": 16562857,
+  "sha1": "276a3d97eea7f70d2ff770b30aaa5b067858dd8f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 8": {
+  "revid": 16562860,
+  "sha1": "55389e257fd2a2b6ec5f3cb503ca0aa52290211a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ecclesiasticus/Chapter 9": {
+  "revid": 16562862,
+  "sha1": "c8310eb76f5c828d06f6682906f63c2b293f9168",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Ephesians": {
   "revid": 16507778,
   "sha1": "f32b4d62da4d22615326b8322c34f7dec9d81fe1",
@@ -1862,6 +2727,11 @@
  "Bible (Douay-Rheims Original)/Errata (1582)": {
   "revid": 16506748,
   "sha1": "cef49dc9ff9e596f5488941434f22a79427c6358",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Errata (1610)": {
+  "revid": 16563365,
+  "sha1": "eba7551d41e14184d8dd2ba1e5dc2cdf1e82388b",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Esther": {
@@ -2164,6 +3034,256 @@
   "sha1": "0abc98ce578499b65660498d4c1e83546d02c0fb",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Ezechiel": {
+  "revid": 16563101,
+  "sha1": "e409f7857ad00060ca1956c9c9df1656440e75cc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Annotations on Ezechiel's Last Vision": {
+  "revid": 16563150,
+  "sha1": "3aec6cdca29056515eadabe59b2ebc1bf1417a41",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 1": {
+  "revid": 16563102,
+  "sha1": "88b374d646b019f559a991a4e8a2ae1c89bda469",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 10": {
+  "revid": 16563111,
+  "sha1": "52cf23c629e824938a85c700f5911b500ea3b38a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 11": {
+  "revid": 16563112,
+  "sha1": "79d42aad1828b836fe54033831de4160d41f90fc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 12": {
+  "revid": 16563113,
+  "sha1": "a2344bc8ddd439c0ac48d99465017b18380cd702",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 13": {
+  "revid": 16563114,
+  "sha1": "3d1bb93e4b4ed563235a261fd659c3044d1d1d02",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 14": {
+  "revid": 16563115,
+  "sha1": "fd8a93852cc63f04e85caeecd18299b96ae2711e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 15": {
+  "revid": 16563116,
+  "sha1": "50366a51a98ecd41de254e858ab6ee7c66229610",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 16": {
+  "revid": 16563117,
+  "sha1": "dc4c07e1a96386123e372ad5e790f674da5fe9d1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 17": {
+  "revid": 16563119,
+  "sha1": "503e4474b06f125f476ec02b7d9d1f5f81256d76",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 18": {
+  "revid": 16563120,
+  "sha1": "97cf58c3979e04fe897edf608c054ccf930c657d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 19": {
+  "revid": 16563121,
+  "sha1": "53159275065008954b79f5193a990a91fd601ccf",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 2": {
+  "revid": 16563103,
+  "sha1": "01e58bfadafe2d7dfc78d9eeade3ca58aed629af",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 20": {
+  "revid": 16563122,
+  "sha1": "ee24c9ae21e40355f85f054dcc7ad2f7dff4f3b7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 21": {
+  "revid": 16563123,
+  "sha1": "886506b7794a3169975b943ec92f9763ac5ffa03",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 22": {
+  "revid": 16563124,
+  "sha1": "d9f69c19f558f0c3962e16f450fe2df39186d7d5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 23": {
+  "revid": 16563125,
+  "sha1": "54fa4e9c96bc0814541b2d3eec7f2486763462d6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 24": {
+  "revid": 16563128,
+  "sha1": "efbc619a1f55fe05046a2372348ee13510e4c3b4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 25": {
+  "revid": 16563129,
+  "sha1": "01c06067f20a33e88f56d19c8ad44120ece2c5e2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 26": {
+  "revid": 16563130,
+  "sha1": "9e1015f42a6f4c161fd951840257d3d7653c5d7d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 27": {
+  "revid": 16563132,
+  "sha1": "9345c4319f323e3b63434c1ac30e026845924427",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 28": {
+  "revid": 16563133,
+  "sha1": "dafe23ef6e4ecfef85eda0ce74ef88461869016a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 29": {
+  "revid": 16563134,
+  "sha1": "590cbf2bbc09ac4f1d59cefe382116887613db29",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 3": {
+  "revid": 16563104,
+  "sha1": "01f42583c4b0bf101f6d35f3fd77016e7b888a34",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 30": {
+  "revid": 16563137,
+  "sha1": "f98d32afb2b70b6b483311bcf9f3d734c48008f1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 31": {
+  "revid": 16563139,
+  "sha1": "f50b444eebd705f55f926411dc2644dfe4f969d9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 32": {
+  "revid": 16563140,
+  "sha1": "5ded1b57c4a7226129f8f5805643235db3e05e9e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 33": {
+  "revid": 16563141,
+  "sha1": "e768578c75e3c4608ef8de003a23482c64af5799",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 34": {
+  "revid": 16563143,
+  "sha1": "18cb7a3bb42f573829467d8cc2d7aef4dbcafc1e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 35": {
+  "revid": 16563144,
+  "sha1": "043fac3b75aaa1e8a87a66720314790a4f9e0dbc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 36": {
+  "revid": 16563146,
+  "sha1": "a0c5891629341287a46afa26154d3eb92be7bbbd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 37": {
+  "revid": 16563147,
+  "sha1": "4de163c271e74bc2ec2dfaa7e9e6a7dc73a5b263",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 38": {
+  "revid": 16563148,
+  "sha1": "9cc6d4c042921d4c90572c380b59f10cf12f368c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 39": {
+  "revid": 16563149,
+  "sha1": "3b25eaa1448bfae0ec0e794b8db1757a50c87f9f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 4": {
+  "revid": 16563105,
+  "sha1": "df8b8731f49329222b9e754468303488dd77c0f5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 40": {
+  "revid": 16563151,
+  "sha1": "211fe4fa3f198d49ede166c41e2bdd693fed03e1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 41": {
+  "revid": 16563152,
+  "sha1": "7ad7d7f5e228089102acc4e7eb0c94e86a4ef0d6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 42": {
+  "revid": 16563154,
+  "sha1": "246e0cd3f2778070792eb5bf4d63347e9937494a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 43": {
+  "revid": 16563155,
+  "sha1": "ac43f6ceaad02c7ad170041dab47d9392a53a974",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 44": {
+  "revid": 16563156,
+  "sha1": "73e1f3a3b32271e3def504d0c073f6f775ca0cb5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 45": {
+  "revid": 16563157,
+  "sha1": "70f95e128900aee40d47c3baaa70e1fd49868a39",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 46": {
+  "revid": 16563158,
+  "sha1": "6e203911bd60744b71c0886122f6766cb9bb5693",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 47": {
+  "revid": 16563159,
+  "sha1": "a34a927242de7f2d820180ebd5f62356114139d0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 48": {
+  "revid": 16563160,
+  "sha1": "bd9551c1d0e52d9b3e34df1973f806adef39395b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 5": {
+  "revid": 16563106,
+  "sha1": "31edf2066256edef04969f4e1dc4d9861a619bf7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 6": {
+  "revid": 16563107,
+  "sha1": "56360ea47865c7088c99fcf31cdd913c49a1eae9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 7": {
+  "revid": 16563108,
+  "sha1": "40022aa864a6a61f4e22eaa41529523d6a2ec37a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 8": {
+  "revid": 16563109,
+  "sha1": "135c679faedc726498043ebcca4e75048856b17d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Ezechiel/Chapter 9": {
+  "revid": 16563110,
+  "sha1": "dfc2feedc708aaacb5455f787aca0df9ca6445cc",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Galatians": {
   "revid": 16507745,
   "sha1": "45ec71484317e008e4599cf6287987bc5f724c38",
@@ -2464,6 +3584,26 @@
   "sha1": "43a2738442a35d4918f2645e0a9480cc011999ef",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Habacuc": {
+  "revid": 16563242,
+  "sha1": "b2fa88ec9bdfb87d96cdb2e792f9a425afc5e36a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Habacuc/Chapter 1": {
+  "revid": 16563244,
+  "sha1": "e36c938405f6fb96f00e686656f128a89d1b51d1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Habacuc/Chapter 2": {
+  "revid": 16563245,
+  "sha1": "7126e176a4a2fbed8e9c42f6c2141a1a4c92d993",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Habacuc/Chapter 3": {
+  "revid": 16563247,
+  "sha1": "a50c6a1046d7a4749236a6899bfbc8a2b0b43772",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Hebrews": {
   "revid": 16508007,
   "sha1": "06d730ea612df797677cbe71bea5bc78dfde884e",
@@ -2534,6 +3674,346 @@
   "sha1": "3255b663b628de3b3f71d5ff3d3bbacd85c67361",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Historical Table of the Times": {
+  "revid": 16563361,
+  "sha1": "3ea4be67bbf4a3c1450a4bb0c7f434fe471c3db8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias": {
+  "revid": 16562931,
+  "sha1": "64ab4707e872c9393f6778984e79ee3c48a283af",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 1": {
+  "revid": 16562933,
+  "sha1": "3212b7ce652875391aad78939f8a999f6276f8c9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 10": {
+  "revid": 16562945,
+  "sha1": "cb8ca854ed4b0d1ac6dab43201bd64f7bad3f255",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 11": {
+  "revid": 16562947,
+  "sha1": "9ba703d27566c41644da3b3c26fa76c9990521b6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 12": {
+  "revid": 16562949,
+  "sha1": "8b9fbc6d2a29a4e1c8a781f82d266463cca89bc2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 13": {
+  "revid": 16562950,
+  "sha1": "502634df466b88b8066498bd1142d96e87dcc5e4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 14": {
+  "revid": 16562951,
+  "sha1": "eb2cf5a2a791557bd5e9b0600517cebdb1d7e077",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 15": {
+  "revid": 16562952,
+  "sha1": "67632a3ae290c1dfaee247f1ff719f11e0982b58",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 16": {
+  "revid": 16562953,
+  "sha1": "836b30e1de6ec059003caa5cc94a7d2bfea82b7c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 17": {
+  "revid": 16562954,
+  "sha1": "2553c12fa6e094ea4901b2b67accd466a74e582e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 18": {
+  "revid": 16562956,
+  "sha1": "2d8f8154224b0d9ad8c3c882926542ff99a2dbc7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 19": {
+  "revid": 16562957,
+  "sha1": "fba6727ce046b65f7616c0d865ddbf9b1d0d327b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 2": {
+  "revid": 16562934,
+  "sha1": "7b9b9e10fbd3a674bf3aa5956ba4d662674f3f26",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 20": {
+  "revid": 16562958,
+  "sha1": "dbdefdafcbfb45721c592e9a02eb2e78d52f9c03",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 21": {
+  "revid": 16562959,
+  "sha1": "39655b25a4e520878d340cec5ce1e86ca4567e3e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 22": {
+  "revid": 16562960,
+  "sha1": "9fee18aefb2e58af489d13ef158f44284d738a15",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 23": {
+  "revid": 16562961,
+  "sha1": "de3d244dd0ccc28ff7988f34dfa5a1d543fd866d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 24": {
+  "revid": 16562963,
+  "sha1": "855e79315c23e275c31a452aad86c4e4121e8ec0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 25": {
+  "revid": 16562964,
+  "sha1": "65917016a4f8303043032dbefd57b912542d1dc1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 26": {
+  "revid": 16562965,
+  "sha1": "2cc7f3d25ccb33e038c28d7bf1775b7d565f5e1b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 27": {
+  "revid": 16562966,
+  "sha1": "fc7a6985c4c447a10b231a00760b8bae646de708",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 28": {
+  "revid": 16562967,
+  "sha1": "a9d6b0c2403b7f9310e743712960549fbc0411e7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 29": {
+  "revid": 16562969,
+  "sha1": "f79af6e68befdd2e466abf62ec81033147a8ce99",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 3": {
+  "revid": 16562935,
+  "sha1": "8baccb1f6414799f52785db7f77d0ff53133241f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 30": {
+  "revid": 16562970,
+  "sha1": "97bf2c68e38e7cc39cb415849660c8b5c06238cf",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 31": {
+  "revid": 16562971,
+  "sha1": "ccf0a194d14fa6294020620d99c15f7a35e9cc60",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 32": {
+  "revid": 16562972,
+  "sha1": "16656e08cb27651d866fcda9162bf2339c0cb495",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 33": {
+  "revid": 16562973,
+  "sha1": "2287056463a816a50dd9dea20bed1f9964a416eb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 34": {
+  "revid": 16562974,
+  "sha1": "43daaed7a121500a5389946a43270bb5d309e881",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 35": {
+  "revid": 16562975,
+  "sha1": "69a397ec8ce7e2824ba4dd778fc0e4964be75b09",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 36": {
+  "revid": 16562976,
+  "sha1": "e83684cd31aca3ca2f1128e815ff215ce8743029",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 37": {
+  "revid": 16562978,
+  "sha1": "bd7c123b381320f7844de12a1b2fa7182cde4813",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 38": {
+  "revid": 16562979,
+  "sha1": "54389a795795168389cea116f9df2cdfdb2d8f95",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 39": {
+  "revid": 16562980,
+  "sha1": "21fd82e40b5667bdf764ff56461d1876b3510311",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 4": {
+  "revid": 16562936,
+  "sha1": "102e95a1f9c180071e6ea19af9a063729e48099f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 40": {
+  "revid": 16562981,
+  "sha1": "df9257d628b4886832f68b22a022084d451bd00b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 41": {
+  "revid": 16562982,
+  "sha1": "7137043914aa35f3829f62f1b3570fe61182691e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 42": {
+  "revid": 16562983,
+  "sha1": "be5d94051df4e74e87c0bb3a96aaa16b3a5275ba",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 43": {
+  "revid": 16562984,
+  "sha1": "5377aa969db68c953b7ef6a1ac3681b7be310f06",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 44": {
+  "revid": 16562985,
+  "sha1": "400ceb3d215f222cb79cea510892653b4b1f0777",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 45": {
+  "revid": 16562986,
+  "sha1": "c1a6930864c029f9901c094bd1d2fbdb540d9ae2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 46": {
+  "revid": 16562988,
+  "sha1": "bea09b779de807eb948e616e85b8dbe36e47e622",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 47": {
+  "revid": 16562989,
+  "sha1": "94e4dd8392a5234728dcd9179fd6af1717cf90d4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 48": {
+  "revid": 16562990,
+  "sha1": "324aee919a4cb8e3ecd0061badb61070c4c02dcc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 49": {
+  "revid": 16562991,
+  "sha1": "86e700ad9be1c2da4c51a15d93e7da5c3f595bd6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 5": {
+  "revid": 16562938,
+  "sha1": "55e6019331c6689c75e4b4f557eec8ab75654981",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 50": {
+  "revid": 16562992,
+  "sha1": "c6733128868c5c8b1e51dbc7cd58dabf7f15628c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 51": {
+  "revid": 16562993,
+  "sha1": "08159e51e54c304eec29e8e3f12a5d03053e92a3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 52": {
+  "revid": 16562996,
+  "sha1": "d95b28655f09829988632a61bbb89fb9653a00f5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 53": {
+  "revid": 16562997,
+  "sha1": "3f167013073ced7e1a4b9b0fb3b661dba6c49fac",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 54": {
+  "revid": 16562999,
+  "sha1": "e83037fff571b7479d3e493230f29fb4c950b2f4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 55": {
+  "revid": 16563000,
+  "sha1": "f10d3e3a0e6e3fee80ec9a8f4846bee6adb07b7a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 56": {
+  "revid": 16563001,
+  "sha1": "622eed63c4c147f37b1a6839601ba9e98469cc4c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 57": {
+  "revid": 16563002,
+  "sha1": "d2458f6e3ee11473b25c4f8f4a93dbf311a9b208",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 58": {
+  "revid": 16563003,
+  "sha1": "3ae85a0c22bcde8600152512d06a184e8789d696",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 59": {
+  "revid": 16563004,
+  "sha1": "19b24071bb6262715ad496339fd50dc182a0461f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 6": {
+  "revid": 16562940,
+  "sha1": "a0072e293aef84ab1605cbf0d944eb81d45b1cfa",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 60": {
+  "revid": 16563005,
+  "sha1": "3aad961920417405022fcf3871382789fb1e9016",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 61": {
+  "revid": 16563006,
+  "sha1": "eecfa8737e095a5faa36e4808a82913a285f480a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 62": {
+  "revid": 16563007,
+  "sha1": "7f3a77e1c68b81bfcecc0984c22e7d30064de721",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 63": {
+  "revid": 16563009,
+  "sha1": "451fc39a246c619063a52f61bbc76eadd1f6fa78",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 64": {
+  "revid": 16563010,
+  "sha1": "2f44923a95697f625b502db1d8130ba24a1f8777",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 65": {
+  "revid": 16563011,
+  "sha1": "a4c44469747e162e6fe9515cde88ba88a9dc80f5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 66": {
+  "revid": 16563012,
+  "sha1": "d05fd7c70d0784489603b941c8efb37693f50bd5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 7": {
+  "revid": 16562941,
+  "sha1": "6859f4d09e31ed705b843022fa91332b402d13bc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 8": {
+  "revid": 16562942,
+  "sha1": "af208da3909b0ee54b56f570d3ea39d45dad4f83",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Isaias/Chapter 9": {
+  "revid": 16562943,
+  "sha1": "ba2a0413e2f130e2828e0c4575c4fb928c8c0899",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/James": {
   "revid": 16508044,
   "sha1": "51a1e27e0d7a33f890c3493dec28834b125a7bdc",
@@ -2562,6 +4042,271 @@
  "Bible (Douay-Rheims Original)/James/Chapter 5": {
   "revid": 16508051,
   "sha1": "0eaafa4f98b8854db09accaf2685a30a1322612e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias": {
+  "revid": 16563014,
+  "sha1": "6e23560349b2e6a5c6d2da82d42cf74624b8ff79",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 1": {
+  "revid": 16563017,
+  "sha1": "dcd94f2a5cd9034d6810ffb02e9393ca56e9f25b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 10": {
+  "revid": 16563028,
+  "sha1": "9cc2cf6c1966ea9f85dddac53e17ea8c123d7b59",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 11": {
+  "revid": 16563030,
+  "sha1": "1f40205e043c0596b617aaeb7be9723ee3655772",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 12": {
+  "revid": 16563031,
+  "sha1": "25f515642607d94caeb189a3ce322ae933e793e5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 13": {
+  "revid": 16563032,
+  "sha1": "b86d4762704dd9094df23744c5d7c56b1171e708",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 14": {
+  "revid": 16563033,
+  "sha1": "1a98e4aa64474c9fd704bd7ed0b48175524e7abc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 15": {
+  "revid": 16563034,
+  "sha1": "3756a866abeb0525dc15984a7be8c9bd41d0c93e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 16": {
+  "revid": 16563035,
+  "sha1": "eb4a85d3574cdced2e9c54452bb9a5ef8d1836e2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 17": {
+  "revid": 16563037,
+  "sha1": "819036192bf54239c114fc728ac1a4f7effafa0d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 18": {
+  "revid": 16563039,
+  "sha1": "54d5eeee637efce8c89b4ded7e54ceecec3a66ae",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 19": {
+  "revid": 16563040,
+  "sha1": "74267c59f38017f5e95d23251c197085699c6819",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 2": {
+  "revid": 16563018,
+  "sha1": "8c641dfeb2e34ad0d2f775610a185aa7f6a9d572",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 20": {
+  "revid": 16563041,
+  "sha1": "e4dc41457e074139063ded71ff4a68b005956d20",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 21": {
+  "revid": 16563042,
+  "sha1": "77d812c72dd07768c4a361515646afd075914a53",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 22": {
+  "revid": 16563043,
+  "sha1": "d9ff658d93a2fd6ce6ac65f243ad4968904c8351",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 23": {
+  "revid": 16563044,
+  "sha1": "e513d9861e3fd26279b97b7f7f84fa8db63d578a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 24": {
+  "revid": 16563045,
+  "sha1": "4aa6d6588fba5bb8abad89811f6b3124bade77ff",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 25": {
+  "revid": 16563047,
+  "sha1": "9eb9205f85f056becf8a10cbad115acfd49972e7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 26": {
+  "revid": 16563048,
+  "sha1": "2b9c89e8efc9c09bce7ddb672f6b3abd2765adb7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 27": {
+  "revid": 16563049,
+  "sha1": "3123b6068627adba9a4e58a7c3877ba7e8a43c86",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 28": {
+  "revid": 16563051,
+  "sha1": "84b44b6c5a89e66d79e71127bdf4ad6c823e1287",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 29": {
+  "revid": 16563052,
+  "sha1": "873fb9f71e13ced3fd1e6bac22acc7b300177145",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 3": {
+  "revid": 16563019,
+  "sha1": "987d0cabfbaa001e5dcfec776774fdd4290b50b1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 30": {
+  "revid": 16563054,
+  "sha1": "e055e04619b7b9aa0fc22f263d50f1a23693ff1d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 31": {
+  "revid": 16563056,
+  "sha1": "37960e06e115dc8cb3e84aa18f95940568290b2b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 32": {
+  "revid": 16563057,
+  "sha1": "79c3dd64a7b1aee5844a42837fffba470cd74299",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 33": {
+  "revid": 16563058,
+  "sha1": "f0b2932180de72f360f0d77b3e26002aff3c319c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 34": {
+  "revid": 16563060,
+  "sha1": "b414308a82629e6b91c851f96dcdb1d0b888b2b8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 35": {
+  "revid": 16563062,
+  "sha1": "edc904cf5f28a2a36534f3e7883ae57965d990e3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 36": {
+  "revid": 16563063,
+  "sha1": "1f08631a3585ddf010117b5ef4ad3e6646303260",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 37": {
+  "revid": 16563064,
+  "sha1": "c72b4b12de8f7ffd2ca8cbc1b280f7170a9d9048",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 38": {
+  "revid": 16563065,
+  "sha1": "928565f2634c239459b31e655f031d0f4b384ea7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 39": {
+  "revid": 16563066,
+  "sha1": "b85d9c6884d16f30a041ab22358c9ca7a4987ddf",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 4": {
+  "revid": 16563020,
+  "sha1": "bfef3cba491c947958f6f7fd6022092ef5286a10",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 40": {
+  "revid": 16563068,
+  "sha1": "1f47502725a1d657cc11f195ecd36ad9adf5f627",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 41": {
+  "revid": 16563069,
+  "sha1": "c1f97ce2691229d994163a9a477871cd2906b3ab",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 42": {
+  "revid": 16563070,
+  "sha1": "0970070d30c7d318a928efca1d9d01505e45f7a1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 43": {
+  "revid": 16563071,
+  "sha1": "e53dffffddacd27f4d2c70aeedd620683029af38",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 44": {
+  "revid": 16563072,
+  "sha1": "eddfb321df94c4c38f98e78d3089edf9e9ac6c6c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 45": {
+  "revid": 16563073,
+  "sha1": "c4ca5f6c2f733a88b547fea3640b6cc6fd2763f5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 46": {
+  "revid": 16563074,
+  "sha1": "f419b58eccbadedeb5fc8bc12bf2ed8d219d8e77",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 47": {
+  "revid": 16563075,
+  "sha1": "c2dbf7a9c6b6a300eefccb8fa0558211b10a9d6a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 48": {
+  "revid": 16563077,
+  "sha1": "e9c62f0c4db4b081052a7746e03330ce1f9f2cae",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 49": {
+  "revid": 16563078,
+  "sha1": "9e49e7b9e7115fcab83e2de09012166dcac44332",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 5": {
+  "revid": 16563022,
+  "sha1": "d95afee5a978aed6a0089340985c5ad01441a759",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 50": {
+  "revid": 16563079,
+  "sha1": "367b28832576fddecbffedcf353f6082b3c2571b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 51": {
+  "revid": 16563080,
+  "sha1": "909a42f643b398d7d81a9352a49c8848f545082e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 52": {
+  "revid": 16563081,
+  "sha1": "8c82402c6b9617d186e8a4fd5d77e43d88e087d5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 6": {
+  "revid": 16563023,
+  "sha1": "e706e3625203dea674f34590b7a7939d2422432a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 7": {
+  "revid": 16563024,
+  "sha1": "fbca4a13042444d75062f92e398112bb978640c2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 8": {
+  "revid": 16563025,
+  "sha1": "0af76830a6dec349ee66c893adf0989bc2e41415",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jeremias/Chapter 9": {
+  "revid": 16563026,
+  "sha1": "292e7e324ad924df53bf973ce5ef904ff7557f6b",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Job": {
@@ -2779,6 +4524,26 @@
   "sha1": "673974d7ac0e45b365ca52cc73b738c237c0b62c",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Joel": {
+  "revid": 16563197,
+  "sha1": "460c01091abb20a0e37c4989b3a54b3c46353be2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Joel/Chapter 1": {
+  "revid": 16563198,
+  "sha1": "35043333dc6f986277dfd78fdf0d1fa2a680f925",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Joel/Chapter 2": {
+  "revid": 16563199,
+  "sha1": "945f931704b8dce4bb3d17c2ba52952eb8ff5c5e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Joel/Chapter 3": {
+  "revid": 16563200,
+  "sha1": "fff1671344e11fd799ca930968829db7f86462a2",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/John": {
   "revid": 16507369,
   "sha1": "f19fe7b1eb15c2c2d062f06bcc91875c23c3e5a3",
@@ -2887,6 +4652,31 @@
  "Bible (Douay-Rheims Original)/John/Chapter 9": {
   "revid": 16507395,
   "sha1": "02e050f3bb6d7e9a8fd1192728209aa6eff93928",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jonas": {
+  "revid": 16563219,
+  "sha1": "fd106f4f5709d68d5a901c515c3fe39e013fcdb1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jonas/Chapter 1": {
+  "revid": 16563221,
+  "sha1": "eb910a25acb5b19c11ff0364c352d1ef3d912e30",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jonas/Chapter 2": {
+  "revid": 16563222,
+  "sha1": "1faaeb4b0e87dbcb00d1148cb36b0b7533336541",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jonas/Chapter 3": {
+  "revid": 16563223,
+  "sha1": "9c515e94949b90db65d9ce8f1c31b85e5fc16f4e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Jonas/Chapter 4": {
+  "revid": 16563224,
+  "sha1": "76c4910bf4fa526786fd6ed458a067f810aa003a",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Josue": {
@@ -3214,6 +5004,36 @@
   "sha1": "648d04d88148a1ce5dead004787841528210c356",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Lamentations": {
+  "revid": 16563083,
+  "sha1": "e6a4ab040ded81bd1644c8858f205f9d423b481f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Lamentations/Chapter 1": {
+  "revid": 16563084,
+  "sha1": "9f40f72895768c49ee3fba4768ea50e8c88addef",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Lamentations/Chapter 2": {
+  "revid": 16563085,
+  "sha1": "d272aaab4ab64e9ab62cf3c1702c49cbd81dc618",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Lamentations/Chapter 3": {
+  "revid": 16563086,
+  "sha1": "49dd013666c5cd6cb647aa3805ecce71a3867126",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Lamentations/Chapter 4": {
+  "revid": 16563088,
+  "sha1": "04a841549d8ed2889befdc30faf60069130e2eb5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Lamentations/Chapter 5": {
+  "revid": 16563090,
+  "sha1": "ee2efed2631ae4f9a5dde97e394f1caec57b04fa",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Leviticus": {
   "revid": 16507217,
   "sha1": "bca5f6ce27432a02cb0f9e6aba60ac80706d2fa4",
@@ -3479,6 +5299,31 @@
   "sha1": "ef2bc4625c7eb5b6ea331583c36d761ee21bda88",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Malachias": {
+  "revid": 16563279,
+  "sha1": "89a9b1b937ed13a2660138f709edf066d152c681",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Malachias/Chapter 1": {
+  "revid": 16563280,
+  "sha1": "bac64555a4a6a65b7b0e058f27c4b955503feb26",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Malachias/Chapter 2": {
+  "revid": 16563281,
+  "sha1": "c297775e1fcd5198058f7ccac9337ed31b510f57",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Malachias/Chapter 3": {
+  "revid": 16563283,
+  "sha1": "6fab0ae228e66465a3e598a5331e57029c39b9a8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Malachias/Chapter 4": {
+  "revid": 16563284,
+  "sha1": "643c87f73ff26ff8eb4b7b25712aa073385a3608",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Mark": {
   "revid": 16506931,
   "sha1": "36ef8acf8cc4c538c05688654edadebb1775e58d",
@@ -3709,6 +5554,66 @@
   "sha1": "9e655f77d0184f99b0eb2712da14c251fc9f2cf4",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Micheas": {
+  "revid": 16563225,
+  "sha1": "f83eb8a740378a532844ae91dc6e6eb10832273b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Micheas/Chapter 1": {
+  "revid": 16563226,
+  "sha1": "931de9e53891cd764d7c47749d198769d863b9b8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Micheas/Chapter 2": {
+  "revid": 16563227,
+  "sha1": "60db96657e3826ee2ddf0dc5d14d8aa2bdff0a4a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Micheas/Chapter 3": {
+  "revid": 16563228,
+  "sha1": "fce5913a249f7dda54a7abf54324cc62774c0735",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Micheas/Chapter 4": {
+  "revid": 16563229,
+  "sha1": "3aa19ae3cf82e65ab92b7de7224afbaee0ca3b43",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Micheas/Chapter 5": {
+  "revid": 16563231,
+  "sha1": "ffb59478d0acb360bd175b99a3c4bf05286cac88",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Micheas/Chapter 6": {
+  "revid": 16563232,
+  "sha1": "bba9b1f8697548860087cab8f0c6642e39f9bf30",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Micheas/Chapter 7": {
+  "revid": 16563233,
+  "sha1": "b0d210b2f70f4aa3adccd045aae19271d8553a24",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Nahum": {
+  "revid": 16563235,
+  "sha1": "1d4956dd37a04bedae074dd9058b1874594a4840",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Nahum/Chapter 1": {
+  "revid": 16563236,
+  "sha1": "18d5c91b86234c1262c91ca67c7ed5784c87d2fb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Nahum/Chapter 2": {
+  "revid": 16563237,
+  "sha1": "67ed493ba1f4b4850c6f44f8939d74f37f53926e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Nahum/Chapter 3": {
+  "revid": 16563240,
+  "sha1": "f74875461240d93987537412b986c12f3742ac09",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Numbers": {
   "revid": 16507278,
   "sha1": "5a9a583556f47243bda9429295a7da8bf8a094ac",
@@ -3899,6 +5804,86 @@
   "sha1": "34450f3d733ddfcbf6db0d69951dd300eb2a756e",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Osee": {
+  "revid": 16563178,
+  "sha1": "d64f70a214db02a33e3a5743b59261b4877a111f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 1": {
+  "revid": 16563179,
+  "sha1": "8f1aac621763251bc2011e7c7329a73fdad2fa3d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 10": {
+  "revid": 16563191,
+  "sha1": "184941a9fe8dd4787e5fe10416b0b8b76bd1cf94",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 11": {
+  "revid": 16563192,
+  "sha1": "45a23b38e0aa2cdf049c0c25e5e2fca1894f3aa0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 12": {
+  "revid": 16563193,
+  "sha1": "be299c4462b0d60c568481d9a28f6df942103fd5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 13": {
+  "revid": 16563194,
+  "sha1": "cf5ce7f8bea8dc3c8b43e3807c52bf09434f02b1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 14": {
+  "revid": 16563195,
+  "sha1": "1d9318150ca0fa24df7928f38bfe1cdde8f0e661",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 2": {
+  "revid": 16563180,
+  "sha1": "8397cddb36c7f0d5a8d0de84d001f84685940262",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 3": {
+  "revid": 16563181,
+  "sha1": "ac1df9e9dad068096a612584a51096cf51310cb4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 4": {
+  "revid": 16563182,
+  "sha1": "2a23f23b7d53eeb2e9ea62200b134f6f1a6f534a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 5": {
+  "revid": 16563183,
+  "sha1": "7adb6af95cc1129c639e6633a7d6c557178ef3ac",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 6": {
+  "revid": 16563184,
+  "sha1": "93701c74b8ed5ea3d0661e76addad6ec3c83a632",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 7": {
+  "revid": 16563187,
+  "sha1": "b5156617711a880542861d2bd70027345ebf8e59",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 8": {
+  "revid": 16563189,
+  "sha1": "d052ba4701f574ec15a71f69af3d51888ed86f22",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Osee/Chapter 9": {
+  "revid": 16563190,
+  "sha1": "f9ade5589fd5fadd62a06a0e4e4460a7769cbb1a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Particular Table of the Most Principal Thinges": {
+  "revid": 16563362,
+  "sha1": "0f2408f16c20c43ec04e4be35dcc1e133fcd323e",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Philemon": {
   "revid": 16507960,
   "sha1": "99dba8c939d538673bb7b6db68856de450115b39",
@@ -3929,6 +5914,11 @@
   "sha1": "eacd89c5909438a8122fed379d9a28b382443a58",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Prayer of Manasses": {
+  "revid": 16563327,
+  "sha1": "a0ca7ab110154b8de4e91e8e6649437936bb379c",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Preface": {
   "revid": 16507379,
   "sha1": "79de338c8b56b45250591a95b98fda4a1c965092",
@@ -3937,6 +5927,941 @@
  "Bible (Douay-Rheims Original)/Preface to the Old Testament": {
   "revid": 16507384,
   "sha1": "596e42b0ef6db59db5a9ff8f86698e64d98d7680",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proemial Annotations vpon the Booke of Psalmes": {
+  "revid": 16562560,
+  "sha1": "e5bf3241efbf772a0d126d80cac5f256a77f8053",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs": {
+  "revid": 16562736,
+  "sha1": "c1f89e9a9a44ba3c8c809f8af9a83fe581d740a5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 1": {
+  "revid": 16562737,
+  "sha1": "576e80eccaa2b01defc0afc40e1b1bdd910b2d7b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 10": {
+  "revid": 16562749,
+  "sha1": "5779e489cccafe1220eaf7dd7a0dde65d8ce5a56",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 11": {
+  "revid": 16562750,
+  "sha1": "1f3e3ebc12e29f1567ce54a965c7766e696400f7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 12": {
+  "revid": 16562752,
+  "sha1": "763897c35883f675bff8f158f9764ea4bf400888",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 13": {
+  "revid": 16562753,
+  "sha1": "aea0361d247d92536294ef47e78bc29f057e8e55",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 14": {
+  "revid": 16562754,
+  "sha1": "b0788bf53e63a35ebfe89a3556e3e7fbe8579f19",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 15": {
+  "revid": 16562755,
+  "sha1": "711f08cb0749e2bc12c1d12392592ea2f65516bb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 16": {
+  "revid": 16562756,
+  "sha1": "99ec54b49b03d19355f6fadb648a1974ac74a58c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 17": {
+  "revid": 16562757,
+  "sha1": "3ae2facef9927605d4daca368639210198014be3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 18": {
+  "revid": 16562758,
+  "sha1": "333083309c62a49b170aae9335bfb0295b662177",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 19": {
+  "revid": 16562759,
+  "sha1": "ca7f961f5acfa85f2e3d2c8b1addf553b8f64a6a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 2": {
+  "revid": 16562740,
+  "sha1": "c42bb0e905e55c30facf87414544ad72e2c91906",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 20": {
+  "revid": 16562760,
+  "sha1": "b8817abb940b56365cdd1d38ce320a822b53fb26",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 21": {
+  "revid": 16562761,
+  "sha1": "0ba949ed26740395d8dfea915c0ae50b44fb31a8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 22": {
+  "revid": 16562762,
+  "sha1": "8f2dea4b4c6265bba3c147a56d7423f1d82b5d35",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 23": {
+  "revid": 16562763,
+  "sha1": "b4d351c67ba8f1d93fe5852ebc6cafc0a28c23f5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 24": {
+  "revid": 16562765,
+  "sha1": "9eff84feaad90c65f7e459d49d18fd67525f0108",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 25": {
+  "revid": 16562766,
+  "sha1": "8d682511b05df3894d846bbbe133b18018812a4e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 26": {
+  "revid": 16562767,
+  "sha1": "7bfe0a79d9015a70c99e5a993bb5e8346e49a180",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 27": {
+  "revid": 16562768,
+  "sha1": "f91f3c47f5ce3de5fa04bf9511eace99f59e8601",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 28": {
+  "revid": 16562770,
+  "sha1": "c2bc91a0d8f8719d5c616188543ddae602f6c0e3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 29": {
+  "revid": 16562772,
+  "sha1": "e71935b4066a032aebb003e7332e4ecd081c7abb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 3": {
+  "revid": 16562741,
+  "sha1": "778584f624d245a20b03e055ee0f42f4f167f741",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 30": {
+  "revid": 16562774,
+  "sha1": "a21b36b7593f06f8797308b3380567658efbbf69",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 31": {
+  "revid": 16562775,
+  "sha1": "982412e4af102e5e2404d4084ae15b5c4af9952a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 4": {
+  "revid": 16562742,
+  "sha1": "698c8e52433fd27daf0730d3383f61768f041877",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 5": {
+  "revid": 16562743,
+  "sha1": "90e724b60ab6c231c0f09230b91af58d8c8d0234",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 6": {
+  "revid": 16562744,
+  "sha1": "0bcc8eabbd7147ebea3d65d18707103ef0fb73c3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 7": {
+  "revid": 16562745,
+  "sha1": "c506acfde8178eac5903ba97a283a82c784b1c0a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 8": {
+  "revid": 16562746,
+  "sha1": "44b9eaf00a3305d5816cc7f7d0f04edfb6bc10ed",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/Chapter 9": {
+  "revid": 16562747,
+  "sha1": "cf137eba3cc0a3a1b6be1f086e79ed74f5d8820a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Proverbs/The Parables of Salomon": {
+  "revid": 16562748,
+  "sha1": "46f4c6f14af51d68bc2ab0803b8d068707f6a933",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms": {
+  "revid": 16562561,
+  "sha1": "7ad88655ba923dfb04cb2f6bd9b94aac9def6a72",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/A Briefe Note Concerning the Gradual Psalmes": {
+  "revid": 16562697,
+  "sha1": "f2faa0850258b76e4037b9e96a7a5858eacefb24",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 1": {
+  "revid": 16562563,
+  "sha1": "4aff3558e4ab15a549a3e9d0412a0f1b361af25f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 10": {
+  "revid": 16562572,
+  "sha1": "f0cd68f5d03ee6cd2c49f344367c9ca6caab32a0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 100": {
+  "revid": 16562676,
+  "sha1": "6a2350050b1a9c59f88cd3c22278b10544810c02",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 101": {
+  "revid": 16562677,
+  "sha1": "310294638736472447aa0a455548c2b75b0aa883",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 102": {
+  "revid": 16562678,
+  "sha1": "eb487b3247e15d72d671058ddfef19e47c3144b8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 103": {
+  "revid": 16562679,
+  "sha1": "ef275ef1a36cb128e71b36ff9f2b5ffe6da2bad1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 104": {
+  "revid": 16562680,
+  "sha1": "684b027083bc7f812fdc576a91acfde858154a29",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 105": {
+  "revid": 16562681,
+  "sha1": "a0371d695207745fba05a3da9c3057c17fba152c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 106": {
+  "revid": 16562682,
+  "sha1": "7aab95839e4f310ec475b2512dacd9893e2b38cc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 107": {
+  "revid": 16562684,
+  "sha1": "399755288a82144aece7479d3e4609f33e17d871",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 108": {
+  "revid": 16562685,
+  "sha1": "988c0ba11fafae61751e481d1143c0cc67f6c987",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 109": {
+  "revid": 16562686,
+  "sha1": "bc3434f929cafbaef679b687df8233dd845c3c5b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 11": {
+  "revid": 16562574,
+  "sha1": "f4f4a94edcad5ea656a5af78a0db7a9c98b64bdb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 110": {
+  "revid": 16562687,
+  "sha1": "03970d3f70ec3148b3f4e298b8ca29767bef65cc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 111": {
+  "revid": 16562688,
+  "sha1": "4ddffc8d27aed4a7ade74f06a1fdea45ad75a2ae",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 112": {
+  "revid": 16562689,
+  "sha1": "81d77070387eec51f8c1283517c21927d265d839",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 113": {
+  "revid": 16562690,
+  "sha1": "ef34b61144cb9eb1000c7cf0c75066a9641db03a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 114": {
+  "revid": 16562691,
+  "sha1": "6cae61cb211f7f8c1dde4cd95c69265f9355caea",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 115": {
+  "revid": 16562692,
+  "sha1": "59d0ed665f8a3a733ca8afe8a5912da23faab1cc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 116": {
+  "revid": 16562693,
+  "sha1": "109ec36074fdcd9bb2551df7be17d23d550bab08",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 117": {
+  "revid": 16562694,
+  "sha1": "2554878d98a5371ee8049effaace76604c6cd590",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 118": {
+  "revid": 16562696,
+  "sha1": "7c6e923bf364dd6a874139138faec7b4680abbc5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 119": {
+  "revid": 16562698,
+  "sha1": "44462d3dff1da9a37199c372161410414044ec79",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 12": {
+  "revid": 16562575,
+  "sha1": "90468f48ae06ce745c45156cbd7043a95a485abf",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 120": {
+  "revid": 16562699,
+  "sha1": "3ce42bc1deb12328806de8c1281782ad7f9d4669",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 121": {
+  "revid": 16562700,
+  "sha1": "9106907429860b6f0f226775ea04d9261402396f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 122": {
+  "revid": 16562701,
+  "sha1": "03c1045520fbe543d64cc4ab8417c604961ebe16",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 123": {
+  "revid": 16562702,
+  "sha1": "c3a626f2ad63afc2086e3b5c35d5a6610ece7546",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 124": {
+  "revid": 16562703,
+  "sha1": "00fbf2df6203a0e22e237cc6dfdbf3a3bdea3b2d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 125": {
+  "revid": 16562704,
+  "sha1": "18b16a052c07336cfe47aa9a052ad558eb481798",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 126": {
+  "revid": 16562705,
+  "sha1": "402565f14b06f2db06704889029699fda04225b3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 127": {
+  "revid": 16562706,
+  "sha1": "91d2cda9083ca4d9c29690e82b925b1f4b9c776b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 128": {
+  "revid": 16562707,
+  "sha1": "32b9b03038748b4c1728c9d6c4117050d982625b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 129": {
+  "revid": 16562709,
+  "sha1": "ae3c20db0e3376f470fc9f3a6b0faecde8412c92",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 13": {
+  "revid": 16562576,
+  "sha1": "c29f99fb359908963c0be8dedb5d41147df18fc4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 130": {
+  "revid": 16562710,
+  "sha1": "59473d8837ee5c45ce534a640d0920e9150a9f44",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 131": {
+  "revid": 16562711,
+  "sha1": "49eddcd93d632d5824ef6ef1cf3612ccad802b89",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 132": {
+  "revid": 16562712,
+  "sha1": "ff1f94cf773c0a33c8eb14ffbf17e1123c47b08c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 133": {
+  "revid": 16562713,
+  "sha1": "595917bf26a0824595abc5d202b1de3c33ef879d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 134": {
+  "revid": 16562714,
+  "sha1": "fed0cf703778d76339c3979c7c0015c031559d1b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 135": {
+  "revid": 16562715,
+  "sha1": "7eb62af99f2ae11bea69205618883cf1c55e2996",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 136": {
+  "revid": 16562716,
+  "sha1": "b760b01ff5e26154a7f18252471c481f39871b79",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 137": {
+  "revid": 16562717,
+  "sha1": "fb668774c853fd15e0c570882779de82d687752b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 138": {
+  "revid": 16562718,
+  "sha1": "779451e67507cecc3a3de6beacc69c5b575c8de2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 139": {
+  "revid": 16562719,
+  "sha1": "6bb8570755bea33a4be37d9ee7002b136e43c48c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 14": {
+  "revid": 16562577,
+  "sha1": "618e6ed96f62959f7b8e8284c50de060ba564853",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 140": {
+  "revid": 16562720,
+  "sha1": "9d61d8dec625b040605e32e5eb7a7eadf23d1208",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 141": {
+  "revid": 16562721,
+  "sha1": "0db2311b0205e5b2b5051aa22025dbe15d02a9a0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 142": {
+  "revid": 16562723,
+  "sha1": "af04098fbd2868a7cd1ab18bcc8807bf47d76290",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 143": {
+  "revid": 16562725,
+  "sha1": "bcbf63e52b7b6722400f32d2dc169c7398a1cfb9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 144": {
+  "revid": 16562726,
+  "sha1": "8398ae268e4be09e2aea461948e27f715b9b54ea",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 145": {
+  "revid": 16562727,
+  "sha1": "d9d21f7f9c18d807fff9225a942150181853908f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 146": {
+  "revid": 16562728,
+  "sha1": "cd7abccf1545763d3ded53e0e34180b0e678ccd6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 147": {
+  "revid": 16562730,
+  "sha1": "d5c55d382cf2d676788fce84e1ca933e88138e68",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 148": {
+  "revid": 16562731,
+  "sha1": "c52430fb17d52cf5765960bd2ea83b50acb24147",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 149": {
+  "revid": 16562732,
+  "sha1": "c77279931118a5799fe2aec45844f1c296a7b201",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 15": {
+  "revid": 16562578,
+  "sha1": "6a5e41d72425eb13a784a0827cd0d9df29f780a9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 150": {
+  "revid": 16562735,
+  "sha1": "4b26b44bbfbcb9bad3eafbadd9138113782fc013",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 16": {
+  "revid": 16562579,
+  "sha1": "5d78c6618ad690bbd58cef093bbf1535ca0b94bb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 17": {
+  "revid": 16562580,
+  "sha1": "163949dbc9e9a8791daabac817cc10cb04fcb929",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 18": {
+  "revid": 16562581,
+  "sha1": "ef01935cd3c9b345c80eddf79deb1d55b4ffffcb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 19": {
+  "revid": 16562582,
+  "sha1": "1965668ec2e946f6285391b07d8858b5259d73b6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 2": {
+  "revid": 16562564,
+  "sha1": "0c40d46b25b81e5f7ef55102f736b69dd19413c4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 20": {
+  "revid": 16562583,
+  "sha1": "cf8c991e60992ece8383f01bc3fd35ad93596c48",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 21": {
+  "revid": 16562584,
+  "sha1": "f0a3e9fe7b34c17b3912794c3416040f9accfb41",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 22": {
+  "revid": 16562585,
+  "sha1": "7c6df43c0cf893510945cf122c41eff4138d26c0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 23": {
+  "revid": 16562587,
+  "sha1": "608355f5b995c680f72c20359fe8da877a62975d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 24": {
+  "revid": 16562588,
+  "sha1": "cb45c3c903cac82a4d88e0dbce119d73fd7414d9",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 25": {
+  "revid": 16562589,
+  "sha1": "ece2d24f3d58bff1351a112f00d32cab8fa7c069",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 26": {
+  "revid": 16562590,
+  "sha1": "798f8daa92b6a26c73f81876350e6d6207b0b76d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 27": {
+  "revid": 16562592,
+  "sha1": "f35efb8fca152f9f561d1e7339bc646f5ae3fa0e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 28": {
+  "revid": 16562593,
+  "sha1": "52a5056731a3f926699c50829c7f3c9042d15b00",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 29": {
+  "revid": 16562594,
+  "sha1": "9ceba9ea4e02a0fe3a049ef1cac5da5b7cbe7493",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 3": {
+  "revid": 16562565,
+  "sha1": "4736d7270ac426b69a486bb705c8ff1b8f150d56",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 30": {
+  "revid": 16562595,
+  "sha1": "9c7d0ca1de34a0d7e1141fd5d2493964e79c8780",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 31": {
+  "revid": 16562597,
+  "sha1": "868beec0c7392d3917cadcd9aa55c9dac2048620",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 32": {
+  "revid": 16562599,
+  "sha1": "66a5a4fae663ad205109f756b4eb51a53d64aa80",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 33": {
+  "revid": 16562600,
+  "sha1": "5cbc8c27fd16f2d226a0b8c6b34a05163bff92b4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 34": {
+  "revid": 16562601,
+  "sha1": "5f0e5c397823c6734cf6c92c44ca3ee9b2d4cb8c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 35": {
+  "revid": 16562603,
+  "sha1": "32690bb5d271307e0fec0cc65fc3652ad3ea5048",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 36": {
+  "revid": 16562604,
+  "sha1": "238c538f580a71c03def85a1ceed88e2bf90e7df",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 37": {
+  "revid": 16562605,
+  "sha1": "c0f1cbe001cecaa0334b52a42fd6bb9a0ab02da2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 38": {
+  "revid": 16562607,
+  "sha1": "d87a14407201ae94db3bceaf7ce7d3b5607bf2cf",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 39": {
+  "revid": 16562608,
+  "sha1": "9bf9723e5948b01028fedfef8b9ecff84b66959c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 4": {
+  "revid": 16562566,
+  "sha1": "55d2ba076b8a95b9dd0dcc56b7aea2e8e4f63ad3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 40": {
+  "revid": 16562609,
+  "sha1": "6c8f56e4bcf3bc8efe7250908ad051d88d4b0259",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 41": {
+  "revid": 16562610,
+  "sha1": "b895b99dd8cd680c1319aab4ef71b3a712010737",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 42": {
+  "revid": 16562611,
+  "sha1": "94549d22ddecb414b59a68102749746a81f7fe5a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 43": {
+  "revid": 16562612,
+  "sha1": "4319f5af5a9a9e542f4ea6c602a3a9a1898a92ae",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 44": {
+  "revid": 16562613,
+  "sha1": "2d7d746481e70d95ed44f9d96907d2746fc70d34",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 45": {
+  "revid": 16562615,
+  "sha1": "366d3eb2311a0fd16791dbb00433e959c9380d0e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 46": {
+  "revid": 16562617,
+  "sha1": "9851bf9c30928a7da3fd20ce1f3bd0f1c60f9284",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 47": {
+  "revid": 16562618,
+  "sha1": "79d707dd159e00c4d8c2fe6fd7498014071b30b2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 48": {
+  "revid": 16562619,
+  "sha1": "e7270b08ef440e973f89b3c4768c8af0ab2fc7cd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 49": {
+  "revid": 16562620,
+  "sha1": "7bb7d4a4bdbf10acd7de90000a82f36531fac18e",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 5": {
+  "revid": 16562567,
+  "sha1": "b3202e52a89d55bf5d4c6c31a9f72a2b70683758",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 50": {
+  "revid": 16562621,
+  "sha1": "5d9ffa10bf2f75278ad4ceeef110ba47c483e9a3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 51": {
+  "revid": 16562622,
+  "sha1": "ee12e683a1f583cf3aa5b287e90bd1f539c3e2d4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 52": {
+  "revid": 16562624,
+  "sha1": "427ecc01b96fa35b0f44f0cd5aced82972d2e499",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 53": {
+  "revid": 16562625,
+  "sha1": "e52bc75ddb0504a6b0f0559d7201510f7e452c61",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 54": {
+  "revid": 16562626,
+  "sha1": "afcc2d46619a26ee3adc91c3afe47d8e43eac423",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 55": {
+  "revid": 16562627,
+  "sha1": "598f857a92b1b711deda9b4e359734dc821ac614",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 56": {
+  "revid": 16562628,
+  "sha1": "7d3055e4d97055a84f89c6471be2f69f1bdb6931",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 57": {
+  "revid": 16562629,
+  "sha1": "af5650703dec50eea0af344699a71df5227ee506",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 58": {
+  "revid": 16562630,
+  "sha1": "0360cc730d22d9bdad73aa31f57c3461cbf518ef",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 59": {
+  "revid": 16562631,
+  "sha1": "73675b286e614ee6e12e2f728ff0c54444334431",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 6": {
+  "revid": 16562568,
+  "sha1": "5954e52d559b771555067dfaefc721063d50604a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 60": {
+  "revid": 16562633,
+  "sha1": "c56005f438198393dee868bcbf4d30c0d952e91d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 61": {
+  "revid": 16562634,
+  "sha1": "4b3d764343841c036b1e1d3beb88ca9648da32ce",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 62": {
+  "revid": 16562635,
+  "sha1": "04ca0859dd7c9380489199086e503e9d4288dc18",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 63": {
+  "revid": 16562636,
+  "sha1": "075631386420c5144df6d4647303acb56a82cbd8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 64": {
+  "revid": 16562637,
+  "sha1": "5cf291873c341e48050a952bd0be457ea3602097",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 65": {
+  "revid": 16562638,
+  "sha1": "d0a2ac74788de98489db3bfd01b2a9c68677db7b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 66": {
+  "revid": 16562639,
+  "sha1": "508d8b24ed54c5e4fff51df9e2628d581d97cf11",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 67": {
+  "revid": 16562640,
+  "sha1": "b8e630d891b46a6b0e4e7a70edf696216ec2435d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 68": {
+  "revid": 16562641,
+  "sha1": "e392052fb58a01f72913ee62bddaf70e8590357c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 69": {
+  "revid": 16562642,
+  "sha1": "5c745752a306d52e7d6b6825e0820f7f025ade8c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 7": {
+  "revid": 16562569,
+  "sha1": "1d08a1bfbc61a4a9a54433037af05d4a1d6e15ef",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 70": {
+  "revid": 16562643,
+  "sha1": "5b3689d4fcb9c1e00b13cf85e96752b4a534c821",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 71": {
+  "revid": 16562645,
+  "sha1": "1456ea5f648bd2c8df77c15c874bdcb38771d7b5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 72": {
+  "revid": 16562646,
+  "sha1": "8e0757751af7c91c24d2b8932ce187fe24a17cf7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 73": {
+  "revid": 16562647,
+  "sha1": "264af73181dbeeb14efa0b8ba4ed2a2611132a07",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 74": {
+  "revid": 16562648,
+  "sha1": "b1eb5dcdbac1b47ad9c6e68d066f0e1ba2467b75",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 75": {
+  "revid": 16562649,
+  "sha1": "c6df6c5c4e5d222e4dab20599f38380dee69db2b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 76": {
+  "revid": 16562651,
+  "sha1": "839d996cfb0b6578b11914e9bd00c7f7220f515c",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 77": {
+  "revid": 16562652,
+  "sha1": "e4c4e1cb610cebbe73857d056398221071e096eb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 78": {
+  "revid": 16562653,
+  "sha1": "3fb7b9d0354d4bc9605c3baad26106d6717846b8",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 79": {
+  "revid": 16562654,
+  "sha1": "a2ba7f57848b2cdbefff32300fc7e92a0b46578f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 8": {
+  "revid": 16562570,
+  "sha1": "7131a4fd7f777b4edba1bb634ce23704f507154b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 80": {
+  "revid": 16562655,
+  "sha1": "fde15d35f24380539b9c4738d70475c86ab0da19",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 81": {
+  "revid": 16562656,
+  "sha1": "649428f4c791bfbe05ff2b7627fbc5a02d7ba6c4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 82": {
+  "revid": 16562657,
+  "sha1": "606d4c87e75e1fa6e7f607d6ec42c8134245c657",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 83": {
+  "revid": 16562658,
+  "sha1": "02af0170f341c964df6932250b740377dc7aed97",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 84": {
+  "revid": 16562659,
+  "sha1": "2b1f55bfc3756537f995c6421813471926ba81a3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 85": {
+  "revid": 16562660,
+  "sha1": "41179960e829b045763b383504de09a367fc7411",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 86": {
+  "revid": 16562661,
+  "sha1": "ffce288c5e2f808a992a7a65fbaff89cf1c49734",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 87": {
+  "revid": 16562662,
+  "sha1": "a529172f802357e6e05f449bd979955635710b6f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 88": {
+  "revid": 16562663,
+  "sha1": "9f983f35448952da2bbf6ebc8f163f45b13f7b36",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 89": {
+  "revid": 16562664,
+  "sha1": "394ab3583bc00df0dc268cec642acd111662d8e6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 9": {
+  "revid": 16562571,
+  "sha1": "8cfa1a54d8ab769ce5740b12728d7fc829aeb8b7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 90": {
+  "revid": 16562665,
+  "sha1": "00fc5b8fae7e137ab6bed29e9089d2d221bd42f7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 91": {
+  "revid": 16562666,
+  "sha1": "74e328b086668b2af1a1504c9cad543873ba11c2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 92": {
+  "revid": 16562667,
+  "sha1": "eb382a6582c6912f774bb1179f54bbdc9c81504b",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 93": {
+  "revid": 16562668,
+  "sha1": "f7c1b5e88826b4bd78d370dd80573b27ea1a0050",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 94": {
+  "revid": 16562669,
+  "sha1": "483caadef7680d536e0ea9bf2d8761c0326bd813",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 95": {
+  "revid": 16562671,
+  "sha1": "60bd139663251b4a0b0a3df8da0af975fdc78765",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 96": {
+  "revid": 16562672,
+  "sha1": "507133f4aa6a63a5098147739b7173138084ecda",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 97": {
+  "revid": 16562673,
+  "sha1": "6b2fcbcb3f16520e7ec0085a472de27171638b88",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 98": {
+  "revid": 16562674,
+  "sha1": "16283c041db263daf0ead8c1853b90820c581a88",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/Chapter 99": {
+  "revid": 16562675,
+  "sha1": "34544d310ce08b11e3d8bc417366358e1a5878fd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Psalms/General Annotations vpon the 118. Psalme": {
+  "revid": 16562695,
+  "sha1": "c7b996090f7e8c2c040a708fa0e0cb6a15c1c2d7",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Romans": {
@@ -4054,6 +6979,26 @@
   "sha1": "1413d3cf2c66a5c3db83e5e9b8bbe2dfb45978c0",
   "status": "posted"
  },
+ "Bible (Douay-Rheims Original)/Sophonias": {
+  "revid": 16563248,
+  "sha1": "8b8422f1552f4d6ef2ec61a00adc778ef20c8cdc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Sophonias/Chapter 1": {
+  "revid": 16563250,
+  "sha1": "4f5bc68d477ee3238276e8b59f9202cc91c0c6e7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Sophonias/Chapter 2": {
+  "revid": 16563251,
+  "sha1": "d55c051b3f29c23baea87bf64ce68e4d9e8abf97",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Sophonias/Chapter 3": {
+  "revid": 16563252,
+  "sha1": "2701c47ed067d1171142b3d4c0b6a663308065b1",
+  "status": "posted"
+ },
  "Bible (Douay-Rheims Original)/Sum and Order of the Evangelical History": {
   "revid": 16508448,
   "sha1": "5a576b31be904f7cd907b09faeca4e338f0433fe",
@@ -4077,6 +7022,11 @@
  "Bible (Douay-Rheims Original)/Table of Controversies": {
   "revid": 16508452,
   "sha1": "7e8223af0732910dd29014a480b3e089145cc1cc",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Table of the Epistles": {
+  "revid": 16563359,
+  "sha1": "ab1675ca2da53386dc19a8a958c203cab34d72a0",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Table of the Epistles and Gospels": {
@@ -4115,8 +7065,8 @@
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/To the Courteous Reader": {
-  "revid": 16508456,
-  "sha1": "085a0299aed5002341a911355607aa779ba98788",
+  "revid": 16563366,
+  "sha1": "643a1cb38717a5af0370bfc309e725a6905a290e",
   "status": "posted"
  },
  "Bible (Douay-Rheims Original)/Tobias": {
@@ -4192,6 +7142,181 @@
  "Bible (Douay-Rheims Original)/Tobias/Chapter 9": {
   "revid": 16508474,
   "sha1": "120696cd57812ba92984126c221d6f40f04eb4dd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom": {
+  "revid": 16562812,
+  "sha1": "2c8d667238367bf39e8f8c79d4bca3d39a7cd4e1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 1": {
+  "revid": 16562813,
+  "sha1": "40b3acb359f11ce13596d7c1c53cc9179211451a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 10": {
+  "revid": 16562828,
+  "sha1": "c95a3763d1ebcc496a8bccef7a0440956723c372",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 11": {
+  "revid": 16562830,
+  "sha1": "2c47ebff65c08ddc42eb94be377dba666c6b2868",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 12": {
+  "revid": 16562831,
+  "sha1": "8080b1711700ad4b6f2573818a82d78f4d7b9830",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 13": {
+  "revid": 16562833,
+  "sha1": "fa7c95eaab658247344722ae065ab36214aafa5a",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 14": {
+  "revid": 16562834,
+  "sha1": "3435366b78c477098fcc893c5d273b45ae1dffea",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 15": {
+  "revid": 16562837,
+  "sha1": "5fe54e1ac6ab4663d7757e851ad9e84ad6b68cc6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 16": {
+  "revid": 16562840,
+  "sha1": "735132f8b971e572c57b4793a82e867afaf56873",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 17": {
+  "revid": 16562841,
+  "sha1": "26c2b4adde61469767520014668892b5f11a2370",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 18": {
+  "revid": 16562842,
+  "sha1": "2f0a6413fb614d334a580d1dbcc912fe68d85c28",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 19": {
+  "revid": 16562844,
+  "sha1": "778873f3fb73a2f1669a6f9d96772450612d2758",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 2": {
+  "revid": 16562815,
+  "sha1": "f690353ed207744a6f6358f20c09cd8333ae0307",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 3": {
+  "revid": 16562818,
+  "sha1": "dd873a950f5c03e60d13cceb4dd8612e7e0c0dc4",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 4": {
+  "revid": 16562819,
+  "sha1": "c4c69c8d664835c846352f330a7872822ddd72f7",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 5": {
+  "revid": 16562820,
+  "sha1": "3cf615c4ada7b6ab743e4331b157eb9ff86034f3",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 6": {
+  "revid": 16562822,
+  "sha1": "201a4f1dad8042a00905898b093efbee9d0123c5",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 7": {
+  "revid": 16562824,
+  "sha1": "b515d87dd51b4e6f1493794312823d13ea2d97ae",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 8": {
+  "revid": 16562826,
+  "sha1": "2a6c4f8c97589f6f9625e868bdc952c53410e859",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Wisdom/Chapter 9": {
+  "revid": 16562827,
+  "sha1": "a6d28eb1e8c39c367af3a0a4c29f9fc2735ab038",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias": {
+  "revid": 16563258,
+  "sha1": "7ac745a14dde60918c7bd2befac17caf532b1564",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 1": {
+  "revid": 16563259,
+  "sha1": "64787d507df3fc8bbbb486615d0c1f3a0871e362",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 10": {
+  "revid": 16563271,
+  "sha1": "28807ff83b3e3fede39b022289667bd91e987f24",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 11": {
+  "revid": 16563273,
+  "sha1": "615454669ee39de65f5c93245cad385cae7c97cb",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 12": {
+  "revid": 16563274,
+  "sha1": "0bdbf233aa2ceb22f64200822dc0cb29d63e330d",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 13": {
+  "revid": 16563275,
+  "sha1": "c1aec0ccfd9ddf9ee4528df8203e608ce84b23f0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 14": {
+  "revid": 16563277,
+  "sha1": "bafb696599e6e0922b20ac91ef7ce43a486352a6",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 2": {
+  "revid": 16563260,
+  "sha1": "a85af5dab0c743e8718ca16deea8cf99152ea0f0",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 3": {
+  "revid": 16563261,
+  "sha1": "2cbc6f684b3bbf4dd13aae84b5a114bc4f85a14f",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 4": {
+  "revid": 16563262,
+  "sha1": "13fe0065a248166c64c7e2c89312601cbb111ef1",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 5": {
+  "revid": 16563263,
+  "sha1": "1ebc3bd8d28922107ca75a67e7db9179fb5cece2",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 6": {
+  "revid": 16563266,
+  "sha1": "fd5407e582d00458789dc98a7676b5e2b5ca7c84",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 7": {
+  "revid": 16563267,
+  "sha1": "32fc1b1675e0acfeae9c75843a81144c08682cbd",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 8": {
+  "revid": 16563269,
+  "sha1": "385923ae967eae378146553a0dc14d270e86d049",
+  "status": "posted"
+ },
+ "Bible (Douay-Rheims Original)/Zacharias/Chapter 9": {
+  "revid": 16563270,
+  "sha1": "e85b3dd839a30a0f09d7fe435c729d459b6c178b",
   "status": "posted"
  },
  "The New Testament of Iesus Christ (1582)": {

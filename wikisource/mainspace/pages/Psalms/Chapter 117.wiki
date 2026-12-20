@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 117
+ | previous = [[../Chapter 116|Chapter 116]]
+ | next     = [[../General Annotations vpon the 118. Psalme|General Annotations vpon the 118. Psalme]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=212 to=214 fromsection="psalms-ch117" tosection="psalms-ch117" />
+</div>
+{{sidenotes end}}

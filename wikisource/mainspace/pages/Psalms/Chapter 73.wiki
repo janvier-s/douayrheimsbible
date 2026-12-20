@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 73
+ | previous = [[../Chapter 72|Chapter 72]]
+ | next     = [[../Chapter 74|Chapter 74]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=135 to=137 fromsection="psalms-ch73" tosection="psalms-ch73" />
+</div>
+{{sidenotes end}}

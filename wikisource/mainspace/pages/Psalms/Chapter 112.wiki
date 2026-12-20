@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 112
+ | previous = [[../Chapter 111|Chapter 111]]
+ | next     = [[../Chapter 113|Chapter 113]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=206 to=207 fromsection="psalms-ch112" tosection="psalms-ch112" />
+</div>
+{{sidenotes end}}

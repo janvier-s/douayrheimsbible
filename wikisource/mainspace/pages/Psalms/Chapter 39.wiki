@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 39
+ | previous = [[../Chapter 38|Chapter 38]]
+ | next     = [[../Chapter 40|Chapter 40]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=80 to=82 fromsection="psalms-ch39" tosection="psalms-ch39" />
+</div>
+{{sidenotes end}}

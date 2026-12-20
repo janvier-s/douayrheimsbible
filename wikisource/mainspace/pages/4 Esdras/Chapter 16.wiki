@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|4 Esdras]], Chapter 16
+ | previous = [[../Chapter 15|Chapter 15]]
+ | next     = [[../../Table of the Epistles|Table of the Epistles]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=1072 to=1075 fromsection="4-esdras-ch16" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Proverbs]], Chapter 6
+ | previous = [[../Chapter 5|Chapter 5]]
+ | next     = [[../Chapter 7|Chapter 7]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=276 to=277 fromsection="proverbs-ch6" tosection="proverbs-ch6" />
+</div>
+{{sidenotes end}}

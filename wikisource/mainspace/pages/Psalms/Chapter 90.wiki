@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 90
+ | previous = [[../Chapter 89|Chapter 89]]
+ | next     = [[../Chapter 91|Chapter 91]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=169 to=171 fromsection="psalms-ch90" tosection="psalms-ch90" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 127
+ | previous = [[../Chapter 126|Chapter 126]]
+ | next     = [[../Chapter 128|Chapter 128]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=240 to=240 fromsection="psalms-ch127" tosection="psalms-ch127" />
+</div>
+{{sidenotes end}}

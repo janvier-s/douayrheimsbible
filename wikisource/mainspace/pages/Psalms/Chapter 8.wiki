@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 8
+ | previous = [[../Chapter 7|Chapter 7]]
+ | next     = [[../Chapter 9|Chapter 9]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=26 to=27 fromsection="psalms-ch8" tosection="psalms-ch8" />
+</div>
+{{sidenotes end}}

@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Wisdom]], Chapter 2
+ | previous = [[../Chapter 1|Chapter 1]]
+ | next     = [[../Chapter 3|Chapter 3]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=345 to=347 fromsection="wisdom-ch2" tosection="wisdom-ch2" />
+</div>
+{{sidenotes end}}

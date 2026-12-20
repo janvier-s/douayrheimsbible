@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 136
+ | previous = [[../Chapter 135|Chapter 135]]
+ | next     = [[../Chapter 137|Chapter 137]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=248 to=249 fromsection="psalms-ch136" />
+</div>
+{{sidenotes end}}

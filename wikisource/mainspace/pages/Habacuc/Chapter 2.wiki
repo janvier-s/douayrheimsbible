@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Habacuc]], Chapter 2
+ | previous = [[../Chapter 1|Chapter 1]]
+ | next     = [[../Chapter 3|Chapter 3]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=858 to=859 fromsection="habacuc-ch2" tosection="habacuc-ch2" />
+</div>
+{{sidenotes end}}

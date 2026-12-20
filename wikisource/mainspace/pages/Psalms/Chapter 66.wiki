@@ -1,0 +1,15 @@
+{{header
+ | title    = [[Bible (Douay-Rheims Original)|The Holie Bible (Douay-Rheims)]]
+ | section  = [[../|Psalms]], Chapter 66
+ | previous = [[../Chapter 65|Chapter 65]]
+ | next     = [[../Chapter 67|Chapter 67]]
+ | year     = 1610
+ | notes    = 
+}}
+__NOTOC__
+{{sidenotes begin}}
+<templatestyles src="Bible (Douay-Rheims Original)/styles.css" />
+<div class="dro-column">
+<pages index="1610 Douai Old Testament.pdf" from=121 to=121 fromsection="psalms-ch66" tosection="psalms-ch66" />
+</div>
+{{sidenotes end}}
