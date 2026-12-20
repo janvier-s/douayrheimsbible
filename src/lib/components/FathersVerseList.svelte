@@ -186,8 +186,9 @@
 
 				<!-- Pericope header injected before the first verse in its range -->
 				{#if pericope}
-					<!-- svelte-ignore a11y_no_static_element_interactions -->
 					<div
+						role="button"
+						tabindex="0"
 						class="pericope-header flex items-center gap-[8px] px-[6px] py-[6px] mt-[8px] mb-[2px] rounded-sm cursor-pointer transition-colors duration-fast border-l-2 border-accent/40 hover:bg-accent/10 hover:border-accent"
 						onclick={() => dispatch('selectPericope', pericope.verseRef)}
 						onkeydown={(e) => {
@@ -214,8 +215,12 @@
 					</div>
 				{/if}
 
-				<!-- svelte-ignore a11y_no_static_element_interactions -->
+				<!-- Only verses that have commentary act as buttons; the rest are plain text. -->
+				<!-- svelte-ignore a11y_no_noninteractive_element_interactions, a11y_no_noninteractive_tabindex -->
 				<div
+					role={hasBadge ? 'button' : undefined}
+					tabindex={hasBadge ? 0 : undefined}
+					aria-pressed={hasBadge ? isSelected : undefined}
 					class="flex items-start gap-[8px] rounded-sm px-[6px] py-[4px] transition-colors duration-fast group
 						{isSelected ? 'bg-accent/10' : ''}
 						{hasBadge ? 'cursor-pointer hover:bg-border/20' : ''}"

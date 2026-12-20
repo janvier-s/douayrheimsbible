@@ -58,12 +58,16 @@
 </svelte:head>
 
 {#key `${data.bookMeta.slug}-${data.chapter.chapter}`}
-	<div id="main-content" class="flex flex-col h-screen" in:fade={{ duration: 200 }}>
+	<main id="main-content" class="flex flex-col h-screen" in:fade={{ duration: 200 }}>
+		<h1 class="sr-only">
+			{data.bookMeta.odrName}
+			{data.chapter.chapter}: commentary from the Church Fathers
+		</h1>
 		<FathersBar
 			bookMeta={data.bookMeta}
 			chapterNum={data.chapter.chapter}
 			totalChapters={data.totalChapters}
 		/>
 		<FathersReader bookMeta={data.bookMeta} chapter={data.chapter} fathersData={data.fathersData} />
-	</div>
+	</main>
 {/key}
