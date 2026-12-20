@@ -168,7 +168,11 @@
 
 <CompareBar {bookMeta} chapterNum={chapter.chapter} />
 
-<div in:fade={{ duration: 140 }}>
+<main id="main-content" in:fade={{ duration: 140 }}>
+	<h1 class="sr-only">
+		{bookMeta.odrName}
+		{chapter.chapter}: translations compared side by side
+	</h1>
 	<!-- Fixed carousel arrows — vertical rectangles, only when >MAX_COLS translations active -->
 	{#if needsScroll}
 		<button
@@ -227,6 +231,8 @@
 
 	<!-- Table container — border-x provides outer left/right edges; bg-background outside contrasts with bg-panel inside cells -->
 	<div
+		role="table"
+		aria-label="{bookMeta.odrName} {chapter.chapter} in each selected translation"
 		class="mx-auto border-x border-t border-border mt-[8px]"
 		style="max-width: {containerMaxWidth}; overflow-anchor: none;"
 		ontouchstart={handleTouchStart}
@@ -234,6 +240,7 @@
 	>
 		<!-- Sticky column headers — draggable to reorder -->
 		<div
+			role="row"
 			class="sticky z-20 border-b-2 border-border grid transition-[top] duration-300"
 			style="grid-template-columns: repeat({displayedCols.length}, minmax(0, 1fr)); top: {hideChrome
 				? '0px'
@@ -319,35 +326,39 @@
 
 		<!-- Verse grid: one cell per (verse × column) — CSS grid auto-flow aligns rows -->
 		<div
+			role="rowgroup"
 			class="grid"
 			style="grid-template-columns: repeat({displayedCols.length}, minmax(0, 1fr));"
 		>
 			{#each rows as row (row)}
-				{#each displayedCols as t, colIdx (t.id)}
-					<!-- svelte-ignore a11y_no_static_element_interactions -->
-					<div
-						data-col-id={t.id}
-						data-verse={row}
-						class="verse-cell px-[16px] py-[12px] max-md:px-[5px] max-md:py-[8px] border-b border-border bg-panel font-reader text-[length:var(--font-size-reader)] leading-[var(--line-height-reader)] flex items-start gap-[3px]
+				<div role="row" class="contents">
+					{#each displayedCols as t, colIdx (t.id)}
+						<!-- svelte-ignore a11y_no_static_element_interactions, a11y_interactive_supports_focus -->
+						<div
+							role="cell"
+							data-col-id={t.id}
+							data-verse={row}
+							class="verse-cell px-[16px] py-[12px] max-md:px-[5px] max-md:py-[8px] border-b border-border bg-panel font-reader text-[length:var(--font-size-reader)] leading-[var(--line-height-reader)] flex items-start gap-[3px]
 						{colIdx < displayedCols.length - 1 ? 'border-r border-border' : ''}"
-						class:text-justify={$prefs.justifiedText}
-						class:verse-row-hover={hoveredVerse === row}
-						onmouseenter={() => (hoveredVerse = row)}
-						onmouseleave={() => (hoveredVerse = null)}
-					>
-						{#if $prefs.showVerseNumbers}
-							<span
-								class="text-subtle font-ui text-[11px] font-light select-none shrink-0 tabular-nums pt-[0.25em] text-right w-fit md:mr-[6px]"
-								>{row}</span
-							>
-						{/if}
-						<span
-							>{@html allcapsToSmallcaps(
-								stripTags(verseMaps[t.id]?.[row] ?? '').replace(/[¹²³⁴⁵⁶⁷⁸⁹⁰]+/g, '')
-							)}</span
+							class:text-justify={$prefs.justifiedText}
+							class:verse-row-hover={hoveredVerse === row}
+							onmouseenter={() => (hoveredVerse = row)}
+							onmouseleave={() => (hoveredVerse = null)}
 						>
-					</div>
-				{/each}
+							{#if $prefs.showVerseNumbers}
+								<span
+									class="text-subtle font-ui text-[11px] font-light select-none shrink-0 tabular-nums pt-[0.25em] text-right w-fit md:mr-[6px]"
+									>{row}</span
+								>
+							{/if}
+							<span
+								>{@html allcapsToSmallcaps(
+									stripTags(verseMaps[t.id]?.[row] ?? '').replace(/[¹²³⁴⁵⁶⁷⁸⁹⁰]+/g, '')
+								)}</span
+							>
+						</div>
+					{/each}
+				</div>
 			{/each}
 		</div>
 	</div>
@@ -388,7 +399,7 @@
 		totalChapters={bookMeta.chapters}
 		routeBase="/compare"
 	/>
-</div>
+</main>
 
 <style>
 	/* ─── Verse row hover highlight ────────────────── */
