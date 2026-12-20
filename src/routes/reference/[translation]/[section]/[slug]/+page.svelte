@@ -213,11 +213,42 @@
 			article.slug === 'commentators'
 	);
 	let hasToc = $derived(Array.isArray(content.toc) && content.toc.length > 0);
+	// Edition suffix keeps titles unique across editions ("Title Page" exists in four of them);
+	// it is dropped when the full title would be too long to display in search results.
+	const EDITION_SUFFIX: Record<string, string> = {
+		'odr/ot': 'Original Douay-Rheims OT',
+		'odr/nt': 'Original Douay-Rheims NT',
+		conf: 'Confraternity NT',
+		drc: 'Challoner Douay-Rheims',
+		haydock: 'Haydock Bible'
+	};
+	let pageTitle = $derived.by(() => {
+		const suffix =
+			EDITION_SUFFIX[`${data.translation}/${data.article.section}`] ??
+			EDITION_SUFFIX[data.translation] ??
+			'Douay-Rheims Bible';
+		const full = `${data.article.title} · ${suffix}`;
+		return full.length <= 62 ? full : data.article.title;
+	});
+	const EDITION_DESC: Record<string, string> = {
+		'odr/ot': 'the 1609 Old Testament of the Original Douay-Rheims Bible',
+		'odr/nt': 'the 1582 New Testament of the Original Douay-Rheims Bible'
+	};
+	// Short blurbs (written for the index page) get edition context so the meta description
+	// is specific and long enough to be useful in search results.
+	let pageDesc = $derived.by(() => {
+		const desc = data.article.desc;
+		if (desc.length >= 100) return desc;
+		const where =
+			EDITION_DESC[`${data.translation}/${data.article.section}`] ??
+			`the ${data.config.label} (${data.config.year})`;
+		return `${desc} Read it online, as reproduced in ${where}.`;
+	});
 </script>
 
 <svelte:head>
-	<title>{article.title} · Douay-Rheims Bible</title>
-	<meta name="description" content={article.desc} />
+	<title>{pageTitle}</title>
+	<meta name="description" content={pageDesc} />
 	<link
 		rel="canonical"
 		href="https://thedouayrheims.com/reference/{translation}/{section}/{article.slug}"

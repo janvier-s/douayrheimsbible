@@ -14,16 +14,32 @@
 	let pageTitle = $derived(
 		`${data.bookMeta.odrName} ${data.chapter.chapter} in the Original Douay-Rheims Bible`
 	);
+	// Chapter-specific text first (it is what differs between pages), edition boilerplate last,
+	// all within ~160 characters so Google does not truncate it.
 	let pageDesc = $derived(
 		(() => {
-			const base = `Read ${data.bookMeta.odrName} Chapter ${data.chapter.chapter} in the original Douay-Rheims Bible (1582–1610). Pre-Challoner English Catholic translation from the Latin Vulgate.`;
-			if (data.chapter.summary && data.chapter.summary !== '---') {
-				return `${base} ${data.chapter.summary.slice(0, 120)}`;
+			const lead = `${data.bookMeta.odrName} ${data.chapter.chapter}`;
+			const tail = ' · Original Douay-Rheims Bible (1582–1610)';
+			const fallback = `Read ${lead} in the original Douay-Rheims Bible (1582–1610), the pre-Challoner English Catholic translation from the Latin Vulgate.`;
+			const strip = (t: string) =>
+				t
+					.replace(/<[^>]*>/g, '')
+					.replace(/\s+/g, ' ')
+					.trim();
+			const summary = data.chapter.summary;
+			const body =
+				summary && summary !== '---' ? strip(summary) : strip(data.chapter.verses?.[0]?.text ?? '');
+			if (!body) return fallback;
+			const room = 160 - tail.length - lead.length - 2;
+			let text = body;
+			if (text.length > room) {
+				text =
+					text
+						.slice(0, room - 1)
+						.replace(/\s+\S*$/, '')
+						.replace(/[,;:.\s]+$/, '') + '…';
 			}
-			const firstVerse = data.chapter.verses?.[0]?.text ?? '';
-			const plain = firstVerse.replace(/<[^>]*>/g, '').trim();
-			const snippet = plain.length > 100 ? plain.slice(0, 100) + '…' : plain;
-			return snippet ? `${base} ${snippet}`.slice(0, 160) : base;
+			return `${lead}: ${text}${tail}`;
 		})()
 	);
 

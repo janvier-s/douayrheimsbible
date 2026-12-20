@@ -183,7 +183,7 @@
 	<title>Douay-Rheims Bible Online · Original 1582–1610 Text</title>
 	<meta
 		name="description"
-		content="Read the Douay-Rheims Bible online free: the original pre-Challoner text (1582–1610), the first complete English Catholic Bible from the Latin Vulgate. Search, compare translations, or download the PDF."
+		content="Read the Douay-Rheims Bible online free: the original 1582–1610 text, the first complete English Catholic Bible. Search, compare translations or get the PDF."
 	/>
 	<link rel="canonical" href="https://thedouayrheims.com/" />
 	<meta property="og:type" content="website" />

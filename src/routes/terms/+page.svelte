@@ -4,7 +4,10 @@
 
 <svelte:head>
 	<title>Terms of Use · Douay-Rheims Bible</title>
-	<meta name="description" content="Terms of use for the Douay-Rheims Bible website." />
+	<meta
+		name="description"
+		content="Terms of use for thedouayrheims.com: how you may use the Douay-Rheims Bible texts, annotations and data files published on this website."
+	/>
 	<link rel="canonical" href="https://thedouayrheims.com/terms" />
 </svelte:head>
 

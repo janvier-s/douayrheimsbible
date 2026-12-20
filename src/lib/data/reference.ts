@@ -160,7 +160,7 @@ const ODR_OT_ARTICLES: ReferenceArticle[] = [
 		desc: 'A brief summary of the sacred history of Job, with the translators\u2019 notes.'
 	},
 	{
-		slug: 'index',
+		slug: 'particular-table',
 		title: 'A Particular Table (Index)',
 		section: 'ot',
 		category: 'back',

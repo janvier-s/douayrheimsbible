@@ -4,7 +4,10 @@
 
 <svelte:head>
 	<title>Privacy Policy · Douay-Rheims Bible</title>
-	<meta name="description" content="Privacy policy for the Douay-Rheims Bible website." />
+	<meta
+		name="description"
+		content="Privacy policy for thedouayrheims.com: no accounts, no cookies, no analytics and no personal data collected, apart from standard Cloudflare hosting logs."
+	/>
 	<link rel="canonical" href="https://thedouayrheims.com/privacy" />
 </svelte:head>
 
