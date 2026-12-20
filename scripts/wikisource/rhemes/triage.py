@@ -55,6 +55,9 @@ fold_char = text.fold_chars
 def fine_json(text):
     """JSON verse text -> lowercase, ſ kept, macron letters decomposed to letter+MAC, spaces single."""
     text = re.sub(r'<(cr|na)>\[\d+\]</\1>', ' ', text)
+    text = re.sub(r'<na>(\([^()<]*\))\[\d+\]</na>', r'\1', text)  # gloss letter + cross-ref digit: keep the letter
+    # a, i, o are words too, so stray_letter cannot tell them from text; tagged <na> they are markers
+    text = re.sub(r'<na>\([aio]\)</na>', ' ', text)
     text = re.sub(r'<[^>]+>', ' ', text)
     out = []
     for ch in unicodedata.normalize('NFD', unicodedata.normalize('NFC', text).lower()):
@@ -83,8 +86,9 @@ def fine_xml(raw):
 def xml_verses(ch):
     """{verse: (fine string, notes[(anchor, words, label)])} for one XML chapter, no folding."""
     st = X.Stream()
-    has_label = any(X.ln(x) == 'label' and x.get('type') == 'milestone' for x in ch.iter())
-    X.walk(ch, st, None, skip_head=not has_label)
+    mode = X.verse_mode(ch)
+    has_label = mode != 'dagger'  # numbered verse events, no † split
+    X.walk(ch, st, None, skip_head=mode != 'label', ms=mode == 'ms')
     cur, raw, notes = (0, {}, {}) if has_label else (1, {1: []}, {1: []})
     for ev in st.ev:
         if ev[0] == 'verse':
@@ -247,7 +251,7 @@ def audit_book(book):
                 rows.append((c, n, kind, a, b, jc_, xc_))
         for n in sorted(set(xv) - jverses - {0}):
             rows.append((c, n, 'verse-json', 'absent in JSON', '', '', ''))
-        rows = collapse_splits(rows, c, {n: xv[n] for n in xv}, jfine)
+        rows = collapse_splits(rows, c, {n: xv[n] for n in xv}, jfine, force=(set(xv) - {0}) != jverses)
         for n, kind, a, b in note_findings(xnotes, jnotes):
             rows.append((c, n, kind, a, b, '', ''))
     return nverses, rows
@@ -256,11 +260,16 @@ def audit_book(book):
 fold_key = text.fold_key
 
 
-def collapse_splits(rows, c, xv, jv):
+def collapse_splits(rows, c, xv, jv, force=False):
     """Verse-level 'text' findings that vanish when compared as one string are verse-boundary shifts
-    (a verse number missing or misplaced), not wording errors. Replaces the cascade by real findings."""
+    (a verse number missing or misplaced), not wording errors. Replaces the cascade by real findings.
+    force: the XML and JSON verse sets differ (the 1610 Psalms: titles numbered as the Vulgate in
+    the data, not by the print's †), so the per-verse view leaves verses uncompared: always
+    compare the chapter as one string."""
     bad = sorted({r[1] for r in rows if r[0] == c and r[2] in ('text', 'stray-letter', 'anchor-letter')})
-    if len(bad) < 2 or not any(b - a == 1 for a, b in zip(bad, bad[1:])):
+    if force:
+        bad = sorted(jv) or [0]
+    elif len(bad) < 2 or not any(b - a == 1 for a, b in zip(bad, bad[1:])):
         return rows
     jorder = sorted(jv)
     jall, starts, pos = [], [], 0
@@ -271,12 +280,15 @@ def collapse_splits(rows, c, xv, jv):
     xall = ' '.join(xv[v][0] for v in sorted(xv) if v > 0)
     fs = verse_findings(xall, ' '.join(jall))
     nbad = len([r for r in rows if r[0] == c and r[2] == 'text'])
-    if nbad == 0 or sum(f[0] == 'text' for f in fs) * 2 > nbad:
+    if not force and (nbad == 0 or sum(f[0] == 'text' for f in fs) * 2 > nbad):
         return rows  # not a boundary cascade: keep the per-verse view
     def verse_at(off):
         i = max(k for k in range(len(starts)) if starts[k] <= off)
         return jorder[i]
-    rows = [r for r in rows if not (r[0] == c and r[2] in ('text', 'stray-letter', 'anchor-letter', 'w/vv', 'longs', 'macron', 'lig', 'spacing'))]
+    kinds = ('text', 'stray-letter', 'anchor-letter', 'w/vv', 'longs', 'macron', 'lig', 'spacing')
+    if force:
+        kinds += ('verse-xml', 'verse-json')
+    rows = [r for r in rows if not (r[0] == c and r[2] in kinds)]
     rows.append((c, bad[0], 'verse-split', f'XML/JSON verse boundaries differ over {bad[0]}-{bad[-1]}', '', '', ''))
     ch_labels = {str(l).lower() for v_ in xv.values() for _, _, l in v_[1]}
     for kind, a, b, off, jc_, xc_ in fs:

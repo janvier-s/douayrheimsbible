@@ -95,12 +95,53 @@ def flat(e, skip_notes=True):
     return ''.join(out)
 
 
-def walk(e, st, notes_out, skip_head=False):
-    """Emit events in document order for the verse text of a chapter (annotations/tracts excluded)."""
+def verse_mode(ch):
+    """How a chapter marks its verses: 'label' (NT <label type="milestone">), 'ms' (the
+    numbered tcpmilestones, where the print sets too few † to count by: Lamentations, with
+    Hebrew letters for verse heads) or 'dagger' (split at the print's †; the 1609 tcpmilestones
+    sit mid-verse)."""
+    if any(ln(x) == 'label' and x.get('type') == 'milestone' for x in ch.iter()):
+        return 'label'
+    ms = sum(1 for x in ch.iter() if ln(x) == 'milestone' and x.get('type') == 'tcpmilestone'
+             and (x.get('n') or '').isdigit())
+    daggers = sum((x.text or '').count('†') + (x.tail or '').count('†') for x in ch.iter())
+    return 'ms' if ms >= 3 and daggers * 2 < ms else 'dagger'
+
+
+_PSALM_HEADS = {}
+
+
+def psalm_title(head):
+    """True for a <head> holding a psalm's title (A11777 Tome 2: "Vnto the end, … of Dauid."),
+    not its "PSALME. IIII." label. ElementTree has no parent links, so the Psalm divs' heads
+    are indexed once."""
+    if not _PSALM_HEADS:
+        for d in xml_root().iter():
+            if ln(d) == 'div' and d.get('type') == 'Psalm':
+                for h in d:
+                    if ln(h) == 'head':
+                        _PSALM_HEADS[id(h)] = h
+        _PSALM_HEADS.setdefault(None, None)
+    if id(head) not in _PSALM_HEADS:
+        return False
+    return not re.match(r'\s*PSALME\b', ''.join(head.itertext()), re.I)
+
+
+def walk(e, st, notes_out, skip_head=False, ms=False):
+    """Emit events in document order for the verse text of a chapter (annotations/tracts excluded).
+    ms: the numbered tcpmilestones start verses (see verse_mode)."""
     t = ln(e)
     if t in ('annotations',) or e.get('type') in ('annotations', 'tract'):
         return
     if t == 'head' and skip_head:
+        if psalm_title(e):  # the psalm's title, verse 1 in the data: its own verse before the first †
+            if e.text:
+                _add_text(st, e.text)
+            for c in e:
+                walk(c, st, notes_out, ms=ms)
+                if c.tail:
+                    _add_text(st, c.tail)
+            _add_text(st, ' † ')
         return
     if t == 'argument':
         return
@@ -112,6 +153,9 @@ def walk(e, st, notes_out, skip_head=False):
         num = ''.join(e.itertext()).replace('verse', '').strip()
         st.ev.append(('verse', num))
         return
+    if ms and t == 'milestone' and e.get('type') == 'tcpmilestone' and (e.get('n') or '').isdigit():
+        st.ev.append(('verse', e.get('n')))
+        return
     if t == 'g':
         ref = e.get('ref', '')
         if ref.endswith('cmbAbbrStroke'):
@@ -122,7 +166,7 @@ def walk(e, st, notes_out, skip_head=False):
         if e.text:
             _add_text(st, e.text)
     for c in e:
-        walk(c, st, notes_out, skip_head=skip_head)
+        walk(c, st, notes_out, skip_head=skip_head, ms=ms)
         if c.tail:
             _add_text(st, c.tail)
 
@@ -154,7 +198,7 @@ def xml_chapters(book):
         raise ValueError(f"Book {book} not found")
     chs = {}
     for ch in gos.iter():
-        if ln(ch) == 'div' and ch.get('type') == 'chapter' and ch.get('n', '').isdigit():
+        if ln(ch) == 'div' and ch.get('type') in ('chapter', 'Psalm') and ch.get('n', '').isdigit():
             chs[int(ch.get('n'))] = ch
     if not chs:  # one-chapter epistles (2 John, 3 John, Jude): verses sit directly in the book div
         chs[1] = gos
@@ -163,9 +207,10 @@ def xml_chapters(book):
 
 def chapter_verses(ch):
     """-> {verse: (words[], flags[], notes[(anchor2, words)])}, text by verse."""
-    has_label = any(ln(x) == 'label' and x.get('type') == 'milestone' for x in ch.iter())
+    mode = verse_mode(ch)
+    has_label = mode != 'dagger'  # numbered verse events, no † split
     st = Stream()
-    walk(ch, st, None, skip_head=not has_label)
+    walk(ch, st, None, skip_head=mode != 'label', ms=mode == 'ms')
     cur = 0 if has_label else 1
     verses = {}
     cur_raw = {} if has_label else {1: []}
