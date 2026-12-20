@@ -3,7 +3,11 @@ import { error, redirect } from '@sveltejs/kit';
 import { loadBook, getChapter } from '$lib/data/loader';
 import { getBookBySlug, resolveBookSlugAlias, ALL_BOOKS } from '$lib/data/books';
 
-export const prerender = true;
+// 'auto', not true: SvelteKit drops fully prerendered routes from the runtime manifest, so with
+// `true` every URL not listed in `entries` (alias slugs, verse URLs) fell through to the
+// [translation] route and returned a 404 instead of running this load. The pages in `entries`
+// are still prerendered; the route stays available to the Worker.
+export const prerender = 'auto';
 
 // Tell the static adapter every book+chapter URL to pre-render (~1,200 pages)
 export const entries: EntryGenerator = () =>
