@@ -217,7 +217,7 @@
 									onclick={onClose}
 									class="py-[8px] rounded-[2px] hover:bg-accent hover:text-white transition-colors duration-fast text-center block tabular-nums font-medium leading-tight
                        {book.slug === bookSlug && ch === chapterNum
-										? 'bg-accent text-white'
+										? 'bg-accent-fill text-white'
 										: 'text-subtle'}"
 								>
 									<span class="block text-[14px]">{useRoman ? toRoman(ch) : ch}</span>
@@ -267,7 +267,7 @@
 									onclick={onClose}
 									class="py-[8px] rounded-[2px] hover:bg-accent hover:text-white transition-colors duration-fast text-center block tabular-nums font-medium leading-tight
                        {book.slug === bookSlug && ch === chapterNum
-										? 'bg-accent text-white'
+										? 'bg-accent-fill text-white'
 										: 'text-subtle'}"
 								>
 									<span class="block text-[14px]">{useRoman ? toRoman(ch) : ch}</span>

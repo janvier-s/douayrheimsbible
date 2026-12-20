@@ -171,7 +171,7 @@
 
 			<button
 				class="flex items-center gap-[5px] px-[12px] md:px-[17px] py-[8px] md:py-[10px] rounded-[3px] transition-colors duration-fast
-					{navOpen ? 'bg-accent text-white' : 'text-accent hover:bg-accent hover:text-white'}"
+					{navOpen ? 'bg-accent-fill text-white' : 'text-accent hover:bg-accent hover:text-white'}"
 				onclick={() => {
 					navOpen = !navOpen;
 					prefsOpen = false;
@@ -208,7 +208,7 @@
 		<div class="shrink-0 flex items-center gap-[8px] ml-auto">
 			<button
 				class="hidden sm:flex px-[8px] h-[28px] items-center justify-center rounded-[3px] transition-colors duration-fast text-[13px] font-medium
-					{prefsOpen ? 'bg-accent text-white' : 'text-muted hover:text-accent'}"
+					{prefsOpen ? 'bg-accent-fill text-white' : 'text-muted hover:text-accent'}"
 				aria-label="Reading options"
 				data-early-prefs
 				aria-expanded={prefsOpen}

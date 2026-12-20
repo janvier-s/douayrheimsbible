@@ -122,7 +122,7 @@
 				<button
 					class="flex-1 py-[8px] text-[11px] uppercase tracking-[0.12em] font-semibold transition-colors duration-fast border-b-2 -mb-px
 						{activeTab === tab.id
-						? 'border-accent text-accent'
+						? 'border-accent text-accent-text'
 						: 'border-transparent text-subtle hover:text-foreground'}"
 					onclick={() => (activeTab = tab.id as typeof activeTab)}
 				>
@@ -161,7 +161,7 @@
 							<button
 								class="flex-1 py-xs border rounded-sm text-xs transition-colors duration-fast
 							{$prefs.lineHeight === opt.value
-									? 'bg-accent text-white border-accent'
+									? 'bg-accent-fill text-white border-accent'
 									: 'border-border text-foreground hover:text-accent'}"
 								onclick={() => {
 									prefs.update((p) => ({ ...p, lineHeight: opt.value }));
@@ -202,7 +202,7 @@
 								{/if}
 								<button
 									class="w-full text-left px-sm py-[9px] text-[14px] font-medium hover:bg-accent hover:text-white transition-colors duration-fast
-								{activeFontId === f.id ? 'text-accent' : 'text-foreground'}"
+								{activeFontId === f.id ? 'text-accent-text' : 'text-foreground'}"
 									style="font-family: {f.stack};"
 									onclick={() => {
 										setDyslexia(false);
@@ -215,7 +215,7 @@
 							{/each}
 							<button
 								class="w-full text-left px-sm py-[9px] text-[14px] font-medium hover:bg-accent hover:text-white transition-colors duration-fast border-t border-border
-							{activeFontId === 'grace' ? 'text-accent' : 'text-foreground'}"
+							{activeFontId === 'grace' ? 'text-accent-text' : 'text-foreground'}"
 								style="font-family: 'Grace Dyslexic MD', sans-serif;"
 								onclick={() => {
 									setDyslexia(true);
@@ -278,7 +278,7 @@
 							<button
 								class="flex-1 py-xs border rounded-sm text-xs transition-colors duration-fast
 									{$prefs.columnWidth === opt.value
-									? 'bg-accent text-white border-accent'
+									? 'bg-accent-fill text-white border-accent'
 									: 'border-border text-foreground hover:text-accent'}"
 								onclick={() =>
 									prefs.update((p) => ({
@@ -381,7 +381,7 @@
 									<button
 										class="flex-1 py-xs border rounded-sm text-xs transition-colors duration-fast
 											{$prefs.bionicBoldWeight === opt.value
-											? 'bg-accent text-white border-accent'
+											? 'bg-accent-fill text-white border-accent'
 											: 'border-border text-foreground hover:text-accent'}"
 										onclick={() => setBionicBoldWeight(opt.value as 600 | 700)}
 									>

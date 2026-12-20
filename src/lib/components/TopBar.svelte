@@ -325,7 +325,7 @@
 			<div class="relative shrink-0">
 				<button
 					class="flex items-center gap-[7px] px-[10px] py-[10px] rounded-[3px] transition-colors duration-fast
-					{translationOpen ? 'bg-accent text-white' : 'text-foreground hover:text-accent'}"
+					{translationOpen ? 'bg-accent-fill text-white' : 'text-foreground hover:text-accent'}"
 					aria-expanded={translationOpen}
 					aria-haspopup="listbox"
 					onclick={() => {
@@ -437,7 +437,7 @@
 				</div>
 				<button
 					class="group flex items-center gap-[7px] px-[17px] py-[10px] rounded-[3px] transition-colors duration-fast
-					{navOpen ? 'bg-accent text-white' : 'text-accent hover:bg-accent hover:text-white'}"
+					{navOpen ? 'bg-accent-fill text-white' : 'text-accent hover:bg-accent hover:text-white'}"
 					aria-expanded={navOpen}
 					aria-haspopup="dialog"
 					aria-label="Navigate — {navLabel}"
@@ -488,7 +488,7 @@
 			<div class="hidden md:flex ml-auto shrink-0">
 				<button
 					class="px-[8px] h-[28px] flex items-center justify-center rounded-[3px] transition-colors duration-fast text-[13px] font-medium
-					{prefsOpen ? 'bg-accent text-white' : 'text-muted hover:text-accent'}"
+					{prefsOpen ? 'bg-accent-fill text-white' : 'text-muted hover:text-accent'}"
 					aria-expanded={prefsOpen}
 					aria-haspopup="dialog"
 					aria-label="Reading options"

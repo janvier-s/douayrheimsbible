@@ -13,6 +13,9 @@ export default {
 				subtle: 'var(--color-subtle)',
 				interactive: 'var(--color-interactive)',
 				accent: 'var(--color-accent)',
+				// Small text and white-on-fill need more contrast than the accent itself gives in dark mode.
+				'accent-text': 'var(--color-accent-text)',
+				'accent-fill': 'var(--color-accent-fill, var(--color-accent))',
 				border: 'var(--color-border)',
 				glass: 'var(--color-bg-glass)'
 			},
