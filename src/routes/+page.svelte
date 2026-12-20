@@ -285,23 +285,22 @@
 					<!-- Only load on desktop — hero-right is display:none on mobile (≤600px) -->
 					<source
 						media="(min-width: 601px)"
-						srcset="/images/dr-1582-rheims-800.webp 800w, /images/dr-1582-rheims-1040.webp 1040w, /images/dr-1582-rheims.webp 1400w"
-						sizes="(max-width: 900px) 380px, 520px"
+						srcset="/images/rheims-1582-title-400.webp 400w, /images/rheims-1582-title-600.webp 600w, /images/rheims-1582-title-800.webp 800w"
+						sizes="(max-width: 900px) 300px, 400px"
 						type="image/webp"
 					/>
 					<img
 						src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-						alt="Title page and opening of Matthew -- Rheims New Testament, 1582"
+						alt="Title page of the Rheims New Testament, 1582"
 						class="hero-img"
-						width="1400"
-						height="1087"
+						width="800"
+						height="1230"
 						fetchpriority="high"
 						loading="eager"
 					/>
 				</picture>
 				<figcaption class="hero-caption">
-					Rheims New Testament of 1582<br />The Holy Gospel of Jesus Christ According to Saint
-					Matthew
+					The Rheims New Testament, 1582<br />Title page, printed at Rheims by John Fogny
 				</figcaption>
 			</figure>
 		</div>
@@ -532,7 +531,7 @@
 
 	.hero-img {
 		width: 100%;
-		max-width: 520px;
+		max-width: 400px;
 		height: auto;
 		display: block;
 		border: 1px solid var(--color-border);
@@ -618,7 +617,7 @@
 		}
 
 		.hero-img {
-			max-width: 380px;
+			max-width: 300px;
 		}
 	}
 
