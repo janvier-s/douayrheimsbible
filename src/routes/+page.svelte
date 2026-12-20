@@ -7,6 +7,8 @@
 	import TopBar from '$lib/components/TopBar.svelte';
 	import BibleReader from '$lib/components/BibleReader.svelte';
 	import { readingPosition } from '$lib/stores/reading';
+	import { getLastRead, type LastRead } from '$lib/stores/lastRead';
+	import { getBookBySlug } from '$lib/data/books';
 	import { prefs } from '$lib/stores/prefs';
 
 	interface Props {
@@ -29,6 +31,8 @@
 
 	let reducedMotion = $state(false);
 	let showSkipCheckbox = $state(false);
+	let lastRead = $state<LastRead | null>(null);
+	let lastReadName = $derived(lastRead ? getBookBySlug(lastRead.bookSlug)?.odrName : undefined);
 
 	// Header stays hidden until it reaches its sticky top position, then fades
 	// in — instead of visibly riding up from the bottom of the viewport during
@@ -51,11 +55,16 @@
 
 	onMount(async () => {
 		if ($prefs.skipHomepage) {
-			await goto('/odr/genesis/1', { replaceState: true });
+			const resume = getLastRead();
+			await goto(resume ? `/odr/${resume.bookSlug}/${resume.chapter}` : '/odr/genesis/1', {
+				replaceState: true
+			});
 			document.documentElement.style.removeProperty('visibility');
 			return;
 		}
 		document.documentElement.style.removeProperty('visibility');
+		const resume = getLastRead();
+		if (resume && !(resume.bookSlug === 'genesis' && resume.chapter === 1)) lastRead = resume;
 		if (!$prefs.hasVisitedHomepage) {
 			prefs.update((p) => ({ ...p, hasVisitedHomepage: true }));
 		} else {
@@ -262,6 +271,12 @@
 				Read the Scriptures
 				<span class="hero-cta-arrow" aria-hidden="true">↓</span>
 			</button>
+			{#if lastRead && lastReadName}
+				<a class="hero-continue" href="/odr/{lastRead.bookSlug}/{lastRead.chapter}">
+					Continue reading: {lastReadName}
+					{lastRead.chapter} →
+				</a>
+			{/if}
 			{#if showSkipCheckbox}
 				<label class="hero-skip-label">
 					<input
@@ -496,6 +511,14 @@
 			transform 160ms ease;
 	}
 
+	.hero-continue {
+		display: inline-block;
+		margin-top: 14px;
+		font-size: 0.95rem;
+		color: var(--color-accent-text, var(--color-accent));
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
 	.hero-cta:hover {
 		opacity: 0.88;
 		transform: translateY(1px);

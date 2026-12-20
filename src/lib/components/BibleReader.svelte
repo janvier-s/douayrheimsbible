@@ -25,6 +25,7 @@
 	} from '$lib/utils/infiniteScroll';
 	import { prefs } from '$lib/stores/prefs';
 	import { readingPosition } from '$lib/stores/reading';
+	import { saveLastRead } from '$lib/stores/lastRead';
 	import { studyPanel, scrollTrigger, readerSyncScrolling } from '$lib/stores/studyPanel';
 	import type { StudyTab } from '$lib/stores/studyPanel';
 	import { createPanelResize } from '$lib/utils/panelResize';
@@ -238,6 +239,7 @@
 		const spellingQuery = get(prefs).spelling === 'original' ? '?spelling=original' : '';
 		replaceState(`${routeBase}/${slug}/${ch}${spellingQuery}`, {});
 		readingPosition.set({ bookSlug: slug, chapter: ch, routeBase });
+		saveLastRead({ bookSlug: slug, chapter: ch, routeBase });
 	}, 200);
 
 	let observer: IntersectionObserver | null = null;
@@ -576,6 +578,11 @@
 			prefs.update((p) => ({ ...p, readingMode: 'reading' }));
 		}
 		readingPosition.set({
+			bookSlug: initialBookMeta.slug,
+			chapter: initialChapter.chapter,
+			routeBase
+		});
+		saveLastRead({
 			bookSlug: initialBookMeta.slug,
 			chapter: initialChapter.chapter,
 			routeBase
