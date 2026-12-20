@@ -242,6 +242,20 @@
 		saveLastRead({ bookSlug: slug, chapter: ch, routeBase });
 	}, 200);
 
+	// Infinite scroll keeps earlier chapters in the DOM; print only the one being read.
+	function markPrintChapter() {
+		const pos = get(readingPosition);
+		const heading = pos
+			? container?.querySelector(
+					`[data-chapter-heading][data-book-slug="${pos.bookSlug}"][data-chapter-num="${pos.chapter}"]`
+				)
+			: null;
+		heading?.parentElement?.setAttribute('data-print-this', '');
+	}
+	function unmarkPrintChapter() {
+		container?.querySelector('[data-print-this]')?.removeAttribute('data-print-this');
+	}
+
 	let observer: IntersectionObserver | null = null;
 
 	function ensureObserver(): IntersectionObserver {
@@ -628,7 +642,12 @@
 	});
 </script>
 
-<svelte:window onmousemove={resize.onMousemove} onmouseup={resize.onMouseup} />
+<svelte:window
+	onmousemove={resize.onMousemove}
+	onmouseup={resize.onMouseup}
+	onbeforeprint={markPrintChapter}
+	onafterprint={unmarkPrintChapter}
+/>
 
 <div class="flex items-start" data-mode={$prefs.readingMode}>
 	<main

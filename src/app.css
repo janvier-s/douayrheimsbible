@@ -823,6 +823,9 @@ ac {
 		orphans: 3;
 		widows: 3;
 	}
+	[data-reader-chapters]:has([data-print-this]) > section:not([data-print-this]) {
+		display: none !important;
+	}
 	[data-reader-chapters] > section + section {
 		break-before: page;
 	}
