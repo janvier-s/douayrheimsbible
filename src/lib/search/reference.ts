@@ -6,8 +6,8 @@ const parser = new bcv_parser(lang);
 
 const NORMALISE: [RegExp, string][] = [
 	[/\bJosue\b/gi, 'Joshua'],
-	[/\bIsaie\b/gi, 'Isaiah'],
-	[/\bJeremie\b/gi, 'Jeremiah'],
+	[/\b(?:Isaie|Isaias|Esaias|Esaie)\b/gi, 'Isaiah'],
+	[/\b(?:Jeremie|Jeremias)\b/gi, 'Jeremiah'],
 	[/\bEzechiel\b/gi, 'Ezekiel'],
 	[/\bOsee\b/gi, 'Hosea'],
 	[/\bAbdias\b/gi, 'Obadiah'],
@@ -17,7 +17,11 @@ const NORMALISE: [RegExp, string][] = [
 	[/\bSophonias\b/gi, 'Zephaniah'],
 	[/\bAggeus\b/gi, 'Haggai'],
 	[/\bZacharias\b/gi, 'Zechariah'],
-	[/\bMalachie\b/gi, 'Malachi'],
+	[/\b(?:Malachie|Malachias)\b/gi, 'Malachi'],
+	[/\bNehemias\b/gi, 'Nehemiah'],
+	[/\bCanticles\b/gi, 'Song of Solomon'],
+	[/\b3\s*Kings\b/gi, '1 Kings'],
+	[/\b4\s*Kings\b/gi, '2 Kings'],
 	[/\bMachabees\b/gi, 'Maccabees'],
 	[/\bMachabee\b/gi, 'Maccabees'],
 	[/\bTobias\b/gi, 'Tobit'],

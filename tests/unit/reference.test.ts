@@ -114,3 +114,20 @@ describe('resolveReference', () => {
 		expect(resolved?.url).toBe('/odr/mark/1');
 	});
 });
+
+describe('Douay-Rheims book-name spellings', () => {
+	it.each([
+		['Isaias 22', '/odr/isaie/22'],
+		['Esaias 22', '/odr/isaie/22'],
+		['Jeremias 1', '/odr/jeremie/1'],
+		['Malachias 1', '/odr/malachie/1'],
+		['Nehemias 1', '/odr/2-esdras/1'],
+		['3 Kings 1', '/odr/3-kings/1'],
+		['4 Kings 2', '/odr/4-kings/2'],
+		['Canticles 1', '/odr/canticle-of-canticles/1']
+	])('%s resolves', (q, url) => {
+		const r = parseReference(q);
+		expect(r).not.toBeNull();
+		expect(resolveReference(r!)?.url).toBe(url);
+	});
+});
