@@ -44,6 +44,39 @@
 		})()
 	);
 
+	// A verse URL (/odr/genesis/1/5) serves the chapter, scrolled to the verse. Its canonical stays
+	// the chapter; only the share-card fields (og:/twitter:) describe the verse, so a pasted link
+	// shows the verse text.
+	let sharedVerse = $derived(
+		data.targetVerse !== undefined
+			? data.chapter.verses?.find((v) => v.verse === data.targetVerse)
+			: undefined
+	);
+	let shareTitle = $derived(
+		sharedVerse
+			? `${data.bookMeta.odrName} ${data.chapter.chapter}:${sharedVerse.verse} · Original Douay-Rheims Bible`
+			: pageTitle
+	);
+	let shareDesc = $derived(
+		(() => {
+			if (!sharedVerse) return pageDesc;
+			const text = (sharedVerse.text ?? '')
+				.replace(/<[^>]*>/g, '')
+				.replace(/\s+/g, ' ')
+				.trim();
+			if (!text) return pageDesc;
+			const clipped =
+				text.length > 200
+					? text
+							.slice(0, 199)
+							.replace(/\s+\S*$/, '')
+							.replace(/[,;:.\s]+$/, '') + '…'
+					: text;
+			return `“${clipped}” — ${data.bookMeta.odrName} ${data.chapter.chapter}:${sharedVerse.verse}, Original Douay-Rheims Bible (1582–1610)`;
+		})()
+	);
+	let shareUrl = $derived(sharedVerse ? `${pageUrl}/${sharedVerse.verse}` : pageUrl);
+
 	let jsonLdTag = $derived(
 		jsonLdScript(
 			BIBLE_WORK,
@@ -69,14 +102,14 @@
 	<meta name="description" content={pageDesc} />
 	<link rel="canonical" href={pageUrl} />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content={pageTitle} />
-	<meta property="og:description" content={pageDesc} />
-	<meta property="og:url" content={pageUrl} />
+	<meta property="og:title" content={shareTitle} />
+	<meta property="og:description" content={shareDesc} />
+	<meta property="og:url" content={shareUrl} />
 	<meta property="og:site_name" content="Douay-Rheims Bible" />
 	<meta property="og:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content={pageTitle} />
-	<meta name="twitter:description" content={pageDesc} />
+	<meta name="twitter:title" content={shareTitle} />
+	<meta name="twitter:description" content={shareDesc} />
 	<meta name="twitter:image" content="https://thedouayrheims.com/images/og-douay-rheims.jpg" />
 	{@html jsonLdTag}
 </svelte:head>
