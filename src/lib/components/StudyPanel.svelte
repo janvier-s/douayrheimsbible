@@ -1705,7 +1705,7 @@
 		font-size: 10px;
 		text-transform: uppercase;
 		letter-spacing: 0.22em;
-		color: var(--color-accent);
+		color: var(--color-accent-text);
 		font-weight: 500;
 		margin-bottom: 12px;
 	}

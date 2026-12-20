@@ -154,8 +154,8 @@
 		font-weight: 600;
 		text-transform: uppercase;
 		letter-spacing: 0.12em;
-		color: var(--color-accent);
-		background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+		color: var(--color-accent-text);
+		background: color-mix(in srgb, var(--color-accent) 5%, transparent);
 		padding: 5px 12px;
 		border-radius: 3px;
 	}
