@@ -46,11 +46,11 @@ const config = {
 			handleMissingId: 'warn'
 		},
 		// Inline component CSS chunks into the HTML instead of emitting separate
-		// <link> tags. The threshold is uncompressed bytes — the two largest
-		// component CSS files are ~26KB and ~10KB uncompressed (8KB and 3KB
-		// transfer), so 50KB catches everything. Eliminates all render-blocking
-		// stylesheet requests (480-630ms waste on mobile) flagged by Lighthouse.
-		inlineStyleThreshold: 51200
+		// <link> tags. The threshold is uncompressed bytes. The root layout CSS is
+		// ~52KB (the next largest ~20KB), so 64KB inlines everything; the 50KB it
+		// replaced left the layout CSS render-blocking. Re-check the size of
+		// .svelte-kit/output/client/_app/immutable/assets/0.*.css when it grows.
+		inlineStyleThreshold: 65536
 	}
 };
 
