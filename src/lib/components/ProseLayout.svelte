@@ -443,8 +443,10 @@
 
 	.prose-body :global(a) {
 		color: var(--color-accent-text);
+		/* The reset strips underlines; without one a link differs from its text by colour alone. */
+		text-decoration-line: underline;
 		text-underline-offset: 3px;
-		text-decoration-color: color-mix(in srgb, var(--color-accent-text) 40%, transparent);
+		text-decoration-color: color-mix(in srgb, var(--color-accent-text) 55%, transparent);
 		transition: text-decoration-color 150ms ease;
 	}
 
@@ -579,7 +581,6 @@
 		letter-spacing: 0.24em;
 		color: var(--color-accent-text);
 		margin: 0 0 12px;
-		opacity: 0.8;
 	}
 
 	.toc-nav {
@@ -603,7 +604,6 @@
 		padding: 4px 0;
 		color: var(--color-subtle);
 		text-decoration: none;
-		opacity: 0.85;
 		transition:
 			color 220ms ease,
 			opacity 220ms ease;
@@ -638,7 +638,6 @@
 		padding: 3px 0;
 		color: var(--color-subtle);
 		text-decoration: none;
-		opacity: 0.75;
 		transition:
 			color 220ms ease,
 			opacity 220ms ease;
@@ -662,7 +661,7 @@
 	.toc-sections--standalone .toc-section-item a {
 		font-size: 13px;
 		padding: 4px 0;
-		opacity: 0.85;
+		opacity: 1;
 	}
 
 	@media (max-width: 1120px) {

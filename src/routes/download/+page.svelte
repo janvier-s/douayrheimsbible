@@ -31,7 +31,7 @@
 				<th>File</th>
 				<th>Description</th>
 				<th>Size</th>
-				<th></th>
+				<th><span class="sr-only">Download</span></th>
 			</tr>
 		</thead>
 		<tbody>
