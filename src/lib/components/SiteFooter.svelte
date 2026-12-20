@@ -6,6 +6,7 @@
 		{
 			heading: 'Scripture',
 			links: [
+				{ label: 'Douay-Rheims Bible Online', href: '/' },
 				{ label: 'Old Testament', href: '/books/old-testament' },
 				{ label: 'New Testament', href: '/books/new-testament' },
 				{ label: 'Compare Translations', href: '/compare' },
@@ -20,7 +21,7 @@
 				{ label: 'About This Website', href: '/about' },
 				{ label: 'History of the DR Bible', href: '/history' },
 				{ label: 'Articles', href: '/articles' },
-				{ label: 'Downloads', href: '/download' },
+				{ label: 'Free PDF Download', href: '/download' },
 				{ label: 'Changelog', href: '/changelog' }
 			]
 		},

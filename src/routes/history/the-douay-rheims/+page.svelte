@@ -186,6 +186,11 @@
 		translation came to exist, read on.
 	</p>
 
+	<p>
+		You can <a href="/">read the Douay-Rheims Bible online</a> in the original text or Challoner's
+		revision, or <a href="/download">download the free PDF</a> and the full text for offline reading.
+	</p>
+
 	<hr />
 
 	<p><a href="/history/origins">Born in Exile: The Origins of the Douay-Rheims Bible →</a></p>

@@ -105,6 +105,11 @@
 					'@id': SITE + '/#website',
 					url: SITE,
 					name: 'Douay-Rheims Bible',
+					alternateName: [
+						'Douay Rheims Bible',
+						'The Original Douay-Rheims',
+						'Douay-Rheims Bible Online'
+					],
 					description:
 						'The original pre-Challoner Douay-Rheims Bible online: the first complete English Catholic translation of Sacred Scripture, 1582–1610.',
 					potentialAction: {
@@ -118,6 +123,7 @@
 					'@id': SITE + '/#organization',
 					url: SITE,
 					name: 'Douay-Rheims Bible',
+					sameAs: ['https://github.com/janvier-s/original-douay-rheims'],
 					logo: {
 						'@type': 'ImageObject',
 						url: SITE + '/favicon-96x96.png',
