@@ -45,12 +45,8 @@ export function GET() {
 		}
 	}
 
-	// Compare pages (all books/chapters)
-	for (const book of ALL_BOOKS) {
-		for (let ch = 1; ch <= book.chapters; ch++) {
-			urls.push(entry(`/compare/${book.slug}/${ch}`, '0.5', 'yearly', DATE_BIBLE_TEXT));
-		}
-	}
+	// /compare/* is deliberately not listed: it is a side-by-side of text that already has its own
+	// page (/odr, /drc, ...) and Google files it as a near-duplicate. The pages stay crawlable.
 
 	// Book index pages
 	urls.push(entry('/books/old-testament', '0.7', 'monthly', DATE_CONTENT));
