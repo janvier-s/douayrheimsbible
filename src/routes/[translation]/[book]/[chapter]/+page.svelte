@@ -74,7 +74,7 @@
 
 <svelte:head>
 	<title>{pageTitle}</title>
-	{#if data.hidden}
+	{#if data.hidden || data.ntOnly}
 		<meta name="robots" content="noindex" />
 	{/if}
 	{#if pageDesc}

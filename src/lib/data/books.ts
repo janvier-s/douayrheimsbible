@@ -811,6 +811,36 @@ export function getBookBySlug(slug: string): BookMeta | undefined {
 	return _bySlug.get(slug);
 }
 
+/**
+ * Canonical slug for a mistyped or alternate book slug (e.g. "isaias", "malachi",
+ * "song-of-songs"), or undefined when the slug is already canonical or unknown.
+ * Used to 301 old inbound links instead of returning a 404.
+ */
+const _extraSlugAliases: Record<string, string> = {
+	isaias: 'isaie',
+	isaiah: 'isaie',
+	jeremias: 'jeremie',
+	jeremiah: 'jeremie',
+	malachias: 'malachie',
+	malachi: 'malachie',
+	ezekiel: 'ezechiel',
+	hosea: 'osee',
+	joshua: 'josue',
+	revelation: 'apocalypse',
+	revelations: 'apocalypse',
+	sirach: 'ecclesiasticus',
+	tobit: 'tobias',
+	'song-of-songs': 'canticle-of-canticles',
+	'song-of-solomon': 'canticle-of-canticles'
+};
+
+export function resolveBookSlugAlias(slug: string): string | undefined {
+	if (_bySlug.has(slug)) return undefined;
+	const key = slug.toLowerCase();
+	const target = _extraSlugAliases[key] ?? _byModern.get(key.replace(/-/g, ' '))?.slug;
+	return target && target !== slug && _bySlug.has(target) ? target : undefined;
+}
+
 export function getBookByOdrName(name: string): BookMeta | undefined {
 	return _byOdr.get(name.toLowerCase());
 }

@@ -1,7 +1,7 @@
 import type { PageLoad } from './$types';
-import { error } from '@sveltejs/kit';
+import { error, redirect } from '@sveltejs/kit';
 import { loadTranslationBook } from '$lib/data/loader';
-import { getBookBySlug } from '$lib/data/books';
+import { getBookBySlug, resolveBookSlugAlias } from '$lib/data/books';
 import { TRANSLATIONS } from '$lib/stores/compare';
 import type { Chapter } from '$lib/data/types';
 
@@ -18,9 +18,14 @@ export const load: PageLoad = async ({ params, fetch, setHeaders }) => {
 	}
 
 	const bookMeta = getBookBySlug(slug);
-	if (!bookMeta) throw error(404, `Book not found: ${slug}`);
+	if (!bookMeta) {
+		const alias = resolveBookSlugAlias(slug);
+		if (alias) throw redirect(301, `/${translationId}/${alias}/${chapterStr}`);
+		throw error(404, `Book not found: ${slug}`);
+	}
 
 	if (translation.ntOnly && bookMeta.testament === 'OT') {
+		setHeaders({ 'X-Robots-Tag': 'noindex' });
 		return {
 			bookMeta,
 			chapter: null,

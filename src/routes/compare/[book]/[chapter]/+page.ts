@@ -1,5 +1,5 @@
 import type { PageLoad } from './$types';
-import { error } from '@sveltejs/kit';
+import { error, redirect } from '@sveltejs/kit';
 import { loadBook, getChapter, loadTranslationBook, loadVersification } from '$lib/data/loader';
 import {
 	chapterVersification,
@@ -7,7 +7,7 @@ import {
 	alignOdrToRows,
 	COLUMN_VERSIFICATION
 } from '$lib/utils/versification';
-import { getBookBySlug } from '$lib/data/books';
+import { getBookBySlug, resolveBookSlugAlias } from '$lib/data/books';
 import {
 	kjvPsalmsForDr,
 	precedingSplitSibling,
@@ -20,7 +20,11 @@ export const load: PageLoad = async ({ params, fetch }) => {
 	const { book: slug, chapter: chapterStr } = params;
 
 	const bookMeta = getBookBySlug(slug);
-	if (!bookMeta) throw error(404, `Book not found: ${slug}`);
+	if (!bookMeta) {
+		const alias = resolveBookSlugAlias(slug);
+		if (alias) throw redirect(301, `/compare/${alias}/${params.chapter}`);
+		throw error(404, `Book not found: ${slug}`);
+	}
 
 	const chapterNum = parseInt(chapterStr, 10);
 	if (isNaN(chapterNum) || chapterNum < 1) throw error(404, `Invalid chapter: ${chapterStr}`);

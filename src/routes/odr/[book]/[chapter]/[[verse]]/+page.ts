@@ -1,7 +1,7 @@
 import type { PageLoad, EntryGenerator } from './$types';
-import { error } from '@sveltejs/kit';
+import { error, redirect } from '@sveltejs/kit';
 import { loadBook, getChapter } from '$lib/data/loader';
-import { getBookBySlug, ALL_BOOKS } from '$lib/data/books';
+import { getBookBySlug, resolveBookSlugAlias, ALL_BOOKS } from '$lib/data/books';
 
 export const prerender = true;
 
@@ -19,7 +19,11 @@ export const load: PageLoad = async ({ params, fetch }) => {
 	const { book: slug, chapter: chapterStr, verse: verseStr } = params;
 
 	const bookMeta = getBookBySlug(slug);
-	if (!bookMeta) throw error(404, `Book not found: ${slug}`);
+	if (!bookMeta) {
+		const alias = resolveBookSlugAlias(slug);
+		if (alias) throw redirect(301, `/odr/${alias}/${chapterStr}${verseStr ? `/${verseStr}` : ''}`);
+		throw error(404, `Book not found: ${slug}`);
+	}
 
 	const chapterNum = parseInt(chapterStr, 10);
 	if (isNaN(chapterNum) || chapterNum < 1) throw error(404, `Invalid chapter: ${chapterStr}`);
