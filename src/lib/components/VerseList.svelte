@@ -483,6 +483,29 @@
 		openAnnotation(v.verse);
 	}
 
+	// ── Copy a verse link (reading mode, ODR) ───────────────────────
+	// Study mode has its own copy button in the study panel; here a click on a verse number copies
+	// /odr/<book>/<chapter>/<verse>, whose share card carries the verse text.
+
+	let copiedVerse: number | null = $state(null);
+	let copiedTimer: ReturnType<typeof setTimeout> | null = null;
+
+	function handleNumberClick(e: MouseEvent) {
+		if (!canCopyVerseLink) return;
+		const el = (e.target as HTMLElement).closest<HTMLElement>('[data-copy-verse]');
+		if (!el) return;
+		const verse = Number(el.dataset.copyVerse);
+		const url = `${window.location.origin}/odr/${bookSlug}/${chapterNum}/${verse}`;
+		navigator.clipboard?.writeText(url).then(
+			() => {
+				copiedVerse = verse;
+				if (copiedTimer) clearTimeout(copiedTimer);
+				copiedTimer = setTimeout(() => (copiedVerse = null), 1800);
+			},
+			() => {}
+		);
+	}
+
 	// ── Inline clarifications (ODR only, off by default) ─────────────
 
 	let clarData: BookClarifications | null = $state(null);
@@ -748,6 +771,7 @@
 	// re-render → renderStudyMarkers runs and injects the marker buttons.
 	let mounted = $state(false);
 	let isStudy = $derived(mounted && $prefs.readingMode === 'study');
+	let canCopyVerseLink = $derived(!isStudy && translationId === 'odr');
 
 	/** The catchword spans to tint, by verse.
 	 *
@@ -1008,7 +1032,7 @@
 			onfocus={isStudy ? handleMarkerMouseover : undefined}
 			onmouseout={isStudy ? handleMarkerMouseout : undefined}
 			onblur={isStudy ? handleMarkerMouseout : undefined}
-			onclick={(e) => isStudy && handleMarkerClick(e, 0)}
+			onclick={(e) => (isStudy ? handleMarkerClick(e, 0) : handleNumberClick(e))}
 		>
 			{#each blk.lines as ln, li}
 				{#if li > 0 && !blk.poetry}<br />{/if}
@@ -1038,6 +1062,9 @@
 							>
 								{#if $prefs.showVerseNumbers && !isDropcap}<sup
 										class="font-ui verse-num text-[10px] select-none mr-[3px] tabular-nums"
+										class:verse-num-link={canCopyVerseLink}
+										data-copy-verse={canCopyVerseLink ? part.verse : undefined}
+										title={canCopyVerseLink ? 'Copy link to this verse' : undefined}
 										class:verse-num-roman={useRoman}
 										class:verse-num-hang={hanging}
 										class:verse-num-hang-roman={useRoman && hanging}
@@ -1121,11 +1148,14 @@
 				class:verse-active-annotation={isStudy &&
 					annotatedVerseSet.has(v.verse) &&
 					activeAnnotatedVerse === v.verse}
-				onclick={(e) => isStudy && handleVerseClick(e, v)}
+				onclick={(e) => (isStudy ? handleVerseClick(e, v) : handleNumberClick(e))}
 				data-pagefind-meta="verse:{bookSlug} {chapterNum}:{v.verse}"
 			>
 				{#if $prefs.showVerseNumbers}
 					<span
+						class:verse-num-link={canCopyVerseLink}
+						data-copy-verse={canCopyVerseLink ? v.verse : undefined}
+						title={canCopyVerseLink ? 'Copy link to this verse' : undefined}
 						class="font-ui verse-num text-[13px] max-md:text-[10px] select-none w-6 max-md:w-fit max-md:mr-[5px] shrink-0 text-right tabular-nums leading-[var(--line-height-reader)] pt-[0.15em] max-md:pt-[0.25em]"
 						style="color: var(--color-verse-num); font-weight: {isStudy &&
 						annotatedVerseSet.has(v.verse)
@@ -1203,7 +1233,52 @@
 	{/if}
 </MarkerPopover>
 
+<div
+	class="verse-link-toast"
+	class:verse-link-toast-on={copiedVerse !== null}
+	role="status"
+	aria-live="polite"
+>
+	{#if copiedVerse !== null}Link to verse {copiedVerse} copied{/if}
+</div>
+
 <style>
+	:global(.verse-num-link) {
+		cursor: pointer;
+	}
+	:global(.verse-num-link:hover) {
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+
+	.verse-link-toast {
+		position: fixed;
+		left: 50%;
+		bottom: 24px;
+		transform: translateX(-50%) translateY(8px);
+		padding: 8px 14px;
+		border-radius: 8px;
+		background: var(--color-surface, #222);
+		color: var(--color-text);
+		border: 1px solid var(--color-border);
+		font-size: 13px;
+		opacity: 0;
+		pointer-events: none;
+		transition:
+			opacity 0.15s,
+			transform 0.15s;
+		z-index: 50;
+	}
+	.verse-link-toast-on {
+		opacity: 1;
+		transform: translateX(-50%) translateY(0);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.verse-link-toast {
+			transition: none;
+		}
+	}
+
 	/* Visually hidden until focused, then shown as a small chip pinned to the
 	   verse so the keyboard user can see what they have landed on. */
 	.verse-annotation-key {
