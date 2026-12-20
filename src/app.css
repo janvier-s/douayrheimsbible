@@ -839,4 +839,14 @@ ac {
 	.prose-body a {
 		text-decoration: underline;
 	}
+	.prose-body figure {
+		break-inside: avoid;
+	}
+	.prose-body img {
+		max-width: 100%;
+		max-height: 100mm;
+		width: auto;
+		margin-inline: auto;
+		object-fit: contain;
+	}
 }
