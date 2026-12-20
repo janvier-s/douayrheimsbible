@@ -764,3 +764,79 @@ body {
 ac {
 	font-weight: 700;
 }
+
+/* ── Print ────────────────────────────────────────────────────────────────
+   Chapters print as plain black-on-white text: no navigation, panels, footer,
+   floating controls or popovers. */
+@media print {
+	@page {
+		margin: 18mm 16mm;
+	}
+	html,
+	body,
+	.min-h-screen {
+		background: #fff !important;
+		color: #000 !important;
+	}
+	.skip-link,
+	.min-h-screen > header,
+	.min-h-screen ~ *,
+	.study-panel-wrap,
+	.panel-resize-zone,
+	.footer,
+	.footer-nav,
+	.footer-end,
+	.prose-toc,
+	nav[aria-label='Chapter navigation'],
+	[data-chapter-heading] {
+		display: none !important;
+	}
+	main {
+		padding: 0 !important;
+	}
+	[data-reader-chapters] {
+		max-width: none !important;
+		font-size: 11.5pt;
+	}
+	[data-reader-chapters] *,
+	.prose-body * {
+		color: #000 !important;
+		background: transparent !important;
+		box-shadow: none !important;
+		text-shadow: none !important;
+	}
+	[data-reader-chapters] .verse-num,
+	[data-reader-chapters] sup {
+		color: #555 !important;
+	}
+	[data-reader-chapters] h1,
+	[data-reader-chapters] h2,
+	[data-reader-chapters] h3,
+	.prose-body h1,
+	.prose-body h2,
+	.prose-body h3 {
+		break-after: avoid;
+	}
+	[data-reader-chapters] p,
+	[data-reader-chapters] li,
+	.prose-body p {
+		orphans: 3;
+		widows: 3;
+	}
+	[data-reader-chapters] > section + section {
+		break-before: page;
+	}
+	[data-reader-chapters]::after {
+		content: 'The Original Douay-Rheims Bible · thedouayrheims.com';
+		display: block;
+		margin-top: 2em;
+		padding-top: 0.6em;
+		border-top: 0.5pt solid #999;
+		text-align: center;
+		font-size: 9pt;
+		color: #555;
+	}
+	.prose-body a {
+		text-decoration: underline;
+	}
+}

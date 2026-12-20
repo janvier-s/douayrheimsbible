@@ -709,7 +709,7 @@
 		<!-- svelte-ignore a11y_no_static_element_interactions -->
 		<div
 			bind:this={panelEl}
-			class="shrink-0 h-full"
+			class="study-panel-wrap shrink-0 h-full"
 			onclick={() => {
 				if (mobileStudyMode && !mobilePanelOpen) mobilePanelOpen = true;
 			}}
