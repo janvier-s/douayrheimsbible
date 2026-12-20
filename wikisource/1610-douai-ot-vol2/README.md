@@ -2,7 +2,7 @@
 
 The second tome of the Douai Old Testament (Psalms to 4 Esdras), for [Index:1610 Douai Old Testament.pdf](https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf). The rules are the 1582 NT's ([RULES.md](../1582-rhemes-nt/RULES.md), [PLAYBOOK.md](../1582-rhemes-nt/PLAYBOOK.md)); select this volume with `RHEMES_VOLUME=1610-douai-ot-vol2`.
 
-Status (2026-12-12): Proverbs (267–316) is in `books.json` and has had its text-only pass; nothing is posted. Each book's progress is in [BOOKS.md](BOOKS.md). Before starting a book, read [PLAYBOOK.md](PLAYBOOK.md): it puts every correction Vol. 1 needed after posting in front of the first post.
+Status (2026-12-20): all wiki pages 3–1129 are posted to Wikisource, the Index lists the front and back matter and all books and chapters, and the main-namespace pages (books, chapters, essays, front and back matter) are transcluded and posted (1,465 pages). Pages 1–2 already existed and were left untouched; the other foreign pages were adopted under the owner's approval. Each book's progress is in [BOOKS.md](BOOKS.md). Before starting a book, read [PLAYBOOK.md](PLAYBOOK.md): it puts every correction Vol. 1 needed after posting in front of the first post.
 
 ## Sources
 
@@ -11,9 +11,9 @@ Status (2026-12-12): Proverbs (267–316) is in `books.json` and has had its tex
 - The PDF has 1129 pages. The Index pagelist is `1=Title 2=Approbatio 3=3 1005=Apocrypha 1006=1002 1129=Errata`. So the offset is 0 up to wiki 1004 and 4 from wiki 1006 (`page_offset_from`): the print numbers pp. 1002–1004 again after the Apocrypha divider.
 - **The Commons file was faulty (found 2026-12-11, fixed 2026-12-12):** scans 270–271 repeat printed pp. 268–269 and pp. 294–295 are missing. A corrected copy (`~/facsimiles/pdf-fix-1610/build/`) drops the repeats and inserts the two pages from the Princeton copy (`archive.org/details/holiebiblefaithf02engl`) after p. 293; the Boston scan behind the Commons file (`holiebiblefaithf00mart`) never had them, so scan = printed page and nothing from 296 on moves. The 2026-12-11 upload was refused by Commons abuse filter 290 (only autopatrolled users may overwrite another user's file); after an approved request at Commons:Overwriting existing files/Requests, the corrected file went live on 2026-12-12 (sha1 `189909f5…`, 1129 pages), so pp. 270–295 can be posted. The local scans and Kraken reads already follow the corrected order (originals in `~/facsimiles/pdf-fix-1610/faulty-270-295/`).
 
-## Pages other editors made (never overwrite)
+## Pages other editors made (resolved)
 
-These 14 pages already exist (checked 2026-11-30). Leave them out of every post until the owner decides:
+These 14 pages originally existed (checked 2026-11-30). Under the owner's direction, page 15 and 331, 333–342 were overwritten with the generated text; pages 1–2 were already correct and left untouched:
 
 | Page | Last editor            | Date       | Quality       |
 | ---- | ---------------------- | ---------- | ------------- |

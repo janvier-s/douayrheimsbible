@@ -2,6 +2,8 @@
 
 [Index:1610 Douai Old Testament.pdf](https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf), wiki pages 1–1129 (Psalms to 4 Esdras, with front and back matter). The rules and the evidence ladder are the NT's ([RULES.md](../1582-rhemes-nt/RULES.md), [PLAYBOOK.md](../1582-rhemes-nt/PLAYBOOK.md)); read this volume's [PLAYBOOK.md](PLAYBOOK.md) before starting a book. Fixes go in `fixes/<book>.jsonl`. A book gets a row here once it is in `books.json`; the proposed ranges for the rest are in [README.md](README.md).
 
+Status (2026-12-20): all pages 3–1129 are posted and the main namespace is transcluded (1,465 pages). The dated notes below are the pre-post setup record.
+
 Columns:
 
 - **Text pass:** the no-scan pass: Kraken findings the XML (A11777.xml) confirms, the chapter-level `diff xml`, and `sync-odr`.
@@ -11,35 +13,35 @@ Columns:
 
 | Pages     | Book                  | Chapters | Verses | Text pass  | Scan queue                                                       | ſh sweep | XML gaps | Fixes | Posted |
 | --------- | --------------------- | -------: | -----: | ---------- | ---------------------------------------------------------------- | -------- | -------- | ----: | ------ |
-| 3–266     | Psalms                |      150 |        | 2026-12-12 | [open](../../docs/audits/OT.md#psalms)                           | 12-18    | 4 left   |   941 | no     |
-| 267–316   | Proverbs              |       31 |    917 | 2026-12-12 | [open](../../docs/audits/OT.md#proverbs)                         | 12-18    | none     |   198 | no     |
-| 317–333   | Ecclesiastes          |       12 |    223 | 2026-12-12 | [open](../../docs/audits/OT.md#ecclesiastes)                     | 12-18    | none     |    63 | no     |
-| 334–342   | Canticle of Canticles |        8 |    116 | 2026-12-12 | [open](../../docs/audits/OT.md#canticle-of-canticles)            | 12-18    | none     |    39 | no     |
-| 343–372   | Wisdom                |       19 |    439 | 2026-12-12 | [open](../../docs/audits/OT.md#wisdom)                           | 12-18    | none     |    63 | no     |
-| 373–448   | Ecclesiasticus        |       51 |   1589 | 2026-12-12 | [open](../../docs/audits/OT.md#ecclesiasticus)                   | 12-18    | 2 left   |   123 | no     |
-| 449–546   | Isaias                |       66 |   1292 | 2026-12-12 | [open](../../docs/audits/OT.md#isaias)                           | 12-18    | none     |   207 | no     |
-| 547–649   | Ieremie               |       52 |   1363 | 2026-12-12 | [open](../../docs/audits/OT.md#ieremie)                          | 12-18    | 1 left   |   138 | no     |
-| 650–660   | Lamentations          |        5 |    154 | 2026-12-12 | [open](../../docs/audits/OT.md#lamentations)                     | 12-18    | none     |    15 | no     |
-| 661–674   | Baruch                |        6 |    213 | 2026-12-12 | [open](../../docs/audits/OT.md#baruch)                           | 12-18    | none     |    16 | no     |
-| 675–768   | Ezechiel              |       48 |   1272 | 2026-12-12 | [open](../../docs/audits/OT.md#ezechiel)                         | 12-18    | 1 left   |   243 | no     |
-| 769–809   | Daniel                |       14 |    531 | 2026-12-12 | [open](../../docs/audits/OT.md#daniel)                           | 12-18    | none     |   141 | no     |
-| 810–823   | Osee                  |       14 |    198 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    45 | no     |
-| 824–829   | Ioel                  |        3 |     73 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    19 | no     |
-| 830–839   | Amos                  |        9 |    147 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    45 | no     |
-| 840–841   | Abdias                |        1 |     21 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |     7 | no     |
-| 842–845   | Ionas                 |        4 |     48 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    16 | no     |
-| 846–853   | Micheas               |        7 |    104 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    28 | no     |
-| 854–857   | Nahum                 |        3 |     47 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    12 | no     |
-| 858–861   | Habacuc               |        3 |     56 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    20 | no     |
-| 862–865   | Sophonias             |        3 |     53 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    13 | no     |
-| 866–868   | Aggeus                |        2 |     38 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    20 | no     |
-| 869–883   | Zacharias             |       14 |    211 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    43 | no     |
-| 884–888   | Malachie              |        4 |     55 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    26 | no     |
-| 889–946   | 1 Machabees           |       16 |    929 | 2026-12-12 | [open](../../docs/audits/OT.md#1-and-2-machabees)                | 12-18    | none     |   122 | no     |
-| 947–1004  | 2 Machabees           |       15 |    558 | 2026-12-12 | [open](../../docs/audits/OT.md#1-and-2-machabees)                | 12-18    | none     |   104 | no     |
-| 1005–1006 | Prayer of Manasses    |        1 |     15 | 2026-12-12 | [open](../../docs/audits/OT.md#prayer-of-manasses)               | 12-18    | none     |    22 | no     |
-| 1007–1032 | 3 Esdras              |        9 |    451 | 2026-12-12 | [open](../../docs/audits/OT.md#3-esdras)                         | 12-18    | none     |    18 | no     |
-| 1033–1075 | 4 Esdras              |       16 |    873 | 2026-12-12 | [open](../../docs/audits/OT.md#4-esdras)                         | 12-18    | 4 left   |    59 | no     |
+| 3–266     | Psalms                |      150 |        | 2026-12-12 | [open](../../docs/audits/OT.md#psalms)                           | 12-18    | 4 left   |   941 | yes    |
+| 267–316   | Proverbs              |       31 |    917 | 2026-12-12 | [open](../../docs/audits/OT.md#proverbs)                         | 12-18    | none     |   198 | yes    |
+| 317–333   | Ecclesiastes          |       12 |    223 | 2026-12-12 | [open](../../docs/audits/OT.md#ecclesiastes)                     | 12-18    | none     |    63 | yes    |
+| 334–342   | Canticle of Canticles |        8 |    116 | 2026-12-12 | [open](../../docs/audits/OT.md#canticle-of-canticles)            | 12-18    | none     |    39 | yes    |
+| 343–372   | Wisdom                |       19 |    439 | 2026-12-12 | [open](../../docs/audits/OT.md#wisdom)                           | 12-18    | none     |    63 | yes    |
+| 373–448   | Ecclesiasticus        |       51 |   1589 | 2026-12-12 | [open](../../docs/audits/OT.md#ecclesiasticus)                   | 12-18    | 2 left   |   123 | yes    |
+| 449–546   | Isaias                |       66 |   1292 | 2026-12-12 | [open](../../docs/audits/OT.md#isaias)                           | 12-18    | none     |   207 | yes    |
+| 547–649   | Ieremie               |       52 |   1363 | 2026-12-12 | [open](../../docs/audits/OT.md#ieremie)                          | 12-18    | 1 left   |   138 | yes    |
+| 650–660   | Lamentations          |        5 |    154 | 2026-12-12 | [open](../../docs/audits/OT.md#lamentations)                     | 12-18    | none     |    15 | yes    |
+| 661–674   | Baruch                |        6 |    213 | 2026-12-12 | [open](../../docs/audits/OT.md#baruch)                           | 12-18    | none     |    16 | yes    |
+| 675–768   | Ezechiel              |       48 |   1272 | 2026-12-12 | [open](../../docs/audits/OT.md#ezechiel)                         | 12-18    | 1 left   |   243 | yes    |
+| 769–809   | Daniel                |       14 |    531 | 2026-12-12 | [open](../../docs/audits/OT.md#daniel)                           | 12-18    | none     |   141 | yes    |
+| 810–823   | Osee                  |       14 |    198 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    45 | yes    |
+| 824–829   | Ioel                  |        3 |     73 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    19 | yes    |
+| 830–839   | Amos                  |        9 |    147 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    45 | yes    |
+| 840–841   | Abdias                |        1 |     21 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |     7 | yes    |
+| 842–845   | Ionas                 |        4 |     48 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    16 | yes    |
+| 846–853   | Micheas               |        7 |    104 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    28 | yes    |
+| 854–857   | Nahum                 |        3 |     47 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    12 | yes    |
+| 858–861   | Habacuc               |        3 |     56 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    20 | yes    |
+| 862–865   | Sophonias             |        3 |     53 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    13 | yes    |
+| 866–868   | Aggeus                |        2 |     38 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    20 | yes    |
+| 869–883   | Zacharias             |       14 |    211 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    43 | yes    |
+| 884–888   | Malachie              |        4 |     55 | 2026-12-12 | [open](../../docs/audits/OT.md#lesser-prophets-osee-to-malachie) | 12-18    | none     |    26 | yes    |
+| 889–946   | 1 Machabees           |       16 |    929 | 2026-12-12 | [open](../../docs/audits/OT.md#1-and-2-machabees)                | 12-18    | none     |   122 | yes    |
+| 947–1004  | 2 Machabees           |       15 |    558 | 2026-12-12 | [open](../../docs/audits/OT.md#1-and-2-machabees)                | 12-18    | none     |   104 | yes    |
+| 1005–1006 | Prayer of Manasses    |        1 |     15 | 2026-12-12 | [open](../../docs/audits/OT.md#prayer-of-manasses)               | 12-18    | none     |    22 | yes    |
+| 1007–1032 | 3 Esdras              |        9 |    451 | 2026-12-12 | [open](../../docs/audits/OT.md#3-esdras)                         | 12-18    | none     |    18 | yes    |
+| 1033–1075 | 4 Esdras              |       16 |    873 | 2026-12-12 | [open](../../docs/audits/OT.md#4-esdras)                         | 12-18    | 4 left   |    59 | yes    |
 
 ## Volume-wide XML gap and sync-odr passes (2026-12-12)
 
@@ -103,7 +105,7 @@ Every set-up book still needs the text pass (Kraken + XML vote, chapter diff, sy
 
 ## Review against the print (2026-12-18)
 
-Commits `bdde9259`..`e5415a25` (31 touching this folder; 558 ledger lines added or updated). No page posted.
+Commits `bdde9259`..`e5415a25` (31 touching this folder; 558 ledger lines added or updated). At that review no page was posted; all were posted 2026-12-19/20.
 
 - Psalms: 214 of 225 word-table rows and the preface read; Psalm 21:18, 25:5a1 and 43:4 notes; annotation titles.
 - Proverbs: letter marks, the 30:15–16 split, second printed marks; `*` notes confirmed across the volume; anchors moved to the printed marks.
