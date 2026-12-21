@@ -381,14 +381,16 @@ def word_boxes(book, source='tk'):
 
     box is the Transkribus word's (l, t, w, h) in the PAGE_W frame (several OCR words for one data
     word: their union on the first word's page). occ counts as in run(): the n-th time this word
-    occurs in its loc. tk/ts are the joined OCR readings ('' where an OCR has none).
+    occurs in its loc; focc counts the same with ſ folded to s, over every word (boxed or not). tk/ts are the joined OCR readings ('' where an OCR has none).
     source='ts' takes the boxes from that slot instead: Kraken where the volume has Kraken reads
     (page ids 'k<wiki>', boxes on the wiki page image)."""
     body, _, _, src = _align_sources(book)
-    out, seen = {}, Counter()
+    out, seen, fseen = {}, Counter(), Counter()
     for i, (w, loc, _) in enumerate(body):
         occ = seen[(loc, w)]
         seen[(loc, w)] += 1
+        focc = fseen[(loc, w.replace('ſ', 's'))]
+        fseen[(loc, w.replace('ſ', 's'))] += 1
         js = src[source]['pairs'][i][0]
         if not js:
             continue
@@ -398,7 +400,7 @@ def word_boxes(book, source='tk'):
         l, t = min(b[0] for b in bs), min(b[1] for b in bs)
         r, btm = max(b[0] + b[2] for b in bs), max(b[1] + b[3] for b in bs)
         read = lambda s: ' '.join(src[s]['Ob'][j][0] for j in src[s]['pairs'][i][0])
-        out[(loc, w, occ)] = dict(page=page, box=(l, t, r - l, btm - t), tk=read('tk'), ts=read('ts'))
+        out[(loc, w, occ)] = dict(page=page, box=(l, t, r - l, btm - t), tk=read('tk'), ts=read('ts'), focc=focc)
     return out
 
 
@@ -459,10 +461,12 @@ def margin_boxes(book, source='tk', want=None):
             continue
         win = stream[best[1]:best[2]]
         pairs, _ = align(nw, [w[0] for w in win])
-        seen = Counter()
+        seen, fseen = Counter(), Counter()
         for w, (js, _) in zip(nw, pairs):
             occ = seen[(loc, w)]
             seen[(loc, w)] += 1
+            focc = fseen[(loc, w.replace('ſ', 's'))]
+            fseen[(loc, w.replace('ſ', 's'))] += 1
             if not js:
                 continue
             ws = [win[j] for j in js]
@@ -471,7 +475,7 @@ def margin_boxes(book, source='tk', want=None):
             l, t = min(b[0] for b in bs), min(b[1] for b in bs)
             r, btm = max(b[0] + b[2] for b in bs), max(b[1] + b[3] for b in bs)
             read = ' '.join(o[0] for o in ws)
-            out[(loc, w, occ)] = dict(page=page, box=(l, t, r - l, btm - t), tk=read, ts=read)
+            out[(loc, w, occ)] = dict(page=page, box=(l, t, r - l, btm - t), tk=read, ts=read, focc=focc)
     return out
 
 

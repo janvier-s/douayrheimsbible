@@ -211,7 +211,7 @@ def cmd_boxes(books, d: Path, source='tk', margins=False):
     (d / 'wb').mkdir(parents=True, exist_ok=True)
     for b in books:
         wb = ocrdiff.margin_boxes(b, source, SH) if margins else ocrdiff.word_boxes(b, source)
-        rows = [[k[0], k[1], k[2], v['page'], list(v['box']), v['tk'], v['ts']]
+        rows = [[k[0], k[1], k[2], v['page'], list(v['box']), v['tk'], v['ts'], v.get('focc')]
                 for k, v in wb.items() if SH.search(k[1])]
         (d / 'wb' / f'{b}.json').write_text(json.dumps(rows, ensure_ascii=False))
         print(f'{b}: {len(wb)} boxed words, {len(rows)} with s/ſ before h', flush=True)
@@ -355,7 +355,8 @@ def cmd_propose(d: Path, write: bool):
     stat0 = collections.Counter()
 
     def nth(book, loc, raw, page, box):
-        """Which occurrence (ſ folded) of raw in loc this box is, counting the boxed words."""
+        """Which occurrence (ſ folded) of raw in loc this box is: the row's focc (counted over every
+        data word when the boxes were made); older work dirs without it count the boxed words."""
         if book not in wb:
             wb[book] = collections.defaultdict(list)
             for r in json.loads((d / 'wb' / f'{book}.json').read_text()):
@@ -364,7 +365,7 @@ def cmd_propose(d: Path, write: bool):
         for r in wb[book][loc]:
             if r[1].replace('ſ', 's') == raw.replace('ſ', 's'):
                 if r[3] == page and r[4] == box:
-                    return k
+                    return r[7] if len(r) > 7 and r[7] is not None else k
                 k += 1
         return None
 
