@@ -195,13 +195,20 @@ def cut_ocr_pages(book, source, bdir):
 
 
 def kraken_pages(book):
-    """[(page id, body, margin)] from Kraken for the book's wiki pages (books.json first..last), or []."""
+    """[(page id, body, margin)] from Kraken for the book's wiki pages (books.json first..last), or [].
+    books.json "ocr_insert": [[after, first, last], …] reads wiki pages first..last right after page
+    `after` (0: before the first page), for data printed elsewhere: an Argument that starts at the
+    foot of the previous book's last page, or 1 Machabees' second intro ("The Continuance of the
+    Church"), printed after 2 Machabees, pp. 988-1004."""
     vol = O.volume.load()
     b = O.load_books().get(book) or {}
     if not vol.kraken_alto or not b.get('first') or not b.get('last'):
         return []
-    return [(f'k{wiki}',) + page_streams(tsv, 'ts', f'k{wiki}')
-            for wiki, tsv in krakenocr.book_tsvs(b['first'], b['last'], vol)]
+    tsvs = krakenocr.book_tsvs(b['first'], b['last'], vol)
+    for after, first, last in b.get('ocr_insert') or []:
+        k = 0 if after == 0 else next((n + 1 for n, (wiki, _) in enumerate(tsvs) if wiki == after), len(tsvs))
+        tsvs[k:k] = krakenocr.book_tsvs(first, last, vol)
+    return [(f'k{wiki}',) + page_streams(tsv, 'ts', f'k{wiki}') for wiki, tsv in tsvs]
 
 
 def scan_ocr_pages(book, source):
@@ -221,7 +228,7 @@ TAGS = re.compile(r'<cr>.*?</cr>|<na>.*?</na>|<mn>.*?</mn>|<[^>]+>|[⊢`]')
 
 
 def words_of(text):
-    text = text.replace('<br>', ' ')
+    text = (text or '').replace('<br>', ' ')
     return [w for w in TAGS.sub(' ', text).split() if key(w)]
 
 
@@ -232,7 +239,15 @@ def data_streams(book):
         a = json.loads(f.read_text())
         ann[a['chapter']] = a['annotations']
     body, margin = [], []   # body: (word, loc, section); margin: (text, loc, section, anchor loc)
-    for ii, it in enumerate(b.get('intros') or []):
+    intros = b.get('intros') or []
+    # print order of the intros where it differs from the data's (books.json ocr_intro_order, else
+    # argument_intros when it names every intro): the aligner only reads forward
+    bk = O.load_books().get(book) or {}
+    order = bk.get('ocr_intro_order') or bk.get('argument_intros') or []
+    if sorted(order) != list(range(len(intros))):
+        order = range(len(intros))
+    for ii in order:
+        it = intros[ii]
         for w in words_of(it.get('title', '')):
             body.append((w, f'arg:title', 'intro'))
         for w in words_of(it['text']):
@@ -361,27 +376,102 @@ def _align_sources(book):
     return body, margin, D, src
 
 
-def word_boxes(book):
+def word_boxes(book, source='tk'):
     """{(loc, data word, occ): {page, box, tk, ts}} for every body word Transkribus read.
 
     box is the Transkribus word's (l, t, w, h) in the PAGE_W frame (several OCR words for one data
     word: their union on the first word's page). occ counts as in run(): the n-th time this word
-    occurs in its loc. tk/ts are the joined OCR readings ('' where an OCR has none)."""
+    occurs in its loc. tk/ts are the joined OCR readings ('' where an OCR has none).
+    source='ts' takes the boxes from that slot instead: Kraken where the volume has Kraken reads
+    (page ids 'k<wiki>', boxes on the wiki page image)."""
     body, _, _, src = _align_sources(book)
     out, seen = {}, Counter()
     for i, (w, loc, _) in enumerate(body):
         occ = seen[(loc, w)]
         seen[(loc, w)] += 1
-        js = src['tk']['pairs'][i][0]
+        js = src[source]['pairs'][i][0]
         if not js:
             continue
-        ws = [src['tk']['Ob'][j] for j in js]
+        ws = [src[source]['Ob'][j] for j in js]
         page = ws[0][1]
         bs = [o[3] for o in ws if o[1] == page]
         l, t = min(b[0] for b in bs), min(b[1] for b in bs)
         r, btm = max(b[0] + b[2] for b in bs), max(b[1] + b[3] for b in bs)
         read = lambda s: ' '.join(src[s]['Ob'][j][0] for j in src[s]['pairs'][i][0])
         out[(loc, w, occ)] = dict(page=page, box=(l, t, r - l, btm - t), tk=read('tk'), ts=read('ts'))
+    return out
+
+
+def margin_boxes(book, source='tk', want=None):
+    """word_boxes for the margin items (glosses, cross-refs, summary and annotation margin notes):
+    each item is found in the `source` OCR's margins of its anchor's page and the pages either side
+    (character match, ratio >= 0.6, as run() does), then aligned word by word. A word the OCR joined
+    across a line-end hyphen keeps the first line's box. Only starts where one of the item's first
+    three words matches are tried (two of them where any start has two). want: a regex; items without a match are
+    skipped (the search is quadratic in the margin stream)."""
+    body, margin, _, src = _align_sources(book)
+    S = src[source]
+    first_idx = {}
+    for i, (_, loc, _) in enumerate(body):
+        first_idx.setdefault(loc, i)
+
+    def page_of(i):
+        js, _ = S['pairs'][i]
+        return S['Ob'][js[0]][1] if js else None
+
+    pidx = {p[0]: n for n, p in enumerate(S['pages'])}
+    out = {}
+    for text, loc, _, anchor in margin:
+        nw = words_of(text)
+        if not nw or (want and not re.search(want, ' '.join(nw))):
+            continue
+        i = first_idx.get(anchor)
+        pg = page_of(i) if i is not None else None
+        if pg is None:
+            k = i or 0
+            while k > 0 and page_of(k) is None:
+                k -= 1
+            pg = page_of(k) if body else None
+        pi = pidx.get(pg)
+        if pi is None:
+            continue
+        # margins and body both: Kraken reads the Psalms glosses inside the text column
+        stream = [w for p in S['pages'][max(0, pi - 1):pi + 2] for w in p[2] + p[1]]
+        ks = [key(clean_ocr(w[0])) for w in stream]
+        K = ''.join(key(w) for w in nw)
+        heads = [key(w) for w in nw[:3]]
+        votes = Counter(j - k for j, kw in enumerate(ks) for k, h in enumerate(heads)
+                        if j - k >= 0 and kw and h and kw[0] == h[0] and ratio(kw, h) >= 0.7)
+        need = 2 if len(heads) >= 3 and max(votes.values(), default=0) >= 2 else 1
+        starts = sorted(s for s, v in votes.items() if v >= need)
+        best = (0.0, 0, 0)
+        for st in starts:
+            acc = ''
+            for en in range(st, len(stream)):
+                acc += ks[en]
+                if len(acc) >= len(K) * 0.8:
+                    r = ratio(K, acc)
+                    if r > best[0]:
+                        best = (r, st, en + 1)
+                if len(acc) > len(K) * 1.3 + 3:
+                    break
+        if best[0] < 0.6:
+            continue
+        win = stream[best[1]:best[2]]
+        pairs, _ = align(nw, [w[0] for w in win])
+        seen = Counter()
+        for w, (js, _) in zip(nw, pairs):
+            occ = seen[(loc, w)]
+            seen[(loc, w)] += 1
+            if not js:
+                continue
+            ws = [win[j] for j in js]
+            page = ws[0][1]
+            bs = [o[3] for o in ws if o[1] == page]
+            l, t = min(b[0] for b in bs), min(b[1] for b in bs)
+            r, btm = max(b[0] + b[2] for b in bs), max(b[1] + b[3] for b in bs)
+            read = ' '.join(o[0] for o in ws)
+            out[(loc, w, occ)] = dict(page=page, box=(l, t, r - l, btm - t), tk=read, ts=read)
     return out
 
 

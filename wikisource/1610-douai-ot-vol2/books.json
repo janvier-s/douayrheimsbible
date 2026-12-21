@@ -55,6 +55,7 @@
 	"canticle-of-canticles": {
 		"first": 334,
 		"last": 342,
+		"ocr_insert": [[0, 333, 333]],
 		"argument_page": 334,
 		"ornaments": false,
 		"golden": false,
@@ -73,6 +74,7 @@
 	"wisdom": {
 		"first": 343,
 		"last": 372,
+		"ocr_insert": [[0, 342, 342]],
 		"argument_page": 343,
 		"ornaments": false,
 		"golden": false,
@@ -86,6 +88,7 @@
 	"ecclesiasticus": {
 		"first": 373,
 		"last": 448,
+		"ocr_insert": [[0, 372, 372]],
 		"argument_page": 373,
 		"argument_intros": [0, 1],
 		"ornaments": false,
@@ -159,6 +162,7 @@
 	"ezechiel": {
 		"first": 675,
 		"last": 768,
+		"ocr_insert": [[0, 674, 674]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -184,6 +188,8 @@
 	"osee": {
 		"first": 810,
 		"last": 823,
+		"ocr_insert": [[0, 809, 809]],
+		"ocr_intro_order": [1, 0],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -208,6 +214,7 @@
 	"amos": {
 		"first": 830,
 		"last": 839,
+		"ocr_insert": [[0, 829, 829]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -232,6 +239,7 @@
 	"jonas": {
 		"first": 842,
 		"last": 845,
+		"ocr_insert": [[0, 841, 841]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -244,6 +252,7 @@
 	"micheas": {
 		"first": 846,
 		"last": 853,
+		"ocr_insert": [[0, 845, 845]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -256,6 +265,7 @@
 	"nahum": {
 		"first": 854,
 		"last": 857,
+		"ocr_insert": [[0, 853, 853]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -268,6 +278,7 @@
 	"habacuc": {
 		"first": 858,
 		"last": 861,
+		"ocr_insert": [[0, 857, 857]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -280,6 +291,7 @@
 	"sophonias": {
 		"first": 862,
 		"last": 865,
+		"ocr_insert": [[0, 861, 861]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -292,6 +304,7 @@
 	"aggeus": {
 		"first": 866,
 		"last": 868,
+		"ocr_insert": [[0, 865, 865]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -304,6 +317,7 @@
 	"zacharias": {
 		"first": 869,
 		"last": 883,
+		"ocr_insert": [[0, 868, 868]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -316,6 +330,7 @@
 	"malachie": {
 		"first": 884,
 		"last": 888,
+		"ocr_insert": [[0, 883, 883]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",
@@ -328,6 +343,7 @@
 	"1-machabees": {
 		"first": 889,
 		"last": 946,
+		"ocr_insert": [[891, 988, 1004]],
 		"argument_page": 889,
 		"argument_intros": [0],
 		"argument_roman": [0],
@@ -383,6 +399,7 @@
 	"3-esdras": {
 		"first": 1007,
 		"last": 1032,
+		"ocr_insert": [[0, 1006, 1006]],
 		"ornaments": false,
 		"golden": false,
 		"ocr": "transkribus",

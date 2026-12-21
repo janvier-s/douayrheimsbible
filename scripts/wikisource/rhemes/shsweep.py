@@ -5,7 +5,10 @@ crop. A pixel test settles the clear cases; agy reads the rest twice on red-box 
 ledger entry is proposed only where both runs agree. Ported from the 1609 OT Vol. 1 and 1582 NT
 sweeps (Dec 2026; wikisource/1610-douai-ot-vol2/PLAYBOOK.md §4).
 
-    rh.py sh-sweep boxes BOOK… [--dir D]          word boxes of every sh/ſh data word (wb/BOOK.json)
+    rh.py sh-sweep boxes BOOK… [--kraken] [--margins] [--dir D]
+                                                   word boxes of every sh/ſh data word (wb/BOOK.json);
+                                                   --kraken boxes from the Kraken ALTO (volume kraken_alto);
+                                                   --margins the margin notes instead of the body
     rh.py sh-sweep measure [--dir D]               r per s-before-h (all.tsv)
     rh.py sh-sweep sheets [--round-min R] [--long-band B] [--dir D]
                                                    30-crop sheets for agy (ask/s-sheet-N.jpg, ask/index.tsv)
@@ -166,6 +169,9 @@ def print_year() -> str:
 def page_image(book: str, pid: str) -> Path | None:
     """The scan a word box was measured on: the volume's cut pages (OT), the Transkribus pages (NT,
     with the Argument folder), or the sancta hi-res scan ('chapter/n' ids, Matthew)."""
+    if re.fullmatch(r'k\d+', pid):  # Kraken box: the wiki page image Kraken read
+        from . import krakenocr
+        return krakenocr.image_for(int(pid[1:]))
     tk = volume.load().tk_dir
     cands = []
     if tk:
@@ -200,11 +206,11 @@ def read_runs(ask: Path, run: int) -> dict[int, str]:
 
 # ---------------------------------------------------------------- commands
 
-def cmd_boxes(books, d: Path):
+def cmd_boxes(books, d: Path, source='tk', margins=False):
     from . import ocrdiff
     (d / 'wb').mkdir(parents=True, exist_ok=True)
     for b in books:
-        wb = ocrdiff.word_boxes(b)
+        wb = ocrdiff.margin_boxes(b, source, SH) if margins else ocrdiff.word_boxes(b, source)
         rows = [[k[0], k[1], k[2], v['page'], list(v['box']), v['tk'], v['ts']]
                 for k, v in wb.items() if SH.search(k[1])]
         (d / 'wb' / f'{b}.json').write_text(json.dumps(rows, ensure_ascii=False))
@@ -277,8 +283,11 @@ def cmd_sheets(d: Path, round_min, long_band):
             s = 120 / max(1, c.size[1])
             c = c.resize((max(1, int(c.size[0] * s)), 120))
             ImageDraw.Draw(c).rectangle((int(w * 0.4 * s) - 2, 1, int(w * 1.4 * s) + 2, 118), outline=(230, 0, 0), width=2)
+            # a long word is wider than the tile: centre the window on the s before h, not the word start
+            sh_x = (w * 0.4 + w * (int(p[4]) + 1) / max(1, len(p[3]))) * s
+            x0 = int(min(max(0, sh_x - 280), max(0, c.size[0] - 560)))
             t = Image.new('RGB', (min(c.size[0], 560) + 60, TILE_H), 'white')
-            t.paste(c.crop((0, 0, min(c.size[0], 560), 120)), (60, 2))
+            t.paste(c.crop((x0, 0, x0 + min(c.size[0], 560), 120)), (60, 2))
             ImageDraw.Draw(t).text((4, 50), str(n), fill=(0, 0, 255), font=font)
             tiles.append(t)
             idx.write('\t'.join([str(n)] + p) + '\n')
@@ -343,6 +352,7 @@ def cmd_propose(d: Path, write: bool):
     ok = agreed(a, b)
     models = json.loads((ask_dir / 'models.json').read_text()) if (ask_dir / 'models.json').exists() else {}
     wb: dict = {}
+    stat0 = collections.Counter()
 
     def nth(book, loc, raw, page, box):
         """Which occurrence (ſ folded) of raw in loc this box is, counting the boxed words."""
@@ -359,10 +369,16 @@ def cmd_propose(d: Path, write: bool):
         return None
 
     ids, have = ledger_ids_and_pairs()
+    # numbers rejected on a visual check of the proposals (one per line; anything after a tab is a comment)
+    rej_path = ask_dir / 'reject.tsv'
+    rejected = {int(l.split('\t')[0]) for l in open(rej_path) if l.strip()} if rej_path.exists() else set()
     todo = collections.defaultdict(list)
     for line in open(ask_dir / 'index.tsv'):
         p = line.rstrip('\n').split('\t')
         n, book, loc, raw, pos, glyph, page, box = int(p[0]), p[1], p[2], p[4], int(p[5]), p[6], p[7], json.loads(p[8])
+        if n in rejected:
+            stat0['rejected'] += 1
+            continue
         read = ok.get(n)
         if (glyph, read) in (('s', 'L'), ('ſ', 'S')):
             sheet = f's-sheet-{(n - 1) // PER_SHEET + 1}'
@@ -396,14 +412,14 @@ def cmd_propose(d: Path, write: bool):
                 continue
             what = 'long ſ' if to == 'ſ' else 'round s'
             e = dict(id=iid, target=['odr-original'], loc=f'{book} {loc}', old=old, new=new,
-                     evidence=f'Word crop on the scan: two agy runs ({", ".join(used)}) agree the s before h is a {what} (rh.py sh-sweep)',
+                     evidence=f'Word crop on the scan: two independent reads ({", ".join(used)}) agree the s before h is a {what} (rh.py sh-sweep)',
                      date=today)
             if to == 's':
                 e['allow'] = ['ls:shift']
                 e['note'] = 'the print sets a round s here; a decided change from the data ſ'
             out[book].append(e)
             stat['ok'] += 1
-    print(dict(stat))
+    print(dict(stat + stat0))
     print({b: len(v) for b, v in out.items()})
     if write:
         for book, es in out.items():
@@ -424,7 +440,7 @@ def main(argv):
     d = work_dir(opt('--dir'))
     cmd = pos[0]
     if cmd == 'boxes':
-        cmd_boxes(pos[1:], d)
+        cmd_boxes(pos[1:], d, 'ts' if '--kraken' in argv else 'tk', '--margins' in argv)
     elif cmd == 'measure':
         cmd_measure(d)
     elif cmd == 'sheets':

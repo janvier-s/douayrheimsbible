@@ -11,6 +11,7 @@ line (block 1, paragraph 1, line n in ALTO order); the level-1 row carries the A
 The coordinates are those of the image Kraken read, not of the cut page jpgs beside the
 Vision/Tesseract TSVs: use Kraken to vote, never to place a crop.
 """
+import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -52,6 +53,16 @@ def alto_path(wiki: int, vol=None) -> Path | None:
         return None
     p = Path(vol.kraken_alto.format(wiki=wiki)).expanduser()
     return p if p.exists() else None
+
+
+def image_for(wiki: int, vol=None) -> Path | None:
+    """The page image Kraken read for wiki page `wiki` (the ALTO's sourceImageInformation), or None."""
+    src = alto_path(wiki, vol)
+    if src is None:
+        return None
+    m = re.search(r'<fileName>([^<]+)</fileName>', src.read_text(encoding='utf-8')[:4000])
+    p = Path(m.group(1)).expanduser() if m else None
+    return p if p and p.exists() else None
 
 
 def tsv_for(wiki: int, vol=None) -> Path | None:
