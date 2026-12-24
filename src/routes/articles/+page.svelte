@@ -36,7 +36,8 @@
 				{
 					slug: 'douay-rheims-vs-challoner',
 					title: 'Douay-Rheims vs Challoner: Which Is More Accurate?',
-					desc: 'How Bishop Challoner transformed the original text, what changed, and which version you are actually reading when you open a modern edition.'
+					desc: 'How Bishop Challoner transformed the original text, what changed, and which version you are actually reading when you open a modern edition.',
+					live: true
 				},
 				{
 					slug: 'most-accurate-catholic-bible',
@@ -67,22 +68,26 @@
 				{
 					slug: 'genesis-3-15-she-shall-crush',
 					title: 'Genesis 3:15 — "She" or "He" Shall Crush?',
-					desc: 'The Latin ipsa vs ipse dispute: why the Douay-Rheims says "she shall crush thy head," its Marian significance, and the manuscript evidence.'
+					desc: 'The Latin ipsa vs ipse dispute: why the Douay-Rheims says "she shall crush thy head," its Marian significance, and the manuscript evidence.',
+					live: true
 				},
 				{
 					slug: 'supersubstantial-bread',
 					title: 'Why "Supersubstantial Bread" Not "Daily Bread"? (Matt 6:11)',
-					desc: "The Douay-Rheims renders the Lord's Prayer differently from every other English Bible. What supersubstantialem means and its Eucharistic interpretation."
+					desc: "The Douay-Rheims renders the Lord's Prayer differently from every other English Bible. What supersubstantialem means and its Eucharistic interpretation.",
+					live: true
 				},
 				{
 					slug: 'do-penance',
 					title: 'Why "Do Penance" Not "Repent"? (Matt 4:17)',
-					desc: 'What poenitentiam agite actually means, why the Protestant translations changed it, and what is at stake for the sacrament of confession.'
+					desc: 'What poenitentiam agite actually means, why the Protestant translations changed it, and what is at stake for the sacrament of confession.',
+					live: true
 				},
 				{
 					slug: 'full-of-grace',
 					title: 'Why "Full of Grace" Not "Highly Favored"? (Luke 1:28)',
-					desc: 'The Greek kecharitomene, the Latin gratia plena, and why the translation difference matters for the doctrine of the Immaculate Conception.'
+					desc: 'The Greek kecharitomene, the Latin gratia plena, and why the translation difference matters for the doctrine of the Immaculate Conception.',
+					live: true
 				},
 				{
 					slug: 'charity-not-love',

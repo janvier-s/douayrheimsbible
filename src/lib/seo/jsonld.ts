@@ -35,6 +35,11 @@ export const BIBLE_WORK = {
 	'@id': BOOK_ID,
 	name: 'The Douay-Rheims Bible',
 	alternateName: ['Douay Bible', 'Rheims Bible', 'Original Douay-Rheims'],
+	sameAs: [
+		'https://en.wikipedia.org/wiki/Douay%E2%80%93Rheims_Bible',
+		'https://www.wikidata.org/wiki/Q1240869',
+		'https://en.wikisource.org/wiki/Bible_(Douay-Rheims_Original)'
+	],
 	inLanguage: 'en',
 	datePublished: '1610',
 	publisher: { '@type': 'Organization', name: 'English College in Douai' },

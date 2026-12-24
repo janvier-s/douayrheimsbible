@@ -17,6 +17,7 @@ const config = {
 					// caching stale HTML with old chunk references, causing MIME errors.
 					'/api',
 					'/articles',
+					'/articles/*',
 					'/books/*',
 					'/compare',
 					'/contact',

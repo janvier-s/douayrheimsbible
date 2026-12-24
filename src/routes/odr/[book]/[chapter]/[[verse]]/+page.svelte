@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import { BIBLE_WORK, articleNode, chapterCrumbs, jsonLdScript } from '$lib/seo/jsonld';
+	import { chapterSeoLabel } from '$lib/seo/titles';
 	import BibleReader from '$lib/components/BibleReader.svelte';
 
 	interface Props {
@@ -13,14 +14,13 @@
 	let pageUrl = $derived(
 		`https://thedouayrheims.com/odr/${data.bookMeta.slug}/${data.chapter.chapter}`
 	);
-	let pageTitle = $derived(
-		`${data.bookMeta.odrName} ${data.chapter.chapter} in the Original Douay-Rheims Bible`
-	);
+	let seoLabel = $derived(chapterSeoLabel(data.bookMeta, data.chapter.chapter));
+	let pageTitle = $derived(`${seoLabel} in the Original Douay-Rheims Bible`);
 	// Chapter-specific text first (it is what differs between pages), edition boilerplate last,
 	// all within ~160 characters so Google does not truncate it.
 	let pageDesc = $derived(
 		(() => {
-			const lead = `${data.bookMeta.odrName} ${data.chapter.chapter}`;
+			const lead = seoLabel;
 			const tail = ' · Original Douay-Rheims Bible (1582–1610)';
 			const fallback = `Read ${lead} in the original Douay-Rheims Bible (1582–1610), the pre-Challoner English Catholic translation from the Latin Vulgate.`;
 			const strip = (t: string) =>

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import { articleNode, chapterCrumbs, jsonLdScript } from '$lib/seo/jsonld';
+	import { chapterSeoLabel } from '$lib/seo/titles';
 	import BibleReader from '$lib/components/BibleReader.svelte';
 	import { prefs } from '$lib/stores/prefs';
 
@@ -17,9 +18,10 @@
 	const SITE = 'https://thedouayrheims.com';
 	const OG_IMAGE = SITE + '/images/og-douay-rheims.jpg';
 
-	let pageTitle = $derived(
-		`${data.bookMeta.odrName} ${data.chapter?.chapter ?? ''} in the ${data.seoName ?? data.translationLabel}`
+	let seoLabel = $derived(
+		data.chapter ? chapterSeoLabel(data.bookMeta, data.chapter.chapter) : data.bookMeta.odrName
 	);
+	let pageTitle = $derived(`${seoLabel} in the ${data.seoName ?? data.translationLabel}`);
 	let pageDesc = $derived(
 		(() => {
 			const base = data.seoDesc || '';

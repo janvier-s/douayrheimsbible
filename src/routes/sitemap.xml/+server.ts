@@ -6,12 +6,14 @@ import { CONTENT_DATE } from '$lib/seo/jsonld';
 import odrLastmod from '$lib/seo/odr-lastmod.json';
 import fathersManifest from '../../../static/data/fathers/manifest.json';
 
-// Translation prefixes with live data — all books (OT + NT)
-const LIVE_TRANSLATIONS = ['odr', 'vul', 'drc', 'knox', 'kjv', 'cpdv', 'haydock'] as const;
+// Differentiated translations included in the sitemap: ODR (our primary pre-Challoner
+// 1582–1610 text and annotations) and Haydock (extensive Catholic commentary).
+// Other translations (vul, drc, knox, kjv, cpdv, conf) remain live and crawlable for
+// readers, but are omitted from the sitemap so crawl budget focuses on unique content
+// rather than duplicating widely available Bible editions.
+const SITEMAP_TRANSLATIONS = ['odr', 'haydock'] as const;
 // Translations that include the OT appendix (prayer-of-manasses, 3-esdras, 4-esdras)
-const TRANSLATIONS_WITH_APPENDIX = new Set(['odr', 'drc']);
-// NT-only translations
-const LIVE_TRANSLATIONS_NT_ONLY = ['conf'] as const;
+const TRANSLATIONS_WITH_APPENDIX = new Set(['odr']);
 
 const SITE = 'https://thedouayrheims.com';
 
@@ -28,8 +30,8 @@ export function GET() {
 	// Homepage
 	urls.push(entry('/', '1.0', 'monthly', DATE_TODAY));
 
-	// Chapter pages for each live translation (OT + NT)
-	for (const prefix of LIVE_TRANSLATIONS) {
+	// Chapter pages for our differentiated translations (ODR + Haydock)
+	for (const prefix of SITEMAP_TRANSLATIONS) {
 		const priority = prefix === 'odr' ? '0.8' : '0.7';
 		for (const book of ALL_BOOKS) {
 			if (book.navSkip && !TRANSLATIONS_WITH_APPENDIX.has(prefix)) continue;
@@ -40,15 +42,6 @@ export function GET() {
 						? ((odrLastmod as Record<string, string>)[book.slug] ?? DATE_BIBLE_TEXT)
 						: DATE_BIBLE_TEXT;
 				urls.push(entry(`/${prefix}/${book.slug}/${ch}`, priority, 'yearly', lastmod));
-			}
-		}
-	}
-
-	// NT-only translations
-	for (const prefix of LIVE_TRANSLATIONS_NT_ONLY) {
-		for (const book of ALL_BOOKS.filter((b) => b.testament === 'NT')) {
-			for (let ch = 1; ch <= book.chapters; ch++) {
-				urls.push(entry(`/${prefix}/${book.slug}/${ch}`, '0.7', 'yearly', DATE_BIBLE_TEXT));
 			}
 		}
 	}
@@ -64,7 +57,16 @@ export function GET() {
 	urls.push(entry('/history', '0.9', 'monthly', DATE_CONTENT));
 	urls.push(entry('/about', '0.9', 'monthly', DATE_CONTENT));
 	urls.push(entry('/history/the-douay-rheims', '0.9', 'monthly', DATE_CONTENT));
-	urls.push(entry('/articles', '0.9', 'monthly', DATE_CONTENT));
+	urls.push(entry('/articles', '0.9', 'monthly', '2026-12-24'));
+	for (const slug of [
+		'douay-rheims-vs-challoner',
+		'genesis-3-15-she-shall-crush',
+		'supersubstantial-bread',
+		'do-penance',
+		'full-of-grace'
+	]) {
+		urls.push(entry(`/articles/${slug}`, '0.8', 'monthly', '2026-12-24'));
+	}
 	urls.push(entry('/history/origins', '0.9', 'monthly', DATE_CONTENT));
 	urls.push(entry('/history/translation-philosophy', '0.9', 'monthly', DATE_CONTENT));
 	urls.push(entry('/history/rheims-1582', '0.9', 'monthly', DATE_CONTENT));
