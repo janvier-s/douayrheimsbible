@@ -1,6 +1,3 @@
-# Redirect the Cloudflare Pages default domain to the canonical custom domain
-https://douayrheimsbible.pages.dev/* https://thedouayrheims.com/:splat 301
-
 # Legacy reference URLs: /reference/ot|nt/slug → /reference/odr/ot|nt/slug
 /reference/ot/* /reference/odr/ot/:splat 301
 /reference/nt/* /reference/odr/nt/:splat 301

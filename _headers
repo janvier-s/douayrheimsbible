@@ -10,3 +10,10 @@
 /data/*
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+# Never allow Cloudflare Pages' default *.pages.dev hostnames to be indexed as duplicates
+https://douayrheimsbible.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+https://*.douayrheimsbible.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
