@@ -1,4 +1,4 @@
-import type { PageLoad } from './$types';
+import type { PageServerLoad } from './$types';
 import { error, redirect } from '@sveltejs/kit';
 import { loadBook, getChapter, loadTranslationBook, loadVersification } from '$lib/data/loader';
 import {
@@ -16,7 +16,9 @@ import {
 } from '$lib/data/psalm-mapping';
 import { TRANSLATIONS } from '$lib/stores/compare';
 
-export const load: PageLoad = async ({ params, fetch }) => {
+// Server load: serializes only this chapter's verseMaps (dropping ~1 MB of full-book JSON
+// from the HTML response) and avoids client-side /data/*.json hydration fetches.
+export const load: PageServerLoad = async ({ params, fetch }) => {
 	const { book: slug, chapter: chapterStr } = params;
 
 	const bookMeta = getBookBySlug(slug);

@@ -1,4 +1,4 @@
-import type { PageLoad, EntryGenerator } from './$types';
+import type { PageServerLoad, EntryGenerator } from './$types';
 import { error, redirect } from '@sveltejs/kit';
 import { loadBook, getChapter } from '$lib/data/loader';
 import { getBookBySlug, resolveBookSlugAlias, ALL_BOOKS } from '$lib/data/books';
@@ -9,7 +9,7 @@ import { getBookBySlug, resolveBookSlugAlias, ALL_BOOKS } from '$lib/data/books'
 // are still prerendered; the route stays available to the Worker.
 export const prerender = 'auto';
 
-// Tell the static adapter every book+chapter URL to pre-render (~1,200 pages)
+// Tell the static adapter every book+chapter URL to pre-render (~1,360 pages)
 export const entries: EntryGenerator = () =>
 	ALL_BOOKS.flatMap((book) =>
 		Array.from({ length: book.chapters }, (_, i) => ({
@@ -19,7 +19,11 @@ export const entries: EntryGenerator = () =>
 		}))
 	);
 
-export const load: PageLoad = async ({ params, fetch }) => {
+// Server load (not universal +page.ts): serializes only the current chapter into the hydration
+// payload instead of re-fetching the entire book JSON from /data/ during browser/Googlebot
+// hydration. That prevents any transient /data/ fetch failure from replacing the prerendered
+// chapter with a client-side 500 error (Soft 404).
+export const load: PageServerLoad = async ({ params, fetch }) => {
 	const { book: slug, chapter: chapterStr, verse: verseStr } = params;
 
 	const bookMeta = getBookBySlug(slug);

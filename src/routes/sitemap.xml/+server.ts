@@ -1,3 +1,5 @@
+// @ts-expect-error -- no @types/node in this project; sitemap.xml only runs at build time (prerender)
+import { readFileSync } from 'node:fs';
 import { ALL_BOOKS } from '$lib/data/books';
 import { TRANSLATION_CONFIGS } from '$lib/data/reference';
 import { CONTENT_DATE } from '$lib/seo/jsonld';
@@ -97,9 +99,17 @@ export function GET() {
 	urls.push(entry('/about/stats', '0.7', 'monthly', DATE_CONTENT));
 	urls.push(entry('/changelog', '0.5', 'monthly', '2026-11-12'));
 
-	// Fathers/patristic commentary pages
+	// Fathers/patristic commentary pages — skip chapters with zero patristic entries
+	// (those pages render with noindex, follow so Google doesn't flag them as Soft 404s)
 	for (const [slug, chapters] of Object.entries(fathersManifest)) {
 		for (const ch of chapters as number[]) {
+			try {
+				const raw = readFileSync(`static/data/fathers/${slug}/${ch}.json`, 'utf8');
+				const parsed = JSON.parse(raw) as { totalEntries?: number };
+				if (!parsed.totalEntries) continue;
+			} catch {
+				continue;
+			}
 			urls.push(entry(`/fathers/${slug}/${ch}`, '0.6', 'monthly', DATE_CONTENT));
 		}
 	}

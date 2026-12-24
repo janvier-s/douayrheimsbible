@@ -21,6 +21,7 @@
 		`Patristic commentary on ${data.bookMeta.odrName} Chapter ${data.chapter.chapter} from the Church Fathers. Early Christian interpretation alongside the Douay-Rheims text.`
 	);
 	let pageUrl = $derived(`${SITE}/fathers/${data.bookMeta.slug}/${data.chapter.chapter}`);
+	let hasCommentary = $derived((data.fathersData?.totalEntries ?? 0) > 0);
 
 	let jsonLdTag = $derived(
 		jsonLdScript(
@@ -42,6 +43,9 @@
 
 <svelte:head>
 	<title>{pageTitle}</title>
+	{#if !hasCommentary}
+		<meta name="robots" content="noindex, follow" />
+	{/if}
 	<meta name="description" content={pageDesc} />
 	<link rel="canonical" href={pageUrl} />
 	<meta property="og:type" content="article" />

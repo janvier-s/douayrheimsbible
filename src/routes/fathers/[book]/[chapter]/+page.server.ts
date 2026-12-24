@@ -1,4 +1,4 @@
-import type { PageLoad, EntryGenerator } from './$types';
+import type { PageServerLoad, EntryGenerator } from './$types';
 import { error } from '@sveltejs/kit';
 import { loadBook, getChapter, loadFathersChapter, loadVersification } from '$lib/data/loader';
 import { chapterVersification } from '$lib/utils/versification';
@@ -13,7 +13,9 @@ export const entries: EntryGenerator = () =>
 		chapters.map((ch) => ({ book: slug, chapter: String(ch) }))
 	);
 
-export const load: PageLoad = async ({ params, fetch }) => {
+// Server load: serializes only this chapter's text and patristic data for hydration so
+// Googlebot/browsers never fetch /data/*.json to hydrate an already-prerendered page.
+export const load: PageServerLoad = async ({ params, fetch }) => {
 	const { book: slug, chapter: chapterStr } = params;
 
 	const bookMeta = getBookBySlug(slug);

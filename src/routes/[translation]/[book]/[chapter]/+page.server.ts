@@ -1,11 +1,13 @@
-import type { PageLoad } from './$types';
+import type { PageServerLoad } from './$types';
 import { error, redirect } from '@sveltejs/kit';
 import { loadTranslationBook } from '$lib/data/loader';
 import { getBookBySlug, resolveBookSlugAlias } from '$lib/data/books';
 import { TRANSLATIONS } from '$lib/stores/compare';
 import type { Chapter } from '$lib/data/types';
 
-export const load: PageLoad = async ({ params, fetch, setHeaders }) => {
+// Server load: serializes only the requested chapter (not the full book JSON) and avoids
+// client-side /data/*.json fetches during hydration.
+export const load: PageServerLoad = async ({ params, fetch, setHeaders }) => {
 	const { translation: translationId, book: slug, chapter: chapterStr } = params;
 
 	const translation = TRANSLATIONS.find(

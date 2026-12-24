@@ -42,7 +42,7 @@ describe('compare page load: KJV 1611 spelling column', () => {
 	}) as unknown as typeof globalThis.fetch;
 
 	it('remaps kjv-orig psalms onto the DR rows exactly as kjv does', async () => {
-		const mod = await import('../../src/routes/compare/[book]/[chapter]/+page');
+		const mod = await import('../../src/routes/compare/[book]/[chapter]/+page.server');
 		const data: any = await (mod.load as any)({
 			params: { book: 'psalms', chapter: '9' },
 			fetch: staticFetch
@@ -64,7 +64,7 @@ describe('compare page load: KJV 1611 spelling column', () => {
 	});
 
 	it('loads kjv-orig for a plain chapter', async () => {
-		const mod = await import('../../src/routes/compare/[book]/[chapter]/+page');
+		const mod = await import('../../src/routes/compare/[book]/[chapter]/+page.server');
 		const data: any = await (mod.load as any)({
 			params: { book: 'genesis', chapter: '1' },
 			fetch: staticFetch
