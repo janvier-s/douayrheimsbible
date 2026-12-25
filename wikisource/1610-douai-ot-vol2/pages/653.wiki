@@ -4,7 +4,7 @@
 
 <section end="lamentations-ch1" /><section begin="lamentations-ch2" />{{c|{{larger|{{sc|{{Chapter|2|Chap. II.}}}}}}}}
 
-{{verse|chapter=2|verse=1|align=float}}{{dropinitial|H}}O{{sc|w}} {{sup|∷}} {{outside R|∷ Aleph.}} {{sup|∷}} {{outside R|∷ Punishment permitted by God is truly a{{ls}}cribed to him as his fact.}} hath our Lord in his furie couered the daughter of Sion with darknes: ca{{ls}}t forth the noble one of I{{ls}}rael from heauen to the earth, and hath not remembred the foote{{ls}}toole of his feete in the day of his furie.
+{{verse|chapter=2|verse=1|align=float}}{{dropinitial|H}}O{{sc|w}} {{sup|∷}} {{outside R|∷ Aleph.}} {{sup|∷}} {{outside R|∷ Puni{{ls}}hment permitted by God is truly a{{ls}}cribed to him as his fact.}} hath our Lord in his furie couered the daughter of Sion with darknes: ca{{ls}}t forth the noble one of I{{ls}}rael from heauen to the earth, and hath not remembred the foote{{ls}}toole of his feete in the day of his furie.
 
 {{verse|chapter=2|verse=2|align=float}}† {{sup|∷}} {{outside R|∷ Beth.}} Our Lord hath ca{{ls}}t downe headlong, and hath not {{ls}}pared, al the beautiful thinges of Iacob: he hath de{{ls}}troyed in his furie the munitions of the virgin of Iuda, and ca{{ls}}t it downe to the ground: he hath polluted the kingdom, and the princes therof.
 

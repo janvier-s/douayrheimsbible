@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|252|{{sc|The Booke}}|}}</noinclude>{{verse|chapter=138|verse=15|align=float}}† My {{sup|∷}} {{outside L|∷ Or bones in the flesh.}} bone is not hid from thee, which thou made{{ls}}t in {{ls}}ecrete: and my {{ls}}ub{{ls}}tance in the lower pattes of the earth.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|252|{{sc|The Booke}}|}}</noinclude>{{verse|chapter=138|verse=15|align=float}}† My {{sup|∷}} {{outside L|∷ Or bones in the fle{{ls}}h.}} bone is not hid from thee, which thou made{{ls}}t in {{ls}}ecrete: and my {{ls}}ub{{ls}}tance in the lower pattes of the earth.
 
 {{verse|chapter=138|verse=16|align=float}}† {{sup|∷}} Mine * {{outside R|* ''Colem, Embryonem.''}} imperfection thine eies haue {{ls}}ene, & in thy booke * {{outside R|* ''Of knowlege''.}} al shal be written: {{sup|∷}} daies shal be formed, & no man in them.
 
@@ -22,7 +22,7 @@
 
 {{verse|chapter=138|verse=21|align=float}}† {{sup|∷}} Did not I hate them, that hate thee ô Lord: and {{sup|∷}} pyned away becau{{ls}}e of thine enemies?
 
-{{sup|∷}} This hate of {{ls}}uch {{ls}}inners the iu{{ls}}t shal confidently plead, and happie are they that shal be able truly to alleage for them{{ls}}elues in the day of iudgement, that they hated al, vvhom God hateth, {{sup|∷}} yea hated them vvith feruent zele, that are Gods enimies.
+{{sup|∷}} This hate of {{ls}}uch {{ls}}inners the iu{{ls}}t {{ls}}hal confidently plead, and happie are they that {{ls}}hal be able truly to alleage for them{{ls}}elues in the day of iudgement, that they hated al, vvhom God hateth, {{sup|∷}} yea hated them vvith feruent zele, that are Gods enimies.
 
 {{verse|chapter=138|verse=22|align=float}}† {{sup|∷}} with perfect hatred did I hate them: they are become {{sup|∷}} enemies to me.
 

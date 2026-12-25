@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|344||}}</noinclude><section begin="wisdom-ch1" />{{c|{{xx-larger|THE BOOKE OF WISDOM.}}}}
 
-{{outside L|{{sc|The}} 1. part. An admonition to love and practi{{ls}}e ju{{ls}}tice.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
+{{outside L|{{sc|The}} 1. part. An admonition to loue and practi{{ls}}e iu{{ls}}tice.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|class=dro-summary|1=''Superiors are admonished to do iu{{ls}}tice, {{ls}}incerely {{ls}}eking God.'' 7. ''Who being euery where {{ls}}eeth al thinges.'' 11. ''Murmuration, detraction, and lying bring to perdition.'' 13. ''God created men to liue, but they brought death vpon them{{ls}}elues.''}}
 

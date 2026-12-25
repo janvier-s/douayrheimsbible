@@ -12,7 +12,7 @@
 
 {{verse|chapter=107|verse=14|align=float}}† In God we shal doe {{ls}}trength: and he wil bring our enemies to nothing.
 
-<section end="psalms-ch107" /><section begin="psalms-ch108" />{{outside R|{{sc|Chri{{ls}}t}} per{{ls}}ecuted & his enimies punished.}}{{c|{{larger|{{sc|{{Chapter|108|Psalme CVIII.}}}}}}}}
+<section end="psalms-ch107" /><section begin="psalms-ch108" />{{outside R|{{sc|Chri{{ls}}t}} per{{ls}}ecuted & his enimies puni{{ls}}hed.}}{{c|{{larger|{{sc|{{Chapter|108|Psalme CVIII.}}}}}}}}
 
 {{c|class=dro-summary|1=''Chri{{ls}}t (by the mouth of Dauid) reque{{ls}}teth of God to be iu{{ls}}tly declared innocent, and his enimies punished,'' 6. ''particularly de{{ls}}cribing Iudas the traitors malice,'' 21. ''and his owne temporal afflictions,'' 26. ''prayeth,'' 30. ''and prai{{ls}}eth God for his deliuerie.''}}
 

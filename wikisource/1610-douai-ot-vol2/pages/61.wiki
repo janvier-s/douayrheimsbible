@@ -22,7 +22,7 @@
 
 {{verse|chapter=29|verse=13|align=float}}† That {{sup|∷}} my glorie may {{ls}}ing to thee: and I be not compunct: Lord my God for euer {{sup|∷}} wil I confe{{ls}}{{ls}}e to thee.
 
-{{sup|∷}} finally in this my good {{ls}}tate {{sup|∷}} I shal alvvayes confe{{ls}}{{ls}}e and prai{{ls}}e thee.
+{{sup|∷}} finally in this my good {{ls}}tate {{sup|∷}} I {{ls}}hal alvvayes confe{{ls}}{{ls}}e and prai{{ls}}e thee.
 
 <section end="psalms-ch29" /><section begin="psalms-ch30" />{{outside R|{{sc|How}} to pray in affliction.}}{{c|{{larger|{{sc|{{Chapter|30|Psalme XXX.}}}}}}}}
 

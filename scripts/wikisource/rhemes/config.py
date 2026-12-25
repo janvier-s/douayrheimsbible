@@ -59,6 +59,8 @@ class Book(NamedTuple):
     holy_week: tuple | None = None  # (first, last, frozenset of skipped pages)
     sidenotes: bool | tuple = True  # True (the whole book), False, or (first, last) wiki pages
     chapter_pages: bool = False  # one main-namespace subpage per chapter; chapter section labels on the pages
+    ocr_insert: tuple = ()  # extra wiki pages inserted into ocrdiff's scan stream (e.g. shared opening pages)
+    ocr_intro_order: tuple | None = None  # optional intro order override for ocrdiff alignment
 
 
 KEYS = set(Book._fields) - {'name'}
@@ -72,6 +74,10 @@ def from_dict(name, d):
     d = dict(d)
     if 'argument_intros' in d:
         d['argument_intros'] = tuple(d['argument_intros'])
+    if 'ocr_insert' in d:
+        d['ocr_insert'] = tuple(d['ocr_insert'])
+    if 'ocr_intro_order' in d and d['ocr_intro_order'] is not None:
+        d['ocr_intro_order'] = tuple(d['ocr_intro_order'])
     if isinstance(d.get('argument_roman'), list):
         d['argument_roman'] = tuple(d['argument_roman'])
     if isinstance(d.get('sidenotes'), list):

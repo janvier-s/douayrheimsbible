@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|116|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch62" />{{verse|chapter=62|verse=6|align=float}}† As with {{sup|∷}} marrow and fatnes let my {{ls}}oule be filled: {{sup|∷}} and my mouth shal prai{{ls}}e with lippes of exultation.
 
-{{sup|∷}} Replenish my {{ls}}oul ô God, with the aboundance of thy grace, {{sup|∷}} {{ls}}o {{ls}}hal I be more able to prai{{ls}}e thee.
+{{sup|∷}} Repleni{{ls}}h my {{ls}}oul ô God, with the aboundance of thy grace, {{sup|∷}} {{ls}}o {{ls}}hal I be more able to prai{{ls}}e thee.
 
 {{verse|chapter=62|verse=7|align=float}}† {{sup|∷}} If I haue bene mindful of thee vpon my bedde, {{sup|∷}} in the morning I wil meditate on thee:
 
@@ -12,7 +12,7 @@
 
 {{verse|chapter=62|verse=10|align=float}}† But {{sup|∷}} they in vaine haue {{ls}}ought my {{ls}}oule, {{sup|∷}} they shal enter into the inferiour partes of the earth.
 
-{{sup|∷}} My temporal and {{ls}}piritual enimies: {{sup|∷}} and they shal be damned for their {{ls}}innes.
+{{sup|∷}} My temporal and {{ls}}piritual enimies: {{sup|∷}} and they {{ls}}hal be damned for their {{ls}}innes.
 
 {{verse|chapter=62|verse=11|align=float}}† They {{sup|∷}} shal be deliuered into the handes of the {{ls}}worde, they shal be {{sup|∷}} the portions of foxes.
 

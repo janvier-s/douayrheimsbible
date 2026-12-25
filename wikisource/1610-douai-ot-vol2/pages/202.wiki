@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|202|{{sc|The Booke}}|}}</noinclude>{{verse|chapter=108|verse=7|align=float}}† When he is iudged, let him comeforth condemned: and let his prayer be turned into {{ls}}inne.
 
-{{verse|chapter=108|verse=8|align=float}}† Let his dayes be made fewe: and let an other take his {{sup|∷}} {{outside L|∷ The office of Apo{{ls}}tleshippe.}} bishopricke.{{outside R|''Act.'' 1. ''v.'' 16.}}
+{{verse|chapter=108|verse=8|align=float}}† Let his dayes be made fewe: and let an other take his {{sup|∷}} {{outside L|∷ The office of Apo{{ls}}tle{{ls}}hippe.}} bishopricke.{{outside R|''Act.'' 1. ''v.'' 16.}}
 
 {{verse|chapter=108|verse=9|align=float}}† Let {{sup|∷}} {{outside L|∷ The po{{ls}}teritie, or {{ls}}ucce{{ls}}{{ls}}ors of wicked per{{ls}}ecuters pro{{ls}}per not long in this world.}} his children be made orphans: and his wife a widow.
 

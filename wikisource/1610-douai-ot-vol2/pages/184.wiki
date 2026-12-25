@@ -12,11 +12,11 @@
 
 {{verse|chapter=101|verse=6|align=float}}† For {{sup|∷}} the voyce of my groning, my {{sup|∷}} bone hath cleaued to my flesh.
 
-{{sup|∷}} In this mi{{ls}}erable {{ls}}tate. {{sup|∷}} I am as bones and flesh cleauing together without moy{{ls}}ture, or radical humour.
+{{sup|∷}} In this mi{{ls}}erable {{ls}}tate. {{sup|∷}} I am as bones and fle{{ls}}h cleauing together without moy{{ls}}ture, or radical humour.
 
 {{verse|chapter=101|verse=7|align=float}}† I am become like {{sup|∷}} a pellicane of the wildernes: I am become as {{sup|∷}} a nightcrow in the hou{{ls}}e.
 
-{{sup|∷}} I fled from conuer{{ls}}ation of men for {{ls}}orow, and shame of my {{ls}}innes:
+{{sup|∷}} I fled from conuer{{ls}}ation of men for {{ls}}orow, and {{ls}}hame of my {{ls}}innes:
 
 {{verse|chapter=101|verse=8|align=float}}† I haue watched, and am become as {{sup|∷}} a {{ls}}parow {{ls}}olitarie in the hou{{ls}}etoppe.
 
@@ -36,6 +36,6 @@
 
 {{verse|chapter=101|verse=12|align=float}}† My daies haue declined {{sup|∷}} as a shadow: and I am withered {{sup|∷}} as gra{{ls}}{{ls}}e.
 
-{{sup|∷}} As a {{ls}}hadow declineth to nothing, and al becometh darknes, when the {{ls}}unne, and other light departeth, euen {{ls}}o I, that am but a {{ls}}hadow, decline to mere darknes, when thy fauoure parteth from me. {{sup|∷}} and I lo{{ls}}e my beautie, as gra{{ls}}{{ls}}e cutte from the ground withereth.
+{{sup|∷}} As a shadow declineth to nothing, and al becometh darknes, when the {{ls}}unne, and other light departeth, euen {{ls}}o I, that am but a {{ls}}hadow, decline to mere darknes, when thy fauoure parteth from me. {{sup|∷}} and I lo{{ls}}e my beautie, as gra{{ls}}{{ls}}e cutte from the ground withereth.
 {{nop}}<noinclude>{{continues|But}}
 {{sidenotes end}}</noinclude>

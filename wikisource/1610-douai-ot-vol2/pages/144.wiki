@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|144|{{sc|The Booke}}|}}</noinclude>{{verse|chapter=77|verse=14|align=float}}† And he {{sup|∷}} conducted them in a cloude by day: and al the night by light of fire.
 
-{{sup|∷}} This cloude shadowed them from the heate of the {{ls}}unne in the day, and the fire {{ls}}hined in the night, al the time that they were in the de{{ls}}ert.
+{{sup|∷}} This cloude {{ls}}hadowed them from the heate of the {{ls}}unne in the day, and the fire {{ls}}hined in the night, al the time that they were in the de{{ls}}ert.
 
 {{verse|chapter=77|verse=15|align=float}}† He {{ls}}troke the rocke in {{sup|∷}} the de{{ls}}ert: and gaue them water to drinke as in a great depth.
 

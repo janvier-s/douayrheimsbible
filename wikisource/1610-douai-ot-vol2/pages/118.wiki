@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|118|{{sc|The Booke}}|}}</noinclude>Heare vs ô God our {{ls}}auiour, the hope of al the ends of the earth; and in the {{ls}}ea farre.
 
-{{sup|∷}} The voice of the faithful, reioycing in the hope of eternal glorie. Rom. 5. {{sup|∷}} nothing polluted shal enter into heauen. Apo. 21.
+{{sup|∷}} The voice of the faithful, reioycing in the hope of eternal glorie. Rom. 5. {{sup|∷}} nothing polluted {{ls}}hal enter into heauen. Apo. 21.
 
 {{verse|chapter=64|verse=7|align=float}}† Preparing {{sup|∷}} mountanes in thy {{ls}}trength, girded with might:
 
@@ -30,6 +30,6 @@
 
 {{verse|chapter=64|verse=14|align=float}}† The {{sup|∷}} rammes of the shepe are clothed, and {{sup|∷}} the valleis shal abounde with corne: {{sup|∷}} they wil crie, yea they wil {{ls}}ay an hymne.
 
-{{sup|∷}} The principal pa{{ls}}tores {{ls}}hal in proportion reioyce aboue the re{{ls}}t, for the grace and glorie of al their flocke. {{sup|∷}} the {{ls}}ubiectes al{{ls}}o and inferior people shal be {{ls}}atiate vvith their happie lotte. {{sup|∷}} Al together, prelates and people, higher and lovver {{ls}}hal vvith vniforme voice {{ls}}ing prai{{ls}}es to God, and perpetual hymnes.
+{{sup|∷}} The principal pa{{ls}}tores {{ls}}hal in proportion reioyce aboue the re{{ls}}t, for the grace and glorie of al their flocke. {{sup|∷}} the {{ls}}ubiectes al{{ls}}o and inferior people {{ls}}hal be {{ls}}atiate vvith their happie lotte. {{sup|∷}} Al together, prelates and people, higher and lovver {{ls}}hal vvith vniforme voice {{ls}}ing prai{{ls}}es to God, and perpetual hymnes.
 {{nop}}<noinclude>{{continues|ANNO-}}
 {{sidenotes end}}</noinclude>

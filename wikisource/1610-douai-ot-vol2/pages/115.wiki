@@ -10,9 +10,9 @@
 
 {{verse|chapter=61|verse=13|align=float}}† That {{sup|∷}} powre is Gods, and {{sup|∷}} mercie ô Lord is to thee: becau{{ls}}e thou wilt render to euery one according to his workes.{{outside L|''Mat.'' 16. ''Rom.'' 2. 1. ''Cor.'' 3. ''Gal.'' 6.}}
 
-{{sup|∷}} God is Omnipotent, {{ls}}o that he can both reward, and punish infinitly; {{sup|∷}} and Merciful, that he is readie to receiue al {{ls}}inners into his fauour, if they wil repent and turne vnto him.
+{{sup|∷}} God is Omnipotent, {{ls}}o that he can both reward, and puni{{ls}}h infinitly; {{sup|∷}} and Merciful, that he is readie to receiue al {{ls}}inners into his fauour, if they wil repent and turne vnto him.
 
-<section end="psalms-ch61" /><section begin="psalms-ch62" />{{outside R|{{sc|Dauids}} deuotion in banishment.}}{{c|{{larger|{{sc|{{Chapter|62|Psalme LXII.}}}}}}}}
+<section end="psalms-ch61" /><section begin="psalms-ch62" />{{outside R|{{sc|Dauids}} deuotion in bani{{ls}}hment.}}{{c|{{larger|{{sc|{{Chapter|62|Psalme LXII.}}}}}}}}
 
 {{c|class=dro-summary|1=''Dauid in banishment with great affection de{{ls}}ireth to vnite him{{ls}}elfe with God in meditation,'' 4. ''purpo{{ls}}ing and promi{{ls}}ing euer to prai{{ls}}e him:'' 10. ''prophicieth the vaine endeuoures, and condemnation of his enimies; and his owne aduancement.''}}
 

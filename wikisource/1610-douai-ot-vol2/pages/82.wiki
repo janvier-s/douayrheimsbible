@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|82|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch39" />{{verse|chapter=39|verse=18|align=float}}† But {{sup|∷}} I am a begger, and poore: Our Lord is careful of me. Thou art {{sup|∷}} my helper, & my protector: my God be not {{ls}}lacke.
 
-{{sup|∷}} Chri{{ls}}t {{ls}}peaketh in the name of {{ls}}inners truly repenting, who{{ls}}e {{ls}}innes he vndertaketh to redeme, and wash away by his pa{{ls}}{{ls}}ion. {{sup|∷}} The faithful of the old te{{ls}}tament pray for Chri{{ls}}ts fir{{ls}}t coming into this world, and the faithful now pray for his {{ls}}econd coming to purge his Church, and to reward the good.
+{{sup|∷}} Chri{{ls}}t {{ls}}peaketh in the name of {{ls}}inners truly repenting, who{{ls}}e {{ls}}innes he vndertaketh to redeme, and wa{{ls}}h away by his pa{{ls}}{{ls}}ion. {{sup|∷}} The faithful of the old te{{ls}}tament pray for Chri{{ls}}ts fir{{ls}}t coming into this world, and the faithful now pray for his {{ls}}econd coming to purge his Church, and to reward the good.
 
 <section end="psalms-ch39" /><section begin="psalms-ch40" />{{outside L|{{sc|Chri{{ls}}t's}} Pa{{ls}}{{ls}}ion and Re{{ls}}urrection.}}{{c|{{larger|{{sc|{{Chapter|40|Psalme XL.}}}}}}}}
 

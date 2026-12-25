@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|256|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch141" />haue cried to thee ô Lord, I haue {{ls}}ayd: Thou art {{sup|∷}} my hope, {{sup|∷}} my portion {{sup|∷}} in the land of the liuing.
 
-{{sup|∷}} Thus leift de{{ls}}olate of al mans helpe, and de{{ls}}titute of al vvorldlie shift, I cried to thee ô Lord, {{sup|∷}} my only hopeful refuge, {{sup|∷}} neither do I de{{ls}}ire to liue for anie vvorldlie re{{ls}}pect, but hauing cho{{ls}}en thee ô God for my portion, and inheritance, {{sup|∷}} I de{{ls}}ire to be out of this de{{ls}}ert place, and to be in the land, vvhere is right v{{ls}}e of religious diuine {{ls}}eruice.
+{{sup|∷}} Thus leift de{{ls}}olate of al mans helpe, and de{{ls}}titute of al vvorldlie {{ls}}hift, I cried to thee ô Lord, {{sup|∷}} my only hopeful refuge, {{sup|∷}} neither do I de{{ls}}ire to liue for anie vvorldlie re{{ls}}pect, but hauing cho{{ls}}en thee ô God for my portion, and inheritance, {{sup|∷}} I de{{ls}}ire to be out of this de{{ls}}ert place, and to be in the land, vvhere is right v{{ls}}e of religious diuine {{ls}}eruice.
 
 {{verse|chapter=141|verse=7|align=float}}† Attend to my petition: becau{{ls}}e I am {{sup|∷}} {{outside L|∷ afflicted.}} humbled exceedingly. Deliuer me from them that per{{ls}}ecute me: becau{{ls}}e they are made {{ls}}trong ouer me.
 

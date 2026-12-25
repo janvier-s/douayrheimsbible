@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|17}}</noinclude>{{verse|chapter=2|verse=9|align=float}}† Thou shalt rule them in {{sup|∷}} {{outside R|∷ Gods inflexible wil & powre.}} a rod of yron, and {{sup|‖}} as a potters ve{{ls}}{{ls}}el thou shalt breake them in peeces.{{outside L|''Apoc.'' 3. & 19.}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|17}}</noinclude>{{verse|chapter=2|verse=9|align=float}}† Thou shalt rule them in {{sup|∷}} {{outside R|∷ Gods inflexible wil & powre.}} a rod of yron, and {{sup|‖}} as a potters ve{{ls}}{{ls}}el thou shalt breake them in peeces.{{outside L|''Apoc.'' 2. & 19.}}
 
 {{verse|chapter=2|verse=10|align=float}}† And {{sup|∷}} now {{sup|‖}} ye kings vnder{{ls}}tand: {{sup|‖}} take in{{ls}}truction you that iudge the earth.
 

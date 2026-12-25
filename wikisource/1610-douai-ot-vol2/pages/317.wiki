@@ -7,9 +7,9 @@
 {{c|{{x-larger|IN HEBREW CALLED}}}}
 {{c|{{larger|COHELETH.}}}}
 
-{{outside R|{{sc|The}} fir{{ls}}t part sheweth, that Felicity con{{ls}}i{{ls}}teth not in any temporal thing.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
+{{outside R|{{sc|The}} fir{{ls}}t part {{ls}}heweth, that Felicity con{{ls}}i{{ls}}teth not in any temporal thing.}}{{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
 {{c|class=dro-summary|1=''Al temporal thinges (in compari{{ls}}on of true felicitie) are vaine,'' 4. ''becau{{ls}}e they are mutable,'' 8. ''neither can anie man attaine perfect knowlege, to his {{ls}}atisfaction:'' 12. ''as appeareth by Salomons owne experience.''}}
 
-{{verse|chapter=1|verse=1|align=float}}{{dropinitial|T}}H{{sc|e}} wordes of Eccle{{ls}}ia{{ls}}tes, the {{ls}}onne of Dauid, king of Ieru{{ls}}alem. {{verse|chapter=1|verse=2|align=float}}† Vanitie of vanities, {{ls}}ayd Eccle{{ls}}ia{{ls}}tes: vanitie of vanities, & al thinges vanitie. {{verse|chapter=1|verse=3|align=float}}† What hath a man more of al his labour, wherby he laboreth vnder the {{ls}}unne? {{verse|chapter=1|verse=4|align=float}}† Generation pa{{ls}}{{ls}}eth, and generation cometh: but {{sup|∷}} {{outside R|∷ In the end of this world the earth shal be purified, & {{ls}}o remaine for euer.}} the earth {{ls}}tandeth for euer.<section end="ecclesiastes-ch1" /><noinclude>{{continues|The}}
+{{verse|chapter=1|verse=1|align=float}}{{dropinitial|T}}H{{sc|e}} wordes of Eccle{{ls}}ia{{ls}}tes, the {{ls}}onne of Dauid, king of Ieru{{ls}}alem. {{verse|chapter=1|verse=2|align=float}}† Vanitie of vanities, {{ls}}ayd Eccle{{ls}}ia{{ls}}tes: vanitie of vanities, & al thinges vanitie. {{verse|chapter=1|verse=3|align=float}}† What hath a man more of al his labour, wherby he laboreth vnder the {{ls}}unne? {{verse|chapter=1|verse=4|align=float}}† Generation pa{{ls}}{{ls}}eth, and generation cometh: but {{sup|∷}} {{outside R|∷ In the end of this world the earth {{ls}}hal be purified, & {{ls}}o remaine for euer.}} the earth {{ls}}tandeth for euer.<section end="ecclesiastes-ch1" /><noinclude>{{continues|The}}
 {{sidenotes end}}</noinclude>

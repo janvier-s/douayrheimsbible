@@ -37,19 +37,19 @@ Book status: [BOOKS.md](../../wikisource/1609-douai-ot-vol1/BOOKS.md).
 
 ## Vol. 2 (1610): Psalms to 4 Esdras
 
-No page is posted yet. Book status: [BOOKS.md](../../wikisource/1610-douai-ot-vol2/BOOKS.md); method: [PLAYBOOK.md](../../wikisource/1610-douai-ot-vol2/PLAYBOOK.md).
+All pages 3–1129 are posted and transcluded on Wikisource (2026-12-20); 582 pages are regenerated locally (`status: changed`, including 24 back-matter pages with `[…]` gaps filled) and ready to repost. Book status: [BOOKS.md](../../wikisource/1610-douai-ot-vol2/BOOKS.md); method: [PLAYBOOK.md](../../wikisource/1610-douai-ot-vol2/PLAYBOOK.md).
 
 ### XML gaps
 
-`rh.py xml-gaps status` (2026-12-18): 12 gap tokens open, 11 explained, 1 unexplained.
+`rh.py xml-gaps status` (2026-12-25): 12 gap tokens open, 0 unexplained. All 16 front-matter (pp. 5–13) and 56 back-matter (pp. 1078–1124) XML gaps are filled from the 1610 scans (`ff2a36c`).
 
-- **Unexplained:** Ezechiel p. 709 "See ●. 39.": the note was not found on the scan.
-- **Explained:** Psalms 4 and 4 Esdras 4 (EEBO duplicate page images, no lost text), Ecclesiasticus 2 (pp. 416 and 418, cut off at the scan edge), Jeremie 1 (p. 581, blurred).
+- **Explained:** Psalms 4 and 4 Esdras 4 (EEBO duplicate page images, no lost text), Ecclesiasticus 2 (pp. 416 and 418, cut off at the scan edge), Jeremie 1 (p. 581, blurred), Ezechiel 1 (p. 709 "See ●. 39.": absent from the margin in both Wikisource `709.jpg` and IA copy `holiebiblefaithf00mart`, `cffc8f62d`).
 - **Lower-confidence reads, for a later look:** "ſo cerly" (p. 816), "1 contended" (p. 951), "Patriarc." (c or e), "Gods" (faint s), "1. Not leaue" (p. 36; the print has "1.").
 
-### ſh
+### ſh & note-digits
 
-The sweep is applied (`d53e3f55`, `6cb8d799`). The words read as "?" (cut or misaligned crops) were left unchanged; a re-box pilot found no change, so low value.
+- **ſh:** Complete across all 4 passes (`d5c59191c`, `4139c6ca4`, `6403bf463`, `41698094a`).
+- **note-digits:** All 66 citation-digit mismatches settled from the scans (20 XML fixes `ff2a36c`, 46 `odr-original` ledger fixes `cffc8f62d`; `triage --detail note-digits` = 0).
 
 ### Psalms
 
@@ -64,15 +64,8 @@ The sweep is applied (`d53e3f55`, `6cb8d799`). The words read as "?" (cut or mis
 ### Other books
 
 - **Isaias 32:1:** the second printed mark of the note falls across a page break.
-- **Words not applied as likely garble or a shared misread, not read on the scan:**
-  - Isaias: `iſles` for `ashes` (1:31), `lewes`, `hingdom`, `thal`, `ſpitit`, `yineyard`, `inhatiter`, `obl on`, `mighreſt`.
-  - Jeremie: `ſlaughter` (7:32, 46:21), `Gods grace` (XML `God`), `Neregel` (39:13), `eielids runne` (9:18), `diſtreſſe` (13:12 note b), `Aëlam` (49:36).
-  - Lamentations: `pong` (1:18), `ber` (2:9), `diſſtreſſe` (4:3 note b).
-  - Ezechiel: `paniſheth`, `calaminitie`, `pulluted`, `halitation`, `Sanit`, `nerer`, `dſſipate`, `youngmen`, `neitheir`, `ſcotned`, `tevvitte`, `excelſe` (16:31), `Excelleſes`, `ſenne` (8:15), `propher`, `diſcargeth`.
-  - Daniel: `enuches` (1:7), `earsh` (2:43), `Nobuchodonoſor` (2:46), `ſetteh` (3:sum), `chatiſment` (4:34), `begotten;` (7:9 note).
-  - Lesser prophets: `hatueſt`, `puſtures` (Osee 6:11, 13:6), `kindom` (Osee 7:sum), `ſancrifications` (Amos 7:9), `vered` (Sophonias 1:8 note), `reductio` (Aggeus 1:2 note), `deſtructio` (Zacharias 1:12 note), `preferrig`, `vndeſerued` (Malachie 1:2, 1:4 notes), `vvare` (Osee 5:8 note), `af` (Amos 1:1), `tô` (Habacuc 1:17), `thon` (Osee 9:1), `hane` (Sophonias 2:8).
-  - Machabees: `accordidg`, `ſate` (14:9), `ſpate` (13:5), `wriring` (14:27), `eare` (2 Mac 7:7), `fathets` (7:37), `cotaminated` (8:2), `holdnes`, `inſtitueth` (10:sum), `bad` (11:1 note), `vvare` (15:15 note), `omite`, `vvo`, `Likervviſe` (15:12a1).
-  - 3 Esdras: `comanded` (6:24), `Careé` (5:32).
+- **Adopted foreign page `331.wiki`:** retains 1 `W-modern-j` (`''Jerc.'' 1.`) to avoid overwriting another editor's Wikisource page; the underlying data fix (`Iere. 1.`) is in `ecclesiastes.jsonl`.
+- **Remaining minor unchecked items:** 5 margin-note garble rows (`lam 4:3` `diſ-ſtreſſe`, `ezech 23` `halitation`, `ezech 29` `nerer`, `osee 5:8` `vvare`, `2-mac 15:15` `vvare`). The other 60+ scan-checked garble words are settled in `A11777.xml` and `odr-original`.
 
 ### Website (`odr`) only
 

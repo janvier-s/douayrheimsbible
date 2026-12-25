@@ -10,7 +10,7 @@
 
 {{verse|chapter=45|verse=2|align=float}}{{dropinitial|O}}Vr God is a refuge. {{sup|∷}} and {{ls}}trength: an {{sup|∷}} helper in tribulations, which {{sup|∷}} haue found vs excedingly.
 
-{{sup|∷}} Al refuge is not {{ls}}ecure for one man is not able alwayes to defend an other: but God is a {{ls}}ure and {{ls}}trong refuge. {{sup|∷}} euer able and in conuenient time vvilling to helpe {{sup|∷}} This whole vvorld is ful of tribulations, but the Church {{ls}}uffered the greate{{ls}}t in the fir{{ls}}t per{{ls}}ecutions, & shal {{ls}}uffer as great in the time of Antichri{{ls}}t. English Catholiques {{ls}}uffer mo{{ls}}t of al nations in this age, and can not be {{ls}}uppre{{ls}}{{ls}}ed, but {{ls}}til increa{{ls}}e in number and fortitude.
+{{sup|∷}} Al refuge is not {{ls}}ecure for one man is not able alwayes to defend an other: but God is a {{ls}}ure and {{ls}}trong refuge. {{sup|∷}} euer able and in conuenient time vvilling to helpe {{sup|∷}} This whole vvorld is ful of tribulations, but the Church {{ls}}uffered the greate{{ls}}t in the fir{{ls}}t per{{ls}}ecutions, & {{ls}}hal {{ls}}uffer as great in the time of Antichri{{ls}}t. Engli{{ls}}h Catholiques {{ls}}uffer mo{{ls}}t of al nations in this age, and can not be {{ls}}uppre{{ls}}{{ls}}ed, but {{ls}}til increa{{ls}}e in number and fortitude.
 
 {{verse|chapter=45|verse=3|align=float}}† Therfore wil we {{sup|∷}} not feare when {{sup|∷}} the earth shal be trubled: and {{sup|∷}} mountaines tran{{ls}}ported into the hart of the {{ls}}ea.
 
@@ -24,6 +24,6 @@
 
 {{verse|chapter=45|verse=6|align=float}}† God is in the middes therof, it shal not be moued: God wil helpe it {{sup|∷}} in the morning early.
 
-{{sup|∷}} before the heate of per{{ls}}ecution {{ls}}hal inuade al, for the elect the dayes of tribulation are shortned.
+{{sup|∷}} before the heate of per{{ls}}ecution {{ls}}hal inuade al, for the elect the dayes of tribulation are {{ls}}hortned.
 {{nop}}<section end="psalms-ch45" /><noinclude>{{continues|Nations}}
 {{sidenotes end}}</noinclude>
