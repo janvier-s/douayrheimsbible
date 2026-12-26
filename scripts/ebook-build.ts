@@ -79,7 +79,7 @@ const REF_ORDER = {
 			'historical-table-age-6',
 			'job-recapitulation',
 			'glossary',
-			'index',
+			'particular-table',
 			'errata'
 		]
 	},
