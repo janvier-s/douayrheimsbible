@@ -9,7 +9,7 @@
 |Editor=[[Author:William Allen (1532-1594)|William Allen]] and [[w:Richard Bristow|Richard Bristow]]
 |Illustrator=
 |School=
-|Publisher=[[w:John Fogny|Iohn Fogny]]
+|Publisher=[[w:Jean de Foigny|Iohn Fogny]]
 |Address=[[w:Reims|Rhemes, France]]
 |Year=[[w:1582|1582]]
 |Key=New Testament of Iesus Christ (1582)
@@ -22,9 +22,9 @@
 |Source=pdf
 |Image=1
 |Progress=C
-|Transclusion=no
+|Transclusion=yes
 |Validation_date=
-|Pages=<pagelist 1=Title 2to28=roman 29=1 774to800=Table/>
+|Pages=<pagelist 1=Title 2to28=roman 29=1 774to776=Table 777to778=A 779="A–C" 780to781=C 782="C–D" 783="D–F" 784="F–G" 785="G–H" 786="H–I" 787="I–M" 788="M–O" 789="O–P" 790to792=P 793="P–R" 794="R–S" 795to796=S 797="S–T" 798="T–W" 799=Explication 800=Errata/>
 |Volumes=* [[Index:1609_Doway_Old_Testament.pdf|Volume 1: Old Testament (1609, Genesis to Job)]]
 * [[Index:1610_Douai_Old_Testament.pdf|Volume 2: Old Testament (1610, Psalms to 2 Machabees)]]
 * [[Index:1582_Rhemes_New_Testament.pdf|Volume 3: New Testament (1582, Matthew to Apocalypse)]]
@@ -41,58 +41,77 @@
 * [[Page:1582 Rhemes New Testament.pdf/27|The Infallible Authoritie of the Scriptures (S. Augustine)]] {{smaller|(p. xxvii)}}
 '''Gospels'''
 * [[Page:1582 Rhemes New Testament.pdf/29|The Summe of the Nevv Testament]] {{smaller|(p. 1)}}
-* [[Page:1582 Rhemes New Testament.pdf/30|S. Matthew]] {{smaller|(p. 2)}}
+* [[Page:1582 Rhemes New Testament.pdf/30|S. Matthew]] {{smaller|(p. 2; [[Bible (Douay-Rheims Original)/Matthew|text]])}}
 *: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/31|1]] · [[Page:1582 Rhemes New Testament.pdf/33|2]] · [[Page:1582 Rhemes New Testament.pdf/35|3]] · [[Page:1582 Rhemes New Testament.pdf/37|4]] · [[Page:1582 Rhemes New Testament.pdf/39|5]] · [[Page:1582 Rhemes New Testament.pdf/42|6]] · [[Page:1582 Rhemes New Testament.pdf/45|7]] · [[Page:1582 Rhemes New Testament.pdf/47|8]] · [[Page:1582 Rhemes New Testament.pdf/50|9]] · [[Page:1582 Rhemes New Testament.pdf/53|10]] · [[Page:1582 Rhemes New Testament.pdf/56|11]] · [[Page:1582 Rhemes New Testament.pdf/58|12]] · [[Page:1582 Rhemes New Testament.pdf/62|13]] · [[Page:1582 Rhemes New Testament.pdf/66|14]] · [[Page:1582 Rhemes New Testament.pdf/69|15]] · [[Page:1582 Rhemes New Testament.pdf/72|16]] · [[Page:1582 Rhemes New Testament.pdf/76|17]] · [[Page:1582 Rhemes New Testament.pdf/78|18]] · [[Page:1582 Rhemes New Testament.pdf/81|19]] · [[Page:1582 Rhemes New Testament.pdf/84|20]] · [[Page:1582 Rhemes New Testament.pdf/86|21]] · [[Page:1582 Rhemes New Testament.pdf/90|22]] · [[Page:1582 Rhemes New Testament.pdf/92|23]] · [[Page:1582 Rhemes New Testament.pdf/96|24]] · [[Page:1582 Rhemes New Testament.pdf/99|25]] · [[Page:1582 Rhemes New Testament.pdf/102|26]] · [[Page:1582 Rhemes New Testament.pdf/108|27]] · [[Page:1582 Rhemes New Testament.pdf/112|28]]}}
-* [[Page:1582 Rhemes New Testament.pdf/114|S. Marke]] {{smaller|(p. 86)}}
+* [[Page:1582 Rhemes New Testament.pdf/114|S. Marke]] {{smaller|(p. 86; [[Bible (Douay-Rheims Original)/Mark|text]])}}
 *: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/115|1]] · [[Page:1582 Rhemes New Testament.pdf/118|2]] · [[Page:1582 Rhemes New Testament.pdf/120|3]] · [[Page:1582 Rhemes New Testament.pdf/123|4]] · [[Page:1582 Rhemes New Testament.pdf/126|5]] · [[Page:1582 Rhemes New Testament.pdf/128|6]] · [[Page:1582 Rhemes New Testament.pdf/132|7]] · [[Page:1582 Rhemes New Testament.pdf/135|8]] · [[Page:1582 Rhemes New Testament.pdf/138|9]] · [[Page:1582 Rhemes New Testament.pdf/141|10]] · [[Page:1582 Rhemes New Testament.pdf/144|11]] · [[Page:1582 Rhemes New Testament.pdf/146|12]] · [[Page:1582 Rhemes New Testament.pdf/150|13]] · [[Page:1582 Rhemes New Testament.pdf/152|14]] · [[Page:1582 Rhemes New Testament.pdf/156|15]] · [[Page:1582 Rhemes New Testament.pdf/159|16]]}}
-* [[Page:1582 Rhemes New Testament.pdf/161|S. Luke]] {{smaller|(p. 133)}}
+* [[Page:1582 Rhemes New Testament.pdf/161|S. Luke]] {{smaller|(p. 133; [[Bible (Douay-Rheims Original)/Luke|text]])}}
 *: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/162|1]] · [[Page:1582 Rhemes New Testament.pdf/167|2]] · [[Page:1582 Rhemes New Testament.pdf/171|3]] · [[Page:1582 Rhemes New Testament.pdf/173|4]] · [[Page:1582 Rhemes New Testament.pdf/176|5]] · [[Page:1582 Rhemes New Testament.pdf/179|6]] · [[Page:1582 Rhemes New Testament.pdf/183|7]] · [[Page:1582 Rhemes New Testament.pdf/186|8]] · [[Page:1582 Rhemes New Testament.pdf/190|9]] · [[Page:1582 Rhemes New Testament.pdf/194|10]] · [[Page:1582 Rhemes New Testament.pdf/198|11]] · [[Page:1582 Rhemes New Testament.pdf/201|12]] · [[Page:1582 Rhemes New Testament.pdf/205|13]] · [[Page:1582 Rhemes New Testament.pdf/208|14]] · [[Page:1582 Rhemes New Testament.pdf/210|15]] · [[Page:1582 Rhemes New Testament.pdf/213|16]] · [[Page:1582 Rhemes New Testament.pdf/215|17]] · [[Page:1582 Rhemes New Testament.pdf/218|18]] · [[Page:1582 Rhemes New Testament.pdf/221|19]] · [[Page:1582 Rhemes New Testament.pdf/224|20]] · [[Page:1582 Rhemes New Testament.pdf/226|21]] · [[Page:1582 Rhemes New Testament.pdf/229|22]] · [[Page:1582 Rhemes New Testament.pdf/234|23]] · [[Page:1582 Rhemes New Testament.pdf/238|24]]}}
-* [[Page:1582 Rhemes New Testament.pdf/242|S. Iohn]] {{smaller|(p. 214)}}
+* [[Page:1582 Rhemes New Testament.pdf/242|S. Iohn]] {{smaller|(p. 214; [[Bible (Douay-Rheims Original)/John|text]])}}
 *: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/244|1]] · [[Page:1582 Rhemes New Testament.pdf/248|2]] · [[Page:1582 Rhemes New Testament.pdf/250|3]] · [[Page:1582 Rhemes New Testament.pdf/253|4]] · [[Page:1582 Rhemes New Testament.pdf/257|5]] · [[Page:1582 Rhemes New Testament.pdf/260|6]] · [[Page:1582 Rhemes New Testament.pdf/267|7]] · [[Page:1582 Rhemes New Testament.pdf/270|8]] · [[Page:1582 Rhemes New Testament.pdf/273|9]] · [[Page:1582 Rhemes New Testament.pdf/276|10]] · [[Page:1582 Rhemes New Testament.pdf/278|11]] · [[Page:1582 Rhemes New Testament.pdf/281|12]] · [[Page:1582 Rhemes New Testament.pdf/284|13]] · [[Page:1582 Rhemes New Testament.pdf/287|14]] · [[Page:1582 Rhemes New Testament.pdf/290|15]] · [[Page:1582 Rhemes New Testament.pdf/292|16]] · [[Page:1582 Rhemes New Testament.pdf/294|17]] · [[Page:1582 Rhemes New Testament.pdf/296|18]] · [[Page:1582 Rhemes New Testament.pdf/298|19]] · [[Page:1582 Rhemes New Testament.pdf/302|20]] · [[Page:1582 Rhemes New Testament.pdf/306|21]]}}
 * [[Page:1582 Rhemes New Testament.pdf/309|The Summe and Order of the Euangelical Historie]] {{smaller|(p. 281)}}
 '''Actes'''
-* [[Page:1582 Rhemes New Testament.pdf/314|The Actes of the Apostles]] {{smaller|(p. 286)}}
+* [[Page:1582 Rhemes New Testament.pdf/314|The Actes of the Apostles]] {{smaller|(p. 286; [[Bible (Douay-Rheims Original)/Acts|text]])}}
 *: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/317|1]] · [[Page:1582 Rhemes New Testament.pdf/321|2]] · [[Page:1582 Rhemes New Testament.pdf/324|3]] · [[Page:1582 Rhemes New Testament.pdf/326|4]] · [[Page:1582 Rhemes New Testament.pdf/328|5]] · [[Page:1582 Rhemes New Testament.pdf/332|6]] · [[Page:1582 Rhemes New Testament.pdf/334|7]] · [[Page:1582 Rhemes New Testament.pdf/337|8]] · [[Page:1582 Rhemes New Testament.pdf/343|9]] · [[Page:1582 Rhemes New Testament.pdf/345|10]] · [[Page:1582 Rhemes New Testament.pdf/349|11]] · [[Page:1582 Rhemes New Testament.pdf/352|12]] · [[Page:1582 Rhemes New Testament.pdf/354|13]] · [[Page:1582 Rhemes New Testament.pdf/359|14]] · [[Page:1582 Rhemes New Testament.pdf/361|15]] · [[Page:1582 Rhemes New Testament.pdf/367|16]] · [[Page:1582 Rhemes New Testament.pdf/370|17]] · [[Page:1582 Rhemes New Testament.pdf/373|18]] · [[Page:1582 Rhemes New Testament.pdf/375|19]] · [[Page:1582 Rhemes New Testament.pdf/379|20]] · [[Page:1582 Rhemes New Testament.pdf/381|21]] · [[Page:1582 Rhemes New Testament.pdf/384|22]] · [[Page:1582 Rhemes New Testament.pdf/386|23]] · [[Page:1582 Rhemes New Testament.pdf/389|24]] · [[Page:1582 Rhemes New Testament.pdf/391|25]] · [[Page:1582 Rhemes New Testament.pdf/393|26]] · [[Page:1582 Rhemes New Testament.pdf/395|27]] · [[Page:1582 Rhemes New Testament.pdf/398|28]]}}
+* [[Page:1582 Rhemes New Testament.pdf/402|A Table of S. Peter]] {{smaller|(p. 374)}}
+* [[Page:1582 Rhemes New Testament.pdf/403|A Table of S. Pavl]] {{smaller|(p. 375)}}
+* [[Page:1582 Rhemes New Testament.pdf/404|Of the Other Apostles]] {{smaller|(p. 376)}}
 '''S. Paules Epistles'''
 * [[Page:1582 Rhemes New Testament.pdf/405|The Argument of the Epistles in General]] {{smaller|(p. 377)}}
-* [[Page:1582 Rhemes New Testament.pdf/407|Romanes]] {{smaller|(p. 379)}}
+* [[Page:1582 Rhemes New Testament.pdf/407|Romanes]] {{smaller|(p. 379; [[Bible (Douay-Rheims Original)/Romans|text]])}}
 *: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/410|1]] · [[Page:1582 Rhemes New Testament.pdf/413|2]] · [[Page:1582 Rhemes New Testament.pdf/416|3]] · [[Page:1582 Rhemes New Testament.pdf/419|4]] · [[Page:1582 Rhemes New Testament.pdf/421|5]] · [[Page:1582 Rhemes New Testament.pdf/423|6]] · [[Page:1582 Rhemes New Testament.pdf/425|7]] · [[Page:1582 Rhemes New Testament.pdf/428|8]] · [[Page:1582 Rhemes New Testament.pdf/431|9]] · [[Page:1582 Rhemes New Testament.pdf/435|10]] · [[Page:1582 Rhemes New Testament.pdf/437|11]] · [[Page:1582 Rhemes New Testament.pdf/440|12]] · [[Page:1582 Rhemes New Testament.pdf/442|13]] · [[Page:1582 Rhemes New Testament.pdf/444|14]] · [[Page:1582 Rhemes New Testament.pdf/447|15]] · [[Page:1582 Rhemes New Testament.pdf/449|16]]}}
-* [[Page:1582 Rhemes New Testament.pdf/452|1 Corinthians]] {{smaller|(p. 424)}}
-* [[Page:1582 Rhemes New Testament.pdf/496|2 Corinthians]] {{smaller|(p. 468)}}
-* [[Page:1582 Rhemes New Testament.pdf/522|Galatians]] {{smaller|(p. 494)}}
-* [[Page:1582 Rhemes New Testament.pdf/540|Ephesians]] {{smaller|(p. 512)}}
-* [[Page:1582 Rhemes New Testament.pdf/553|Philippians]] {{smaller|(p. 525)}}
-* [[Page:1582 Rhemes New Testament.pdf/563|Colossians]] {{smaller|(p. 535)}}
-* [[Page:1582 Rhemes New Testament.pdf/573|1 Thessalonians]] {{smaller|(p. 545)}}
-* [[Page:1582 Rhemes New Testament.pdf/580|2 Thessalonians]] {{smaller|(p. 552)}}
-* [[Page:1582 Rhemes New Testament.pdf/591|1 Timothee]] {{smaller|(p. 563)}}
-* [[Page:1582 Rhemes New Testament.pdf/613|2 Timothee]] {{smaller|(p. 585)}}
-* [[Page:1582 Rhemes New Testament.pdf/622|Titus]] {{smaller|(p. 594)}}
-* [[Page:1582 Rhemes New Testament.pdf/627|Philemon]] {{smaller|(p. 599)}}
-* [[Page:1582 Rhemes New Testament.pdf/629|Hebrevves]] {{smaller|(p. 601)}}
+* [[Page:1582 Rhemes New Testament.pdf/452|1 Corinthians]] {{smaller|(p. 424; [[Bible (Douay-Rheims Original)/1 Corinthians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/453|1]] · [[Page:1582 Rhemes New Testament.pdf/455|2]] · [[Page:1582 Rhemes New Testament.pdf/457|3]] · [[Page:1582 Rhemes New Testament.pdf/459|4]] · [[Page:1582 Rhemes New Testament.pdf/461|5]] · [[Page:1582 Rhemes New Testament.pdf/463|6]] · [[Page:1582 Rhemes New Testament.pdf/464|7]] · [[Page:1582 Rhemes New Testament.pdf/468|8]] · [[Page:1582 Rhemes New Testament.pdf/470|9]] · [[Page:1582 Rhemes New Testament.pdf/472|10]] · [[Page:1582 Rhemes New Testament.pdf/476|11]] · [[Page:1582 Rhemes New Testament.pdf/482|12]] · [[Page:1582 Rhemes New Testament.pdf/484|13]] · [[Page:1582 Rhemes New Testament.pdf/485|14]] · [[Page:1582 Rhemes New Testament.pdf/491|15]] · [[Page:1582 Rhemes New Testament.pdf/494|16]]}}
+* [[Page:1582 Rhemes New Testament.pdf/496|2 Corinthians]] {{smaller|(p. 468; [[Bible (Douay-Rheims Original)/2 Corinthians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/497|1]] · [[Page:1582 Rhemes New Testament.pdf/500|2]] · [[Page:1582 Rhemes New Testament.pdf/503|3]] · [[Page:1582 Rhemes New Testament.pdf/505|4]] · [[Page:1582 Rhemes New Testament.pdf/507|5]] · [[Page:1582 Rhemes New Testament.pdf/509|6]] · [[Page:1582 Rhemes New Testament.pdf/510|7]] · [[Page:1582 Rhemes New Testament.pdf/511|8]] · [[Page:1582 Rhemes New Testament.pdf/513|9]] · [[Page:1582 Rhemes New Testament.pdf/515|10]] · [[Page:1582 Rhemes New Testament.pdf/516|11]] · [[Page:1582 Rhemes New Testament.pdf/518|12]] · [[Page:1582 Rhemes New Testament.pdf/520|13]]}}
+* [[Page:1582 Rhemes New Testament.pdf/522|Galatians]] {{smaller|(p. 494; [[Bible (Douay-Rheims Original)/Galatians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/523|1]] · [[Page:1582 Rhemes New Testament.pdf/525|2]] · [[Page:1582 Rhemes New Testament.pdf/530|3]] · [[Page:1582 Rhemes New Testament.pdf/532|4]] · [[Page:1582 Rhemes New Testament.pdf/536|5]] · [[Page:1582 Rhemes New Testament.pdf/538|6]]}}
+* [[Page:1582 Rhemes New Testament.pdf/540|Ephesians]] {{smaller|(p. 512; [[Bible (Douay-Rheims Original)/Ephesians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/541|1]] · [[Page:1582 Rhemes New Testament.pdf/543|2]] · [[Page:1582 Rhemes New Testament.pdf/544|3]] · [[Page:1582 Rhemes New Testament.pdf/546|4]] · [[Page:1582 Rhemes New Testament.pdf/548|5]] · [[Page:1582 Rhemes New Testament.pdf/551|6]]}}
+* [[Page:1582 Rhemes New Testament.pdf/553|Philippians]] {{smaller|(p. 525; [[Bible (Douay-Rheims Original)/Philippians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/554|1]] · [[Page:1582 Rhemes New Testament.pdf/556|2]] · [[Page:1582 Rhemes New Testament.pdf/558|3]] · [[Page:1582 Rhemes New Testament.pdf/560|4]]}}
+* [[Page:1582 Rhemes New Testament.pdf/563|Colossians]] {{smaller|(p. 535; [[Bible (Douay-Rheims Original)/Colossians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/564|1]] · [[Page:1582 Rhemes New Testament.pdf/566|2]] · [[Page:1582 Rhemes New Testament.pdf/570|3]] · [[Page:1582 Rhemes New Testament.pdf/571|4]]}}
+* [[Page:1582 Rhemes New Testament.pdf/573|1 Thessalonians]] {{smaller|(p. 545; [[Bible (Douay-Rheims Original)/1 Thessalonians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/574|1]] · [[Page:1582 Rhemes New Testament.pdf/575|2]] · [[Page:1582 Rhemes New Testament.pdf/576|3]] · [[Page:1582 Rhemes New Testament.pdf/577|4]]}} · [[Page:1582 Rhemes New Testament.pdf/579|5]]
+* [[Page:1582 Rhemes New Testament.pdf/580|2 Thessalonians]] {{smaller|(p. 552; [[Bible (Douay-Rheims Original)/2 Thessalonians|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/581|1]] · [[Page:1582 Rhemes New Testament.pdf/582|2]] · [[Page:1582 Rhemes New Testament.pdf/588|3]]}}
+* [[Page:1582 Rhemes New Testament.pdf/591|1 Timothee]] {{smaller|(p. 563; [[Bible (Douay-Rheims Original)/1 Timothy|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/592|1]] · [[Page:1582 Rhemes New Testament.pdf/594|2]] · [[Page:1582 Rhemes New Testament.pdf/597|3]] · [[Page:1582 Rhemes New Testament.pdf/601|4]] · [[Page:1582 Rhemes New Testament.pdf/605|5]] · [[Page:1582 Rhemes New Testament.pdf/610|6]]}}
+* [[Page:1582 Rhemes New Testament.pdf/613|2 Timothee]] {{smaller|(p. 585; [[Bible (Douay-Rheims Original)/2 Timothy|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/614|1]] · [[Page:1582 Rhemes New Testament.pdf/616|2]] · [[Page:1582 Rhemes New Testament.pdf/618|3]] · [[Page:1582 Rhemes New Testament.pdf/620|4]]}}
+* [[Page:1582 Rhemes New Testament.pdf/622|Titus]] {{smaller|(p. 594; [[Bible (Douay-Rheims Original)/Titus|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/623|1]] · [[Page:1582 Rhemes New Testament.pdf/625|2]] · [[Page:1582 Rhemes New Testament.pdf/626|3]]}}
+* [[Page:1582 Rhemes New Testament.pdf/627|Philemon]] {{smaller|(p. 599; [[Bible (Douay-Rheims Original)/Philemon|text]])}}
+* [[Page:1582 Rhemes New Testament.pdf/629|Hebrevves]] {{smaller|(p. 601; [[Bible (Douay-Rheims Original)/Hebrews|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/631|1]] · [[Page:1582 Rhemes New Testament.pdf/632|2]] · [[Page:1582 Rhemes New Testament.pdf/633|3]] · [[Page:1582 Rhemes New Testament.pdf/634|4]] · [[Page:1582 Rhemes New Testament.pdf/636|5]] · [[Page:1582 Rhemes New Testament.pdf/639|6]] · [[Page:1582 Rhemes New Testament.pdf/641|7]] · [[Page:1582 Rhemes New Testament.pdf/646|8]] · [[Page:1582 Rhemes New Testament.pdf/648|9]] · [[Page:1582 Rhemes New Testament.pdf/653|10]] · [[Page:1582 Rhemes New Testament.pdf/658|11]] · [[Page:1582 Rhemes New Testament.pdf/661|12]] · [[Page:1582 Rhemes New Testament.pdf/664|13]]}}
 '''Catholike Epistles'''
-* [[Page:1582 Rhemes New Testament.pdf/668|Iames]] {{smaller|(p. 640)}}
-* [[Page:1582 Rhemes New Testament.pdf/682|1 Peter]] {{smaller|(p. 654)}}
-* [[Page:1582 Rhemes New Testament.pdf/694|2 Peter]] {{smaller|(p. 666)}}
-* [[Page:1582 Rhemes New Testament.pdf/702|1 Iohn]] {{smaller|(p. 674)}}
-* [[Page:1582 Rhemes New Testament.pdf/716|2 Iohn]] {{smaller|(p. 688)}}
-* [[Page:1582 Rhemes New Testament.pdf/718|3 Iohn]] {{smaller|(p. 690)}}
-* [[Page:1582 Rhemes New Testament.pdf/720|Iude]] {{smaller|(p. 692)}}
+* [[Page:1582 Rhemes New Testament.pdf/668|Iames]] {{smaller|(p. 640; [[Bible (Douay-Rheims Original)/James|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/669|1]] · [[Page:1582 Rhemes New Testament.pdf/671|2]] · [[Page:1582 Rhemes New Testament.pdf/675|3]] · [[Page:1582 Rhemes New Testament.pdf/676|4]] · [[Page:1582 Rhemes New Testament.pdf/678|5]]}}
+* [[Page:1582 Rhemes New Testament.pdf/682|1 Peter]] {{smaller|(p. 654; [[Bible (Douay-Rheims Original)/1 Peter|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/683|1]] · [[Page:1582 Rhemes New Testament.pdf/684|2]] · [[Page:1582 Rhemes New Testament.pdf/687|3]] · [[Page:1582 Rhemes New Testament.pdf/689|4]] · [[Page:1582 Rhemes New Testament.pdf/691|5]]}}
+* [[Page:1582 Rhemes New Testament.pdf/694|2 Peter]] {{smaller|(p. 666; [[Bible (Douay-Rheims Original)/2 Peter|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/695|1]] · [[Page:1582 Rhemes New Testament.pdf/697|2]] · [[Page:1582 Rhemes New Testament.pdf/699|3]]}}
+* [[Page:1582 Rhemes New Testament.pdf/702|1 Iohn]] {{smaller|(p. 674; [[Bible (Douay-Rheims Original)/1 John|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/703|1]] · [[Page:1582 Rhemes New Testament.pdf/704|2]] · [[Page:1582 Rhemes New Testament.pdf/708|3]] · [[Page:1582 Rhemes New Testament.pdf/710|4]] · [[Page:1582 Rhemes New Testament.pdf/713|5]]}}
+* [[Page:1582 Rhemes New Testament.pdf/716|2 Iohn]] {{smaller|(p. 688; [[Bible (Douay-Rheims Original)/2 John|text]])}}
+* [[Page:1582 Rhemes New Testament.pdf/718|3 Iohn]] {{smaller|(p. 690; [[Bible (Douay-Rheims Original)/3 John|text]])}}
+* [[Page:1582 Rhemes New Testament.pdf/720|Iude]] {{smaller|(p. 692; [[Bible (Douay-Rheims Original)/Jude|text]])}}
 '''Apocalypse'''
-* [[Page:1582 Rhemes New Testament.pdf/724|The Apocalypse of S. Iohn]] {{smaller|(p. 696)}}
+* [[Page:1582 Rhemes New Testament.pdf/724|The Apocalypse of S. Iohn]] {{smaller|(p. 696; [[Bible (Douay-Rheims Original)/Apocalypse|text]])}}
+*: {{smaller|Chapters: [[Page:1582 Rhemes New Testament.pdf/726|1]] · [[Page:1582 Rhemes New Testament.pdf/729|2]] · [[Page:1582 Rhemes New Testament.pdf/732|3]] · [[Page:1582 Rhemes New Testament.pdf/734|4]] · [[Page:1582 Rhemes New Testament.pdf/736|5]] · [[Page:1582 Rhemes New Testament.pdf/737|6]] · [[Page:1582 Rhemes New Testament.pdf/740|7]] · [[Page:1582 Rhemes New Testament.pdf/741|8]] · [[Page:1582 Rhemes New Testament.pdf/743|9]] · [[Page:1582 Rhemes New Testament.pdf/744|10]] · [[Page:1582 Rhemes New Testament.pdf/745|11]] · [[Page:1582 Rhemes New Testament.pdf/747|12]] · [[Page:1582 Rhemes New Testament.pdf/749|13]] · [[Page:1582 Rhemes New Testament.pdf/752|14]] · [[Page:1582 Rhemes New Testament.pdf/754|15]] · [[Page:1582 Rhemes New Testament.pdf/755|16]] · [[Page:1582 Rhemes New Testament.pdf/757|17]] · [[Page:1582 Rhemes New Testament.pdf/760|18]] · [[Page:1582 Rhemes New Testament.pdf/762|19]] · [[Page:1582 Rhemes New Testament.pdf/766|20]] · [[Page:1582 Rhemes New Testament.pdf/769|21]] · [[Page:1582 Rhemes New Testament.pdf/771|22]]}}
 '''Tables'''
 * [[Page:1582 Rhemes New Testament.pdf/774|A Table of the Epistles and Gospels]]
 * [[Page:1582 Rhemes New Testament.pdf/777|An Ample and Particular Table (of Controversies)]]
 * [[Page:1582 Rhemes New Testament.pdf/799|The Explication of Certaine Wordes]]
 * [[Page:1582 Rhemes New Testament.pdf/800|The Faultes Corrected]]
 {{div col end}}
-{{smaller|First edition of the Rheims New Testament (STC 2884, ESTC S102491, Herbert 177). Translated from the Latin Vulgate by Gregory Martin; annotations and chapter arguments by Richard Bristow; revised by William Allen. Printed by John Fogny at Rhemes, 1582. Thomas Worthington is also credited with assisting. Scan: [[iarchive:nevvtestamentofi00mart|Internet Archive]].}}
+{{smaller|First edition of the Rheims New Testament (STC 2884, ESTC S102491, Herbert 177). Translated from the Latin Vulgate by Gregory Martin; annotations and chapter arguments by Richard Bristow; revised by William Allen. Printed by John Fogny at Rhemes, 1582. Thomas Worthington is also credited with assisting. Scan: [[iarchive:nevvtestamentofi00mart|Internet Archive]]. See [[Index talk:1582 Rhemes New Testament.pdf#Transcription and formatting guidelines|the talk page]] for transcription and formatting guidelines.}}
 |Width=
 |Header=
 |Footer=
 |wikipedia=Douay–Rheims Bible
 |commons=File:1582 Rhemes New Testament.pdf
-|wikidata=Q142234272
 |portal=The Bible
 |tmplver=
 }}
