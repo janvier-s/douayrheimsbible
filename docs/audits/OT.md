@@ -2,28 +2,7 @@
 
 The one living queue for the Old Testament: everything still open, by volume. Close an item by deleting it in the commit that settles it (put the commit or ledger id in the message). Finished reports are in [`docs/archive/audits/`](../archive/audits); the NT has its own queue, [NT.md](NT.md).
 
-Reviewed against the print on 2026-12-18. Page links go to the Wikisource page. Working files named `~/facsimiles/...` are outside the repo.
-
-## Owner questions
-
-| Where | Question |
-|---|---|
-| 1 Paralipomenon 6:28 | The print looks like "Vaſleni" (ſ + l) at low resolution; the data has "Vaſſeni" (Vulgate), A11777 "Vaſteni". Keep or change? Crop: `~/facsimiles/push-2026-12-18/e1.jpg`. |
-| Esther 10–16, pages [1072](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1072)–[1079](https://en.wikisource.org/wiki/Page:1609_Doway_Old_Testament.pdf/1079) | The print has lettered references A–M in the outer margin; the data has none of the letters, and lacks the B, D and M references ("chap. 1. v. 1.", "ch. 3. v. 1.", "chap. 9. v. 1."). Add them to the pages, and how? Evidence below. |
-| Baruch 6:53 | The print has "can not do nothing"; `odr` reads "can do nothing". Does that stand? |
-| 2 Machabees 3:1, 3:5, 6:10, 6:11, 6:18, 7:1 | The print's inline numbers are left out of the modern text. Keep it so? |
-| Prayer of Manasses | The print runs it as one paragraph; the data's 15 verses are kept. Right? |
-
-Esther, what the print has in the outer margin (wiki page: notes; crops `~/facsimiles/push-2026-12-18/margins-1.jpg`, `margins-2.jpg`; report `report.txt` beside them):
-
-- 1072: "A"; "The Greke of the 72. Interpreters."; "Except the 72."
-- 1073: "* B chap. 1. v. 1.", "C", "* D ch. 3. v. 1.", "* ch. 3. v. 3."
-- 1074: "E", "* F ch. 3. v. 14.", "ch. 4. v. 17.", "* Except the 72.", "G"
-- 1075: no letters
-- 1076: "G" (again), "* H ch. 13. v. 8."
-- 1077: "I", "* K ch. 5. v. 2."
-- 1078: "L" (no "* L ch. 16" seen), "∷ ch. 13. v. 3.", "∷ Ch. 13. v. 6."
-- 1079: "* M chap. 9. v. 1."
+Reviewed against the print on 2026-12-18 (owner questions and Vol. 2 tail items closed 2026-12-25). Page links go to the Wikisource page. Working files named `~/facsimiles/...` are outside the repo.
 
 ## Vol. 1 (1609): Genesis to Job
 
@@ -37,7 +16,7 @@ Book status: [BOOKS.md](../../wikisource/1609-douai-ot-vol1/BOOKS.md).
 
 ## Vol. 2 (1610): Psalms to 4 Esdras
 
-All pages 3–1129 are posted and transcluded on Wikisource (2026-12-20); 582 pages are regenerated locally (`status: changed`, including 24 back-matter pages with `[…]` gaps filled) and ready to repost. Book status: [BOOKS.md](../../wikisource/1610-douai-ot-vol2/BOOKS.md); method: [PLAYBOOK.md](../../wikisource/1610-douai-ot-vol2/PLAYBOOK.md).
+All pages 3–1129 are posted and transcluded on Wikisource (587 updated pages reposted 2026-12-26; 0 local pages pending). Book status: [BOOKS.md](../../wikisource/1610-douai-ot-vol2/BOOKS.md); method: [PLAYBOOK.md](../../wikisource/1610-douai-ot-vol2/PLAYBOOK.md).
 
 ### XML gaps
 
@@ -65,7 +44,6 @@ All pages 3–1129 are posted and transcluded on Wikisource (2026-12-20); 582 pa
 
 - **Isaias 32:1:** the second printed mark of the note falls across a page break.
 - **Adopted foreign page `331.wiki`:** retains 1 `W-modern-j` (`''Jerc.'' 1.`) to avoid overwriting another editor's Wikisource page; the underlying data fix (`Iere. 1.`) is in `ecclesiastes.jsonl`.
-- **Remaining minor unchecked items:** 5 margin-note garble rows (`lam 4:3` `diſ-ſtreſſe`, `ezech 23` `halitation`, `ezech 29` `nerer`, `osee 5:8` `vvare`, `2-mac 15:15` `vvare`). The other 60+ scan-checked garble words are settled in `A11777.xml` and `odr-original`.
 
 ### Website (`odr`) only
 

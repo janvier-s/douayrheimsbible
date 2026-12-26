@@ -10,7 +10,6 @@ How A16049.xml marks a star: `<note n="*">` means the margin note itself starts 
 
 | Where | Question |
 |---|---|
-| 1 Cor 14 | The site-only article in `chapters[13].articles[0]` ("More ample declaration", modern text) now duplicates annotation 14:27, which has its 24 margin notes. Keep it or drop it? |
 | Ornaments | 19 ornament files for Commons (initials, a headpiece, a tailpiece; in `~/facsimiles/ornaments-1582-nt/commons`). Only Hebrews has `ornaments: true` in `books.json`. Upload them, or leave ornaments off? |
 
 ## 2. Unsettled words
