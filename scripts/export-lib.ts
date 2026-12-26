@@ -7,7 +7,19 @@
 // marker tag ever appears inside a note body, so the apparatus is exactly two
 // levels deep and every pass here is flat.
 
-export type TagName = 'i' | 'na' | 'mn' | 'cr' | 'sc' | 'alt' | 'br' | 'col-left' | 'col-right';
+import { ORIGINAL_SPELLING } from './export-spelling.js';
+
+export type TagName =
+	| 'i'
+	| 'na'
+	| 'mn'
+	| 'cr'
+	| 'sc'
+	| 'alt'
+	| 'br'
+	| 'col-left'
+	| 'col-right'
+	| 'sup';
 
 /** Which kind of text is being read. Decides both the legal tags and the array
  *  a marker resolves against, so it is always passed explicitly. */
@@ -35,7 +47,11 @@ const VOID_TAGS: ReadonlySet<TagName> = new Set<TagName>(['br']);
 export const TAGS_BY_BLOCK: Record<BlockKind, ReadonlySet<TagName>> = {
 	verse: new Set<TagName>(['i', 'na', 'cr', 'sc', 'alt']),
 	summary: new Set<TagName>(['i', 'na', 'sc']),
-	prose: new Set<TagName>(['i', 'mn', 'sc', 'br', 'col-left', 'col-right'])
+	prose: new Set<TagName>(
+		ORIGINAL_SPELLING
+			? ['i', 'mn', 'sc', 'br', 'col-left', 'col-right', 'sup']
+			: ['i', 'mn', 'sc', 'br', 'col-left', 'col-right']
+	)
 };
 
 const TAG_RE = /<(\/?)([a-zA-Z][a-zA-Z0-9-]*)>/g;
@@ -306,8 +322,21 @@ export const KNOWN_UNBALANCED: ReadonlySet<string> = new Set();
  */
 export const KNOWN_DUPLICATE_VERSE: ReadonlySet<string> = new Set<string>();
 
+/** Original-spelling print-apparatus markers/notes absent from modern `odr`. */
+export const KNOWN_ORIGINAL_UNBOUND: ReadonlySet<string> = new Set(['esther 1 summary marker 1']);
+
+export const KNOWN_ORIGINAL_UNREFERENCED: ReadonlySet<string> = new Set([
+	'deuteronomy ann 30:11 note ◦',
+	'esther 11:1 note 3',
+	'esther 12:6 note 3',
+	'esther 13:7 note 2',
+	'esther 13:7 note 3',
+	'matthew ann 16:18[2] note undefined',
+	'romans 1 summary note 1'
+]);
+
 /**
- * Fail on any irregularity that is not one of the 28 recorded above.
+ * Fail on any irregularity that is not one of the recorded pins above.
  *
  * The list is data rather than a tolerance rule on purpose. A rule that simply
  * skipped unbindable markers would absorb the next defect in silence; an exact
@@ -315,13 +344,17 @@ export const KNOWN_DUPLICATE_VERSE: ReadonlySet<string> = new Set<string>();
  */
 export function assertOnlyKnownDefects(result: BindResult, notes: NoteLike[], ref: string): void {
 	for (const token of result.unbound) {
-		if (!KNOWN_UNBOUND.has(`${ref} marker ${token}`)) {
+		const entry = `${ref} marker ${token}`;
+		if (!KNOWN_UNBOUND.has(entry) && !(ORIGINAL_SPELLING && KNOWN_ORIGINAL_UNBOUND.has(entry))) {
 			throw new ExportError(ref, `marker ${token} binds to no note`);
 		}
 	}
 	for (const i of result.unreferenced) {
 		const entry = `${ref} note ${noteKey(notes[i])}`;
-		if (!KNOWN_UNREFERENCED.has(entry)) {
+		if (
+			!KNOWN_UNREFERENCED.has(entry) &&
+			!(ORIGINAL_SPELLING && KNOWN_ORIGINAL_UNREFERENCED.has(entry))
+		) {
 			throw new ExportError(ref, `unreferenced note ${noteKey(notes[i])}`);
 		}
 	}
