@@ -6,9 +6,11 @@ filter: 'star' (ours * / OCR none, the default), 'all'.
 """
 import json, sys
 from pathlib import Path
+
+from . import paths
 from PIL import Image, ImageDraw
 
-IMG = Path.home() / 'facsimiles/sancta'
+IMG = paths.FACSIMILES / 'sancta'
 
 
 def main(argv=None):

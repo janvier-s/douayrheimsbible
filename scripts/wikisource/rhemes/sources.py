@@ -12,10 +12,10 @@ import functools, hashlib, json, os, re
 
 from . import paths, volume
 
-SCAN = Path.home() / 'facsimiles/ocr-2026-11-12/sancta-scan'
-IMG = Path.home() / 'facsimiles/sancta'
+SCAN = paths.FACSIMILES / 'ocr-2026-11-12/sancta-scan'
+IMG = paths.FACSIMILES / 'sancta'
 # Per-page Transkribus OCR written by transkribus.py (same TSV layout, page frame).
-TK = Path.home() / 'facsimiles/transkribus/pages'
+TK = paths.FACSIMILES / 'transkribus/pages'
 
 
 def xml_path():
@@ -339,7 +339,7 @@ def book_pages(book, source=None):
     if (source or os.environ.get('WS_OCR', 'tesseract')) == 'transkribus':
         return transkribus_pages(book)
     if (source or os.environ.get('WS_OCR')) == 'kraken':  # written by rhemes/kraken_tsv.py
-        return transkribus_pages(book, Path.home() / 'facsimiles/kraken-spike/ot2/tsv', wide_edge=True)
+        return transkribus_pages(book, paths.FACSIMILES / 'kraken-spike/ot2/tsv', wide_edge=True)
     pages = []
     for ch, n, tsv, txt, also in scan_pages(book):
         words = read_tsv(tsv)

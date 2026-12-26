@@ -8,9 +8,8 @@ Reviewed against the print on 2026-12-18 (owner questions and Vol. 2 tail items 
 
 Book status: [BOOKS.md](../../wikisource/1609-douai-ot-vol1/BOOKS.md).
 
-- **Not posted:** 137 of the 1,135 pages differ from the last posted text (`status: changed`). Posting stays with the owner. `rh.py status` over-counts (1,066) because `live_base` in `volume.json` is stale.
+- **All 1,135 pages posted on Wikisource** (2026-12-26).
 - **ſh:** 165 words are still unreadable and 6 readings conflict, mostly boxes that miss the word. A re-box pilot on Vol. 2 found about no changes, so low value.
-- **Article and argument notes, left after the rebuild from A11777** (`fa710523`): 1 Esdras arg:0/n1 final stop; 3 Kings n57 ſcriptures/Scriptures; Esther Melito/Melite; Genesis 12:art0/n1 "years"; Genesis arg:0/n10 ":" or "."; Job arg:0/n1; Josue arg:0/n4 books/booke; Tobias arg:0/n2 chap. 13 or 12.
 - **Argument italics:** the Genesis Arguments are on frozen front pages and were not checked for the inversion seen in Tobias and Judith. Exodus to 2 Esdras were checked (`20c7f435`).
 - **Not checked:** catchwords and running heads beyond what lint checks; annotation titles beyond the word alignment.
 
@@ -23,7 +22,6 @@ All pages 3–1129 are posted and transcluded on Wikisource (587 updated pages r
 `rh.py xml-gaps status` (2026-12-25): 12 gap tokens open, 0 unexplained. All 16 front-matter (pp. 5–13) and 56 back-matter (pp. 1078–1124) XML gaps are filled from the 1610 scans (`ff2a36c`).
 
 - **Explained:** Psalms 4 and 4 Esdras 4 (EEBO duplicate page images, no lost text), Ecclesiasticus 2 (pp. 416 and 418, cut off at the scan edge), Jeremie 1 (p. 581, blurred), Ezechiel 1 (p. 709 "See ●. 39.": absent from the margin in both Wikisource `709.jpg` and IA copy `holiebiblefaithf00mart`, `cffc8f62d`).
-- **Lower-confidence reads, for a later look:** "ſo cerly" (p. 816), "1 contended" (p. 951), "Patriarc." (c or e), "Gods" (faint s), "1. Not leaue" (p. 36; the print has "1.").
 
 ### ſh & note-digits
 

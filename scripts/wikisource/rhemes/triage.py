@@ -335,8 +335,8 @@ def page_status(parts, row):
     return 'live-other', 0
 
 
-TK = Path.home() / 'facsimiles/transkribus/pages'
-SCAN = Path.home() / 'facsimiles/ocr-2026-11-12/sancta-scan'
+TK = paths.FACSIMILES / 'transkribus/pages'
+SCAN = paths.FACSIMILES / 'ocr-2026-11-12/sancta-scan'
 
 
 def ocr_key(s):

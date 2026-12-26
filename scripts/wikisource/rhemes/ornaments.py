@@ -24,7 +24,7 @@ from scipy import ndimage as ndi
 
 from . import paths
 
-SCANS = Path.home() / 'facsimiles/sancta'
+SCANS = paths.FACSIMILES / 'sancta'
 REPO = paths.REPO
 DATA = REPO / 'static/data/odr-original'
 NT = ['matthew', 'mark', 'luke', 'john', 'acts', 'romans', '1-corinthians', '2-corinthians',
@@ -90,7 +90,7 @@ def classify(b, W, H, last_page):
     return None
 
 
-OCR = Path.home() / 'facsimiles/ocr-2026-11-12/sancta-scan'
+OCR = paths.FACSIMILES / 'ocr-2026-11-12/sancta-scan'
 
 
 def norm(s):

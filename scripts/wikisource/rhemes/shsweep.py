@@ -158,7 +158,7 @@ def r_value(gray, box, word: str, i: int) -> float | None:
 # ---------------------------------------------------------------- volume plumbing
 
 def work_dir(opt: str | None) -> Path:
-    return Path(opt).expanduser() if opt else Path.home() / 'facsimiles/sh-sweep' / paths.WS.name
+    return Path(opt).expanduser() if opt else paths.FACSIMILES / 'sh-sweep' / paths.WS.name
 
 
 def print_year() -> str:
@@ -179,7 +179,7 @@ def page_image(book: str, pid: str) -> Path | None:
     cands += [O.TK / book / f'{pid}.jpg', O.TK / f'{book}-argument' / f'{pid}.jpg']
     if '/' in pid:
         ch, n = pid.split('/', 1)
-        cands.append(Path.home() / 'facsimiles/sancta' / book / ch / 'hires' / f'{n}.jpg')
+        cands.append(paths.FACSIMILES / 'sancta' / book / ch / 'hires' / f'{n}.jpg')
     return next((f for f in cands if f.exists()), None)
 
 

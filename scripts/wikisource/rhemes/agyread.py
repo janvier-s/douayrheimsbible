@@ -25,7 +25,7 @@ from . import fixes, paths, sources as O
 from .ocrdiff import key as fold, word_boxes
 from .transkribus import PAGE_W
 
-CACHE = Path.home() / 'facsimiles/agy-cache'
+CACHE = paths.FACSIMILES / 'agy-cache'
 BATCH = 30
 BAND = (0.25, 0.95)  # the part of a Transkribus box that holds its line (checked on John pdf244)
 RECONCILE = paths.RECONCILE

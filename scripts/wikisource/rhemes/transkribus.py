@@ -25,11 +25,13 @@ Usage: python3 -I scripts/wikisource/rh.py ocr-split <strip_dir> <xml_dir> [out_
   e.g. transkribus.py ~/facsimiles/transkribus/mark/h30k ~/facsimiles/transkribus/mark/OCR
 """
 from pathlib import Path
+
+from . import paths
 import json, re, sys
 import xml.etree.ElementTree as ET
 
 PAGE_H, PAGE_W = 2710, 1897
-OUT_DEFAULT = Path.home() / 'facsimiles/transkribus/pages'
+OUT_DEFAULT = paths.FACSIMILES / 'transkribus/pages'
 # (strip book, page id) -> role. Arguments get '<book>-argument' so book_pages skips them.
 ROLE_OVERRIDES = {('mark', '16/3'): 'luke-argument', ('mark', 'argument/pdf114'): 'mark-argument',
                   **{('b', f'pdf{p}'): '2-corinthians' for p in range(497, 503)},

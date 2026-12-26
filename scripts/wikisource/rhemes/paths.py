@@ -8,6 +8,18 @@ HERE = REPO / 'scripts/wikisource'
 RH = HERE / 'rh.py'
 
 
+def facsimiles_dir() -> Path:
+    """Resolve the facsimiles root (RHEMES_FACSIMILES env var, else ~/Data/21.03-facsimiles or ~/facsimiles)."""
+    env = os.environ.get('RHEMES_FACSIMILES')
+    if env:
+        return Path(env).expanduser()
+    moved = Path.home() / 'Data/21.03-facsimiles'
+    return moved if moved.exists() else Path.home() / 'facsimiles'
+
+
+FACSIMILES = facsimiles_dir()
+
+
 def volume_dir(name: str | None = None) -> Path:
     """Resolve the active volume directory (RHEMES_VOLUME env var, default wikisource/1582-rhemes-nt)."""
     v = name or os.environ.get('RHEMES_VOLUME') or 'wikisource/1582-rhemes-nt'

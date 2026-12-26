@@ -19,10 +19,12 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from . import paths
+
 REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO / 'scripts/wikisource'))
 from rhemes import psalter  # noqa: E402
-ALTO = Path.home() / 'facsimiles/kraken-spike/ot2/alto'
+ALTO = paths.FACSIMILES / 'kraken-spike/ot2/alto'
 OUT = REPO / 'wikisource/1610-douai-ot-vol2/commentary.json'
 N = 6          # letters per gram
 BIN = 25       # letters per vote bin

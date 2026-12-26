@@ -1,9 +1,9 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||1005}}</noinclude><section begin="prayer-of-manasses-intro" />{{c|{{|''The prayer of Mana{{ls}}{{ls}}es, vvith the {{ls}}econd & third''}}}}
-{{c|{{|''Bookes of E{{ls}}dras, extant in mo{{ls}}t Latin and vulgare''}}}}
-{{c|{{|''Bibles, are here placed after al the Canonical bookes,''}}}}
-{{c|{{|''of the old Te{{ls}}tament: becau{{ls}}e they are not receiued''}}}}
-{{c|{{|''into the Canon of Diuine Scriptures''}}}}
-{{c|{{|''by the Catholique Church.''}}}}
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||1005}}</noinclude><section begin="prayer-of-manasses-intro" />{{c|''The prayer of Mana{{ls}}{{ls}}es, vvith the {{ls}}econd & third''}}
+{{c|''Bookes of E{{ls}}dras, extant in mo{{ls}}t Latin and vulgare''}}
+{{c|''Bibles, are here placed after al the Canonical bookes,''}}
+{{c|''of the old Te{{ls}}tament: becau{{ls}}e they are not receiued''}}
+{{c|''into the Canon of Diuine Scriptures''}}
+{{c|''by the Catholique Church.''}}
 {{c|{{x-larger|THE PRAYER OF MANASSES}}}}
 {{c|{{larger|KING OF IVDA, WHEN HE}}}}
 {{c|{{larger|WAS HELD CAPTIVE IN BABYLON.}}}}

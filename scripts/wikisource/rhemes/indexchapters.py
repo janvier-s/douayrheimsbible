@@ -53,7 +53,8 @@ def rebuild(text, pdf, books, pages, names):
     for i, line in enumerate(lines):
         m = re.match(r"'''(.+?)'''", line)
         if m:
-            k = m[1].lower().replace(' ', '-')
+            label = re.sub(r'\[\[[^|\]]+\|([^\]]+)\]\]', r'\1', m[1])
+            k = label.lower().replace(' ', '-')
             cur = ALIAS.get(k, k)
             continue
         if 'Chapters:' not in line or cur not in books:

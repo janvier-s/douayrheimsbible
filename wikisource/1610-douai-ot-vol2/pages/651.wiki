@@ -1,5 +1,5 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|||651}}</noinclude><section begin="lamentations-ch1" />{{c|{{x-larger|THE THRENES,}}}}
-{{c|{{|that is to {{ls}}ay,}}}}
+{{c|that is to {{ls}}ay,}}
 {{c|{{xx-larger|THE LAMENTATIONS}}}}
 {{c|{{x-larger|OF IEREMIE THE PROPHET.}}}}
 

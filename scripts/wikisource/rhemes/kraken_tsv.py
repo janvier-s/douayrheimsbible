@@ -13,9 +13,11 @@ import struct
 import sys
 from pathlib import Path
 
-ALTO = Path.home() / 'facsimiles/kraken-spike/ot2/alto'
-SPLIT = Path.home() / 'facsimiles/transkribus-ot/pages'
-OUT = Path.home() / 'facsimiles/kraken-spike/ot2/tsv'
+from . import paths
+
+ALTO = paths.FACSIMILES / 'kraken-spike/ot2/alto'
+SPLIT = paths.FACSIMILES / 'transkribus-ot/pages'
+OUT = paths.FACSIMILES / 'kraken-spike/ot2/tsv'
 HEAD = 'level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n'
 
 

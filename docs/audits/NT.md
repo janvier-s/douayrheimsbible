@@ -14,8 +14,7 @@ How A16049.xml marks a star: `<note n="*">` means the margin note itself starts 
 
 ## 2. Unsettled words
 
-- **w/vv, 10 rows** where the crop missed the word: Acts 5:15 ſhadovv, Romans 5:20 new, Romans 9:10 who, 1 Cor 6:7 vvas, 1 Thes 1:6 vvithout, Hebrews 7:12 vnlawful, Hebrews 11:33 working, Apocalypse 3:16 lukewarme, Apocalypse 2:6 Who, Galatians 1:18 notwithſtanding.
-- **`ocr-open` rows with no XML reading:** 191 from Acts to the Apocalypse (`~/facsimiles/push-2026-12-18/ocr2-open.tsv`; mostly OCR word noise) and 62 in the Gospels (rows in `~/facsimiles/nt-review-2026-12/ocr-open.tsv`).
+- **`ocr-open` rows with no XML reading:** 123 open rows from Acts to the Apocalypse (`~/facsimiles/push-2026-12-18/ocr2-open.tsv`; mostly OCR noise) and Gospels rows (`~/facsimiles/nt-review-2026-12/ocr-open.tsv`). All 10 previously missed-crop `w/vv` rows were scan-verified and settled (2026-12-26).
 
 ## 3. Kept as printed (verse numbering)
 
@@ -30,17 +29,11 @@ The 1582 verse division differs from Challoner's; `odr-original` follows the pri
 
 ## 5. Small items
 
-- **Luke 11:15** note 2 is set as a lectionary note; not confirmed on the scan (page 198).
-- **Matthew 1:7** "2 Par. 3, 10" (`source: sancta`) is not printed on the page.
 - **Generator:** an Argument note that begins `<i>*` rather than `*` gets no `*` in the text (`rhemes/generate.py`, intro notes without `star`); `star_text` already allows for the italic.
 
-## 6. Not posted
+## 6. Wikisource status
 
-257 of the 800 pages in `wikisource/1582-rhemes-nt/manifest.json` are `changed` (the page differs from the last posted text). Posting stays with the owner (`rh.py post`).
-
-`rh.py status` over-counts (765 here) because `live_base` in `volume.json` still points at a November commit that no longer equals live; the statuses were set from the posted-text `sha1` instead.
-
-**Scan paths (tooling, all volumes):** the scripts in `scripts/wikisource/rhemes/` (`sources.py`, `cropsheet.py`, `ornaments.py`, `kraken_tsv.py`, `commentary.py`, `agyread.py`) hard-code `Path.home() / 'facsimiles/…'`. That folder moved to `~/Data/21.03-facsimiles` on 2026-12-13; a symlink `~/facsimiles` → `~/Data/21.03-facsimiles` was restored on 2026-12-18 so the generator runs. Move the paths to one constant (or an environment variable) pointing at the new home, then remove the symlink.
+All 800 pages in `wikisource/1582-rhemes-nt/manifest.json` are posted on Wikisource (`0` local pages differ from posted `sha1`). `paths.FACSIMILES` centralizes the scan directory (honoring `RHEMES_FACSIMILES`, defaulting to `~/Data/21.03-facsimiles`).
 
 ## 7. ODR site data: older questions (2026-11, not re-checked)
 

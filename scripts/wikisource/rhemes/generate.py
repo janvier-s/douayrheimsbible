@@ -625,7 +625,7 @@ def trailing_argument(prev_book, data_dir, run=None):
         i = nt.index(before + full) + len(before) + len(full)
         clean = full.replace('ſ', 's')
         carried = f'{{{{hwe|{to_ls(sfx)}|{to_ls(full)}|title={clean}}}}}' + nt[i:]
-    head = '{{rule|80%}}\n\n' + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in ta['lines'])
+    head = '{{rule|80%}}\n\n' + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' if size else f'{{{{c|{line}}}}}' for size, line in ta['lines'])
     return head, first, rest, carried
 
 
@@ -721,7 +721,7 @@ def build_stream(book, ann, run=None, openings=True):
         if ch == 1:
             hp = ornaments.get('headpiece', {}).get(book_name)
             if cfg.title_lines is not None:
-                title_wiki = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in cfg.title_lines)
+                title_wiki = '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' if size else f'{{{{c|{line}}}}}' for size, line in cfg.title_lines)
             elif book_name == 'acts':
                 ch_note = (chap.get('summary_notes') or [{}])[0].get('text', '')
                 title_wiki = '{{MOUTER|' + finish(ch_note, run=run) + '}}\n{{c|{{xx-larger|THE ACTES OF THE}}}}\n{{c|{{x-larger|APOSTLES.}}}}'
@@ -1085,7 +1085,7 @@ def build_stream(book, ann, run=None, openings=True):
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'SECOND EPISTLE OF S. PAVL'), ('larger', 'TO TIMOTHEE.')]
             else:
                 lines = [('x-larger', 'THE ARGVMENT OF THE'), ('larger', 'EPISTLE OF S. PAVL'), ('larger', 'TO TITVS.')]
-        head = ('{{rule|80%}}\n\n' if book_name in ('judges', 'ruth', '1-kings', '2-kings') else '') + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' for size, line in lines)
+        head = ('{{rule|80%}}\n\n' if book_name in ('judges', 'ruth', '1-kings', '2-kings') else '') + '\n'.join(f'{{{{c|{{{{{size}|{line}}}}}}}}}' if size else f'{{{{c|{line}}}}}' for size, line in lines)
         notes = iter(n['text'] for n in intro.get('notes', []))
         def mark(m):
             t = next(notes)
