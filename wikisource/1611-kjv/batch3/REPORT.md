@@ -1,4 +1,4 @@
-# KJV 1611 Wikisource — batch 3 (posted 2026-11-22)
+# KJV 1611 Wikisource: batch 3 (posted 2026-11-22)
 
 ## How these were found
 

@@ -1,4 +1,4 @@
-# KJV 1611 Wikisource — Philemon pilot (posted 2026-11-22)
+# KJV 1611 Wikisource: Philemon pilot (posted 2026-11-22)
 
 ## What this is
 
@@ -6,8 +6,8 @@ Scan-backed corrections to the two existing `Page:` pages that carry Philemon
 in the [Bible (King James Version, 1611)](<https://en.wikisource.org/wiki/Bible_(King_James_Version,_1611)>)
 edition:
 
-- `Page:BibleKJV1611-024.pdf/19` — posted as [rev 16482015](https://en.wikisource.org/w/index.php?title=Page:BibleKJV1611-024.pdf/19&oldid=16482015)
-- `Page:BibleKJV1611-024.pdf/20` — posted as [rev 16482016](https://en.wikisource.org/w/index.php?title=Page:BibleKJV1611-024.pdf/20&oldid=16482016)
+- `Page:BibleKJV1611-024.pdf/19`: posted as [rev 16482015](https://en.wikisource.org/w/index.php?title=Page:BibleKJV1611-024.pdf/19&oldid=16482015)
+- `Page:BibleKJV1611-024.pdf/20`: posted as [rev 16482016](https://en.wikisource.org/w/index.php?title=Page:BibleKJV1611-024.pdf/20&oldid=16482016)
 
 Both edits were made under the `Sokonok@douayrheims` account with the summary
 "Proofread: correct 11 scan-backed transcription errors in Philemon (1611 KJV)".
@@ -35,7 +35,7 @@ npx tsx scripts/kjv1611/build.ts --evidence=$HOME/facsimiles/kjv-1611/long-s-evi
 Genesis 1 was collated against the two local 1611 scan pages and needed **no data
 change**. The `voyd,` / `voyd;` question at 1:2 was left alone: the local scan OCR and
 the site transcription read a comma, while the Wikisource proofread page reads a
-semicolon — not clear-cut enough for a silent fix.
+semicolon: not clear-cut enough for a silent fix.
 
 Note: kingjamesbibleonline.org hosts Philemon's local scan as
 `Philemon-Chapter-1-1-Hebrews.webp` and it covers only verses 19–25; verses 1–18 were
@@ -44,7 +44,7 @@ checked against the site's Original-1611 text and the scan-backed Wikisource tra
 ## Inputs
 
 1. **Local verse text:** `static/data/kjv-1611/philemon.json` (1 chapter, 25 verses).
-2. **Local sidenotes:** `static/data/kjv-notes-1611/philemon/1.json` does not exist —
+2. **Local sidenotes:** `static/data/kjv-notes-1611/philemon/1.json` does not exist;
    the Original-1611 site has no sidenotes for Philemon, and the scan shows none.
    The sidenote sidecar will be used for books that do have them.
 3. **Scans:** pages 19–20 of `File:BibleKJV1611-024.pdf`, fetched at 1280px and
@@ -80,7 +80,7 @@ checked against the site's Original-1611 text and the scan-backed Wikisource tra
   left for a human proofread against the scan.
 - The existing `{{smaller|thee ought}}` scope in v18 (our data marks only `thee`).
 - The Hebrews material after `<section end="philemon" />` on page 20, including
-  its `Christ` in the chapter summary — outside this pilot's scope.
+  its `Christ` in the chapter summary: outside this pilot's scope.
 - Page 19's `⁊` for the local text's `&` (the print glyph is `⁊`) and the
   `{{dropinitial|P|image=…}}` rendering of the pilcrow initial.
 

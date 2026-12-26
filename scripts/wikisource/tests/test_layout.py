@@ -60,9 +60,31 @@ def test_every_shim_target_exists():
         assert importlib.util.find_spec(SHIM_TARGET.search(p.read_text()).group(1)), p.name
 
 
+DELETED_SCRIPTS = (
+    'backfill_front_xml.py',
+    'backfill_matthew_xml.py',
+    'backfill_mark_xml.py',
+    'backfill_luke_xml.py',
+    'backfill_john_xml.py',
+    'fix_microfilm_duplicates.py',
+    'apply_wordfixes.py',
+    'fix_john_argument.py',
+    'fix_john_argument2.py',
+    'fix_john_argument3.py',
+    'apply_longs_pages.py',
+    'fix_live.py',
+    'remove_verse_daggers.py',
+    'build_matthew_replacements.py',
+    'audit_all_267.py',
+    'audit_all_front.py',
+    'publish.py',
+    'check_live_linter.py',
+    'update_ot_index.py',
+)
+
+
 def test_docs_name_no_deleted_script():
-    deleted = re.findall(r'`scripts/wikisource/(\w+\.py)`', (REPO / 'docs/archive/scripts.md').read_text())
-    assert len(deleted) == 19
+    assert len(DELETED_SCRIPTS) == 19
     for doc in LIVE_DOCS:
         text = doc.read_text()
-        assert [d for d in deleted if d in text] == [], doc
+        assert [d for d in DELETED_SCRIPTS if d in text] == [], doc

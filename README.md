@@ -7,7 +7,7 @@ The Original Douay-Rheims Bible online: the first complete English Catholic Bibl
   - [Index:1609 Doway Old Testament.pdf](https://en.wikisource.org/wiki/Index:1609_Doway_Old_Testament.pdf) (Vol. 1: Genesis–Job)
   - [Index:1610 Douai Old Testament.pdf](https://en.wikisource.org/wiki/Index:1610_Douai_Old_Testament.pdf) (Vol. 2: Psalms–2 Machabees & Apocrypha)
   - [Index:1582 Rhemes New Testament.pdf](https://en.wikisource.org/wiki/Index:1582_Rhemes_New_Testament.pdf) (Vol. 3: Matthew–Apocalypse)
-- **Open dataset (CC0 — JSON, USFM, EPUB, OSIS, DOCX, HTML, SQLite):** [janvier-s/original-douay-rheims](https://github.com/janvier-s/original-douay-rheims)
+- **Open dataset (CC0: JSON, USFM, EPUB, OSIS, DOCX, HTML, SQLite):** [janvier-s/original-douay-rheims](https://github.com/janvier-s/original-douay-rheims)
 - **TEI XML companion repos:** [original-douay-rheims-ot](https://github.com/janvier-s/original-douay-rheims-ot) (`A11777.xml`) · [original-douay-rheims-nt](https://github.com/janvier-s/original-douay-rheims-nt) (`A16049.xml`)
 
 ## What lives in this repo

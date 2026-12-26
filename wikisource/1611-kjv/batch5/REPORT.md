@@ -1,4 +1,4 @@
-# KJV 1611 Wikisource — batch 5 (posted 2026-11-22)
+# KJV 1611 Wikisource: batch 5 (posted 2026-11-22)
 
 A final pass over the remaining word-level triage diffs, checked against the
 same 1920–300 DPI scan OCR used for batches 3 and 4. These are the remaining

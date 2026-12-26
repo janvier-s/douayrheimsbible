@@ -1,4 +1,4 @@
-# KJV 1611 Wikisource — supplied-word italics (posted 2026-11-22)
+# KJV 1611 Wikisource: supplied-word italics (posted 2026-11-22)
 
 ## What this is
 
@@ -39,11 +39,11 @@ The `.wiki` files are exact proposed replacements, based on **current live**
 wikitext (not the stale triage cache), each differing from its base only by the
 insertions above. Base revisions:
 
-- `Page-BibleKJV1611-011.pdf-59.wiki` — rev 16482048
-- `Page-BibleKJV1611-021.pdf-55.wiki` — rev 13152429
-- `Page-BibleKJV1611-024.pdf-19.wiki` — rev 16482015
-- `Page-BibleKJV1611-024.pdf-20.wiki` — rev 16482051
-- `Page-BibleKJV1611-024.pdf-4.wiki` — rev 16482052
+- `Page-BibleKJV1611-011.pdf-59.wiki`: rev 16482048
+- `Page-BibleKJV1611-021.pdf-55.wiki`: rev 13152429
+- `Page-BibleKJV1611-024.pdf-19.wiki`: rev 16482015
+- `Page-BibleKJV1611-024.pdf-20.wiki`: rev 16482051
+- `Page-BibleKJV1611-024.pdf-4.wiki`: rev 16482052
 
 ## Posted
 

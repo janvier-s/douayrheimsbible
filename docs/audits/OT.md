@@ -1,6 +1,6 @@
 # 1609–1610 Douay Old Testament: open work
 
-The one living queue for the Old Testament: everything still open, by volume. Close an item by deleting it in the commit that settles it (put the commit or ledger id in the message). Finished reports are in [`docs/archive/audits/`](../archive/audits); the NT has its own queue, [NT.md](NT.md).
+The one living queue for the Old Testament: everything still open, by volume. Close an item by deleting it in the commit that settles it (put the commit or ledger id in the message). Finished reports are archived under `~/Data/11.01-douayrheimsbible/archive/audits/`; the NT has its own queue, [NT.md](NT.md).
 
 Reviewed against the print on 2026-12-18 (owner questions and Vol. 2 tail items closed 2026-12-25). Page links go to the Wikisource page. Working files named `~/facsimiles/...` are outside the repo.
 

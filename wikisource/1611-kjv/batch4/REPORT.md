@@ -1,4 +1,4 @@
-# KJV 1611 Wikisource — batch 4 (posted 2026-11-22)
+# KJV 1611 Wikisource: batch 4 (posted 2026-11-22)
 
 ## How these were found
 
@@ -34,10 +34,10 @@ are the raw OCR strings.
 
 ## Deliberately excluded
 
-- `Philiſtim` (10:14) — scan reads `Jbiultim` (single i); live is correct, local data is not.
-- `Up`/`Vp` (19:14, 44:4) — scan reads `bp` (v→b), so live `Vp` is correct.
-- `lacke` (18:28) — live reads correctly in the verse; the `{{smaller|lack}}` is a supplied word.
-- `giue`/`giuen` (13:15, 15:3, 15:7) — live already has the 1611 spelling; local data is modernised there.
+- `Philiſtim` (10:14): scan reads `Jbiultim` (single i); live is correct, local data is not.
+- `Up`/`Vp` (19:14, 44:4): scan reads `bp` (v→b), so live `Vp` is correct.
+- `lacke` (18:28): live reads correctly in the verse; the `{{smaller|lack}}` is a supplied word.
+- `giue`/`giuen` (13:15, 15:3, 15:7): live already has the 1611 spelling; local data is modernised there.
 - `whome`/`whom`-style variants without scan support, all `ǁ`/dropinitial artifacts, and the Esther/Wisedome/hebrewes sections (incomparable or mis-mapped).
 
 ## Drafts

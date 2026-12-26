@@ -1,6 +1,6 @@
 # 1582 Rhemes New Testament: open work
 
-The one living queue for the New Testament: everything still open. Close an item by deleting it in the commit that settles it (put the commit or ledger id in the message). Book status is in [BOOKS.md](../../wikisource/1582-rhemes-nt/BOOKS.md); finished reports are in [`docs/archive/audits/`](../archive/audits); the OT has its own queue, [OT.md](OT.md).
+The one living queue for the New Testament: everything still open. Close an item by deleting it in the commit that settles it (put the commit or ledger id in the message). Book status is in [BOOKS.md](../../wikisource/1582-rhemes-nt/BOOKS.md); finished reports are archived under `~/Data/11.01-douayrheimsbible/archive/audits/`; the OT has its own queue, [OT.md](OT.md).
 
 Reviewed against the print on 2026-12-18. Working files named `~/facsimiles/...` are outside the repo.
 
@@ -38,5 +38,5 @@ All 800 pages in `wikisource/1582-rhemes-nt/manifest.json` are posted on Wikisou
 ## 7. ODR site data: older questions (2026-11, not re-checked)
 
 - **Mark 16:18 gloss:** not located in the print.
-- **14 lectionary notes** whose saints or dates are not in the print margin at that verse: perhaps another edition's lectionary, or a page not read. The list is in [`odr-scan-apply-audit.md`](../archive/audits/odr-scan-apply-audit.md).
+- **14 lectionary notes** whose saints or dates are not in the print margin at that verse: perhaps another edition's lectionary, or a page not read. The list is archived in `~/Data/11.01-douayrheimsbible/archive/audits/odr-scan-apply-audit.md`.
 - **Possessives** in original-spelling notes whose print form needs the scan (saints' days such as `S. Matthew's eue`, and `enemy's`, `fool's`), mostly in the Gospels.

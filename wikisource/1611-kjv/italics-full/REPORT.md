@@ -1,11 +1,11 @@
-# KJV 1611 Wikisource — full italics sweep (posted 2026-11-22)
+# KJV 1611 Wikisource: full italics sweep (posted 2026-11-22)
 
 ## Method
 
 Every one of the 150 `Page:BibleKJV1611-*.pdf/*` wikitext files was matched
 verse-by-verse against `static/data/kjv-1611/*.json` (long-s and `⁊`/`&`
 normalised). For each local `<i>…</i>` span, the corresponding live words were
-located by token alignment and wrapped in `{{smaller|…}}` — the convention the
+located by token alignment and wrapped in `{{smaller|…}}`: the convention the
 1611 Wikisource edition already uses for supplied words. Words already wrapped
 were skipped. Multi-word spans are wrapped word-by-word, which renders the same.
 

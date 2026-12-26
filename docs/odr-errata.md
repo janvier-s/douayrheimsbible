@@ -2,7 +2,7 @@
 
 Page readings: Gemini 3.8 Flash first pass, Gemini 4 Argon (High) second pass on the 137 pages read in the earlier session, Argon (High) on the 50 pages Flash missed, plus manual image checks. Peters (DRO_OT_1/2, DRO_NT text layer) used as a third, flagging-only witness.
 
-## Applied to the modern text (odr) — print has the word, odr lacked it
+## Applied to the modern text (odr): print has the word, odr lacked it
 | Ref | Change |
 |---|---|
 | Luke 15:30 | "that thy son, this that hath devoured" (word order per print) |
@@ -24,9 +24,9 @@ Page readings: Gemini 3.8 Flash first pass, Gemini 4 Argon (High) second pass on
 | Jer 47:6 | "Get thee into thy scabbard" |
 | Job 9:2 | "man can not be justified" (was "is not justified"; print "can not be") |
 | Exodus 16:15 | "one to an other" (lemma span for the catchword shifted +3) |
-| Job 3:24 | "waters, so my roaring" (print ſo; both texts had "to") — found via Peters |
-| 3 Kings 7:20 | "pillars above" (print aboue; both texts had "about") — found via Peters |
-| Mark 14:9 | "a memory of her" (print "memorie of her"; both texts had "for her") — found via Peters |
+| Job 3:24 | "waters, so my roaring" (print ſo; both texts had "to"), found via Peters |
+| 3 Kings 7:20 | "pillars above" (print aboue; both texts had "about"), found via Peters |
+| Mark 14:9 | "a memory of her" (print "memorie of her"; both texts had "for her"), found via Peters |
 
 ## Applied to odr-original (transcription)
 - 1 Par 5:18 "halſe" → "halfe"; Job 4:5 "faynred" → "faynted" (page images).
@@ -192,6 +192,6 @@ Commits c9bed0b9 and 6cd4e12d. odr-original Matthew was checked against the 1582
 ## Open
 - Verse-boundary shifts between print and odr (same clause sits in the neighbouring verse): 1 Kings 4:4/5, 1 Mac 16:9/10, 1 Par 9:8/9,
   2 Mac 3:6/7, 2 Mac 6:21/22, Josue 11:8/9, Josue 13:17/18, 4 Esd 13:31/32, Acts 5:22/23, Apoc 21:10/11, Dan 3:91/92, Jer 34:15/16, Judges 2:16/17, Mark 10:48/49,
-  Ps 77:5/6, 82:12/13, 107:9/10, 108:21/22, 124:1/2, Wisdom 10:12 — to be handled with the verse-count mismatches.
+  Ps 77:5/6, 82:12/13, 107:9/10, 108:21/22, 124:1/2, Wisdom 10:12 (to be handled with the verse-count mismatches).
 
 **Deut 30 annotation (Nov 16 2026):** the print (p. 459, Argon) sets verses 15 and 19 inside the verse-11 annotation ("…God him ſelf anſwereth: 15. That he hath ſet before thee…"), not as entries of their own. odr and odr-original now both have annotations for verses 6 and 11 only; odr-original's "Free-will." margin note moved onto verse 11, and the two orphan catchword spans were rebuilt.

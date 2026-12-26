@@ -1,4 +1,4 @@
-# KJV 1611 — supplied-word correction (Genesis 1)
+# KJV 1611: supplied-word correction (Genesis 1)
 
 ## Target
 
