@@ -1,7 +1,3 @@
-/* Index:1610 Douai Old Testament.pdf/styles.css: the 1609 Index rules (owner OK 2026-12-06).
-   Post it with the first generated Vol. 2 pages: it restyles every page of this Index,
-   including the ones other editors made in the {{verseline}} layout. */
-
 * {
 	font-family: Junicode; /* So we get paleo forms working */
 }
@@ -22,7 +18,7 @@ p {
 .wst-verse-float sup {
 	/* a little more space before the text (owner 2026-12-01) */
 	margin-right: 0.6em;
-	/* the print sets verse numbers on the line at full size, not raised (owner 2026-12-01; as on the 1582 Index) */
+	/* the print sets verse numbers on the line, not raised (owner 2026-11-30) */
 	vertical-align: baseline;
 	font-size: inherit;
 	line-height: inherit;
@@ -39,22 +35,23 @@ p {
 .wst-outside2 {
 	clear: right;
 	/* {{outside R}} sets width:8em and margin-right:-9em inline; 11em wide (fewer lines, so fewer notes
-	   pushed below their line by the one above), 3em from the text */
+	   pushed below their line by the one above), 3em from the text. As on the 1609 Index. */
 	width: 11em !important;
 	margin-right: -14em !important;
 }
 
 /* A new paragraph is indented, as in the print. Not the first paragraph of a Page: page (it continues
-   the page before), the paragraph right after an image (a headpiece, then a drop initial: "Nos infrascripti"; in the main namespace an empty span comes between), the paragraph right after centred text (a chapter's drop-initial paragraph, after
-   its summary; in the main namespace an empty span or a {{nop}} may come between), centred text or
-   margin notes. The first annotation after its heading (.dro-annot-head, rh.py generate) is indented,
-   as printed. */
+   the page before), the paragraph right after an image (a headpiece, then a drop initial: "Nos infrascripti"; in the main namespace an empty span comes between), the paragraph right after a hanging-indent heading (the Preface, "The holy Bible long since translated": the same, with a span between in the main namespace), the paragraph right after centred text (a chapter's first verse, after its summary;
+   in the main namespace an empty span or a {{nop}} may come between), centred text or margin notes.
+   The first annotation after its heading (.dro-annot-head, rh.py generate) is indented, as printed. */
 p {
 	text-indent: 1.5em;
 }
 p:first-of-type,
 figure + p,
 figure + span + p,
+.wst-hanging-indent + p,
+.wst-hanging-indent + span + p,
 .wst-center + p,
 .wst-center + span + p,
 .wst-center + .wst-nop + p,
@@ -75,12 +72,12 @@ figure + span + p,
 	text-indent: 1.5em;
 }
 
-/* A chapter's summary (.dro-summary, rh.py generate): justified, the first line at the margin and the
-   others indented, as printed; its rest on the next page (.dro-summary-cont) at the indent. */
+/* A chapter's summary (.dro-summary, rh.py generate): justified, the first line indented and the
+   others further, as printed; its rest on the next page (.dro-summary-cont) at the further indent. */
 .wst-center.dro-summary,
 .wst-center.dro-summary p {
 	text-align: justify !important;
-	padding-left: 1.5em;
+	padding-left: 3em;
 	text-indent: -1.5em !important;
 }
 .wst-center.dro-summary p {
@@ -91,16 +88,15 @@ figure + span + p,
 	text-indent: 0 !important;
 }
 
-/* A drop initial is exactly two lines high, line spacing included: the text is set at a
-   line height of 1.6 (Vector's), and the initial's box at 2 x 1.6em with line-height 1. */
+/* A drop initial is exactly two lines high, line spacing included: the text is set at a line
+   height of 1.6 (Vector's), and the initial's box at 2 x 1.6em with line-height 1. As on the 1609
+   Index, until the print's ornamented initials are uploaded. */
 p {
 	line-height: 1.6;
 }
 p .dropinitial .dropinitial-mid .dropinitial-initial {
-	/* the owner's values, set on the wiki 2026-12-02 */
-	font-size: 3.3em;
-	line-height: 0.9;
-	margin-bottom: -17px;
-	position: relative;
-	bottom: -7px;
+	font-size: 3.2em;
+	line-height: 1;
+	/* 1px under: 51.2px is not a whole layout unit, and rounding up would let the float catch a third line */
+	margin-bottom: -1px;
 }
