@@ -227,8 +227,7 @@ describe('balanceInline', () => {
 	});
 
 	it('is only applied to enumerated refs', () => {
-		expect(KNOWN_UNBALANCED.has('daniel ann 12:7')).toBe(true);
-		expect(KNOWN_UNBALANCED.size).toBe(1);
+		expect(KNOWN_UNBALANCED.size).toBe(0);
 	});
 });
 

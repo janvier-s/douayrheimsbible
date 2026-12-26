@@ -283,16 +283,15 @@ export const KNOWN_UNREFERENCED: ReadonlySet<string> = new Set([
 ]);
 
 /**
- * The one annotation whose inline formatting does not balance inside a single
- * note. Daniel 12:7 opens <i> on its list of Fathers in note 3 and closes it in
- * note 4 — one italic run the printed source spread across two footnotes, which
- * a string-per-note shape cannot represent. Rendered independently, note 3 has
- * an unclosed tag and note 4 an orphaned closer.
+ * Annotations whose inline formatting does not balance inside a single note.
+ * Now empty.
  *
- * Listed rather than repaired: static/data/odr/ is hand-maintained and this
- * export only reads it.
+ * It held `daniel ann 12:7` until 2026-12-25, when note 3 closed `</i>` and
+ * note 4 opened `<i>` in both `odr/` and `odr-original/` (ledger entries
+ * `daniel-12-7a1-mn3-close-italic`, `daniel-12-7a1-mn4-open-italic`). The set
+ * stays as the mechanism so any future unbalanced note fails loudly.
  */
-export const KNOWN_UNBALANCED: ReadonlySet<string> = new Set(['daniel ann 12:7']);
+export const KNOWN_UNBALANCED: ReadonlySet<string> = new Set();
 
 /**
  * Chapters that number two different entries the same. Now empty.
