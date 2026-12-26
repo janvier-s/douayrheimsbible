@@ -12,7 +12,7 @@
 
 <section end="2-corinthians-ch3" /><section begin="2-corinthians-ch4" />{{c|{{larger|{{sc|{{Chapter|4|Chap. IIII.}}}}}}}}
 
-{{c|class=dro-summary|1=''That according as {{ls}}o glorious a mini{{ls}}terie requireth, he liueth and preacheth {{ls}}incerely.'' 7 ''the vvhich glorie his Aduer{{ls}}aries can not count vaine, con{{ls}}idering his per{{ls}}ecutions, becau{{ls}}e per{{ls}}ecution is to Gods glorie, and to our humilitie and hope, and meritorious of increa{{ls}}e of grace in this life, and of mo{{ls}}t glorious bodies and {{ls}}oules afterward.''}}
+{{c|class=dro-summary|1=''That according as {{ls}}o glorious a mini{{ls}}terie requireth, he liueth and preacheth {{ls}}incerely.'' 7 ''the vvhich glorie his Aduer{{ls}}aries can not count vaine, con{{ls}}idering his per{{ls}}ecutions, becau{{ls}}e per{{ls}}ecution is to Gods glorie, and to our humilitie and hope, and meritorious of increa{{ls}}e of grace in this life, and of mo{{ls}}t glorious bodies and {{ls}}oules aftervvard.''}}
 
 {{verse|chapter=4|verse=1|align=float}}{{dropinitial|T}}HERFORE hauing this mini{{ls}}tration: according as vve haue obteined mercie, vve faile not, {{verse|chapter=4|verse=2|align=float}}† but vve renounce the {{ls}}ecrete things of di{{ls}}hone{{ls}}tie, not walking in craftines, nor {{sup|‖}} adulterating the vvord of God, but in manife{{ls}}tation of the truth commending our {{ls}}elues to euery con{{ls}}cience of men<section end="2-corinthians-ch4" /><noinclude>{{continues|before}}
 {{sidenotes end}}</noinclude>

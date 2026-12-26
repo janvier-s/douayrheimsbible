@@ -61,6 +61,10 @@ def override_mismatches(ov, old):
             # Luke 172/196/200 and Romans 418 catchwords updated after moving ANNOTATIONS/CHAP. to N+1 (2026-11-27)
             fixed = {('luke', 172), ('luke', 196), ('luke', 200), ('romans', 418)}
             ok = all(k in new and (new[k] == v or k in fixed) for k, v in was.items())
+        elif n == 'SPLIT_WORDS':
+            # Mark 5:42 crosses pp. 127 and 128. The second page opens with a single w.
+            expected = {**was, ('mark', 127): ('forth', 'with', 'forthwith')}
+            ok = all(new.get(k) == v for k, v in expected.items())
         else:
             ok = all(k in new and new[k] == v for k, v in was.items())
         if not ok:

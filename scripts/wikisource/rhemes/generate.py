@@ -14,7 +14,7 @@ from pathlib import Path
 
 from .sources import book_pages
 from . import align as alignmod, config, pagebreaks, paths, psalter, sources, text, volume
-from .overrides import (ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
+from .overrides import (ANN_NUMBERS, ARGUMENT_LETTERS, ARGUMENT_TITLES, ARGUMENT_BREAKS, ARGUMENT_SPLIT, INNER_ARGUMENT_NOTES, SUMMARY_STARS,
                         SIDE_SC, PAREN_TITLES, OUTER_NOTES, INNER_NOTES, STAR_NOTES, NOTE_MARKS, NOTE_MARK_KEEP, CREND_AT, CATCHWORDS, SPLIT_WORDS,
                         SPLIT_NOTES, CARRIED_NOTES, SPLIT_SUMMARIES, SHIFT_OK, TRAILING_ARGUMENTS, ARGUMENT_ON_TITLE_PAGE, TRAILING_OPENINGS, TITLE_INTROS, UNMARKED_VERSES, FORCE_MERGE, NOTE_PARAGRAPHS, END_MATTERS, SC_MIXED,
                         CROSS_PAGE_MERGE, ANNOT_IN_VERSE)
@@ -1472,7 +1472,8 @@ def render_annotation(a, ch=None, ai=None, run=None):
         return (pre + ltr + ' ' if ltr else pre) + mn(m)
     text = re.sub(r'(?:(^|[\s(>])([a-d])\s+)?(<mn>[^<]*</mn>)\s*', mn_with_letter, text)
     close = ')' if (book_name, ch, ai) in PAREN_TITLES else ']'
-    return f"{before}''{a['verse']}. {a['title']}''{close} {text}"
+    num = ANN_NUMBERS.get((book_name, ch, ai), a['verse'])
+    return f"{before}''{num}. {a['title']}''{close} {text}"
 
 
 MARKDIFF = alignmod.MARKDIFF

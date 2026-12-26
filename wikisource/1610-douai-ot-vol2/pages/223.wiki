@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|223}}</noinclude>{{verse|chapter=118|verse=57|align=float}}† My {{sup|∷}} portion o Lord, I {{ls}}ayd to keepe thy law.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|223}}</noinclude>{{verse|chapter=118|verse=57|align=float}}† My {{sup|∷}} portion ô Lord, I {{ls}}ayd to keepe thy law.
 
 {{sup|∷}} The Prophet procedeth {{ls}}peaking in the per{{ls}}on of the iu{{ls}}t tending to perfection, and {{ls}}aying: This is my happie choi{{ls}}e, that I de{{ls}}ire no other enheritance, nor po{{ls}}{{ls}}e{{ls}}{{ls}}ion, but to kepe Gods Lavv.
 
@@ -26,7 +26,7 @@
 
 {{sup|∷}} A great benefite, and a {{ls}}ingular con{{ls}}olation, that al true liuing members of Chri{{ls}}t, are partakers of al the prayers, good workes, and merites, of the whole Church militant and triumphant. VVhich in our Crede is called, The Communion of Sainctes.
 
-{{verse|chapter=118|verse=64|align=float}}† The {{sup|∷}} earth o Lord is ful of thy mercie: {{sup|∷}} teach me thy iu{{ls}}tifications.
+{{verse|chapter=118|verse=64|align=float}}† The {{sup|∷}} earth ô Lord is ful of thy mercie: {{sup|∷}} teach me thy iu{{ls}}tifications.
 
 {{sup|∷}} So great is the mercie of God, extended, communicated, and multiplied in the whole earth: {{sup|∷}} In{{ls}}truct me, and direct me therfore o God, that I may lerne and ob{{ls}}erue thy law, and {{ls}}o be iu{{ls}}tified, and made participant of {{ls}}o great mercie.
 

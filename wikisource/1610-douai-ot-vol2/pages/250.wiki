@@ -32,6 +32,6 @@
 
 <section end="psalms-ch137" /><section begin="psalms-ch138" />{{outside L|{{sc|God's}} {{ls}}pecial prouidence of his {{ls}}eruantes.}}{{c|{{larger|{{sc|{{Chapter|138|Psalme CXXXVIII.}}}}}}}}
 
-{{c|class=dro-summary|1=''Gods knowlege,'' 7. ''and pre{{ls}}ence (''10. ''without the helpe, or hinderance anie thing) extendeth to al thinges, times, and places.'' 17. ''he geueth exceeding great honour to his {{ls}}ainctes,'' 20. ''the wicked, as enimies to God are iu{{ls}}tly hated,'' 23. ''the iu{{ls}}t pray for Gods perpetual direction.''}}
+{{c|class=dro-summary|1=''Gods knowlege,'' 7. ''and pre{{ls}}ence (''10. ''without the helpe, or hinderance anie thing) extendeth to al thinges, times, and places.'' 17. ''he geueth exceding great honour to his {{ls}}ainctes,'' 20. ''the wicked, as enimies to God are iu{{ls}}tly hated,'' 23. ''the iu{{ls}}t pray for Gods perpetual direction.''}}
 {{nop}}<section end="psalms-ch138" /><noinclude>{{continues|Vnto}}
 {{sidenotes end}}</noinclude>

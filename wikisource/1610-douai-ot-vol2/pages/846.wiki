@@ -4,5 +4,5 @@
 
 {{c|class=dro-summary|1=''By their great iniu{{ls}}tice,'' 7. ''notwith{{ls}}tanding their vaine pre{{ls}}umption of Gods mercie; wherto he is in dede mo{{ls}}t prone,'' 8. ''the I{{ls}}raelites through their exce{{ls}}{{ls}}iue rapine, prouoke God to punish them.'' 12. ''yet when Chri{{ls}}t shal come {{ls}}ome Iewes wil {{ls}}erue him; and manie more in the end of the world.''}}
 
-{{verse|chapter=2|verse=1|align=float}}{{outside L|∷ By the figure ''Liptote'', that is here called vnprofitable, vvhich is in dede extreme hurtful, & hath nothing profitable in it.}}{{dropinitial|W}}O {{sc|to}} you which thinke that is {{sup|∷}} vnprofitable, and worke euil in your beds: in the morning light<section end="micheas-ch2" /><noinclude>{{continues|they}}
+{{verse|chapter=2|verse=1|align=float}}{{outside L|∷ By the figure ''Liptote'', that is here called vnprofitable, vvhich is in dede extreme hurtful, & hath nothing profitable in it.}}{{dropinitial|W}}O {{sc|to}} you which thinke that is {{sup|∷}} vnpofitable, and worke euil in your beds: in the morning light<section end="micheas-ch2" /><noinclude>{{continues|they}}
 {{sidenotes end}}</noinclude>

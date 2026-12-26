@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|246|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch134" />{{outside L|{{sc|God's}} perfection and goodne{{ls}}s.}}{{c|{{larger|{{sc|{{Chapter|134|Psalme CXXXIIII.}}}}}}}}
 
-{{c|class=dro-summary|1=''God who only is omnipotent, and fountaine of al goodnes, is of al to be prai{{ls}}ed,'' 3. ''He is the {{ls}}pecial protector of his elected people.'' 15. ''Contrariwi{{ls}}e fal{{ls}}e goddes are impotent, vaine, and can not helpe tho{{ls}}e that {{ls}}erue them.'' 19. ''Only the Church doth rightly prai{{ls}}e him.''}}
+{{c|class=dro-summary|1=''God who only is omnipotent, and fountaine of al goodnes, is of al to be prai{{ls}}ed,'' 8. ''He is the {{ls}}pecial protector of his elected people.'' 15. ''Contrariwi{{ls}}e fal{{ls}}e goddes are impotent, vaine, and can not helpe tho{{ls}}e that {{ls}}erue them.'' 19. ''Only the Church doth rightly prai{{ls}}e him.''}}
 
 {{verse|chapter=134|verse=1|align=float}}† Allelu ia.
 
@@ -12,7 +12,7 @@
 
 {{verse|chapter=134|verse=4|align=float}}† Becau{{ls}}e our Lord {{sup|∷}} {{outside L|∷ he hath adopted vs his children.}} hath cho{{ls}}en Iacob to him{{ls}}elf, I{{ls}}rael for his owne po{{ls}}{{ls}}e{{ls}}{{ls}}ion.
 
-{{verse|chapter=134|verse=5|align=float}}† Becau{{ls}}e I haue knowne that our Lord is {{sup|∷}} {{outside L|∷ he is omnipotent, as appeareth by his vvorkes, here and el{{ls}}vvhere recited: and manie wayes knovvne to the vvorld.}} great, and our God aboue al goddes.
+{{verse|chapter=134|verse=5|align=float}}† Becau{{ls}}e I haue knowne that onr Lord is {{sup|∷}} {{outside L|∷ he is omnipotent, as appeareth by his vvorkes, here and el{{ls}}vvhere recited: and manie wayes knovvne to the vvorld.}} great, and our God aboue al goddes.
 
 {{verse|chapter=134|verse=6|align=float}}† Al thinges what{{ls}}oeuer our Lord would he hath done, in heauen, in earth, in the {{ls}}ea, and in al the depthes.
 
@@ -20,9 +20,9 @@
 
 {{verse|chapter=134|verse=8|align=float}}† who {{ls}}troke the fir{{ls}}t begotten of Ægypt from man euen to bea{{ls}}t.
 
-{{verse|chapter=134|verse=9|align=float}}† He {{ls}}ent forth {{ls}}ignes, and wonders in the middes of thee ô Ægypt: vpon Pharao, and vpon al his {{ls}}eruantes.{{outside R|''Exo.'' 11.}}
+{{verse|chapter=134|verse=9|align=float}}† He {{ls}}end forth {{ls}}ignes, and wonders in the middes of thee ô Ægypt: vpon Pharao, and vpon al his {{ls}}eruantes.{{outside R|''Exo.'' 11.}}
 
-{{verse|chapter=134|verse=10|align=float}}† Who {{ls}}troke manie nations: and {{ls}}lew {{ls}}trong kinges:
+{{verse|chapter=134|verse=10|align=float}}† Who {{ls}}troke manie nations: and {{ls}}lew {{ls}}tronge kinges:
 
 {{verse|chapter=134|verse=11|align=float}}† Sehon the king of the Amorrheites, & Og the king of Ba{{ls}}an, and al the kingdomes of Chanaan.{{outside R|''Io{{ls}}.'' 12. ''Num.'' 21. ''Io{{ls}}.'' 13.}}
 

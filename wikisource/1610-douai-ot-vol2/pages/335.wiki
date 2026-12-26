@@ -5,7 +5,7 @@
 
 {{c|{{larger|{{sc|{{Chapter|1|Chap. I.}}}}}}}}
 
-{{verse|chapter=1|verse=1|align=float}}{{dropinitial|L}}E{{sc|t}} {{sup|∷}} {{outside R|∷ The Church of the old te{{ls}}tament de{{ls}}ireth Chri{{ls}}ts coming in flesh: and the Chri{{ls}}tian Church prayeth for his coming in glorie.}} him ki{{ls}}{{ls}}e me with the ki{{ls}}{{ls}}e of his mouth: becau{{ls}}e thy bre{{ls}}tes are better then wine,
+{{verse|chapter=1|verse=1|align=float}}{{dropinitial|L}}E{{sc|t}} {{sup|∷}} {{outside R|∷ The Church of the old te{{ls}}tament de{{ls}}ireth Chri{{ls}}ts coming in fle{{ls}}h: and the Chri{{ls}}tian Church prayeth for his coming in glorie.}} him ki{{ls}}{{ls}}e me with the ki{{ls}}{{ls}}e of his mouth: becau{{ls}}e thy bre{{ls}}tes are better then wine,
 
 {{verse|chapter=1|verse=2|align=float}}† {{ls}}melling fragrantly of the be{{ls}}t ointments. Oile powred out is thy name: therfore haue yongmaydes loued thee.
 

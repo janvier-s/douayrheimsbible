@@ -4,5 +4,5 @@
 
 {{c|class=dro-summary|1=''The Chaldees shal de{{ls}}troy the temple.'' 3. ''But the tenne tribes shal first be caried into captiuitie,'' 6. ''for worshiping the image of a calf.''}}
 
-{{verse|chapter=8|verse=1|align=float}}{{dropinitial|I}}N thy throte let there be a trumpet as an eagle vpon {{sup|∷}} {{outside R|∷ The temple al{{ls}}o in Ieru{{ls}}alem (though not {{ls}}o {{ls}}owne) {{ls}}hal be de{{ls}}troyed.}} the hou{{ls}}e of the Lord: for that they haue tran{{ls}}gre{{ls}}{{ls}}ed my<section end="osee-ch8" /><noinclude>{{continues|couenant,}}
+{{verse|chapter=8|verse=1|align=float}}{{dropinitial|I}}N thy throte let there be a trumpet as an eagle vpon {{sup|∷}} {{outside R|∷ The temple al{{ls}}o in Ieru{{ls}}alem (though not {{ls}}o {{ls}}owne) {{ls}}hal be de{{ls}}troyed.}} the hou{{ls}}e of the Lord: for that they haue trangre{{ls}}{{ls}}ed my<section end="osee-ch8" /><noinclude>{{continues|couenant,}}
 {{sidenotes end}}</noinclude>

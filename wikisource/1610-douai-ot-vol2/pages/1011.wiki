@@ -2,7 +2,7 @@
 
 <section end="3-esdras-ch2" /><section begin="3-esdras-ch3" />{{c|{{larger|{{sc|{{Chapter|3|Chap. III.}}}}}}}}
 
-{{c|class=dro-summary|1=''After a {{ls}}olemne {{ls}}upper made to al the court, and chief princes, king Darius {{ls}}leeping:'' 4. ''three e{{ls}}quires of the bodie keeping watch, propo{{ls}}ed the que{{ls}}tion:'' 10. ''Whether wine, or a King, or women, or the truth doth excel?'' 17. ''The fir{{ls}}t pray{{ls}}eth wine.''}}
+{{c|class=dro-summary|1=''After a {{ls}}olemne {{ls}}upper made to al the court, and chief princes, king Darius {{ls}}leeping:'' 4. ''three e{{ls}}quires of the bodie keeping watch, propo{{ls}}ed the que{{ls}}tion:'' 10. ''Whether wine, or a King, or wemen, or the truth doth excel?'' 17. ''The fir{{ls}}t pray{{ls}}eth wine.''}}
 
 {{verse|chapter=3|verse=1|align=float}}{{dropinitial|K}}I{{sc|ng}} Darius made a great {{ls}}upper to al his dome{{ls}}tical {{ls}}eruantes, and to al the magi{{ls}}trates of Media and Per{{ls}}ia, {{verse|chapter=3|verse=2|align=float}}† and to al that were purple, and to the prætors, and con{{ls}}uls, and {{hws|liue|liuetenantes|title=liuetenantes}}<section end="3-esdras-ch3" /><noinclude>{{continues|tenantes}}
 {{sidenotes end}}</noinclude>

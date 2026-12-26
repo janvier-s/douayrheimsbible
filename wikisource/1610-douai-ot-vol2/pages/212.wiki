@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|212|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch117" />{{outside L|{{sc|Chri{{ls}}t}} beneficial My{{ls}}teries are celebrated by his Church.}}{{c|{{larger|{{sc|{{Chapter|117|Psalme CXVII.}}}}}}}}
 
-{{c|class=dro-summary|1=''Faithful people collected in the Church of Chri{{ls}}t, exhorte each other to render thankes to God, for their deliuerie from {{ls}}piritual and temporal tribulations.'' 16. ''The Laitie demand participation of Chri{{ls}}ts My{{ls}}teries, promi{{ls}}ing to {{ls}}erue him duly:'' 25. ''Which the Pa{{ls}}tors freely impert, and together with the people, {{ls}}olemnely celebrate Gods prai{{ls}}e.''}}
+{{c|class=dro-summary|1=''Faithful people collected in the Church of Chri{{ls}}t, exhorte each other to render thankes to God, for their deliuerie from {{ls}}piritual and temporal tribulations.'' 16. ''The Laitie demand partieipation of Chri{{ls}}ts My{{ls}}teries, promi{{ls}}ing to {{ls}}erue him duly:'' 25. ''Which the Pa{{ls}}tors freely impert, and together with the people, {{ls}}olemnely celebrate Gods prai{{ls}}e.''}}
 
 {{verse|chapter=117|verse=1|align=float}}† Allelu ia.
 

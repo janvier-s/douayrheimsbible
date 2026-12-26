@@ -1,6 +1,6 @@
 <noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh||{{sc|Of Psalmes.}}|187}}</noinclude>{{verse|chapter=102|verse=8|align=float}}† Our Lord is {{sup|∷}} pitieful, and {{sup|∷}} merciful: {{sup|∷}} long {{ls}}uffering, and very merciful.
 
-{{sup|∷}} God is naturally pittiful, to releeue the afflicted. {{sup|∷}} merciful towards {{ls}}inners. {{sup|∷}} loath to be angrie, or to punish.
+{{sup|∷}} God is naturally pittiful, to releeue the afflicted. {{sup|∷}} merciful towards {{ls}}inners. {{sup|∷}} loath to be angrie, or to puni{{ls}}h.
 
 {{verse|chapter=102|verse=9|align=float}}† {{sup|‖}} He wil {{sup|∷}} not be angrie alwayes: neither wil he threaten for euer.
 

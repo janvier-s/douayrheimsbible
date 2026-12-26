@@ -8,7 +8,7 @@
 
 <section end="psalms-ch101" /><section begin="psalms-ch102" />{{outside L|{{sc|Gratitude}} for God's benefits.}}{{c|{{larger|{{sc|{{Chapter|102|Psalme CII.}}}}}}}}
 
-{{c|class=dro-summary|1=''Thankes to God for priuate,'' 6. ''and publike benefites.'' 17. ''His mercie, iu{{ls}}tice, and other proprieties are immutable.'' 20. ''Angels, and al other creatures are inuited to prai{{ls}}e him.''}}
+{{c|class=dro-summary|1=''Thankes to God for priuate,'' 6. ''and publike benefites.'' 17. ''His mercie, iu{{ls}}tice, and other proprieties are immutable.'' 20. ''Angels, and al other creatnres are inuited to prai{{ls}}e him.''}}
 
 {{verse|chapter=102|verse=1|align=float}}† To {{sup|∷}} Dauid him{{ls}}elf.
 

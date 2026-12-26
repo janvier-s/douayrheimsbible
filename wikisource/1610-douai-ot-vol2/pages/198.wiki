@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|198|{{sc|The Booke}}|}}</noinclude>{{verse|chapter=106|verse=4|align=float}}† They {{sup|∷}} wandered in the wildernes, in a place without water: the way of citie for habitation they found not.
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|198|{{sc|The Booke}}|}}</noinclude>{{verse|chapter=106|verse=4|align=float}}† They {{sup|∷}} wandered in the wildernes, in a plaee without water: the way of citie for habitation they found not.
 
 {{sup|∷}} Literally of {{ls}}uch as wander in this world, hauing no {{ls}}etled place to dwel in: {{ls}}piritually of al mankind after his fal.
 

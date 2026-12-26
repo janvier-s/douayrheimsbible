@@ -2,7 +2,7 @@
 
 <section end="isaie-ch29" /><section begin="isaie-ch30" />{{c|{{larger|{{sc|{{Chapter|30|Chap. XXX.}}}}}}}}
 
-{{c|class=dro-summary|1=''The Ieues are blamed for {{ls}}eeking coun{{ls}}el, and helpe of the Ægyptians.'' 18. ''but if they repent, they shal find releefe, and {{ls}}piritual riches of the {{ls}}oule.'' 27. ''Gods iudgement wil be {{ls}}trict:'' 33. ''and hel is mo{{ls}}t horrible.''}}
+{{c|class=dro-summary|1=''The Iewes are blamed for {{ls}}eeking coun{{ls}}el, and helpe of the Ægyptians.'' 18. ''but if they repent, they shal find releefe, and {{ls}}piritual riches of the {{ls}}oule.'' 27. ''Gods iudgement wil be {{ls}}trict:'' 33. ''and hel is mo{{ls}}t horrible.''}}
 
 {{verse|chapter=30|verse=1|align=float}}{{outside L|∷ You that tru{{ls}}t in your owne coun{{ls}}els and forces, or in other mens and not in God, shal finde the mi{{ls}}erable euent of your follie, as is before noted. ''chap.'' 20.}}{{dropinitial|V}}V{{sc|oe}} {{sup|∷}} vnto * {{outside R|* ''Apo{{ls}}tatæ. or, denyers.''}} * {{outside R|* Apo{{ls}}tata. or, denyers.}} renegate children, {{ls}}ayth our Lord, that you would take coun{{ls}}el, and not of me: & would beginne a webbe, and not by my {{ls}}pirite, that you might adde {{ls}}inne vpon {{ls}}inne: {{verse|chapter=30|verse=2|align=float}}† which walke to goe downe into Ægypt,<section end="isaie-ch30" /><noinclude>{{continues|& haue}}
 {{sidenotes end}}</noinclude>

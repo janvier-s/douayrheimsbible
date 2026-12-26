@@ -223,9 +223,29 @@ CREND_AT = {('matthew', 27, 35): 24}
 # 26:75 '‖ he vvept bitterly' (106; the lemma is the title's 'Wept bitterly');
 # 28:20 'vvith you ‖ al daies' (113; the title is 'With you al daies').
 BARS = {('mark', 1, 12): [(9, 8)], ('mark', 1, 35): [(11, 10)], ('mark', 6, 9): [(8, 11)],
+        ('matthew', 1, 25): [(None, 10)],  # the title 'Til, Firſt-borne' gives only the first
         ('matthew', 23, 2): [(3, 2)], ('matthew', 25, 34): [(14, None)], ('matthew', 25, 41): [(None, 14)],
         ('matthew', 26, 27): [(None, 4)], ('matthew', 26, 75): [(24, 23)],
         ('matthew', 28, 20): [(15, 17)]}
+
+# Annotation numbers the print has other than the verse the note belongs to, each checked on the scan
+# (2026-12-26). Wiki only: the data keeps the real verse, which the site uses as the anchor.
+# (book, chapter, annotation index in the chapter): printed number.
+ANN_NUMBERS = {
+    ('matthew', 4, 3): '11',  # 10: Him only
+    ('luke', 24, 1): '46',  # 47: Penance to be
+    ('acts', 8, 8): '27',  # 26: This is deſert
+    ('acts', 15, 0): '1',  # 2: Appointed
+    ('acts', 15, 10): '37',  # 39: Diſſenſion
+    ('1-corinthians', 15, 0): '11',  # 10: vvith me
+    ('colossians', 3, 1): '9',  # 10: Doing on
+    ('matthew', 11, 4): '18',  # 19: Eating and
+    ('romans', 1, 7): '26',  # 24: Hath deliuered
+    ('acts', 7, 2): '58',  # 57: They ſtoned
+    ('psalms', 21, 2): '18',  # 17: They haue digged
+    ('psalms', 31, 1): '1',  # 2: VVhoſe ſinnes
+    ('psalms', 33, 1): '14 15',  # 14: Stay thy
+}
 
 # Pages the page guard (generate.page_guard) may pass although their body matches a neighbouring
 # scan better than their own, each checked on the scan: (book, wiki page): reason.
@@ -245,6 +265,7 @@ PAGE_STARTS = {
     ('psalms', 161): '~{{verse|chapter=86|verse=1',  # p. 160 ends at the summary; the verse 1 "To" opens 161
     ('psalms', 204): 'ovr lord on thy righthand',
     ('psalms', 251): 'vnto the end a psalme os',
+    ('psalms', 256): 'i have cried to thee',  # 141:6 opens the page (scan 2026-12-26); p. 255 has it as catchword
     # 1610 OT Vol. 2 (2026-12-12): the printed catchword (Vision), page-breaks --strict; not yet checked on a crop
     ('ecclesiasticus', 421): 'to him that seareth',
     ('nahum', 856): 'to thee citie os',
@@ -877,7 +898,7 @@ SPLIT_WORDS = {
                ('2-timothy', 615): ('Chri', 'ſtian', 'Chriſtian'),
                ('1-timothy', 610): ('do', 'ctrine', 'doctrine'),
                ('1-thessalonians', 577): ('gi', 'uen', 'giuen'),
-               ('mark', 115): ('de', 'ſert.', 'deſert.'), ('mark', 127): ('forth', 'vvith', 'forthvvith'),
+               ('mark', 115): ('de', 'ſert.', 'deſert.'), ('mark', 127): ('forth', 'with', 'forthwith'),
                ('mark', 129): ('He', 'rodias', 'Herodias'), ('mark', 152): ('hea', 'ring', 'hearing'),
                ('john', 251): ('fil', 'led.', 'filled.'), ('john', 253): ('huſ', 'band.', 'huſband.'),
                ('john', 264): ('vnlear', 'nedly', 'vnlearnedly'), ('john', 266): ('Schiſma', 'tikes,', 'Schiſmatikes,'),

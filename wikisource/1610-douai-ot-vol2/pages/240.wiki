@@ -32,7 +32,7 @@
 
 <section end="psalms-ch127" /><section begin="psalms-ch128" />{{outside L|{{sc|The}} Church {{ls}}til firme in per{{ls}}ecution.}}{{c|{{larger|{{sc|{{Chapter|128|Psalme CXXVIII.}}}}}}}}
 
-{{c|class=dro-summary|1=''The Church often (''3. ''and much) impugned, is not ouercome.'' 4. ''Her per{{ls}}ecuters are de{{ls}}troyed,'' 6. ''contemned,'' 8. ''and cur{{ls}}ed.''}}
+{{c|class=dro-summary|1=''The Church often (''3. ''and much) impugned, is not ouertome.'' 4. ''Her per{{ls}}ecuters are de{{ls}}troyed,'' 6. ''contemned,'' 8. ''and cur{{ls}}ed.''}}
 
 {{verse|chapter=128|verse=1|align=float}}† A gradual Canticle.{{sup|∷}}
 {{nop}}<section end="psalms-ch128" /><noinclude>{{continues|OFTEN}}

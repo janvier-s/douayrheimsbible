@@ -20,7 +20,7 @@
 
 {{verse|chapter=22|verse=38|align=float}}† I wil pur{{ls}}ew myne enemies, and brui{{ls}}e them: and wil not returne til I con{{ls}}ume them.
 
-{{verse|chapter=22|verse=39|align=float}}† I wil con{{ls}}ume and breake them, that they ri{{ls}}e not: they shal fal vnder my feete.
+{{verse|chapter=22|verse=39|align=float}}† I wil con{{ls}}ume and breake them, that they ri{{ls}}e not: they {{ls}}hal fal vnder my feete.
 
 {{verse|chapter=22|verse=40|align=float}}† Thou ha{{ls}}t girded me with {{ls}}trength to battel: thou ha{{ls}}t bowed vnder me them that re{{ls}}i{{ls}}t me.
 

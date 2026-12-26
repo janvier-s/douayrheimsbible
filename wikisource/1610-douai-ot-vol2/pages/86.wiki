@@ -1,4 +1,4 @@
-<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|86|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch42" />{{verse|chapter=42|verse=5|align=float}}† I wil confe{{ls}}{{ls}}e to thee {{sup|∷}} on the harpe {{sup|∷}} ô God {{sup|∷}} my God: {{sup|∷}} why art thou {{ls}}orowful ô my {{ls}}oule? and why do{{ls}}t thou trubel me?
+<noinclude><pagequality level="1" user="" />{{sidenotes begin}}{{rh|86|{{sc|The Booke}}|}}</noinclude><section begin="psalms-ch42" />{{verse|chapter=42|verse=5|align=float}}† I wil confe{{ls}}{{ls}}e to thee {{sup|∷}} on the harpe {{sup|∷}} ô God {{sup|∷}} my God: {{sup|∷}} why art thou {{ls}}orowful ô my {{ls}}oule? and do{{ls}}t thou trubel me?
 
 {{sup|∷}} But to this purpo{{ls}}e we prai{{ls}}e God on the harpe, mortifying our affections. {{sup|∷}} The former word is of the plural number in hebrevv, Eloim, the other of the {{ls}}ingular, {{ls}}ignifying the Ble{{ls}}{{ls}}ed Trinitie, one God. {{sup|∷}} See previous note {{sup|∷}} Thou neede{{ls}}t not therfore my {{ls}}oule, be pen{{ls}}iue, or de{{ls}}olate.
 
@@ -26,7 +26,7 @@
 
 {{verse|chapter=43|verse=5|align=float}}† Thou art the {{ls}}ame my king and my God: which commande{{ls}}t the {{ls}}aluations of Iacob.
 
-{{verse|chapter=43|verse=6|align=float}}† In {{sup|∷}} thee we shal turne out our enemies with {{sup|∷}} the horne, & in thy name we shal contemne them that ry{{ls}}e vp against vs.
+{{verse|chapter=43|verse=6|align=float}}† In {{sup|∷}} thee we shal turne out our enemies with {{sup|∷}} the horne, & in thy name we shal contemne them that ry{{ls}}e vp again{{ls}}t vs.
 
 {{sup|∷}} As in former examples, {{ls}}o in Dauids time, not mans {{ls}}treingth, but Gods hand gaue them great victories. {{sup|∷}} As an oxe vvith his horne ca{{ls}}teth a {{ls}}mal thing into the vvind.
 {{nop}}<section end="psalms-ch43" /><noinclude>{{continues|For}}

@@ -14,6 +14,6 @@ This therfore vvas the fault of the Hebrues, that they did not acknowledge their
 
 <section end="hebrews-ch7" /><section begin="hebrews-ch8" />{{c|{{larger|{{sc|{{Chapter|8|Chap. VIII.}}}}}}}}
 
-{{c|class=dro-summary|1=''Out of the {{ls}}ame P{{ls}}alme'' 109 ''he vrgeth this al{{ls}}o, Sit thou on my right hand, {{ls}}hevving that the Leuitical tabernacle on earth, vvas but a {{ls}}hadovv of his true Tabernacle in heauen: without which he {{ls}}hould not be a Prie{{ls}}t at all:'' 6 ''Vvhereas he is of a better Prie{{ls}}thod then they, as al{{ls}}o he proueth by the excellencie of the new Te{{ls}}tament aboue the old.''}}
+{{c|class=dro-summary|1=''Out of the {{ls}}ame P{{ls}}alme'' 109 ''he vrgeth this al{{ls}}o, Sit thou on my right hand, {{ls}}hevving that the Leuitical tabernacle on earth, vvas but a {{ls}}hadovv of his true Tabernacle in heauen: vvithout vvhich he {{ls}}hould not be a Prie{{ls}}t at all:'' 6 ''Vvhereas he is of a better Prie{{ls}}thod then they, as al{{ls}}o he proueth by the excellencie of the nevv Te{{ls}}tament aboue the old.''}}
 {{nop}}<section end="hebrews-ch8" /><noinclude>{{continues|BVT}}
 {{sidenotes end}}</noinclude>
