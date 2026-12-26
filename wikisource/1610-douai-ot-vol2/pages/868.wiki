@@ -6,4 +6,4 @@
 
 <section end="aggeus-ch2" /><section begin="zacharias" />{{c|{{x-larger|THE PROPHECIE OF ZACHARIAS.}}}}
 
-{{dropinitial|Z}}''A{{sc|charias}}'' the {{ls}}onne of Barachias, and Nephew of Addo, beginning two monethes after Aggeus, exhorteth{{outside L|Zacharie begane to prophecie but two monethes after Aggeus.}} al{{ls}}o to re-edify the Temple: & sheweth by diuers vi{{ls}}ions that the Church shal floorish, partly in that time of the old Synagog, but much more after Chri{{ls}}ts coming: who{{ls}}e fir{{ls}}t and<section end="zacharias" /><noinclude>{{sidenotes end}}</noinclude>
+{{dropinitial|Z}}''A{{sc|charias}}'' the {{ls}}onne of Barachias, and Nephew of Addo, beginning two monethes after Aggeus, exhorteth{{outside L|Zacharie begane to prophecie but two monethes after Aggeus.}} al{{ls}}o to re-edify the Temple: and sheweth by diuers vi{{ls}}ions that the Church shal floorish, partly in that time of the old Synagog, but much more after Chri{{ls}}ts coming: who{{ls}}e fir{{ls}}t and<section end="zacharias" /><noinclude>{{sidenotes end}}</noinclude>

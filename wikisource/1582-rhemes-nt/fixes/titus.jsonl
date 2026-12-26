@@ -124,3 +124,4 @@
 {"id":"titus-3-2-print26-6311","target":["odr-original"],"loc":"titus 3:2","old":"eme no man, not t","new":"eme no mā, not t","evidence":"1582 p. 626, A16049.xml and scan strip (macron).","date":"2026-12-26"}
 {"id":"titus-3-10a1-mn1-print26-6322","target":["odr-original"],"loc":"titus 3:10a1/mn1","old":"Who is pro","new":"Vvho is pro","evidence":"1582 p. 627, A16049.xml and scan strip (double v).","date":"2026-12-26"}
 {"id":"titus-1-3-verse26-vw47j","target":["odr-original"],"loc":"titus 1:3","old":"vvhich is committed to me acc","new":"vvhich is cōmitted to me acc","evidence":"1582 scan, wiki p. 623. Print reads cōmitted (JSON had committed); confirmed on facsimile scan.","date":"2026-12-26"}
+{"id":"titus-3-10a1-title-ann26-j108x","target":["xml"],"loc":"titus 3:10a1:title","old":" A man that it an Heretike","new":" A man that is an Heretike","evidence":"1582 scan, wiki p. 627. Print reads is (XML had it); confirmed on facsimile scan.","date":"2026-12-26"}
