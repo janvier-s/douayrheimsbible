@@ -22,7 +22,7 @@ Read on enlarged crops beside clean letters from the page and confirmed by the o
 
 - **Matthew 23 and Apocalypse 22, annotations:** `Ieſus`, not `Ieſu` (pp. 95, 773).
 - **2 Thessalonians 2, annotations:** `proofe`, not `proufe` (p. 588).
-- **1 Timothy 4, annotations:** `care`, not `eare` (p. 602; worn first letter).
+- **1 Timothy 4, annotations:** `eare`, not `care` (p. 602; worn e; reversed the same day after comparison with the page's other letters and `giue eare` on p. 712).
 
 ## 3. Kept as printed (verse numbering)
 
