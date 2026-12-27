@@ -16,6 +16,14 @@ How A16049.xml marks a star: `<note n="*">` means the margin note itself starts 
 
 - **`ocr-open` rows with no XML reading:** 123 open rows from Acts to the Apocalypse (`~/facsimiles/push-2026-12-18/ocr2-open.tsv`; mostly OCR noise) and Gospels rows (`~/facsimiles/nt-review-2026-12/ocr-open.tsv`). All 10 previously missed-crop `w/vv` rows were scan-verified and settled (2026-12-26).
 
+### Settled by the owner
+
+Read on enlarged crops beside clean letters from the page and confirmed by the owner on 2026-12-27, against cyberdevm's collation (original-douay-rheims#2). Do not reopen without a better copy.
+
+- **Matthew 23 and Apocalypse 22, annotations:** `Ieſus`, not `Ieſu` (pp. 95, 773).
+- **2 Thessalonians 2, annotations:** `proofe`, not `proufe` (p. 588).
+- **1 Timothy 4, annotations:** `care`, not `eare` (p. 602; worn first letter).
+
 ## 3. Kept as printed (verse numbering)
 
 The 1582 verse division differs from Challoner's; `odr-original` follows the print and `odr` follows Challoner:

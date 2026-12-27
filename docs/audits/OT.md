@@ -48,6 +48,15 @@ All pages 3–1129 are posted and transcluded on Wikisource (587 updated pages r
 - The margin notes of the Arguments of Osee and of 1 and 2 Machabees, and Isaias arg:1 notes 10 and 11, are ordered or anchored differently from the print.
 - Isaias 13:1 note 1: `odr` starts "The 1. against Babylon.", `odr-original` does not.
 
+## Settled by the owner
+
+Read on enlarged crops beside clean letters from the page and confirmed by the owner on 2026-12-27, against cyberdevm's collation (original-douay-rheims#2). Do not reopen without a better copy.
+
+- **Exodus 29, summary:** `burnt`, not `burne` (Vol. 1 p. 256; blotted last letter).
+- **4 Kings 5, annotations:** `refrayned`, not `retrayned` (Vol. 1 p. 792; broken f).
+- **Psalm 77, annotations:** `Nu. 14`, not `Nr. 14` (Vol. 2 p. 149; half-inked u).
+- **Amos 3:4:** `whelpe`, not `whelp` (Vol. 2 p. 832; broken e).
+
 ## ODR site data: older questions (2026-11, not re-checked)
 
 From the ODR audits of 2026-11-12 to 16, before the XML and Kraken passes. Several may be settled; check before working on them.
