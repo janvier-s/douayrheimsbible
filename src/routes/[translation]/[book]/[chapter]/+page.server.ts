@@ -27,16 +27,7 @@ export const load: PageServerLoad = async ({ params, fetch, setHeaders }) => {
 	}
 
 	if (translation.ntOnly && bookMeta.testament === 'OT') {
-		setHeaders({ 'X-Robots-Tag': 'noindex' });
-		return {
-			bookMeta,
-			chapter: null,
-			totalChapters: 0,
-			translationId,
-			ntOnly: true,
-			translationLabel: translation.label,
-			hidden: translation.hidden
-		};
+		throw error(404, `${translation.label}: ${bookMeta.odrName} not available`);
 	}
 
 	const chapterNum = parseInt(chapterStr, 10);

@@ -3,7 +3,6 @@
 	import { articleNode, chapterCrumbs, jsonLdScript } from '$lib/seo/jsonld';
 	import { chapterSeoLabel } from '$lib/seo/titles';
 	import BibleReader from '$lib/components/BibleReader.svelte';
-	import { prefs } from '$lib/stores/prefs';
 
 	interface Props {
 		data: PageData;
@@ -11,16 +10,10 @@
 
 	let { data }: Props = $props();
 
-	let bookDisplayName = $derived(
-		$prefs.modernBookNames ? data.bookMeta.modernName : data.bookMeta.odrName
-	);
-
 	const SITE = 'https://thedouayrheims.com';
 	const OG_IMAGE = SITE + '/images/og-douay-rheims.jpg';
 
-	let seoLabel = $derived(
-		data.chapter ? chapterSeoLabel(data.bookMeta, data.chapter.chapter) : data.bookMeta.odrName
-	);
+	let seoLabel = $derived(chapterSeoLabel(data.bookMeta, data.chapter.chapter));
 	let pageTitle = $derived(`${seoLabel} in the ${data.seoName ?? data.translationLabel}`);
 	let pageDesc = $derived(
 		(() => {
@@ -34,41 +27,37 @@
 		})()
 	);
 	let pageUrl = $derived(
-		data.chapter
-			? `${SITE}/${data.translationId}/${data.bookMeta.slug}/${data.chapter.chapter}`
-			: `${SITE}/${data.translationId}/${data.bookMeta.slug}/1`
+		`${SITE}/${data.translationId}/${data.bookMeta.slug}/${data.chapter.chapter}`
 	);
 
 	let jsonLdTag = $derived(
-		data.chapter && !data.ntOnly
-			? jsonLdScript(
-					articleNode({
-						headline: pageTitle,
-						description: pageDesc,
-						url: pageUrl,
-						image: OG_IMAGE,
-						partOfBible: true,
-						breadcrumb: chapterCrumbs(
-							data.translationId,
-							data.bookMeta.slug,
-							data.bookMeta.odrName,
-							data.chapter.chapter
-						)
-					})
+		jsonLdScript(
+			articleNode({
+				headline: pageTitle,
+				description: pageDesc,
+				url: pageUrl,
+				image: OG_IMAGE,
+				partOfBible: true,
+				breadcrumb: chapterCrumbs(
+					data.translationId,
+					data.bookMeta.slug,
+					data.bookMeta.odrName,
+					data.chapter.chapter
 				)
-			: ''
+			})
+		)
 	);
 </script>
 
 <svelte:head>
 	<title>{pageTitle}</title>
-	{#if data.hidden || data.ntOnly}
+	{#if data.hidden}
 		<meta name="robots" content="noindex" />
 	{/if}
 	{#if pageDesc}
 		<meta name="description" content={pageDesc} />
 	{/if}
-	{#if data.chapter && !data.ntOnly}
+	{#if data.chapter}
 		<link rel="canonical" href={pageUrl} />
 		<meta property="og:type" content="article" />
 		<meta property="og:title" content={pageTitle} />
@@ -84,26 +73,7 @@
 	{/if}
 </svelte:head>
 
-{#if data.ntOnly}
-	<div class="nt-only-notice">
-		<div class="notice-card">
-			<span class="notice-icon" aria-hidden="true">✦</span>
-			<h2 class="notice-title">Book Not Available</h2>
-			<p class="notice-body">
-				<strong>{bookDisplayName}</strong> is an Old Testament book. The {data.translationLabel} only
-				covers the New Testament.
-			</p>
-			<div class="notice-actions">
-				<a href="/odr/{data.bookMeta.slug}/1" class="notice-btn notice-btn-secondary">
-					Read in Original Douay-Rheims
-				</a>
-				<a href="/{data.translationId}/matthew/1" class="notice-btn notice-btn-primary">
-					Go to Matthew 1
-				</a>
-			</div>
-		</div>
-	</div>
-{:else if data.chapter}
+{#if data.chapter}
 	{#key `${data.translationId}-${data.bookMeta.slug}-${data.chapter.chapter}`}
 		<div>
 			<BibleReader
@@ -116,78 +86,3 @@
 		</div>
 	{/key}
 {/if}
-
-<style>
-	.nt-only-notice {
-		display: flex;
-		justify-content: center;
-		align-items: center;
-		min-height: 60vh;
-		padding: 40px 20px;
-	}
-
-	.notice-card {
-		max-width: 440px;
-		text-align: center;
-		font-family: var(--font-ui);
-		letter-spacing: 0.4px;
-	}
-
-	.notice-icon {
-		font-size: 20px;
-		color: var(--color-accent);
-		display: block;
-		margin-bottom: 16px;
-	}
-
-	.notice-title {
-		font-size: 22px;
-		font-weight: 600;
-		color: var(--color-text);
-		margin: 0 0 12px;
-	}
-
-	.notice-body {
-		font-size: 15px;
-		line-height: 1.6;
-		color: var(--color-subtle);
-		margin: 0 0 28px;
-	}
-
-	.notice-actions {
-		display: flex;
-		flex-direction: column;
-		gap: 10px;
-	}
-
-	.notice-btn {
-		display: block;
-		padding: 12px 20px;
-		border-radius: 4px;
-		font-size: 14px;
-		font-weight: 500;
-		text-decoration: none;
-		text-align: center;
-		transition:
-			background-color 150ms ease,
-			color 150ms ease;
-	}
-
-	.notice-btn-primary {
-		background: var(--color-accent-fill, var(--color-accent));
-		color: white;
-	}
-
-	.notice-btn-primary:hover {
-		background: color-mix(in srgb, var(--color-accent-fill, var(--color-accent)) 85%, black);
-	}
-
-	.notice-btn-secondary {
-		background: color-mix(in srgb, var(--color-accent) 8%, transparent);
-		color: var(--color-accent-text);
-	}
-
-	.notice-btn-secondary:hover {
-		background: color-mix(in srgb, var(--color-accent) 15%, transparent);
-	}
-</style>

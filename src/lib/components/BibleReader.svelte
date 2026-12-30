@@ -236,8 +236,13 @@
 	});
 
 	const updatePosition = debounce((slug: string, ch: number) => {
-		const spellingQuery = get(prefs).spelling === 'original' ? '?spelling=original' : '';
-		replaceState(`${routeBase}/${slug}/${ch}${spellingQuery}`, {});
+		// Keep deep-link params (?mode, ?study, ?tab, ?v) when the observed chapter
+		// updates the URL; only the spelling param is driven by the stored preference.
+		const params = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
+		if (get(prefs).spelling === 'original') params.set('spelling', 'original');
+		else params.delete('spelling');
+		const query = params.toString();
+		replaceState(`${routeBase}/${slug}/${ch}${query ? `?${query}` : ''}`, {});
 		readingPosition.set({ bookSlug: slug, chapter: ch, routeBase });
 		saveLastRead({ bookSlug: slug, chapter: ch, routeBase });
 	}, 200);
