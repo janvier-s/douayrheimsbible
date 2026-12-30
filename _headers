@@ -11,6 +11,66 @@
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
 
+# HTML pages. adapter-cloudflare's Worker caches any response carrying a
+# Cache-Control header in the zone Cache API; the deploy workflow purges the
+# zone after each build. Short browser TTL, one day at the edge.
+/
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/about
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/about/*
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/api
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/articles
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/articles/*
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/books/*
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/changelog
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/compare
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/contact
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/download
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/fathers/*
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/history
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/history/*
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/odr/*
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/privacy
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/reference
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/reference/*
+  Cache-Control: public, max-age=300, s-maxage=86400
+
+/terms
+  Cache-Control: public, max-age=300, s-maxage=86400
+
 # Never allow Cloudflare Pages' default *.pages.dev hostnames to be indexed as duplicates
 https://douayrheimsbible.pages.dev/*
   X-Robots-Tag: noindex, nofollow
