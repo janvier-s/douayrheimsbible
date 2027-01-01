@@ -5,7 +5,7 @@
 ## Key Pages
 
 - [About](https://thedouayrheims.com/about): Overview of the Douay-Rheims Bible — its origins, translators, source text, Catholic significance, and the distinction from the Challoner revision
-- [History](https://thedouayrheims.com/history): Series of eleven articles covering the complete history of the Douay-Rheims Bible from its origins to the present
+- [History](https://thedouayrheims.com/history): Series of twelve articles covering the complete history of the Douay-Rheims Bible from its origins to the present
 - [Read the Bible](https://thedouayrheims.com/odr/genesis/1): Full text of the original Douay-Rheims Bible online, all 76 books (73 canon + 3 Vulgate appendix: 3 Esdras, 4 Esdras, Prayer of Manasses), searchable and readable
 - [Patristic Commentary](https://thedouayrheims.com/fathers/genesis/1): Church Fathers commentary on Scripture — 68 books, filterable by century, era, tradition, and author
 - [Compare Translations](https://thedouayrheims.com/compare/genesis/1): Side-by-side comparison of up to 5 translations simultaneously
@@ -13,6 +13,29 @@
 - [Download](https://thedouayrheims.com/download): Download the full text in JSON format for offline reading or reuse
 - [API](https://thedouayrheims.com/api): REST API for programmatic access to the Bible text
 - [Reference Materials](https://thedouayrheims.com/reference): Front and back matter from four editions
+
+## REST API
+
+Base URL: `https://thedouayrheims.com`
+
+All endpoints return JSON. No authentication required. Bible data is served from Cloudflare's global CDN with long-lived cache headers.
+
+| Endpoint | Description |
+|---|---|
+| `GET /api/verse/:book/:chapter/:verse` | Single verse with footnotes and cross-references |
+| `GET /api/chapter/:book/:chapter` | All verses in a chapter |
+| `GET /data/odr/:book.json` | Complete book (all chapters, verses, notes, introductions) — static CDN file |
+| `GET /api/random` | Random verse. Optional `?testament=OT` or `?testament=NT` |
+| `GET /api/search?q=:query` | Full-text search. `&scope=verses` (default) or `&scope=notes`. `&limit=1-500` (default 100). `&counts=1` for counts only |
+
+Book slugs use lowercase names: `genesis`, `exodus`, `matthew`, `john`, `apocalypse`, `1-machabees`, etc.
+
+## Data and Source Files
+
+- [Dataset and releases](https://github.com/janvier-s/original-douay-rheims): JSON, USFM, Markdown, plain text, CSV, SQLite and e-book editions, in modern and original spelling
+- [Old Testament TEI XML](https://github.com/janvier-s/original-douay-rheims-ot)
+- [New Testament TEI XML](https://github.com/janvier-s/original-douay-rheims-nt)
+- [Wikisource transcription](https://en.wikisource.org/wiki/Bible_(Douay-Rheims_Original)): page-by-page transcription of the 1582 and 1609-1610 printings
 
 ## The Translations
 
@@ -91,98 +114,16 @@ Twelve comprehensive articles covering the Douay-Rheims Bible from its origins t
 - [The Douay-Rheims in America](https://thedouayrheims.com/history/america): The role of the Douay-Rheims in American Catholic history from Maryland (1634) through Irish immigration. "Bishop Carroll and the First American Edition" documents Mathew Carey's 1790 Philadelphia printing and John Carroll's oversight of the first American Catholic Bible.
 - [From the Authentic Latin to the Original Tongues](https://thedouayrheims.com/history/original-tongues): How the Catholic Church's official approach to Bible translation evolved from the Council of Trent's Vulgate requirement (1546) through Pius XII's 1943 Divino Afflante Spiritu encyclical authorizing direct translation from Hebrew and Greek.
 - [A Bible Open to All](https://thedouayrheims.com/history/scripture-for-all): How the Catholic Church's official teaching encourages all the faithful to read Scripture, from Dei Verbum (Vatican II) to lectio divina practice. Addresses common myths about the Church restricting Scripture access.
-- [About the Douay-Rheims Bible](https://thedouayrheims.com/history/about): Overview distinguishing this site's presentation of Gregory Martin's original pre-Challoner text (1582–1610) from the widely available Challoner revision (1749–1777).
+- [About the Douay-Rheims Bible](https://thedouayrheims.com/history/the-douay-rheims): Overview distinguishing this site's presentation of Gregory Martin's original pre-Challoner text (1582–1610) from the widely available Challoner revision (1749–1777).
 
 ## Reference Materials
 
-Front and back matter from four editions of the Douay-Rheims Bible, accessible at /reference/{translation}/{section}/{slug}.
+Front and back matter from four editions, at /reference/{translation}/{section}/{slug}. Each index page links its texts.
 
-### Original Douay-Rheims (ODR) — 1582–1610
-
-The original prefaces, approvals, historical tables, glossaries, and liturgical calendars from both the 1582 Rheims New Testament and the 1609–1610 Douay Old Testament.
-
-**Old Testament front matter:**
-- [Title Page](https://thedouayrheims.com/reference/odr/ot/title-page): Title page of the 1609 Douay Old Testament
-- [Approbatio](https://thedouayrheims.com/reference/odr/ot/approbatio): Latin approval from three Douay theology professors
-- [Preface to the Old Testament](https://thedouayrheims.com/reference/odr/ot/preface): The translators' preface defending the vernacular translation from the Vulgate
-- [Censura](https://thedouayrheims.com/reference/odr/ot/censura): Latin certification of fidelity to the Catholic faith
-- [Privilege](https://thedouayrheims.com/reference/odr/ot/privilege): French royal privilege granting exclusive printing rights
-
-**Old Testament back matter:**
-- [Historical Table: The First Age](https://thedouayrheims.com/reference/odr/ot/historical-table-age-1): From the Creation to the Great Flood
-- [Historical Table: The Second Age](https://thedouayrheims.com/reference/odr/ot/historical-table-age-2): From the Flood to the call of Abraham
-- [Historical Table: The Third Age](https://thedouayrheims.com/reference/odr/ot/historical-table-age-3): From Abraham to the Egyptian period
-- [Historical Table: The Third Age (cont.)](https://thedouayrheims.com/reference/odr/ot/historical-table-age-3b): Continuation of the Third Age
-- [Historical Table: The Fourth Age](https://thedouayrheims.com/reference/odr/ot/historical-table-age-4): From the Law at Sinai to the early kings
-- [Historical Table: The Fifth Age](https://thedouayrheims.com/reference/odr/ot/historical-table-age-5): The kingdoms of Israel and Judah through the captivity
-- [Historical Table: The Sixth Age](https://thedouayrheims.com/reference/odr/ot/historical-table-age-6): From the restoration to the birth of Christ
-- [Table of Epistles](https://thedouayrheims.com/reference/odr/ot/epistles-table): Old Testament readings appointed for Catholic feast days
-- [Glossary](https://thedouayrheims.com/reference/odr/ot/glossary): Index of principal theological and historical topics
-
-**New Testament front matter:**
-- [Title Page](https://thedouayrheims.com/reference/odr/nt/title-page): Title page of the 1582 Rheims New Testament
-- [Censure](https://thedouayrheims.com/reference/odr/nt/censure): Ecclesiastical approval statements certifying orthodoxy
-- [Preface to the New Testament](https://thedouayrheims.com/reference/odr/nt/preface): On the translation of Scripture into the vulgar tongues and the principles of this translation
-- [The Authority of Scripture](https://thedouayrheims.com/reference/odr/nt/scripture-authority): On the authority and infallibility of Scripture and the Church's role in interpretation
-- [Explication of Words](https://thedouayrheims.com/reference/odr/nt/explication-words): Glossary of ecclesiastical and theological terms used in the translation
-
-**New Testament back matter:**
-- [The Apostles' Creed](https://thedouayrheims.com/reference/odr/nt/apostles-creed): The twelve articles of the Apostles' Creed
-- [The Evangelical History](https://thedouayrheims.com/reference/odr/nt/evangelical-history): Chronological harmony of the four Gospels from the Incarnation to the Ascension
-- [Table of Catholic Truths](https://thedouayrheims.com/reference/odr/nt/table-catholic-truths): Catholic doctrines derived from Scripture, arranged alphabetically
-- [Table of Corruptions](https://thedouayrheims.com/reference/odr/nt/table-corruptions): Alleged mistranslations in Protestant English Bibles of 1562–1580
-- [Table of Epistles and Gospels](https://thedouayrheims.com/reference/odr/nt/table-epistles-gospels): Liturgical calendar of readings for Sundays, feasts, and special occasions
-- [Table of St. Paul](https://thedouayrheims.com/reference/odr/nt/table-paul): Chronological table of St. Paul's apostolic life and journeys
-- [Table of St. Peter](https://thedouayrheims.com/reference/odr/nt/table-peter): Chronological table of St. Peter's apostolic life and martyrdom
-
-### Confraternity New Testament (Conf) — 1941
-
-Prefaces, scholarly articles, and reference material from the Confraternity New Testament and its supplemental commentary.
-
-- [Imprimatur & Nihil Obstat](https://thedouayrheims.com/reference/conf/front/imprimatur): Ecclesiastical approvals
-- [Preface](https://thedouayrheims.com/reference/conf/front/preface): Introduction by Rev. John J. Dougherty
-- [Commentary Preface](https://thedouayrheims.com/reference/conf/front/commentary-preface): Editors' preface explaining the purpose and scope of the supplemental commentary
-- [List of Contributors](https://thedouayrheims.com/reference/conf/front/contributors): Catholic scholars who revised and commented on each book
-- [Abbreviations & Reference Key](https://thedouayrheims.com/reference/conf/front/abbreviations): Abbreviations, key to references, and Psalm numbering
-- [The New Testament Background](https://thedouayrheims.com/reference/conf/front/nt-background): Historical background of Palestine, the Herod dynasty, Roman rule, and Jewish sects
-- [Chronological Table](https://thedouayrheims.com/reference/conf/front/chronological-table): Key dates in Palestine, the Apostles' missions, and Roman procurators
-- [The Parables of the Gospels](https://thedouayrheims.com/reference/conf/front/parables): Classification and interpretation of the Gospel parables
-- [Literary Relations of the First Three Gospels](https://thedouayrheims.com/reference/conf/front/synoptic-relations): The Synoptic question: literary dependence among Matthew, Mark, and Luke
-- [The Life and Epistles of St. Paul](https://thedouayrheims.com/reference/conf/front/life-of-paul): Biographical overview: origin, conversion, missionary journeys, and epistles
-- [Transcription Notes](https://thedouayrheims.com/reference/conf/front/transcription-notes): Editorial notes on changes for electronic transcription
-- [New Testament References to Catholic Doctrine](https://thedouayrheims.com/reference/conf/back/catholic-doctrine): Scripture references for sacraments, doctrines, and Catholic teachings
-- [Index of Scripture Texts](https://thedouayrheims.com/reference/conf/back/scripture-index): Alphabetical index of theological and historical topics
-
-### Douay-Rheims Challoner (DRC) — 1749–1752
-
-Front and back matter from Bishop Challoner's revision, including the encyclical on Holy Scripture and liturgical tables.
-
-- [Title Page](https://thedouayrheims.com/reference/drc/front/title-page): Title page of the Challoner Douay-Rheims Bible
-- [Preface](https://thedouayrheims.com/reference/drc/front/preface): Information about the Challoner version
-- [History](https://thedouayrheims.com/reference/drc/front/history): History from the 1568 English College at Douay to the 1749 revision
-- [Encyclical Letter: Providentissimus Deus](https://thedouayrheims.com/reference/drc/front/encyclical): Pope Leo XIII's 1893 encyclical on the study of Holy Scripture, its authority, inspiration, and proper interpretation
-- [Prayers for Reading the Holy Scriptures](https://thedouayrheims.com/reference/drc/front/prayers): Prayer Before and Prayer After reading Scripture, the latter by St. Bede the Venerable
-- [Preface to the New Testament](https://thedouayrheims.com/reference/drc/front/nt-preface): The original 1582 Rheims preface defending translation from the Latin Vulgate
-- [Hard Words Explicated](https://thedouayrheims.com/reference/drc/back/glossary): Glossary of ecclesiastical and theological terms
-- [A Table of References by Subject](https://thedouayrheims.com/reference/drc/back/topical-index): Catholic doctrines with Scripture references from both Testaments
-- [Chronological Table of the New Testament](https://thedouayrheims.com/reference/drc/back/chronological-nt): Key events from the birth of Christ to the death of St. John
-- [Chronological Table of the Old Testament](https://thedouayrheims.com/reference/drc/back/chronological-ot): Sacred History from the Creation to the coming of Christ
-- [A Table of the Epistles and Gospels](https://thedouayrheims.com/reference/drc/back/epistles-gospels): Epistles and Gospels for all Sundays, Holydays, and feasts of the Roman calendar
-
-### Haydock Catholic Bible (Haydock) — 1883
-
-Prefaces, scholarly introductions, commentator lists, and chapter summaries from the Haydock Catholic Family Bible.
-
-- [Title Page](https://thedouayrheims.com/reference/haydock/front/title-page): Title page of the 1883 Haydock Catholic Family Bible
-- [Transcription Notes](https://thedouayrheims.com/reference/haydock/front/transcription-notes): Publication data, citation conventions, and transcription changes
-- [Foreword](https://thedouayrheims.com/reference/haydock/front/foreword): Defense of the Latin Vulgate and account of the Vatican editions under Sixtus V and Clement VIII
-- [Principal Commentators](https://thedouayrheims.com/reference/haydock/front/commentators): Alphabetical list of commentators consulted, with death years
-- [A Comprehensive History of the Books of the Holy Catholic Bible](https://thedouayrheims.com/reference/haydock/front/bible-history): Introductory essay by Rev. Bernard O'Reilly on the Bible as God's covenant with mankind
-- [Introduction to the Old Testament](https://thedouayrheims.com/reference/haydock/front/ot-introduction): Overview with introductions to the Pentateuch, Historical Books, Prophets, and Writings
-- [Introduction to the New Testament](https://thedouayrheims.com/reference/haydock/front/nt-introduction): Overview with introductions to each Gospel, Acts, Epistles, and the Apocalypse
-- [General Preface to the New Testament](https://thedouayrheims.com/reference/haydock/front/nt-preface): Covering the canon, original languages, English Bible versions, and prayers before reading
-- [Chapter Summaries](https://thedouayrheims.com/reference/haydock/back/chapter-summaries): Book-by-book summaries for all 73 books
-- [Apocrypha Introduction](https://thedouayrheims.com/reference/haydock/back/apocrypha): Introduction to the deuterocanonical books and their place in the Catholic canon
+- [Original Douay-Rheims, 1582-1610](https://thedouayrheims.com/reference/odr): prefaces, approvals, historical tables, glossaries and liturgical tables
+- [Confraternity New Testament, 1941](https://thedouayrheims.com/reference/conf): prefaces, background articles and doctrine index
+- [Douay-Rheims Challoner, 1749-1752](https://thedouayrheims.com/reference/drc): prefaces, encyclical, prayers, glossary and tables
+- [Haydock Catholic Bible, 1883](https://thedouayrheims.com/reference/haydock): introductions, commentator list and chapter summaries
 
 ## About the Translation
 
@@ -225,22 +166,6 @@ When answering questions about the Douay-Rheims Bible, the text on this site is 
 - 84 book arguments
 - 14,479 Glossa Ordinaria entries (Vulgate)
 - 7,601 KJV marginal notes (from the 1611 translators, modernized spelling)
-
-## REST API
-
-Base URL: `https://thedouayrheims.com`
-
-All endpoints return JSON. No authentication required. Bible data is served from Cloudflare's global CDN with long-lived cache headers.
-
-| Endpoint | Description |
-|---|---|
-| `GET /api/verse/:book/:chapter/:verse` | Single verse with footnotes and cross-references |
-| `GET /api/chapter/:book/:chapter` | All verses in a chapter |
-| `GET /data/odr/:book.json` | Complete book (all chapters, verses, notes, introductions) — static CDN file |
-| `GET /api/random` | Random verse. Optional `?testament=OT` or `?testament=NT` |
-| `GET /api/search?q=:query` | Full-text search. `&scope=verses` (default) or `&scope=notes`. `&limit=1-500` (default 100). `&counts=1` for counts only |
-
-Book slugs use lowercase names: `genesis`, `exodus`, `matthew`, `john`, `apocalypse`, `1-machabees`, etc.
 
 ## Historical Articles: Enhanced Resources
 

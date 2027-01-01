@@ -22,7 +22,8 @@
 		The source PDFs assembled by
 		<a href="https://codeberg.org/olprint" target="_blank" rel="noopener noreferrer"
 			>Patrick Madueke</a
-		>, whose work this site is built on. Both are placed in the public domain.
+		>, whose work this site is built on. Both are placed in the public domain. They date from
+		September 2026 and do not include later corrections.
 	</p>
 
 	<table class="dl-table">
@@ -41,7 +42,7 @@
 				<td class="dl-size">27 MB</td>
 				<td>
 					<a
-						href="https://github.com/janvier-s/original-douay-rheims/releases/download/v2.0/Original-Douay-Rheims-Bible-Merged.pdf"
+						href="https://github.com/janvier-s/original-douay-rheims/releases/download/v0.2.0/Original-Douay-Rheims-Bible-Merged.pdf"
 						class="dl-link">Download</a
 					>
 				</td>
@@ -52,7 +53,7 @@
 				<td class="dl-size">4.8 MB</td>
 				<td>
 					<a
-						href="https://github.com/janvier-s/original-douay-rheims/releases/download/v2.0/Original-Douay-Rheims-Bible.pdf"
+						href="https://github.com/janvier-s/original-douay-rheims/releases/download/v0.2.0/Original-Douay-Rheims-Bible.pdf"
 						class="dl-link">Download</a
 					>
 				</td>
